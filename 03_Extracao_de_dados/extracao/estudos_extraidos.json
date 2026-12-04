@@ -30271,5 +30271,1877 @@
    "custo_recursos",
    "outro"
   ]
+ },
+ {
+  "id": "E0886",
+  "title": "Toward Generating Microservice Architectures from Textual Requirements with Large Language Models",
+  "year": 2025,
+  "venue": "Simpósio Brasileiro de Componentes, Arquiteturas e Reutilização de Software (SBCARS)",
+  "doi": "10.5753/sbcars.2025.14591",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "Large Language Models (LLMs) have demonstrated strong performance in natural language understanding and generation, opening new possibilities for automating software engineering tasks. This study evaluates whether the GPT-4 O3 model can generate microservice-oriented architectures directly from textual requirements. We applied two prompting strategies—zero-shot (ZS) and few-shot (FS)—to two real-world-inspired systems (Bookstore and PetClinic) and compared the outputs against their reference architectures. In ZS, GPT-4 identified 11 out of 14 expected services (precision, recall, and F1 ≈ 0.79) and recovered 33 out of 38 interservice links (precision ≈ 0.50, recall ≈ 0.87, F1 ≈ 0.64), but also introduced 34 unsupported links. Under FS, it matched all 14 services (precision ≈ 0.93, recall = 1.00, F1 ≈ 0.97) and recovered every expected link, while reducing spurious connections to 12 (precision ≈ 0.76, recall = 1.00, F1 ≈ 0.86). A mixed-methods evaluation by four senior architects confirmed these trends. The FS received the best expert scores (avg. correctness ≈ 4.6/5, plausibility ≈ 4.5/5) because they balanced full requirement coverage with sound modularity, whereas the ZS versions, though complete, were downgraded for dense bidirectional coupling (plausibility ≈ 2/5). The reference architecture sat in between, structurally tidy but functionally sparse. Overall, the study shows that supplying even a single exemplar can transform GPT-4 from a rough sketch generator into a credible assistant for microservice decomposition, giving architects a rapid and reliable starting point for design.",
+  "tipo_veiculo": "conferencia",
+  "tipo_bib": "conference",
+  "document_type": "conference paper",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "projeto_de_arquitetura",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "GPT-4 o3 (grafado 'GPT-4 O3' no texto), via API da OpenAI"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao"
+  ],
+  "obs": "Estudo avalia se o GPT-4 O3 gera arquiteturas de microsserviços a partir de requisitos, com prompts zero-shot e few-shot.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0886",
+   "modelos": [
+    {
+     "nome": "GPT-4 o3 (grafado 'GPT-4 O3' no texto), via API da OpenAI",
+     "tamanho_ou_versao": "o3; execuções em maio e junho de 2025",
+     "acesso": "api_proprietaria"
+    }
+   ],
+   "ferramentas": [
+    "API da OpenAI",
+    "prompting zero-shot e few-shot com um único exemplar",
+    "ferramentas de análise estática não nomeadas, usadas para extrair a arquitetura de referência",
+    "dataset curado de sistemas de microsserviços de Imranur et al.",
+    "repositório figshare com prompts, saídas e formulários"
+   ],
+   "avaliacao": "Sistemas Bookstore e PetClinic (dataset de Imranur et al.), com requisitos textuais e arquitetura de referência extraída do código. Métricas: precisão, recall e F1 para serviços e ligações entre serviços, mais notas Likert de especialistas (correção, completude, modularidade, plausibilidade). Resultados: zero-shot recuperou 11 de 14 serviços (F1 aprox. 0,79) e few-shot os 14 (F1 aprox. 0,97) (p. 1 e 5); few-shot recuperou todas as ligações esperadas e reduziu as ligações espúrias para 12 (p. 1); plausibilidade média de aprox. 4,5/5 no few-shot contra aprox. 2/5 no zero-shot (p. 1). Observação: o texto traz números divergentes entre resumo, tabelas e conclusão (por exemplo, 34 ou 26 mais 8 ligações extras no zero-shot; quatro ou seis especialistas, p. 4 e 6).",
+   "desafios_declarados": [
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Sem exemplo (zero-shot), o modelo completa lacunas com serviços e ligações plausíveis mas não pedidos, como auditoria e notificação, gerando excesso de serviços e conexões espúrias.",
+     "pagina": 5,
+     "ancora": "the model supplements gaps with design heuristics"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "As arquiteturas zero-shot ganharam cobertura à custa de acoplamento bidirecional denso, o que os especialistas viram como risco para isolamento de falhas, escalabilidade e esforço operacional.",
+     "pagina": 7,
+     "ancora": "often bidirectional couplings among services, which raised doubts"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Os LLMs são não determinísticos, então execuções repetidas podem gerar decomposições diferentes; os autores fixaram temperatura e salvaram as saídas para mitigar.",
+     "pagina": 9,
+     "ancora": "since LLMs are non-deterministic, repeated executions"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Requisitos vagos ou pouco especificados levam a inconsistências e generalização excessiva mesmo no few-shot, o que torna a qualidade da entrada crítica para a inferência arquitetural.",
+     "pagina": 9,
+     "ancora": "quality and clarity of input requirements remain critical"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A reprodutibilidade pode ser afetada por atualizações da plataforma e do modelo o3 fora do controle dos autores; versão e data das saídas foram registradas.",
+     "pagina": 10,
+     "ancora": "(o3 model) may be affected by platform"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Validade externa limitada: apenas dois sistemas pequenos e bem documentados, com prompts em inglês, o que restringe a generalização a sistemas grandes ou críticos.",
+     "pagina": 10,
+     "ancora": "focused on two relatively small"
+    }
+   ],
+   "trabalhos_futuros": [
+    "Técnicas de prompt como seleção dinâmica de exemplos e few-shot adaptativo (p. 10)",
+    "Fluxos com humano no ciclo para refinar iterativamente as decomposições geradas (p. 10)",
+    "Ajuste fino e ontologias arquiteturais para reduzir a geração genérica excessiva (p. 10)"
+   ],
+   "correcao_da_classificacao": ""
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "outro"
+  ]
+ },
+ {
+  "id": "E0887",
+  "title": "Agentic AI Executors in Java Microservices for Autonomous Task Decomposition and Orchestration",
+  "year": 2025,
+  "venue": "International Journal for Research Trends and Innovation",
+  "doi": "10.56975/ijrti.v10i9.206339",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "With the growing complexity of enterprise systems, software engineering as well as artificial intelligence circles are converging towards newer paradigms of automating not just the creation of codes, but also the handling and coordination of tasks. The recent development that is worth noting is the combination of Agentic AI and Java-based microservice architecture to create autonomous task decomposition and orchestration. Older microservices have always offered a high degree of modularity, scalability and independence among services, but they are extremely manual in nature and they have no cognitive capabilities. Conversely, Agentic AI proposes self-directed AI systems, which can learn and comprehend high-level objectives and formulate plans to achieve them, attention to tools, and can change strategies according to real-time feedback. This study discusses an innovative model that integrates Agentic AI Executors into Java microservices to make the statical service boundaries dynamically and intelligently active agents. The architecture is based on architectural concepts of MAPE-K (Monitor, Analyze, Plan, Execute with Knowledge), includes the autonomous agent developed on the basis of LLMs, and provides easy interoperability with developer tools, CI/CD pipelines, and external APIs. One of the contributions of this paper is the creation of a modular framework that enables Agentic Executors to manage autonomously task decomposition, inter-agent coordination and fault-tolerant coordination in a microservice environment. This study assesses the performance of the proposed system based on execution metrics, recovery time standards, and task throughput in comparison with conventional orchestrated services through a case study examining tenant refactoring of legacy systems. The results show measurable benefits in terms of scalability, adaptability and reducing developer effort. The combination of Agentic AI and Java microservices creates a new trajectory for intelligent service ecosystems characterized by autonomous reasoning, distributed control and self-healing behavior. The paper concludes with implications for DevOps practices; challenges for agent safety and explainability; and future directions for hybrid cognitive microservices.",
+  "tipo_veiculo": "periodico",
+  "tipo_bib": "article",
+  "document_type": "article",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "orquestracao_implantacao",
+  "tarefa": "outra",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "OpenAI GPT-4",
+   "Anthropic Claude"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "Modelo baseado em MAPE-K com agentes LLM; desempenho avaliado por métricas de execução e recuperação em estudo de caso.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0887",
+   "modelos": [
+    {
+     "nome": "OpenAI GPT-4",
+     "tamanho_ou_versao": "não informado",
+     "acesso": "api_proprietaria"
+    },
+    {
+     "nome": "Anthropic Claude",
+     "tamanho_ou_versao": "não informado",
+     "acesso": "api_proprietaria"
+    }
+   ],
+   "ferramentas": [
+    "Spring Boot 3.x, Spring AI e Spring Cloud",
+    "Spring WebFlux e Apache Camel (orquestradores de base)",
+    "Redis (memória de curto prazo)",
+    "Weaviate (armazém vetorial)",
+    "ELK Stack, Prometheus e Grafana",
+    "Jenkins e GitHub Actions",
+    "Docker Swarm",
+    "LangChain, AutoGen e CrewAI (citados como inspiração dos padrões de agente)"
+   ],
+   "avaliacao": "Cenário: 6 microsserviços Java sem estado em Docker Swarm, 1000 execuções de um fluxo de integração de pagamento com falhas injetadas em 10% das execuções, comparando orquestração tradicional (Spring WebFlux e Apache Camel) com executores agênticos; estudo de caso de decomposição de um módulo de pagamento monolítico em cinco microsserviços; pesquisa com 12 desenvolvedores. Métricas: tempo de conclusão, taxa de sucesso, MTTR, sobrecarga do agente, redução de código. Resultados (p. 8): taxa de sucesso de 91,2% para 98,4%; MTTR de 57,3 s para 8,4 s (queda de 85,3%); tempo médio de conclusão de 3,5 s para 4,1 s (aumento de 17%). No estudo de caso, redução de 70% do esforço frente a refatorações manuais anteriores (p. 10).",
+   "desafios_declarados": [
+    {
+     "categoria": "desempenho_latencia",
+     "descricao": "O planejamento baseado em LLM acrescenta latência à execução, o que pode ser inaceitável em sistemas de alta vazão, como negociação financeira.",
+     "pagina": 12,
+     "ancora": "LLM-based planning adds latency to execution"
+    },
+    {
+     "categoria": "custo_recursos",
+     "descricao": "Limites de tokens e de janela de contexto dos LLMs atuais restringem a memória do agente e podem exigir vetorização ou sumarização.",
+     "pagina": 12,
+     "ancora": "Current LLMs (e.g., GPT-4) struggle with long execution contexts"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Mesmo mitigados por engenharia de prompt e autocorreção, os LLMs podem produzir planos inválidos ou ações inseguras, o que exige guardas em tempo de execução e validações.",
+     "pagina": 12,
+     "ancora": "Model Errors / Hallucinations: While mitigated through prompt engineering"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Mesmo com registros de execução, a transparência total das decisões do agente continua difícil, o que pesa em setores regulados como saúde e finanças.",
+     "pagina": 12,
+     "ancora": "full transparency into agent decision-making remains a challenge"
+    },
+    {
+     "categoria": "privacidade_seguranca",
+     "descricao": "Agentes com acesso a ferramentas de nível de sistema precisam de escopo estrito e isolamento (sandbox) para evitar uso indevido.",
+     "pagina": 12,
+     "ancora": "Agents with access to system-level tools must be strictly scoped"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Delegar a orquestração a agentes autônomos levanta a questão de responsabilização quando uma decisão causa perda de dados ou degradação do serviço.",
+     "pagina": 12,
+     "ancora": "Who is responsible when an agent makes a decision"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A implementação ficou restrita a microsserviços Java sem estado com APIs REST, para isolar o comportamento de orquestração da gestão de estado.",
+     "pagina": 5,
+     "ancora": "restricts its implementation to stateless Java microservices"
+    }
+   ],
+   "trabalhos_futuros": [
+    "LLMs locais ajustados ou destilados, substituindo o GPT-4 por execução local para reduzir a latência (p. 13)",
+    "IA agêntica explicável, com grafos causais, para setores regulados (p. 13)",
+    "Agentes seguros, com firewalls de prompt e camadas de invocação por política (p. 13)"
+   ],
+   "correcao_da_classificacao": ""
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "custo_recursos",
+   "desempenho_latencia",
+   "outro",
+   "privacidade_seguranca"
+  ]
+ },
+ {
+  "id": "E0888",
+  "title": "Can AI Remediate Backend Failures Safely? GuardedAct with Blast-Radius-Aware Sandboxing",
+  "year": 2026,
+  "venue": "International Conference on Internet of Things and Cloud Computing Technology (IoTCCT)",
+  "doi": "10.1109/iotcct71357.2026.11780819",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "Large Language Models (LLMs) have shown promising capabilities in generating remediation actions for microservice failures. However, directly executing AI-generated repair actions in production risks cascading collateral damage. We propose GuardedAct, a sandbox-first remediation framework that interposes a blast-radius-aware verification layer between the LLM action generator and the production environment. GuardedAct operates in four phases: (1) ingesting a diagnosis report together with the live system topology and recent telemetry, (2) prompting an LLM to produce a ranked list of candidate remediation actions, (3) simulating each action in a lightweight digital-twin sandbox that estimates the blast radius and assigns a risk label, and (4) enforcing a rollback-confidence gate that auto-executes only low-risk actions while escalating high-risk ones for human review. We evaluate GuardedAct on five fault scenarios injected into the DeathStarBench social-network application. Experimental results show that GuardedAct achieves an overall recovery rate of 87.4% while reducing collateral damage by 79.7% relative to direct LLM execution (from 25.6% to 5.2%), at the cost of a modest sandbox-induced increase in mean time to recovery$(\\approx \\text{8 ~ s})$. Ablation studies confirm that each component contributes meaningfully to the safety-speed trade-off.",
+  "tipo_veiculo": "conferencia",
+  "tipo_bib": "conference",
+  "document_type": "conference paper",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "autorremediacao_incidentes",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "LLM proprietário de fronteira, de nível GPT-4 (não nomeado)"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "Propõe GuardedAct, framework de remediação com sandbox; avaliado em cinco cenários de falha no DeathStarBench, com taxa de recuperação.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0888",
+   "modelos": [
+    {
+     "nome": "LLM proprietário de fronteira, de nível GPT-4 (não nomeado)",
+     "tamanho_ou_versao": "não informado; temperatura 0,2 em todos os métodos baseados em LLM",
+     "acesso": "api_proprietaria"
+    }
+   ],
+   "ferramentas": [
+    "Kubernetes (cluster com 30 pods de microsserviços)",
+    "DeathStarBench (aplicação social-network)",
+    "stress-ng (saturação de CPU)",
+    "nginx, MongoDB e ConfigMap do Kubernetes (alvos de falha)",
+    "sandbox de gêmeo digital com stubs containerizados da topologia",
+    "vocabulário tipado de ações (restart, drain, traffic_shifting, rate_limiting, configuration_rollback)",
+    "grafo de dependências e telemetria (CPU, memória, latência, erros)"
+   ],
+   "avaliacao": "Testbed: DeathStarBench social-network em cluster Kubernetes com 30 pods; cinco cenários de falha (saturação de CPU, timeout a jusante, vazamento de memória, má configuração, jitter de rede), 100 repetições por cenário (500 testes), contra LLM direto, runbook por regras e LLM tipado sem sandbox. Métricas: taxa de recuperação, taxa de dano colateral, MTTR, sucesso de rollback, taxa de intervenção humana. Resultados (p. 1 e 4): recuperação de 87,4% contra 64,0% do LLM direto; dano colateral de 5,2% contra 25,6% (redução de 79,7%); MTTR de 61,4 s, cerca de 8 s a mais por causa do sandbox (8,2 s por ação).",
+   "desafios_declarados": [
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Executar direto as ações geradas pelo LLM recupera só 64% dos testes e causa 25,6% de dano colateral em serviços antes saudáveis.",
+     "pagina": 4,
+     "ancora": "recovers 64% of trials but inflicts 25.6% collateral damage."
+    },
+    {
+     "categoria": "desempenho_latencia",
+     "descricao": "A verificação em sandbox eleva o tempo médio de recuperação em cerca de 8,2 s por ação em relação ao baseline tipado sem sandbox.",
+     "pagina": 4,
+     "ancora": "due to the sandbox simulation overhead"
+    },
+    {
+     "categoria": "desempenho_latencia",
+     "descricao": "Em cenários críticos de latência que exigem recuperação abaixo de um segundo, seria necessário um modelo de simulação mais leve que o atual.",
+     "pagina": 5,
+     "ancora": "scenarios requiring sub-second recovery, a more lightweight"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Se o diagnóstico de causa raiz estiver errado, uma ação aparentemente segura no sandbox ainda pode ser executada automaticamente no serviço errado.",
+     "pagina": 5,
+     "ancora": "yet targets the wrong service can still be auto-"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O gêmeo digital usa telemetria reproduzida e não captura todo o não determinismo da execução real.",
+     "pagina": 5,
+     "ancora": "production behavior using replayed telemetry and cannot"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O preditor de raio de impacto supõe grafo de dependências completo, o que pode falhar em malhas de serviços que mudam rapidamente.",
+     "pagina": 5,
+     "ancora": "assumes the dependency graph is complete, which may not hold"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A avaliação usa um único benchmark com cinco tipos de falha, e topologias reais podem ter outras distribuições de raio de impacto.",
+     "pagina": 5,
+     "ancora": "a single benchmark with five fault types; real-world topologies"
+    }
+   ],
+   "trabalhos_futuros": [
+    "Validar o GuardedAct em traces de escala industrial (p. 5)",
+    "Ajuste adaptativo do limiar do portão de confiança de rollback (p. 5)",
+    "Robustez diante de saídas ruidosas do módulo de análise de causa raiz (p. 5)"
+   ],
+   "correcao_da_classificacao": ""
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "desempenho_latencia",
+   "outro"
+  ]
+ },
+ {
+  "id": "E0889",
+  "title": "Generative AI–Assisted Migration: A Framework for Transforming Monolithic Healthcare Systems into Cloud-Native Microservices",
+  "year": 2025,
+  "venue": "International Research Journal of Modernization in Engineering Technology and Science",
+  "doi": "10.56726/irjmets83974",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "Legacy monolithic systems in healthcare are significant barriers to innovation, scalability, and regulatory compliance. These applications were built with the same type of rigid single-tier architecture, making them just as expensive to maintain and a critical risk to introduce agility at an operational level.A multi-stage implementation methodology, initiated under this paper as Generative AI-Assisted Migration (GAIAM) Framework, will modernize these legacy systems into resilient cloud-native microservices. The framework leverages the power of generative AI in automating tasks that were traditionally manual and cognitiveintensive, including strategic service boundary identification based on Domain-Driven Design (DDD) principles and production-ready APIs scaffolding. The GAIAM framework runs in a cloud-native environment utilizing Amazon Web Services (AWS) for all its HIPAA-eligible services within a containerized architecture through Docker and Kubernetes. The key aspect of the framework involves implementing governance based on the Human-in-the-Loop (HITL), which requires human oversight and enables establishing a verifiable chain of custody of all AI-generated code to enforce full compliance with standards such as HIPAA and FHIR.Prescriptive empirical validation is provided by a subject system that delivers measurable performance indicators after migration under this framework, including up to 40% average latency mitigation accompanied by strong throughput and resource utilization uplift over its monolithic counterpart. The GAIAM framework thus provides healthcare organizations modernizing their critical IT infrastructures with an actionable pathway that scales securely.",
+  "tipo_veiculo": "periodico",
+  "tipo_bib": "article",
+  "document_type": "article",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "desenvolvimento_testes",
+  "tarefa": "decomposicao_migracao",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "Claude 3",
+   "Gemini",
+   "GPT-4 (via GitHub Copilot Enterprise)",
+   "agentes LLM customizados treinados em princípios de DDD"
+  ],
+  "avaliacao": "estudo_de_caso",
+  "desafios": [],
+  "obs": "Framework GAIAM de migração de monólitos para microsserviços; validação empírica em sistema real mostra redução de até 40% da latência.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0889",
+   "modelos": [
+    {
+     "nome": "Claude 3",
+     "tamanho_ou_versao": "Claude 3, variante não informada; citado como exemplo na Tabela 1",
+     "acesso": "api_proprietaria"
+    },
+    {
+     "nome": "Gemini",
+     "tamanho_ou_versao": "não informado; citado como exemplo na Tabela 1",
+     "acesso": "api_proprietaria"
+    },
+    {
+     "nome": "GPT-4 (via GitHub Copilot Enterprise)",
+     "tamanho_ou_versao": "não informado; citado como exemplo na Tabela 1",
+     "acesso": "api_proprietaria"
+    },
+    {
+     "nome": "agentes LLM customizados treinados em princípios de DDD",
+     "tamanho_ou_versao": "não informado",
+     "acesso": "nao_informado"
+    }
+   ],
+   "ferramentas": [
+    "AWS (Amazon EKS e Amazon API Gateway)",
+    "Docker e Kubernetes",
+    "GitHub Copilot e Amazon CodeWhisperer",
+    "AppMod.AI",
+    "Amazon Bedrock e Amazon Comprehend Medical",
+    "AWS CloudTrail, AWS Config e Amazon CloudWatch",
+    "AWS IAM, KMS e Secrets Manager",
+    "padrão FHIR e requisitos HIPAA"
+   ],
+   "avaliacao": "Cenário: um sistema de saúde de referência (sem nome), implementado em versões monolítica e de microsserviços (Docker e Kubernetes) e submetido a teste de estresse. Métricas: latência média e p95, vazão máxima, uso de CPU e de memória. Resultados (p. 5): latência média de 120 ms para 72 ms (redução de 40%); latência p95 de 280 ms para 150 ms; vazão máxima de 500 para 850 req/s (aumento de 70%). A comparação é entre monólito e microsserviços, não mede o desempenho da IA generativa na migração, e o texto não descreve como os modelos foram avaliados.",
+   "desafios_declarados": [
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Em ambiente regulado como a saúde, IA generativa totalmente autônoma não é risco aceitável, então o framework exige humano no ciclo revisando código e fronteiras propostas.",
+     "pagina": 4,
+     "ancora": "fully autonomous generative AI cannot be taken"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Fluxos assistidos por IA perdem rastreabilidade e responsabilização, o que é inaceitável em ambiente regulado e motiva o registro do motivo de cada alteração.",
+     "pagina": 4,
+     "ancora": "A core problem with AI-assisted workflows is the loss of traceability"
+    },
+    {
+     "categoria": "privacidade_seguranca",
+     "descricao": "O uso de IA sobre dados de saúde exige desidentificar informações de pacientes (PHI), filtrar PHI nas saídas dos modelos e monitorar o acesso a eles.",
+     "pagina": 4,
+     "ancora": "De-identify PHI from data sets,"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Para equipes pequenas e aplicações simples, o monólito pode continuar mais eficiente, pois microsserviços não são solução única para todos os casos.",
+     "pagina": 6,
+     "ancora": "For small engineering teams and simple applications, perhaps the"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A implantação do framework exige maturidade organizacional, com mudança cultural para DevOps e equipes multifuncionais.",
+     "pagina": 6,
+     "ancora": "an enterprise with organizational maturity, entailing a cultural shift"
+    }
+   ],
+   "trabalhos_futuros": [
+    "Suíte de software que automatize o framework GAIAM de ponta a ponta (p. 6)",
+    "Sistemas multiagente mais sofisticados, com agentes especializados por contexto delimitado (p. 6)"
+   ],
+   "correcao_da_classificacao": ""
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "outro",
+   "privacidade_seguranca"
+  ]
+ },
+ {
+  "id": "E0890",
+  "title": "Stochastic Workload Synthesis via Constrained Generative AI: Enhancing Resilience Diagnostics in Containerized Microservices",
+  "year": 2026,
+  "venue": "Journal of Intelligent Decision Making and Information Science",
+  "doi": "10.17762/jidmis.v3.4765",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "Background: Chaos engineering has become the standard method for probing resilience in containerized microservice deployments, but handcrafting workload profiles and fault scenarios does not cover the high-dimensional fault space that production systems inhabit. Recent progress in large language models (LLMs) and stochastic generative modeling offers a path toward automating and diversifying this exploration. Methods: We propose SynthChaos, a constrained generative AI pipeline that combines prompt-engineered LLM fault specification with stochastic variational sampling (TimeVAE) to produce diverse, semantically valid workload profiles. The pipeline was evaluated on a 12-service Kubernetes/Istio/Prometheus testbed across 960 total experiment runs (4 conditions × 4 fault categories × 3 services × 4 workload profiles × 5 replications). All comparisons use Mann-Whitney U tests with Bonferroni correction; effect sizes are Cliff’s delta. Results: Note: Cliff’s delta computed directly from rank sums (n₁ = n₂ = 5 replications per condition for entropy); U statistics omitted as they are not directly interpretable at this sample size. SynthChaos achieves 23.4% higher coverage entropy than the handcrafted baseline (H = 3.96 vs. 3.21 bits; p < 0.001, δ = 1.00), reduces mean time to detect (MTTD) by 17.2% (29.9 vs. 36.1 s; p < 0.001, δ = 0.68), and improves anomaly detection F1 from 0.785 to 0.836 (p = 0.003, δ = 0.42). Critically, unconstrained LLM generation degrades detection performance (F1: 0.734 vs. 0.785), MTTD (40.6 s vs. 36.1 s), and scenario usability (73.4% vs. 100%) below the handcrafted baseline — while achieving higher raw coverage entropy (3.89 vs. 3.21 bits) at the cost of high variance (SD = 0.31 vs. SD = 0.09 for SynthChaos). RCA top-1 accuracy was 62.5% (SynthChaos) vs. 69.2% (handcrafted), a −6.7 percentage-point difference that was not statistically significant (p = 0.124, Mann-Whitney U), indicating no material RCA degradation at the current sample size. This confirms that structural constraints, not stochastic diversity alone, drive reliable performance gains. Scenario usability reaches 97.6% with only 2.5% generation overhead. Conclusions: Constrained generative AI provides a reproducible and statistically robust foundation for scalable resilience diagnostics. Code, manifests, and raw per-run data are deposited at Zenodo (https://doi.org/10.5281/zenodo.21450971).",
+  "tipo_veiculo": "periodico",
+  "tipo_bib": "article",
+  "document_type": "article",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "ambos",
+  "modelos": [
+   "Claude Sonnet",
+   "TimeVAE (VAE com blocos TCN, treinado do zero pelos autores; não é LLM)"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao"
+  ],
+  "obs": "Propõe SynthChaos, avaliado em 960 execuções em testbed Kubernetes, com testes estatísticos, cobertura, tempo de detecção e F1.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0890",
+   "modelos": [
+    {
+     "nome": "Claude Sonnet",
+     "tamanho_ou_versao": "4.6; temperatura 0,4, top-p 0,92, 2.048 tokens de saída",
+     "acesso": "api_proprietaria"
+    },
+    {
+     "nome": "TimeVAE (VAE com blocos TCN, treinado do zero pelos autores; não é LLM)",
+     "tamanho_ou_versao": "espaço latente de 32 dimensões, treino de 4 h 17 min em GPU A100 40 GB",
+     "acesso": "aberto_local"
+    }
+   ],
+   "ferramentas": [
+    "Kubernetes 1.30.2",
+    "Istio 1.21.3 (modo ambient)",
+    "Prometheus, Loki e Jaeger",
+    "LitmusChaos 3.10.0",
+    "Online Boutique v0.9.1 (12 serviços)",
+    "decodificação restrita por gramática (CFG com 847 regras)",
+    "BARO (detecção e RCA)",
+    "Python 3.11, SciPy e Pingouin"
+   ],
+   "avaliacao": "Testbed Kubernetes/Istio/Prometheus com Online Boutique de 12 serviços, 960 execuções (4 condições, 4 categorias de falha, 3 serviços, 4 perfis de carga, 5 repetições), testes de Mann-Whitney com correção de Bonferroni. Métricas: entropia de cobertura, MTTD, F1 de detecção de anomalias, acurácia top-1 de RCA, usabilidade do cenário. Resultados: entropia de 3,96 bits contra 3,21 do baseline manual (aumento de 23,4%) e MTTD de 29,9 s contra 36,1 s (p. 1); usabilidade de 97,6% no SynthChaos contra 73,4% do LLM sem restrição (p. 16); RCA top-1 de 62,5% contra 69,2% do baseline manual, diferença não significativa (p. 15).",
+   "desafios_declarados": [
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "O LLM sem restrições piorou o MTTD, o F1 de detecção e a validade dos cenários frente ao baseline manual, com alta variância, atribuída a inconsistência por alucinação.",
+     "pagina": 16,
+     "ancora": "The unconstrained LLM achieves worse MTTD (40.6 s vs. 36.1 s"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Mesmo com gramática, ancoragem e raciocínio causal, resta risco residual de 0,8% de violações de restrição, e a validação de esquema antes de submeter à API é obrigatória.",
+     "pagina": 17,
+     "ancora": "Residual risk is 0.8% constraint violations (Table 15)."
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Engenharia do caos autônoma com LLM sem restrições estruturais não deve ir à produção até que existam limites formais de segurança.",
+     "pagina": 17,
+     "ancora": "must not be deployed in production until formal safety"
+    },
+    {
+     "categoria": "custo_recursos",
+     "descricao": "Acima de cerca de 50 serviços, os limites da janela de contexto tornam-se restritivos para sequenciar falhas conscientes de dependência; a decomposição só adia o problema.",
+     "pagina": 17,
+     "ancora": "However, context-window limits become"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A acurácia de RCA ficou 6,7 pontos abaixo do baseline manual; a diferença não é significativa com n=5, mas é praticamente relevante e não resolvida pelo desenho atual.",
+     "pagina": 18,
+     "ancora": "is practically meaningful and unresolved by the current design."
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Todas as avaliações principais usaram um único LLM (Claude Sonnet), sem testar se os ganhos se generalizam para outros modelos.",
+     "pagina": 18,
+     "ancora": "All primary evaluations used a single LLM (Claude Sonnet; see Table 1)."
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Validade externa limitada a uma topologia sem estado de 12 serviços; serviços com estado, arquiteturas orientadas a eventos e persistência poliglota não foram avaliados.",
+     "pagina": 17,
+     "ancora": "Transferability to topologies with stateful services, event-driven"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O corpus de treino do TimeVAE vem de três benchmarks abertos que podem não representar o tráfego de produção empresarial, exigindo adaptação de domínio.",
+     "pagina": 18,
+     "ancora": "Three open-source benchmarks may not capture enterprise production"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A métrica de localização considera uma única falha e não captura cascatas de múltiplas falhas, comuns em incidentes reais.",
+     "pagina": 18,
+     "ancora": "The top-1 localization metric does not capture multi-fault cascading"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Cinco repetições por condição limitam a interpretação das estatísticas U e reduzem o poder para detectar efeitos pequenos.",
+     "pagina": 18,
+     "ancora": "limits U-statistic interpretability and reduces power for detecting small effect sizes"
+    }
+   ],
+   "trabalhos_futuros": [
+    "Certificados formais de segurança para geração restrita por gramática (p. 19)",
+    "Decodificação que promova diversidade para reduzir a lacuna de entropia (p. 19)",
+    "Caracterização de custo e latência em escala empresarial, com mais de 100 serviços (p. 19)"
+   ],
+   "correcao_da_classificacao": ""
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "custo_recursos",
+   "outro"
+  ]
+ },
+ {
+  "id": "E0891",
+  "title": "Process-Aware LLM-Agent Scaffolds for Metric-Based Microservice Root-Cause Analysis with Evidence-Trace Scoring",
+  "year": 2025,
+  "venue": "Stout in Computer Science and Technology Studies",
+  "doi": "10.61424/zngee941",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "Root-cause analysis in microservice systems increasingly relies on agents that retrieve telemetry, form hypotheses, and explain a diagnosis. Final-answer accuracy alone does not reveal whether the cited evidence supports the conclusion. This study evaluated a process-aware diagnostic scaffold for large-language-model agents on the metric-only RE1-OB corpus from RCAEval. The corpus contains 125 fault-injection cases arranged as five root services, five fault types, and five repetitions. Each case was represented by equal 300-second pre-injection and post-injection windows. To prevent acquisition and schema leakage, the primary predictors were restricted to 35 CPU, memory, and workload streams present in every case; timestamps, file duration, column count, and missingness patterns were excluded. Five leave-one-repetition-out folds compared six conventional classifiers with a tri-head tree ensemble that combined joint service–fault prediction with separate localization and fault-identification heads. The process-aware model achieved 0.960 joint accuracy (95% bootstrap confidence interval [0.920, 0.992]), 0.957 macro-F1, 0.968 service accuracy, 0.992 fault accuracy, and 0.992 top-three accuracy. Injection-aligned evidence retrieval reached 0.952 root-service recall at five. Reranking evidence against the predicted service increased recall to 1.000, reason score from 0.653 to 0.719, and evidence-trace score from 0.871 to 0.893. Five errors remained, dominated by loss-fault service confusion. The findings show that strong diagnosis and auditable evidence are separable objectives: a structured retrieval and verification layer added measurable grounding without changing the underlying top-one predictions.",
+  "tipo_veiculo": "periodico",
+  "tipo_bib": "article",
+  "document_type": "article",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [
+   "Nenhum LLM avaliado: conjunto Extra Trees 'tri-head' e classificadores clássicos (centroide, regressão logística, SVM RBF, Random Forest)"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Avalia arcabouço de diagnóstico para agentes LLM no corpus RCAEval RE1-OB, com 125 casos de injeção de falhas.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0891",
+   "modelos": [
+    {
+     "nome": "Nenhum LLM avaliado: conjunto Extra Trees 'tri-head' e classificadores clássicos (centroide, regressão logística, SVM RBF, Random Forest)",
+     "tamanho_ou_versao": "500 árvores na cabeça conjunta e 750 em cada cabeça decomposta",
+     "acesso": "nao_informado"
+    }
+   ],
+   "ferramentas": [
+    "RCAEval (subconjunto RE1-OB)",
+    "Online Boutique",
+    "Extra Trees e Random Forest",
+    "SVM com kernel RBF e regressão logística",
+    "classificador de centroide mais próximo",
+    "validação cruzada leave-one-repetition-out",
+    "bootstrap com 5.000 reamostragens",
+    "teste exato de McNemar"
+   ],
+   "avaliacao": "Corpus RE1-OB do RCAEval: 125 casos de injeção de falhas (5 serviços, 5 tipos de falha, 5 repetições), janelas de 300 s antes e depois da injeção, 35 séries comuns de CPU, memória e carga; cinco dobras leave-one-repetition-out contra seis classificadores. Métricas: acurácia conjunta, macro-F1, acurácia de serviço e de falha, recall@5 de evidências, ETS (evidence-trace score). Resultados: acurácia conjunta de 0,960 com IC 95% [0,920, 0,992] (p. 7); recall@5 de evidências de 0,952 para 1,000 com reordenação (p. 9); ETS de 0,871 para 0,893 (p. 9).",
+   "desafios_declarados": [
+    {
+     "categoria": "outro",
+     "descricao": "Cada classe conjunta tem só cinco repetições de uma implantação de laboratório, então os resultados mostram separabilidade no RE1-OB, não robustez a novos serviços ou falhas.",
+     "pagina": 7,
+     "ancora": "every joint class has only five repetitions from one laboratory deployment"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "O modelo foi fortemente subconfiante (ECE 0,362), então probabilidades brutas não devem ser lidas como estimativas de risco de incidente.",
+     "pagina": 11,
+     "ancora": "The model was strongly underconfident, so raw probabilities"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A interpretação é limitada por telemetria só de métricas, âncora de tempo de injeção conhecida, cinco repetições por classe e estrutura de coleta detectável.",
+     "pagina": 12,
+     "ancora": "Interpretation is bounded by metric-only telemetry, an oracle injection-time anchor,"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Texto de raciocínio fluente pode parecer persuasivo sem estar fundamentado, o que motiva separar diagnóstico, verificação de evidências e geração de linguagem.",
+     "pagina": 12,
+     "ancora": "fluent reasoning text can appear persuasive without being grounded"
+    }
+   ],
+   "trabalhos_futuros": [
+    "Aplicar a mesma pontuação a RCA100 ou AIOps2025, com logs, spans e cadeias de evidência de especialistas (p. 12)",
+    "Testar transferência temporal para novas cargas e versões de serviço (p. 12)"
+   ],
+   "correcao_da_classificacao": "ESCOPO: o estudo não avalia LLM nem IA generativa; na p. 12 os autores afirmam 'The experiment evaluated the scaffold and record rather than named generative LLMs', e o método é um conjunto determinístico de árvores Extra Trees sobre métricas do RE1-OB, sem modelo de linguagem em execução."
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "outro"
+  ]
+ },
+ {
+  "id": "E0892",
+  "title": "Improving microservice failure diagnosis with llms and observability evidence",
+  "year": 2026,
+  "venue": "Universum Technical sciences",
+  "doi": "10.32743/unitech.2026.150.9.23417",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "Large language model agents can synthesize heterogeneous operational telemetry, but a plausible explanation may still cite the wrong entity, confuse a downstream symptom with the initiating fault, or rely on observations that do not support a valid propagation path. The objective of this study is to develop and evaluate EG-RCA (Evidence Guided Root Cause Analysis), an architecture separating LLM hypothesis selection from deterministic evidence verification. The method normalizes metrics, logs, traces, events, and alerts; ranks observations with semantic, temporal, anomaly, topology, modality, and alert-relevance signals; exposes a bounded set of competing hypotheses to the LLM; and checks the selected explanation against propagation paths, timestamps, cited evidence, and numeric constraints. The evaluation methodology includes a reproducible controlled comparison of five deterministic strategies on 480 incidents in a 15-entity microservice topology, with 12 fault types, six operational categories, and 31,855 observations. Under a matched 12-observation evidence budget, the controlled candidate-ranking mechanism reaches an overall score of 67.5, compared with 60.9 for temporal retrieval and 55.9 for flat retrieval, with comparable estimated prompt contexts of 403–428 tokens. A separate production-cluster evaluation uses 500 logical entities, 2,066 runtime instances, and 24 incident windows containing 2,296,172 observations in total. A frozen LLM-in-the-loop pilot additionally records single-pass GPT-5.6 Sol Pro outputs on 12 held-out incidents. In that pilot, Evidence F1 is 75.4 with candidate-aware context and 57.0 with flat retrieval, while localization and fault-type accuracy are unchanged. The production-cluster evaluation complements the controlled study; broader validation across additional clusters and expert-labeled datasets remains necessary.",
+  "tipo_veiculo": "periodico",
+  "tipo_bib": "article",
+  "document_type": "article",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "multiagente",
+   "rag"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "GPT-5.6 Sol Pro (apenas no piloto com LLM)"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao"
+  ],
+  "obs": "Desenvolve e avalia EG-RCA, que separa a escolha de hipóteses pelo LLM da verificação determinística, em 480 incidentes simulados.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0892",
+   "modelos": [
+    {
+     "nome": "GPT-5.6 Sol Pro (apenas no piloto com LLM)",
+     "tamanho_ou_versao": "uma resposta JSON por prompt congelado, sem novas tentativas nem ferramentas externas",
+     "acesso": "api_proprietaria"
+    }
+   ],
+   "ferramentas": [
+    "EG-RCA (ranqueamento determinístico de evidências e verificador de explicações)",
+    "PostgreSQL e Redis (entidades da topologia controlada)",
+    "Online Boutique e OpenTelemetry Demo (inspiração da topologia)",
+    "AIOps2025, RCA100 e AgenticOpsEval (referência de métricas e dados)",
+    "prática de engenharia do caos em Kubernetes (taxonomia de 12 falhas)",
+    "bootstrap percentílico com 5.000 reamostragens"
+   ],
+   "avaliacao": "Três partes: corpus controlado de 480 incidentes em topologia de 15 entidades (12 tipos de falha, 31.855 observações) com cinco estratégias determinísticas; avaliação em cluster de produção com 500 entidades lógicas, 2.066 instâncias e 24 janelas de incidente; piloto com LLM em 12 incidentes. Métricas: acurácia de localização e de tipo, F1 de evidências, F1 de cadeia, pontuação geral. Resultados: pontuação geral de 67,5 contra 60,9 (recuperação temporal) e 55,9 (recuperação plana) com 12 observações (p. 1); 89,5 contra 65,2 e 54,0 no cluster de produção (p. 17); no piloto, F1 de evidências de 75,4 contra 57,0, com localização inalterada em 75,0% (p. 16).",
+   "desafios_declarados": [
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "A comparação controlada usa estratégias determinísticas e portanto não mede alucinação, erro de seleção de ferramenta nem sensibilidade ao prompt.",
+     "pagina": 20,
+     "ancora": "hallucination, tool-selection error, or prompt sensitivity"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Passar nas verificações pós-LLM não implica acerto: hipóteses estruturalmente válidas mas incorretas continuam possíveis, e três diagnósticos guiados estavam errados.",
+     "pagina": 16,
+     "ancora": "structurally valid but incorrect hypotheses remain possible"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O piloto com LLM tem apenas 12 incidentes e não permite estabelecer generalidade entre modelos nem isola o efeito do verificador.",
+     "pagina": 13,
+     "ancora": "With only 12 incidents, it cannot establish model-level generality."
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Os números do piloto são só demonstração de interface, porque o prompt congelado antecede a convenção revisada de ordem temporal usada na avaliação controlada.",
+     "pagina": 12,
+     "ancora": "numbers are reported only as an interface demonstration and are not used"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A avaliação em produção vem de um único cluster, e os resultados podem diferir com outros clusters, regimes de tráfego e falhas concorrentes.",
+     "pagina": 20,
+     "ancora": "uses measured telemetry from one production cluster"
+    },
+    {
+     "categoria": "custo_recursos",
+     "descricao": "O custo de contexto é estimado por contagem lexical de palavras, sem tokenizador de modelo, o que torna os números de tokens aproximados.",
+     "pagina": 21,
+     "ancora": "Prompt tokens are estimated from lexical word counts and fixed metadata allowances"
+    },
+    {
+     "categoria": "desempenho_latencia",
+     "descricao": "O tempo de execução da avaliação controlada exclui inferência do LLM, latência de rede, consultas de telemetria e execução de ferramentas, então a latência real não foi medida.",
+     "pagina": 21,
+     "ancora": "excludes LLM inference, network latency, telemetry queries, and tool execution"
+    },
+    {
+     "categoria": "privacidade_seguranca",
+     "descricao": "Um agente de RCA pode acessar logs com segredos, dados pessoais e identificadores de clientes, exigindo controle de acesso, redação de campos e retenção limitada.",
+     "pagina": 21,
+     "ancora": "An RCA agent may access logs containing secrets, personal data,"
+    },
+    {
+     "categoria": "privacidade_seguranca",
+     "descricao": "Um diagnóstico correto não garante uma mudança segura, e remediação exige controles além da verificação de evidências, como política, raio de impacto e rollback.",
+     "pagina": 20,
+     "ancora": "A correct diagnosis does not guarantee a safe change."
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Os resultados não estabelecem prontidão para produção; falta avaliação em benchmarks com rótulos de especialistas, várias famílias de modelos e topologias incompletas.",
+     "pagina": 21,
+     "ancora": "They do not establish production readiness."
+    }
+   ],
+   "trabalhos_futuros": [
+    "Executar o EG-RCA em AIOps2025 e RCA100 com os protocolos de pontuação nativos (p. 19)",
+    "Avaliar em benchmarks rotulados por especialistas, várias famílias de modelos e topologias incompletas (p. 21)",
+    "Estender a interface do diagnóstico para remediação semiautônoma com controles de política e rollback (p. 20)"
+   ],
+   "correcao_da_classificacao": "Classificação parcialmente imprecisa quanto ao modelo: o LLM (GPT-5.6 Sol Pro) só aparece no piloto de 12 incidentes (p. 12); as comparações principais de 480 incidentes e do cluster de produção usam estratégias determinísticas sem LLM (p. 10 e 11). O estudo segue no escopo por tratar de LLM aplicado a diagnóstico em microsserviços."
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "custo_recursos",
+   "desempenho_latencia",
+   "outro",
+   "privacidade_seguranca"
+  ]
+ },
+ {
+  "id": "E0893",
+  "title": "Evidence-Constrained LLMs for Microservice Decomposition: An Empirical Study on a Reconstructed Legacy System",
+  "year": 2026,
+  "venue": "IEEE Access",
+  "doi": "10.1109/access.2026.3744313",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "Reengineering monolithic architectures into microservices is an architectural decision problem in which observed dependencies may reflect both the intended service affinity and accidental legacy coupling. We present EDU-R, a controlled reconstruction of an existing university information system, and compare deterministic, graph-based, LLM-based, and human approaches to a six-service evaluation reference. This study used 24 components, five independent software architects, three LLM families, and four evidence conditions. Under semantic identifiers, the minimal-evidence C0 condition was the highest or tied for the highest across the three models; after anonymization, C0 fell to 0.249 for Gemini 3.8 Flash, 0.131 for GPT-4o-mini, and 0.192 for Llama 3.1 8 B. Gemini then recovered to 0.822 at C2 with richer architectural evidence. A focused external validation of the independently developed Spring PetClinic added 60 valid generations over 15 components and three preexisting business services. Under minimal evidence, semantic identifiers outperformed anonymized identifiers for all three model families, whereas structural evidence improved anonymized boundary recovery for all three. Five architects achieved pairwise F1 scores between 0.8468 and 0.9245, with high mutual agreement (mean pairwise Cohen’s kappa = 0.8584). The results indicate that identifier semantics materially affect LLM decomposition, and that evidence utility depends on the representation, model family, and system context.",
+  "tipo_veiculo": "periodico",
+  "tipo_bib": "article",
+  "document_type": "article",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "decomposicao_migracao",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "ambos",
+  "modelos": [
+   "Gemini 3.8 Flash",
+   "GPT-4o-mini",
+   "Llama 3.1"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Estudo empírico compara abordagens determinísticas, em grafo, com LLMs e humanos na decomposição de um sistema legado reconstruído.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0893",
+   "modelos": [
+    {
+     "nome": "Gemini 3.8 Flash",
+     "tamanho_ou_versao": "identificador gemini-3.8-flash; temperatura 0,2",
+     "acesso": "api_proprietaria"
+    },
+    {
+     "nome": "GPT-4o-mini",
+     "tamanho_ou_versao": "não informado; temperatura 0,2",
+     "acesso": "api_proprietaria"
+    },
+    {
+     "nome": "Llama 3.1",
+     "tamanho_ou_versao": "8B; artefato local congelado",
+     "acesso": "aberto_local"
+    }
+   ],
+   "ferramentas": [
+    "EDU-R (reconstrução controlada em Python de um sistema universitário em ASP.NET/.NET)",
+    "Spring PetClinic (validação externa)",
+    "heurística por nome e módulo",
+    "agrupamento de grafo de chamadas estático com Louvain",
+    "grafo combinado de evidência estática, de dados e de execução",
+    "regras de migração R1 a R9 e autocrítica (condições C2 e C3)",
+    "métricas F1 de pares, ARI, NMI e kappa de Cohen"
+   ],
+   "avaliacao": "Estudo em EDU-R (24 componentes, referência de seis serviços) e validação externa no Spring PetClinic (15 componentes, três serviços, 60 gerações), com 3 famílias de LLM, 4 condições de evidência (C0 a C3), 5 repetições por célula (120 tentativas), comparadas a baselines determinísticos e a cinco arquitetos. Métricas: F1 de pares, ARI, NMI, estabilidade, conformidade a regras, kappa. Resultados: Gemini com identificadores semânticos atingiu F1 de 0,9245 em C0 e C1 (p. 5); com identificadores anonimizados, C0 caiu para 0,249 (Gemini), 0,131 (GPT-4o-mini) e 0,192 (Llama), e o Gemini voltou a 0,822 em C2 (p. 5 e 6); arquitetos tiveram F1 médio de 0,8783 e kappa médio de 0,8584 (p. 6).",
+   "desafios_declarados": [
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Raciocínio fluente sobre semântica não implica senso arquitetural de fronteiras, e o valor de ampliar o contexto técnico dos LLMs continua em aberto.",
+     "pagina": 1,
+     "ancora": "about semantics does not imply an architectural sense of"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Os resultados dependem muito de identificadores semânticos; ao anonimizá-los, o F1 em evidência mínima caiu fortemente nos três modelos, e o Llama 3.1 8B não se recuperou com mais evidência.",
+     "pagina": 6,
+     "ancora": "Llama 3.1 8 B did not recover; its anonymized mean declined"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Regras de migração e autocrítica não melhoraram uniformemente conformidade e estabilidade; o Llama 3.1 8B foi muito sensível às condições, com estabilidade de 0,271 em C1.",
+     "pagina": 6,
+     "ancora": "showed substantially greater sensitivity to conditions"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "As métricas medem concordância com uma referência de seis serviços, não qualidade arquitetural intrínseca, e a reconstrução pode induzir alinhamento com essa referência.",
+     "pagina": 7,
+     "ancora": "Pairwise F1, ARI, and NMI measure"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O EDU-R é uma reconstrução e não o código de produção, e suas dependências escolhidas podem influenciar o comportamento da decomposição.",
+     "pagina": 8,
+     "ancora": "EDU-R is a reconstruction rather than a production EDU"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A validação externa é modesta, com 15 componentes em três serviços (Visits tem só dois), e dois sistemas não bastam para generalização universal.",
+     "pagina": 8,
+     "ancora": "external benchmark is still modest: it contains 15 mapped"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Mudanças silenciosas do provedor do modelo não podem ser eliminadas; congelar identificadores e saídas apenas apoia a detecção posterior de deriva.",
+     "pagina": 8,
+     "ancora": "side drift or broader model version limitations. Freezing"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Cinco repetições por célula sustentam apenas afirmações descritivas, não inferenciais, e pequenas diferenças entre médias não devem ser tratadas como estabelecidas.",
+     "pagina": 8,
+     "ancora": "remained a limited sample for inferential claims"
+    }
+   ],
+   "trabalhos_futuros": [
+    "O estudo não traz seção de trabalhos futuros; recomenda validar as escolhas de evidência no código de cada equipe (p. 7)"
+   ],
+   "correcao_da_classificacao": ""
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "outro"
+  ]
+ },
+ {
+  "id": "E0894",
+  "title": "DynRCA: Dynamic Sampling for Efficient Multi-Agent Reasoning in Microservice RCA",
+  "year": 2026,
+  "venue": "International Joint Conference on Neural Networks (IJCNN)",
+  "doi": "10.1109/ijcnn69854.2026.11728860",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "The intricate invocation dependencies and fault cascades within microservice architectures pose significant challenges for Large Language Model (LLM)-based Root Cause Analysis (RCA). Prevailing methodologies are often constrained by static sampling, which fail to adapt reasoning width to fault complexity, leading to redundant trajectory exploration and accumulation of decisional noise. To address these limitations, we propose DynRCA, a multi-agent collaborative framework featuring adaptive reasoning trajectory optimization tailored for root cause analysis of microservice environments. DynRCA introduces a dynamic width sampling mechanism that leverages high-dimensional embeddings and density-based clustering to identify and consolidate redundant reasoning steps in real-time. This approach effectively prunes the search space while preserving diverse, high-value diagnostic paths. Experimental evaluations on the 2025 AIOps Challenge and RE2-OnlineBoutique datasets demonstrate that DynRCA achieves high accuracy of 64.25% while reducing reasoning overhead by 28.5%, striking an optimal balance between diagnostic depth and computational efficiency.",
+  "tipo_veiculo": "conferencia",
+  "tipo_bib": "conference",
+  "document_type": "conference paper",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [
+   "Qwen3-8B",
+   "Llama-3.1-8B-Instruct",
+   "GPT-4o-mini",
+   "Qwen3-Embedding-8B (modelo de embeddings)"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "custo_recursos"
+  ],
+  "obs": "Propõe DynRCA, framework multiagente de RCA; avaliações nos datasets AIOps Challenge 2025 e RE2-OnlineBoutique mostram 64,25% de acurácia.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0894",
+   "modelos": [
+    {
+     "nome": "Qwen3-8B",
+     "tamanho_ou_versao": "8B",
+     "acesso": "nao_informado"
+    },
+    {
+     "nome": "Llama-3.1-8B-Instruct",
+     "tamanho_ou_versao": "8B",
+     "acesso": "nao_informado"
+    },
+    {
+     "nome": "GPT-4o-mini",
+     "tamanho_ou_versao": "nao_informado",
+     "acesso": "nao_informado"
+    },
+    {
+     "nome": "Qwen3-Embedding-8B (modelo de embeddings)",
+     "tamanho_ou_versao": "8B, saída de 1024 dimensões",
+     "acesso": "nao_informado"
+    }
+   ],
+   "ferramentas": [
+    "Paradigma ReAct no agente de planejamento de tarefas",
+    "Agentes analistas de métricas, logs e traces com ferramentas extratoras",
+    "UMAP (redução de dimensionalidade)",
+    "HDBSCAN (agrupamento por densidade)",
+    "Classificador MLP treinado com perda GCE",
+    "Benchmark RCAEval (RE2-OnlineBoutique)"
+   ],
+   "avaliacao": {
+    "cenario": "Conjunto AIOps Challenge 2025 (400 falhas reais, 15 tipos) e RE2-OnlineBoutique do RCAEval (90 cenários de injeção de falhas, 5 serviços); baselines SC, ToT com beam search e mABC; temperatura 0,5",
+    "metricas": "Acurácia (conjunto exato de componentes), Top-3 e Top-5, tempo médio e consumo de tokens",
+    "resultados": [
+     {
+      "texto": "DynRCA com GPT-4o-mini atingiu 64,25% de acurácia no AIOps 2025, 6,5% acima do mABC",
+      "pagina": 5
+     },
+     {
+      "texto": "Consumo de 50,4k e 43,7k tokens nos dois conjuntos, redução de 28,5% em relação ao mABC",
+      "pagina": 6
+     },
+     {
+      "texto": "Ablação com Qwen3-8B: sem ferramentas a acurácia cai a 17,25% e com agente único cai 25,00%",
+      "pagina": 6
+     }
+    ]
+   },
+   "desafios_declarados": [
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Sem mecanismos de autocorreção, as cadeias de raciocínio de agentes únicos acumulam ruído, o que compromete a robustez do diagnóstico de causa raiz.",
+     "pagina": 2,
+     "ancora": "noise accumulation, compromising model robustness."
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O grande volume de dados operacionais de microsserviços excede a janela de contexto de um agente único, causando truncamento de informação e perda de contexto em falhas complexas.",
+     "pagina": 2,
+     "ancora": "the massive data in microservices often exceeds"
+    },
+    {
+     "categoria": "desempenho_latencia",
+     "descricao": "O DynRCA é um pouco mais lento que o SC por causa dos ciclos extras de avaliação, o que os autores apresentam como troca entre eficiência de inferência e acurácia.",
+     "pagina": 6,
+     "ancora": "Although DynRCA exhibits a marginally lower inference"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Limiar de compensação de densidade muito baixo ou muito alto funde trajetórias semelhantes em excesso, dilui sua relevância e reduz a acurácia do método.",
+     "pagina": 7,
+     "ancora": "excessive consolidation of reasoning trajectories. Specifically,"
+    }
+   ],
+   "trabalhos_futuros": [],
+   "correcao_da_classificacao": "Modelo: o resumo não identificava modelos; o texto (p. 5) usa Qwen3-8B, Llama-3.1-8B-Instruct e GPT-4o-mini (acesso não informado). O estudo não tem seção de limitações nem de trabalhos futuros; os desafios listados vêm da introdução, da análise de sensibilidade e da análise de eficiência."
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "desempenho_latencia",
+   "outro"
+  ]
+ },
+ {
+  "id": "E0896",
+  "title": "LLM-Assisted Reverse Engineering of Legacy Databases for Microservices Architectures",
+  "year": 2026,
+  "venue": "Pan-Hellenic Conference on Progress in Computing and Informatics (PCI)",
+  "doi": "10.1145/3829216.3829314",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "Modernizing legacy software is a resource-intensive task that is often more costly than developing new systems from scratch. Nevertheless, long-running production systems remain critical enterprise assets, and their modernization typically involves moving from monolithic architectures to modular microservices. Existing migration frameworks frequently rely on complex tasks such as static code analysis, dynamic behavior tracing, heuristic rules, and complex classification techniques, all of which require specialized expertise. This paper investigates whether Large Language Models can support an earlier modernization step: the decomposition of legacy relational database schemas to a structure that is suited to support microservice architecture. We propose a schema-driven methodology and evaluate it through a real-world case study involving a business-to-business e-commerce platform.",
+  "tipo_veiculo": "conferencia",
+  "tipo_bib": "conference",
+  "document_type": "conference paper",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "decomposicao_migracao",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "ChatGPT 5 (OpenAI, usado pela interface web)"
+  ],
+  "avaliacao": "estudo_de_caso",
+  "desafios": [],
+  "obs": "Investiga se LLMs apoiam a decomposição de esquemas de bancos legados; metodologia avaliada em estudo de caso real de e-commerce.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0896",
+   "modelos": [
+    {
+     "nome": "ChatGPT 5 (OpenAI, usado pela interface web)",
+     "tamanho_ou_versao": "nao_informado",
+     "acesso": "api_proprietaria"
+    }
+   ],
+   "ferramentas": [
+    "Microsoft SQL Server (banco legado)",
+    "Plataforma .NET (aplicação B2B de e-commerce)",
+    "SQL Server Management Studio, assistente Generate Scripts",
+    "ChatGPT 5 pela interface web",
+    "Prompt com saída em tabela Markdown",
+    "Visualização em grafo da decomposição"
+   ],
+   "avaliacao": {
+    "cenario": "Estudo de caso em plataforma B2B de e-commerce (.NET e SQL Server) com 126 tabelas e 53 views; dois especialistas da empresa parceira revisaram a decomposição de forma independente e reconciliaram as divergências",
+    "metricas": "Proporção de objetos do esquema atribuídos a um domínio de negócio inicial adequado (julgamento de especialistas) e número de domínios candidatos",
+    "resultados": [
+     {
+      "texto": "O LLM identificou treze domínios candidatos de negócio a partir dos scripts de criação do banco",
+      "pagina": 4
+     },
+     {
+      "texto": "Cerca de 90% dos objetos do esquema foram julgados como pertencentes a um domínio inicial adequado",
+      "pagina": 4
+     }
+    ]
+   },
+   "desafios_declarados": [
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Nos testes iniciais o LLM omitiu objetos do esquema na resposta, o que exigiu refinar o prompt para exigir completude e formato de saída explícitos.",
+     "pagina": 3,
+     "ancora": "During early trials, some database objects were omit-"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Risco declarado de alucinação ou superinterpretação, em que o modelo infere relações apenas fracamente sustentadas pelo esquema do banco.",
+     "pagina": 4,
+     "ancora": "Another risk is LLM hallucination or over-interpretation, whereby"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Viés de projeto do prompt por refinamentos iterativos: outros prompts, configurações ou versões do modelo podem gerar decomposições diferentes, e a avaliação depende de julgamento humano.",
+     "pagina": 4,
+     "ancora": "One threat to internal validity is prompt-design bias introduced"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Esquemas muito grandes podem exceder os limites de contexto e exigir particionamento, o que pode ocultar relações que atravessam as partições.",
+     "pagina": 5,
+     "ancora": "Scalability is another concern: very large schemas may"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Validade externa limitada: um único sistema B2B de e-commerce foi estudado, e os resultados podem não valer para domínios como saúde, finanças ou telecomunicações.",
+     "pagina": 5,
+     "ancora": "This study examined a single B2B e-commerce system, so the find-"
+    }
+   ],
+   "trabalhos_futuros": [
+    "Estender a prova de conceito para um arcabouço de modernização com RAG e fluxos agênticos (p. 5)",
+    "Combinar o esquema com código, logs de execução, configurações e dados de negócio para reduzir alucinações (p. 5)"
+   ],
+   "correcao_da_classificacao": "Modelo e abordagem: o resumo os marcava como nao_informado; o texto informa uso do ChatGPT 5 pela interface web (modelo proprietário, p. 3) com um prompt único refinado de forma iterativa (abordagem de prompts)."
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "outro"
+  ],
+  "abordagens_resumo": [
+   "nao_informado"
+  ]
+ },
+ {
+  "id": "E0897",
+  "title": "TRACE: Traceable Root-cause Analysis with Calibrated Evidence-grounded agents",
+  "year": 2026,
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "doi": "10.18653/2026.emnlp-industry.135",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "Root Cause Analysis (RCA) for defects in large e-commerce enterprises is manual and slow: a single defect spanning thousands of microservices and SOPs takes experts one to two weeks to diagnose. Generic agentic RCA frameworks fail on this workload because they stop at proximate causes, cannot verify numeric claims, ignore past reviewer decisions, and return enumerated hypotheses rather than the quantified narratives business teams act on. We present Trace, an end-to-end agentic RCA system that combines supervised hypothesis-driven investigation with recursive why-drilling, an evidence-traceable multi-tool suite with stable artifact identifiers, a feedback retrieval and ingestion pipeline, and a two-layer confidence framework combining six mechanistic checks with an LLM judge - including a novel numerical-traceability score. Across several thousand cohorts spanning eight use cases in three metric categories (cost, quality, and inventory), Trace achieves 65.4% expert acceptance; on a 240-cohort head-to-head benchmark it reaches 67.1% vs. 38.8% for a matched ReAct baseline (+28.3pp, p<0.001) with calibrated confidence (AUC 0.819, ECE 0.041).",
+  "tipo_veiculo": "conferencia",
+  "tipo_bib": "conference",
+  "document_type": "conference paper",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "multiagente",
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [
+   "Claude Sonnet 4.5 (LLM base de todos os experimentos)",
+   "Modelo padrão de embeddings de texto (não identificado; a figura cita Titan V2)"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao"
+  ],
+  "obs": "Apresenta Trace, sistema agêntico de RCA; avaliado em milhares de coortes e benchmark de 240 coortes contra baseline ReAct.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0897",
+   "modelos": [
+    {
+     "nome": "Claude Sonnet 4.5 (LLM base de todos os experimentos)",
+     "tamanho_ou_versao": "4.5",
+     "acesso": "nao_informado"
+    },
+    {
+     "nome": "Modelo padrão de embeddings de texto (não identificado; a figura cita Titan V2)",
+     "tamanho_ou_versao": "nao_informado",
+     "acesso": "nao_informado"
+    }
+   ],
+   "ferramentas": [
+    "PySpark em backend Spark serverless (consulta distribuída)",
+    "Base vetorial de conhecimento (Bedrock KB, OpenSearch Serverless)",
+    "RAG proativo e reativo",
+    "Padrão ReAct (baseline VANILLA-REACT)",
+    "Evidence Manager com identificadores estáveis Q{n}_H{m}",
+    "Índice de feedback com recuperação em três camadas"
+   ],
+   "avaliacao": {
+    "cenario": "Defeitos de negócio de e-commerce (custo, qualidade e estoque) em oito casos de uso e milhares de coortes; E1 com 240 coortes pareadas contra VANILLA-REACT, E2 com 480 coortes rotuladas; três especialistas por relatório (kappa de Fleiss 0,62)",
+    "metricas": "Aceitação por especialistas, rastreabilidade numérica, taxa de causa atômica, tempo de revisão, AUC, Brier e ECE",
+    "resultados": [
+     {
+      "texto": "Aceitação de 67,1% contra 38,8% do baseline ReAct em 240 coortes pareadas (+28,3 pp, p < 0,001)",
+      "pagina": 6
+     },
+     {
+      "texto": "Confiança calibrada com AUC 0,819 e ECE 0,041, contra AUC 0,671 e ECE 0,138 da autocrítica do LLM",
+      "pagina": 6
+     },
+     {
+      "texto": "Aceitação de 65,4% em produção; latência mediana de 10 a 14 min por coorte a cerca de US$ 1,4",
+      "pagina": 7
+     }
+    ]
+   },
+   "desafios_declarados": [
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Uma cadeia causal pode ser coerente e numericamente fundamentada e ainda refletir correlação confundida, pois distinguir correlação de causalidade em dados observacionais é intrinsecamente difícil.",
+     "pagina": 8,
+     "ancora": "a confounded correlation, since distinguish-"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A análise de causa raiz é subjetiva e não há um oráculo objetivo; as métricas de aceitação e calibração medem alinhamento com especialistas, não correção comprovável.",
+     "pagina": 8,
+     "ancora": "subjective - for a given defect there is rarely a single"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O sistema só investiga o que suas ferramentas alcançam; lacunas de integração com dados e ferramentas de outras equipes limitam a profundidade da cadeia causal.",
+     "pagina": 8,
+     "ancora": "what its tool suite can reach, so broad and deep"
+    },
+    {
+     "categoria": "custo_recursos",
+     "descricao": "O custo de inferência do sistema é cerca do dobro do baseline ReAct, justificado pelos autores pelo ganho de aceitação e pela redução do tempo de revisão.",
+     "pagina": 7,
+     "ancora": "inference cost purchases the +28.3 pp gain and the"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Entre 29 e 40% das saídas por caso de uso são rejeitadas, sobretudo por lacunas de conhecimento contextual e por achados duplicados, e não por erro numérico.",
+     "pagina": 7,
+     "ancora": "Rejections show two dominant modes,"
+    }
+   ],
+   "trabalhos_futuros": [
+    "Injeção interativa de conhecimento por correções conversacionais de especialistas (p. 7)",
+    "Remediação automatizada (engajamento de fornecedores, propostas de mudança de SOP, criação de casos) (p. 7)",
+    "Validação causal por experimentos no estilo RCT em plataforma de testes A/B (p. 7)"
+   ],
+   "correcao_da_classificacao": "ESCOPO: o estudo trata de RCA agêntica com LLM sobre defeitos de negócio de e-commerce (custo, qualidade, estoque) e não de microsserviços ou arquitetura de serviços; microsserviços aparecem só como contexto (p. 1, \"spans thousands of microservices\") e os autores dizem mirar defeitos de negócio e não incidentes de infraestrutura (p. 2, \"business defects rather than infrastructure\")."
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "custo_recursos",
+   "outro"
+  ]
+ },
+ {
+  "id": "E0898",
+  "title": "Research Canvas: A Privacy-Preserving, RAG-Powered Intelligent Research Assistant Platform Built on Local LLM Inference and Microservice Architecture",
+  "year": 2026,
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "doi": "10.55041/ijsrem63304",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "The exponential growth of scholarly literature has created a critical bottleneck for researchers who must efficiently locate, synthesize, and leverage knowledge across vast document corpora. This paper presents Research Canvas, an integrated, privacy-preserving research assistance platform that combines Retrieval-Augmented Generation (RAG), Named Entity Recognition (NER), local large language model (LLM) inference, and a microservice architecture to support the full research lifecycle—from document ingestion and conversational knowledge retrieval to automated literature review generation. The system adopts a “local-first” design philosophy, deploying open-source models (e.g., Gemma4 via Ollama) to ensure that sensitive, unpublished research data never leaves the user’s environment. Through JWT-authenticated isolated workspaces, asynchronous task queues, and multimodal enhancements including text-to-speech, Research Canvas addresses the dual challenges of information overload and data privacy that pervade modern academic work. This paper details the system’s architecture, data flow methodology, and security mechanisms, contextualizing the design within the current landscape of AI-assisted research tools, RAG systems, and microservice-based NLP pipelines.",
+  "tipo_veiculo": "periodico",
+  "tipo_bib": "article",
+  "document_type": "article",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "rag"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "Gemma4 (servido via Ollama)",
+   "Modelo de embeddings implantado localmente (não identificado)"
+  ],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [
+   "privacidade_seguranca"
+  ],
+  "obs": "Apresenta a plataforma Research Canvas, com RAG, inferência local e microsserviços; o artigo detalha arquitetura, fluxo de dados e segurança.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0898",
+   "modelos": [
+    {
+     "nome": "Gemma4 (servido via Ollama)",
+     "tamanho_ou_versao": "nao_informado",
+     "acesso": "aberto_local"
+    },
+    {
+     "nome": "Modelo de embeddings implantado localmente (não identificado)",
+     "tamanho_ou_versao": "nao_informado",
+     "acesso": "aberto_local"
+    }
+   ],
+   "ferramentas": [
+    "Ollama (inferência local de LLM)",
+    "React e Next.js (frontend)",
+    "FastAPI ou Django (orquestrador de backend)",
+    "ChromaDB ou Milvus (banco vetorial)",
+    "Celery com Redis (fila assíncrona)",
+    "edge-tts (síntese de voz)",
+    "PostgreSQL com pgvector",
+    "JWT e HTTPS/TLS"
+   ],
+   "avaliacao": {
+    "cenario": "Sem avaliação empírica: proposta de arquitetura, sem estudos controlados com usuários nem benchmarks quantitativos",
+    "metricas": "Nenhuma métrica reportada",
+    "resultados": []
+   },
+   "desafios_declarados": [
+    {
+     "categoria": "custo_recursos",
+     "descricao": "Modelos abertos que rodam em hardware de consumo ou estação de trabalho ficam atrás de modelos comerciais de ponta em raciocínio complexo e síntese entre documentos.",
+     "pagina": 6,
+     "ancora": "Local Compute Constraints. Open-source models"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A leitura de PDFs (escaneados, notação matemática, várias colunas) é imperfeita, e erros de parsing se propagam e degradam fragmentos, embeddings e a relevância da recuperação RAG.",
+     "pagina": 6,
+     "ancora": "Parsing errors propagate through the entire pipeline,"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O trabalho é apenas uma proposta arquitetural, sem estudos controlados com usuários nem benchmarks quantitativos para validar os benefícios alegados.",
+     "pagina": 6,
+     "ancora": "Absence of Empirical Evaluation. The current work"
+    },
+    {
+     "categoria": "desempenho_latencia",
+     "descricao": "A escalabilidade lógica dos microsserviços esbarra nos limites físicos do hardware local quanto a usuários simultâneos, tamanho do corpus e vazão de inferência.",
+     "pagina": 6,
+     "ancora": "Scalability of Local Deployment. While microservice"
+    },
+    {
+     "categoria": "privacidade_seguranca",
+     "descricao": "LLMs de uso geral costumam exigir o envio de dados a APIs na nuvem, o que gera preocupações sérias de propriedade intelectual e de privacidade de dados.",
+     "pagina": 1,
+     "ancora": "typically require transmitting data to cloud-hosted APIs"
+    }
+   ],
+   "trabalhos_futuros": [
+    "Modo de inferência híbrido, com alternância controlada pelo usuário entre local e nuvem (p. 6)",
+    "Estudos formais com usuários sobre qualidade da revisão de literatura e eficiência (p. 6)",
+    "Técnicas avançadas de RAG: recuperação iterativa, decomposição de consultas e reordenação (p. 6)"
+   ],
+   "correcao_da_classificacao": ""
+  },
+  "desafios_texto_completo": [
+   "custo_recursos",
+   "desempenho_latencia",
+   "outro",
+   "privacidade_seguranca"
+  ]
+ },
+ {
+  "id": "E0899",
+  "title": "Can Agents Reconstruct Microservice Architecture?",
+  "year": 2026,
+  "venue": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+  "doi": "10.4230/lipics.esem.2026.62",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "Microservice architectures are increasingly becoming the standard design for cloud-native applications, yet their complex dependency structures make architectural understanding a challenge. Our research explores how Large Language Models (LLMs) can be leveraged to automatically reconstruct microservice architectures directly from source code, a task that requires both high-level architectural reasoning and fine-grained code understanding. We introduce a Minimum Viable Agent (MVA) as a single-agent that combines tool-assisted repository exploration with role-guided prompting to infer the services, inter-service connections, and exposed endpoints in Java microservice systems. We evaluate two state-of-the-art LLMs, GPT-4o and Llama4-16:17B, on 17 open-source microservice applications with 20 independent runs per system. GPT-4o achieves a mean F1 score of 0.604, outperforming Llama4 (F1 = 0.254). Both models show higher precision than recall, suggesting a tendency to under-represent architectural relationships rather than hallucinate them. Results also reveal substantial variation across applications and architectural element types. Analysis by architectural element indicates that service-to-service connections are the most challenging to recover for both models, while large performance differences emerge from endpoint reconstruction. Overall, our findings suggest that LLMs show promise for automated architecture recovery, but current capabilities remain insufficient for fully reliable reverse engineering. We discuss implications for integrating LLMs into architecture analysis workflows and outline directions for future research.",
+  "tipo_veiculo": "periodico",
+  "tipo_bib": "article",
+  "document_type": "article",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "projeto_de_arquitetura",
+  "abordagens": [
+   "prompts",
+   "multiagente"
+  ],
+  "modelo_categoria": "ambos",
+  "modelos": [
+   "GPT-4o",
+   "Llama4-16x17B (Llama 4, modelo de pesos abertos)"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao"
+  ],
+  "obs": "Avalia dois LLMs, GPT-4o e Llama4, na reconstrução de arquitetura em 17 aplicações de microsserviços, com 20 execuções cada.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0899",
+   "modelos": [
+    {
+     "nome": "GPT-4o",
+     "tamanho_ou_versao": "snapshot gpt-4o-2024-08-06",
+     "acesso": "api_proprietaria"
+    },
+    {
+     "nome": "Llama4-16x17B (Llama 4, modelo de pesos abertos)",
+     "tamanho_ou_versao": "16x17B",
+     "acesso": "aberto_local"
+    }
+   ],
+   "ferramentas": [
+    "Agente MVA (Minimum Viable Agent) em laço único com prompt por papel",
+    "Ferramentas list_directory, read_file e search_text",
+    "Validador de saída JSON com até 5 novas tentativas",
+    "Endpoints compatíveis com a API da OpenAI em infraestrutura HPC dinamarquesa (Llama4)",
+    "Conjunto microSecEnD de aplicações Java com Spring",
+    "Testes de Wilcoxon e de Anderson-Darling"
+   ],
+   "avaliacao": {
+    "cenario": "17 aplicações Java Spring de microsserviços do microSecEnD (604 a 14.527 linhas, 2 a 14 serviços), com arquitetura de referência validada manualmente; 20 execuções por modelo (340 observações por modelo); temperatura 0,3",
+    "metricas": "Precisão, revocação e F1 para componentes, conexões e endpoints; teste de Wilcoxon pareado",
+    "resultados": [
+     {
+      "texto": "F1 médio de 0,604 para o GPT-4o contra 0,254 para o Llama4",
+      "pagina": 1
+     },
+     {
+      "texto": "O GPT-4o superou o Llama4 em precisão, revocação e F1 nas 17 aplicações, com diferença estatisticamente significativa",
+      "pagina": 7
+     },
+     {
+      "texto": "F1 do GPT-4o (0,604) abaixo do melhor analisador estático (0,86) e da combinação de analisadores (0,91) no mesmo benchmark",
+      "pagina": 11
+     }
+    ]
+   },
+   "desafios_declarados": [
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "O Llama4 apresenta modos de falha compostos, como nomes inconsistentes e saídas malformadas, o que, segundo os autores, torna suas saídas estruturalmente pouco confiáveis.",
+     "pagina": 10,
+     "ancora": "exhibits compound failure modes including inconsistent naming"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "A precisão supera a revocação nos dois modelos: a principal limitação é a completude, não a correção, o que os torna complementares e não fonte única de verdade.",
+     "pagina": 10,
+     "ancora": "indicating that the principal limitation lies in completeness rather than correctness."
+    },
+    {
+     "categoria": "outro",
+     "descricao": "As conexões entre serviços são o tipo de elemento mais difícil para os dois modelos, pois dependem de detalhes indiretos como mensageria, roteamento de gateway e configuração de execução.",
+     "pagina": 10,
+     "ancora": "Connections are the most difficult element type for both models"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "As saídas dos LLMs são estocásticas e variam entre execuções; a baixa temperatura e as múltiplas execuções mitigam, mas pode restar variabilidade, e falhas de formato adicionam ruído.",
+     "pagina": 11,
+     "ancora": "LLM outputs are inherently stochastic, which can lead to variation"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A reprodutibilidade do estudo pode ser afetada pela evolução das APIs externas de LLM e das versões de modelos abertos ao longo do tempo.",
+     "pagina": 11,
+     "ancora": "reproducibility of the study may be affected by the evolution"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Validade externa limitada a sistemas Java de código aberto do GitHub; os resultados podem não valer para sistemas proprietários, outras linguagens ou outros padrões arquiteturais.",
+     "pagina": 10,
+     "ancora": "the findings may not transfer to proprietary"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O agente único baseado só em LLM ainda não iguala a completude e a acurácia das técnicas estáticas de ponta, sobretudo nas dependências implícitas entre serviços.",
+     "pagina": 11,
+     "ancora": "yet match the completeness and overall accuracy of state-of-the-art"
+    }
+   ],
+   "trabalhos_futuros": [
+    "Investigar fluxos agênticos com decomposição explícita de tarefas e autorrefinamento para equilibrar completude e confiabilidade (p. 11)"
+   ],
+   "correcao_da_classificacao": "Abordagem: 'multiagente' parece incorreta; o resumo e o método (p. 1 e 5) descrevem um agente único (MVA) com três ferramentas e prompt por papel, sem sistema multiagente. Modelo ambos (GPT-4o proprietário e Llama4 aberto) confirmado."
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "outro"
+  ]
+ },
+ {
+  "id": "E0900",
+  "title": "From Natural-Language Policies to SLO-Aware Scheduling in Bursty Backends",
+  "year": 2026,
+  "venue": "International Conference on Internet of Things and Cloud Computing Technology (IoTCCT)",
+  "doi": "10.1109/iotcct71357.2026.11781075",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "Modern cloud backends face a fundamental tension: operations teams express service-level objectives (SLOs) and cost constraints in natural language, yet schedulers require precise numerical specifications. We present PolicyComp, a policy-compiler/optimizer hybrid that bridges this gap. An LLM compiler translates free-form operations policies into a structured intermediate representation (IR) comprising hard SLO constraints, soft cost objectives, and fallback rules. A downstream optimizer—combining a constrained solver and a proximal-policy-optimization (PPO) agent—consumes the IR to perform placement, scaling, and queue control in bursty microservice environments. When workload spikes arrive or policies change mid-run, PolicyComp automatically recompiles the scheduling objective without operator intervention. We evaluate the framework on the DeathStarBench social-network microservice under synthetic burst traces with four competing baselines. PolicyComp reduces the mean SLO violation rate by 60.7% compared to rule-based autoscaling (7.2% vs. 18.3%) and the mean P99 tail latency by 37.2% relative to rule-based and 21.0% relative to DRL-only scheduling, while maintaining a policy satisfaction score above 0.80 for single- through cost-plus-SLO policies under up to 2 × peak load. Adaptation latency after an on-the-fly policy change stays below 8 s on average, compared to 12-33 s for rule-based and DRL-only approaches.",
+  "tipo_veiculo": "conferencia",
+  "tipo_bib": "conference",
+  "document_type": "conference paper",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "autoscaling_recursos",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [
+   "LLM do compilador de políticas (modelo não identificado no texto)"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Propõe PolicyComp, compilador de políticas com LLM e otimizador; avaliado no DeathStarBench com rajadas sintéticas e quatro baselines.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0900",
+   "modelos": [
+    {
+     "nome": "LLM do compilador de políticas (modelo não identificado no texto)",
+     "tamanho_ou_versao": "nao_informado",
+     "acesso": "nao_informado"
+    }
+   ],
+   "ferramentas": [
+    "Benchmark DeathStarBench (rede social, 27 microsserviços)",
+    "wrk2 (geração de carga com rajadas)",
+    "Kubernetes HPA (baseline baseada em regras)",
+    "PPO (agente de aprendizado por reforço profundo)",
+    "Programa linear com restrições (camada de restrições rígidas)",
+    "Representação intermediária (IR) JSON com validação de esquema",
+    "Prompting de cadeia de pensamento no analisador semântico"
+   ],
+   "avaliacao": {
+    "cenario": "Aplicação de rede social do DeathStarBench com carga de Poisson a 500 RPS e três rajadas de 2 a 3 vezes durante 60 min, com troca de política no minuto 30; baselines Rule-Based, DRL-Only e LLM-Direct",
+    "metricas": "Taxa de violação de SLO, latência P99, custo em GPU-horas, pontuação de satisfação da política (PSS) e latência de adaptação",
+    "resultados": [
+     {
+      "texto": "Taxa média de violação de SLO reduzida em 60,7% frente ao autoescalonamento por regras (18,3% para 7,2%)",
+      "pagina": 5
+     },
+     {
+      "texto": "Latência P99 média reduzida em 37,2% frente às regras (312 para 196 ms) e em 21,0% frente ao DRL puro",
+      "pagina": 5
+     },
+     {
+      "texto": "PSS de 0,83 e adaptação à mudança de política em 3 a 5 s para políticas com uma ou duas metas",
+      "pagina": 5
+     }
+    ]
+   },
+   "desafios_declarados": [
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Usar o LLM diretamente como gerador de ações é lento para rajadas ou pouco confiável por alucinação, o que motiva separar compilador e executor.",
+     "pagina": 1,
+     "ancora": "burst response or unreliable due to hallucination."
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "A validação de esquema é só uma checagem estrutural e não prova que cada cláusula em linguagem natural foi interpretada corretamente.",
+     "pagina": 3,
+     "ancora": "structural check, rather than a proof that every natural-language"
+    },
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Em 4 de 100 chamadas do compilador houve restrição semanticamente incorreta, tratada com validação de esquema e nova tentativa com prompt de erro.",
+     "pagina": 5,
+     "ancora": "In our tests, 4 of 100 compiler calls produced a"
+    },
+    {
+     "categoria": "desempenho_latencia",
+     "descricao": "A compilação pelo LLM de políticas de cinco cláusulas leva cerca de 7 s, talvez alto demais para reconfiguração abaixo de um segundo; RAG é citado como mitigação.",
+     "pagina": 6,
+     "ancora": "compilation latency for five-clause policies (≈7 s) may be too"
+    },
+    {
+     "categoria": "custo_recursos",
+     "descricao": "O agente PPO precisa de 10 a 20 min de pré-treinamento em grafos de serviços novos; metaaprendizado poderia reduzir esse custo de partida a frio.",
+     "pagina": 6,
+     "ancora": "unseen service graphs; meta-learning could reduce this."
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O projeto atual mira um único cluster; estender a várias regiões exigiria um modelo de preços heterogêneo de GPU.",
+     "pagina": 6,
+     "ancora": "current design targets a single cluster; multi-region extension"
+    }
+   ],
+   "trabalhos_futuros": [
+    "Extração de restrições baseada em RAG (p. 6)",
+    "Metaaprendizado para a partida a frio do PPO (p. 6)",
+    "Validação em múltiplas regiões (p. 6)"
+   ],
+   "correcao_da_classificacao": "Abordagens: o resumo indicava nao_informado, mas o texto usa prompting de cadeia de pensamento no analisador semântico do compilador, com validação de esquema e nova tentativa (p. 3). Desafios: o resumo indicava lista vazia, mas o texto declara limitações (p. 5 e 6). O modelo de LLM continua não identificado."
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "custo_recursos",
+   "desempenho_latencia",
+   "outro"
+  ],
+  "abordagens_resumo": [
+   "nao_informado"
+  ]
+ },
+ {
+  "id": "E0901",
+  "title": "DriftShield: Counterfactual Risk Scoring for Pre-Deployment Microservice Configuration Updates",
+  "year": 2026,
+  "venue": "International Conference on Internet of Things and Cloud Computing Technology (IoTCCT)",
+  "doi": "10.1109/iotcct71357.2026.11781058",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "A large fraction of production incidents in microservice systems originate from a single, seemingly harmless change to an Infrastructure-as-Code (IaC) manifest or trafficpolicy file whose blast radius was not foreseen. Existing work either detects drift after the fact or diagnoses incidents after they fire. We propose DriftShield, a pre-deployment framework that performs counterfactual risk scoring for configuration updates. DriftShield (i) uses a large language model (LLM) to parse the diff into a structured change-intent vector over seven canonical operations, (ii) projects this vector onto a change-to-impact graph augmenting the service-call DAG with shared-resource and SLO edges, and (iii) runs a lightweight counterfactual rollout simulation on recent telemetry. The three sub-scores are fused by a constrained linear model, isotonically calibrated, and thresholded into a rollout recommendation (full / canary / block). On a Kubernetes deployment of DeathStarBench instrumented through AIOpsLab with 1000 injected changes, DriftShield achieves AUC 0.91 and avoids 78% of unsafe rollouts, versus 0.78 / 51% for an LLM-only judge and 0.61 / 33% for a rule-based checklist, with a blast-radius MAE of 0.72 services versus 1.83. We frame these results as an early-warning signal for controlled screening, not a production-ready guarantee.",
+  "tipo_veiculo": "conferencia",
+  "tipo_bib": "conference",
+  "document_type": "conference paper",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "iac_configuracao_implantacao",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [
+   "LLM do analisador de intenção de mudança (modelo não identificado no texto)",
+   "LLM da baseline LLM-only Judge (descrito apenas como 'GPT-class')"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Propõe DriftShield, pontuação de risco pré-implantação de configurações; avaliado com 1000 mudanças injetadas, com AUC e comparação a baselines.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0901",
+   "modelos": [
+    {
+     "nome": "LLM do analisador de intenção de mudança (modelo não identificado no texto)",
+     "tamanho_ou_versao": "nao_informado",
+     "acesso": "nao_informado"
+    },
+    {
+     "nome": "LLM da baseline LLM-only Judge (descrito apenas como 'GPT-class')",
+     "tamanho_ou_versao": "nao_informado",
+     "acesso": "nao_informado"
+    }
+   ],
+   "ferramentas": [
+    "DeathStarBench Social Network (28 microsserviços)",
+    "Kubernetes 1.29 em cluster de 6 nós com Istio 1.22",
+    "AIOpsLab (geração de carga e exportação de telemetria)",
+    "Simulador de eventos discretos M/M/c",
+    "Regressão logística restrita e regressão isotônica (calibração)",
+    "Grafo de mudança para impacto com propagação ponderada",
+    "Baseline de árvore com gradient boosting sobre o diff YAML"
+   ],
+   "avaliacao": {
+    "cenario": "1000 mudanças de configuração sintéticas (580, 198, 137 e 85 instâncias nas quatro classes de severidade), divisão estratificada 60/20/20 e teste com 200 mudanças; baselines de regras, classificador de diff e LLM isolado",
+    "metricas": "AUC de risco, F1 macro, erro absoluto médio do raio de impacto e rollouts inseguros evitados",
+    "resultados": [
+     {
+      "texto": "AUC 0,91 do DriftShield contra 0,78 do LLM isolado, 0,70 do classificador de diff e 0,61 do checklist de regras",
+      "pagina": 5
+     },
+     {
+      "texto": "Evita 78% dos rollouts inseguros contra 51% do LLM isolado",
+      "pagina": 5
+     },
+     {
+      "texto": "Erro do raio de impacto de 0,72 serviços contra 1,83 do LLM isolado",
+      "pagina": 5
+     }
+    ]
+   },
+   "desafios_declarados": [
+    {
+     "categoria": "confiabilidade_alucinacao",
+     "descricao": "Interpretações fluentes mas sem fundamento do LLM poderiam inflar o escore de intenção; por isso campos não sustentados pelo diff são regenerados ou marcados como desconhecidos.",
+     "pagina": 3,
+     "ancora": "preventing fluent but ungrounded interpretations from inflating"
+    },
+    {
+     "categoria": "privacidade_seguranca",
+     "descricao": "A análise de intenção é distribuída para reduzir a movimentação de manifestos sensíveis, indicando o risco de expor manifestos de configuração a um único ponto de inferência.",
+     "pagina": 3,
+     "ancora": "of sensitive manifests and avoiding a single inference"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O simulador M/M/c é deliberadamente grosseiro e não prevê latência de cauda, servindo apenas como indicador de instabilidade.",
+     "pagina": 4,
+     "ancora": "M/M/c is deliberately coarse: we do not use it"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O escore se degrada quando o regime perigoso está ausente da janela de telemetria; um corte de timeout que só falha em pico parece seguro com tráfego fora de pico.",
+     "pagina": 5,
+     "ancora": "Telemetry-coverage dependence. Scoring degrades when"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Todos os números vêm de mudanças sintéticas sob carga estável de 10 minutos, não de produção real; a revocação em edições catastróficas raras é mais difícil de estimar.",
+     "pagina": 5,
+     "ancora": "Controlled setting. All numbers come from synthetic"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "Se o grafo de dependências estiver incompleto, por exemplo com filas assíncronas fora do DAG de chamadas, o escore de grafo subestima o raio de impacto.",
+     "pagina": 5,
+     "ancora": "Graph completeness. If G is incomplete (e.g.,"
+    }
+   ],
+   "trabalhos_futuros": [
+    "Aprender o grafo de dependências a partir de traces (p. 5)"
+   ],
+   "correcao_da_classificacao": "Abordagens: o resumo indicava nao_informado, mas o texto usa prompt estruturado para extrair a intenção da mudança com laço de verificação de evidências (p. 3). Desafios: o resumo indicava lista vazia, mas a seção de limitações (p. 5) declara vários. O modelo de LLM continua não identificado."
+  },
+  "desafios_texto_completo": [
+   "confiabilidade_alucinacao",
+   "outro",
+   "privacidade_seguranca"
+  ],
+  "abordagens_resumo": [
+   "nao_informado"
+  ]
+ },
+ {
+  "id": "E0902",
+  "title": "Unleashing Chain-of-Thought at the Network Edge: A Robust Microservice Framework",
+  "year": 2026,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "doi": "10.1109/twc.2026.3740879",
+  "bases": [
+   "Snowballing (OpenAlex)"
+  ],
+  "keywords": "",
+  "abstract": "Foundation models (FMs) utilizing Chain-of-Thought (CoT) reasoning are pivotal for next-generation Edge Intelligence but incur substantial computational overheads. To address the latency and privacy limitations of centralized cloud inference, collaborative edge inference offers a promising solution by virtualizing reasoning steps into distinct microservices across heterogeneous devices. However, the generative uncertainty of CoT and the volatility of wireless channels pose significant challenges to system reliability and efficiency. In this paper, we propose a robust microservice orchestration and radio resource allocation framework for edge CoT reasoning. To mitigate the non-stationarity of workloads during inference, a token-oriented Lyapunov optimization framework is developed to track sequential energy consumption under dynamic CoT workloads. Furthermore, motivated by an R-contamination uncertainty model, we formulate a robust decision model for jointly balancing latency and energy consumption. To obtain an implementable scheduler without explicit transition kernels, we develop a robust SAC-based method with an LSE-conservative critic target and establish a finite-time stationarity result for the implemented smoothed surrogate under stated assumptions. Simulation results show that the proposed scheduler attains the target average J/token in the main evaluation and achieves a favorable latency–energy trade-off against the considered benchmarks.",
+  "tipo_veiculo": "periodico",
+  "tipo_bib": "article",
+  "document_type": "article",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "Gemma-3 4B instruction (instância local, usada só para coletar traços de calibração da carga)"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "desempenho_latencia",
+   "privacidade_seguranca",
+   "custo_recursos",
+   "outro"
+  ],
+  "obs": "Propõe framework de orquestração de microsserviços e alocação de rádio para raciocínio CoT na borda; resultados de simulação contra benchmarks.",
+  "oa": false,
+  "oa_pdf": "",
+  "base_extracao": "texto_completo",
+  "texto_completo": {
+   "id": "E0902",
+   "modelos": [
+    {
+     "nome": "Gemma-3 4B instruction (instância local, usada só para coletar traços de calibração da carga)",
+     "tamanho_ou_versao": "4B",
+     "acesso": "aberto_local"
+    }
+   ],
+   "ferramentas": [
+    "Robust SAC (soft actor-critic) com alvo conservador LSE",
+    "Otimização de Lyapunov com fila virtual de energia por token",
+    "Modelo de incerteza de R-contaminação",
+    "Redes ator e crítico MLP (dimensão oculta 512)",
+    "Simulador de borda sem fio (20 dispositivos, 40 MHz, desvanecimento)",
+    "Traços de passos de CoT do Gemma-3 para calibrar o gerador de carga"
+   ],
+   "avaliacao": {
+    "cenario": "Simulação com 20 dispositivos de borda; carga de passos de CoT gerada por gaussiana truncada calibrada com 30 tarefas e 169 passos do Gemma-3; teste de estresse com cauda de Pareto; baselines Vanilla SAC, Channel-Greedy, Computation-Greedy, Nearest-Node, Queue-Aware Greedy, Round-Robin e Random",
+    "metricas": "Energia média por token (J/token), latência por passo, recompensa, taxa de violação do orçamento de energia por episódio e J/token no percentil 95",
+    "resultados": [
+     {
+      "texto": "Robust SAC reduz o J/token médio de 0,103 (Vanilla SAC) para 0,090, abaixo do orçamento de 0,1",
+      "pagina": 12
+     },
+     {
+      "texto": "Sob carga de cauda pesada, a violação de orçamento por episódio cai para 15,65% contra 20,35% do Vanilla SAC",
+      "pagina": 12
+     },
+     {
+      "texto": "No mesmo teste, o J/token no percentil 95 é 0,4215 contra 0,5640 do Vanilla SAC",
+      "pagina": 12
+     }
+    ]
+   },
+   "desafios_declarados": [
+    {
+     "categoria": "privacidade_seguranca",
+     "descricao": "A inferência centralizada em nuvem exige enviar grandes volumes de dados locais, o que traz riscos de privacidade e grande sobrecarga de comunicação de subida.",
+     "pagina": 1,
+     "ancora": "data to be uploaded, posing critical challenges for ubiquitous"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "A incerteza generativa do raciocínio em cadeia e a volatilidade dos canais sem fio ameaçam a confiabilidade e a eficiência do sistema.",
+     "pagina": 1,
+     "ancora": "CoT and the volatility of wireless channels pose"
+    },
+    {
+     "categoria": "custo_recursos",
+     "descricao": "O raciocínio em cadeia de pensamento é intensivo em computação e em estado, o que leva à dependência de grandes datacenters em nuvem.",
+     "pagina": 1,
+     "ancora": "compute-intensive and state-heavy processes, therefore"
+    },
+    {
+     "categoria": "custo_recursos",
+     "descricao": "Mapear cargas dinâmicas de CoT em recursos estáticos causa grave ineficiência de utilização, pois a capacidade fixa não acompanha a complexidade crescente do contexto.",
+     "pagina": 1,
+     "ancora": "loads to static hardware resources inevitably leads to severe"
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O escopo exclui paralelismo interno do modelo, implementação do runtime de serving e avaliação abrangente de desempenho de LLMs por tarefa.",
+     "pagina": 2,
+     "ancora": "mentation, or comprehensive task-level LLM benchmarking."
+    },
+    {
+     "categoria": "outro",
+     "descricao": "O treinamento usa um ambiente de simulação em vez de invocar um LLM a cada episódio; a carga é calibrada por poucos traços do Gemma-3 (30 tarefas).",
+     "pagina": 10,
+     "ancora": "Instead of invoking an LLM during"
+    },
+    {
+     "categoria": "desempenho_latencia",
+     "descricao": "O Vanilla SAC tem latência média por passo ligeiramente menor; o Robust SAC é um escalonador que equilibra latência e energia, não um otimizador só de latência.",
+     "pagina": 12,
+     "ancora": "to 0.090, while Vanilla SAC has slightly lower average step"
+    }
+   ],
+   "trabalhos_futuros": [],
+   "correcao_da_classificacao": "Modelo: o resumo não o identificava; o texto usa um Gemma-3 4B local apenas para calibrar traços de carga (p. 10), e a avaliação é uma simulação sem invocar LLM nos treinos de RL. Abordagem: nao_informado confirmado (a técnica central é aprendizado por reforço para orquestração dos passos de CoT como microsserviços, não uso de LLM como ferramenta). O estudo não declara trabalhos futuros."
+  },
+  "desafios_texto_completo": [
+   "custo_recursos",
+   "desempenho_latencia",
+   "outro",
+   "privacidade_seguranca"
+  ]
  }
 ]

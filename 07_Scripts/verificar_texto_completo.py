@@ -22,7 +22,8 @@ def paginas(i):
 
 tot_ruim = 0
 for arg in sys.argv[1:]:
-    letra, n = arg[0], int(arg[1:])
+    _m = re.match(r"([a-z]+)([0-9]+)$", arg)
+    letra, n = _m.group(1), int(_m.group(2))
     esperado = json.load(open(os.path.join(S, "lotes_%s.json" % letra)))[n - 1]
     dados = json.load(open(os.path.join(S, "texto_completo_%s%d.json" % (letra, n)), encoding="utf-8"))
     ids = [o["id"] for o in dados]

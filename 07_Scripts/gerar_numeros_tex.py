@@ -27,6 +27,8 @@ N_EXCL_ACESSO_BUSCA = sum(1 for r in corpus_full if r.get("excl_acesso") and r.g
 snow = json.load(open(os.path.join(S, "snowballing", "resumo.json"), encoding="utf-8")) if os.path.exists(os.path.join(S, "snowballing", "resumo.json")) else {}
 decisoes_snow = json.load(open(os.path.join(S, "snowballing", "decisoes.json"), encoding="utf-8")) if snow else []
 imp = json.load(open(os.path.join(S, "resumo_importacao.json"), encoding="utf-8"))
+_ids_sb = os.path.join(S, "snowballing_refeito_2026-12-03", "ids_snowballing_refeito.json")
+NOVOS_SNOW = set(json.load(open(_ids_sb, encoding="utf-8"))) if os.path.exists(_ids_sb) else set()
 est = [e for e in json.load(open(os.path.join(S, "extracao", "estudos_extraidos.json"), encoding="utf-8"))
        if next(r for r in corpus_full if r["id"] == e["id"])["d"] == "I"]
 C = collections.Counter
@@ -169,7 +171,17 @@ M = {
     "nACM": imp["registros_por_base"]["ACM DL (via OpenAlex)"], "nIdentificados": imp["total_identificado"],
     "nDuplicatas": imp["duplicatas_removidas"], "nUnicos": imp["registros_unicos"],
     "nDescartesObjetivos": sum(imp["descartes_objetivos_por_criterio"].values()), "nTriados": len(corpus),
-    "nIncluidos": N, "nIncluidosBusca": corp_d["I"], "nSnowIncl": sum(1 for d in decisoes_snow if d["decisao"] == "I"),
+    "nIncluidos": N, "nIncluidosBusca": corp_d["I"], "nSnowIncl": sum(1 for r in corpus_full if r.get("origem") == "snowballing" and (r["d"] == "I" or r.get("excl_texto") or r.get("excl_acesso"))),
+    "nSnowNovos": sum(1 for d in decisoes_snow if d["decisao"] == "I"),
+    "nSnowForaPeriodo": sum(1 for d in decisoes_snow if d.get("criterio") == "fora do periodo"),
+    "nSnowAnteriores": sum(1 for d in decisoes_snow if str(d.get("nota", "")).startswith("decisao anterior")),
+    "nSnowTriados": len(decisoes_snow) - sum(1 for d in decisoes_snow if d.get("criterio") == "fora do periodo") - sum(1 for d in decisoes_snow if str(d.get("nota", "")).startswith("decisao anterior")),
+    "nSnowTriadosExcl": sum(1 for d in decisoes_snow if d["decisao"] == "E" and d.get("criterio") != "fora do periodo" and not str(d.get("nota", "")).startswith("decisao anterior")),
+    "nSnowExclTexto": sum(1 for r in corpus_full if r.get("origem") == "snowballing" and r.get("excl_texto")),
+    "nSnowExclAcesso": sum(1 for r in corpus_full if r.get("origem") == "snowballing" and r.get("excl_acesso")),
+    "nSnowFinais": sum(1 for r in corpus_full if r.get("origem") == "snowballing" and r["d"] == "I" and not r.get("excl_texto") and not r.get("excl_acesso")),
+    "nSnowSementes": N - sum(1 for r in corpus_full if r["id"] in NOVOS_SNOW and r["d"] == "I" and not r.get("excl_texto") and not r.get("excl_acesso")),
+    "nSnowObtidos": snow.get("backward_obtidos", 0),
     "nSnowRefs": snow.get("backward_referencias_unicas", 0), "nSnowCit": snow.get("forward_citacoes", 0), "nSnowUnicos": snow.get("unicos_back_fwd", 0),
     "nSnowFiltros": snow.get("apos_filtros_objetivos", 0), "nSnowCand": snow.get("apos_prefiltro_lexico", 0), "nSnowLocalizados": snow.get("incluidos_localizados", 0),
     "nSnowJaCorpus": snow.get("filtros_objetivos", {}).get("ja_no_corpus", 0), "nExcluidos": corp_d["E"], "nPendentes": corp_d["T"],
@@ -181,9 +193,9 @@ M = {
     "nExcluidosPrimeira": corp_d["E"] + sum(1 for r in corpus if r.get("d_antes_reav") == "E" and r["d"] == "I") - sum(1 for r in corpus if r.get("d_antes_reav") == "I" and r["d"] == "E"),
     "nExclTexto": N_EXCL_TEXTO, "nExclTextoCEcinco": sum(1 for r in corpus_full if r.get("excl_texto") and r["r_"] == "CE-5"),
     "nExclTextoCEquatro": sum(1 for r in corpus_full if r.get("excl_texto") and r["r_"] == "CE-4"), "nExclTextoCIdois": sum(1 for r in corpus_full if r.get("excl_texto") and r["r_"] == "CI-2"),
-    "nExclTextoCIum": sum(1 for r in corpus_full if r.get("excl_texto") and r["r_"] == "CI-1"), "nIncluidosAntesTexto": N + N_EXCL_TEXTO + N_EXCL_ACESSO, "nIncluidosPosTexto": N + N_EXCL_ACESSO, "nExclAcesso": N_EXCL_ACESSO, "pConjuntoFinalDePosTexto": pct(N, N + N_EXCL_ACESSO), "nExclAcessoIEEE": sum(1 for r in corpus_full if r.get("excl_acesso") and (r.get("doi") or "").startswith("10.1109")),
-    "nIncluidosBuscaFinal": corp_d["I"] - N_EXCL_TEXTO - N_EXCL_ACESSO_BUSCA,
-    "nRejeitadosParsifal": corp_d["E"] + sum(imp["descartes_objetivos_por_criterio"].values()) + N_EXCL_TEXTO + N_EXCL_ACESSO_BUSCA,
+    "nExclTextoCIum": sum(1 for r in corpus_full if r.get("excl_texto") and r["r_"] == "CI-1"), "nIncluidosAntesTexto": N + N_EXCL_TEXTO + N_EXCL_ACESSO, "nIncluidosPosTexto": N + N_EXCL_ACESSO, "nExclAcesso": N_EXCL_ACESSO, "pConjuntoFinalDePosTexto": pct(N, N + N_EXCL_ACESSO), "pSnowFinaisDoFinal": pct(sum(1 for r in corpus_full if r.get("origem") == "snowballing" and r["d"] == "I" and not r.get("excl_texto") and not r.get("excl_acesso")), N), "nExclAcessoIEEE": sum(1 for r in corpus_full if r.get("excl_acesso") and (r.get("doi") or "").startswith("10.1109")),
+    "nIncluidosBuscaFinal": sum(1 for r in corpus_full if r["d"] == "I" and r.get("origem") != "snowballing" and not r.get("excl_texto") and not r.get("excl_acesso")),
+    "nRejeitadosParsifal": corp_d["E"] + sum(imp["descartes_objetivos_por_criterio"].values()) + N_EXCL_TEXTO + N_EXCL_ACESSO,
     "nLidosIntegra": len(lidos), "nSemDesafioResumo": sem_desafio, "pLidosIntegra": pct(len(lidos)),
     "nLidosComDesafio": sum(1 for e in lidos if e["texto_completo"].get("desafios_declarados")), "nDeclaracoes": sum(ddecl.values()),
     "nTCOutro": dcat.get("outro", 0), "nTCConfiabilidade": dcat.get("confiabilidade_alucinacao", 0), "nTCCusto": dcat.get("custo_recursos", 0),

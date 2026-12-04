@@ -1,0 +1,224 @@
+{
+ "E0886": {
+  "idx": 7,
+  "doi": "10.5753/sbcars.2025.14591",
+  "title": "Toward Generating Microservice Architectures from Textual Requirements with Large Language Models",
+  "year": 2025,
+  "venue": null,
+  "publication_date": "2025-09-22",
+  "direcao": [
+   "backward",
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W4414348532",
+  "nota_triagem": "GPT-4 O3 gera arquiteturas de microsservicos a partir de requisitos (zero-shot e few-shot)"
+ },
+ "E0887": {
+  "idx": 8,
+  "doi": "10.56975/ijrti.v10i9.206339",
+  "title": "Agentic AI Executors in Java Microservices for Autonomous Task Decomposition and Orchestration",
+  "year": 2025,
+  "venue": "International Journal for Research Trends and Innovation",
+  "publication_date": "2025-01-01",
+  "direcao": [
+   "backward"
+  ],
+  "oa_id": "https://openalex.org/W4414544350",
+  "nota_triagem": "agentes de IA em microsservicos Java para decomposicao e orquestracao de tarefas; conferir a qualidade do periodico"
+ },
+ "E0888": {
+  "idx": 11,
+  "doi": "10.1109/iotcct71357.2026.11780819",
+  "title": "Can AI Remediate Backend Failures Safely? GuardedAct with Blast-Radius-Aware Sandboxing",
+  "year": 2026,
+  "venue": "International Conference on Internet of Things and Cloud Computing Technology (IoTCCT)",
+  "publication_date": "2026-09-01",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7212271385",
+  "nota_triagem": "LLM gera acoes de remediacao para falhas de microsservicos, com sandbox de verificacao"
+ },
+ "E0889": {
+  "idx": 12,
+  "doi": "10.56726/irjmets83974",
+  "title": "Generative AI–Assisted Migration: A Framework for Transforming Monolithic Healthcare Systems into Cloud-Native Microservices",
+  "year": 2025,
+  "venue": "International Research Journal of Modernization in Engineering Technology and Science",
+  "publication_date": "2025-12-05",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W4417049372",
+  "nota_triagem": "IA generativa apoia a migracao de monolitos de saude para microsservicos; conferir a qualidade do periodico"
+ },
+ "E0890": {
+  "idx": 13,
+  "doi": "10.17762/jidmis.v3.4765",
+  "title": "Stochastic Workload Synthesis via Constrained Generative AI: Enhancing Resilience Diagnostics in Containerized Microservices",
+  "year": 2026,
+  "venue": "Journal of Intelligent Decision Making and Information Science",
+  "publication_date": "2026-10-01",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7166573626",
+  "nota_triagem": "LLM gera cenarios de falha e carga para engenharia do caos em microsservicos"
+ },
+ "E0891": {
+  "idx": 14,
+  "doi": "10.61424/zngee941",
+  "title": "Process-Aware LLM-Agent Scaffolds for Metric-Based Microservice Root-Cause Analysis with Evidence-Trace Scoring",
+  "year": 2025,
+  "venue": "Stout in Computer Science and Technology Studies",
+  "publication_date": "2025-12-30",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7169731679",
+  "nota_triagem": "agentes LLM para analise de causa-raiz em microsservicos (RCAEval)"
+ },
+ "E0892": {
+  "idx": 18,
+  "doi": "10.32743/unitech.2026.150.9.23417",
+  "title": "Improving microservice failure diagnosis with llms and observability evidence",
+  "year": 2026,
+  "venue": "Universum Technical sciences",
+  "publication_date": "2026-09-28",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7222280323",
+  "nota_triagem": "EG-RCA: LLM com verificacao de evidencias para diagnostico de falhas em microsservicos"
+ },
+ "E0893": {
+  "idx": 19,
+  "doi": "10.1109/access.2026.3744313",
+  "title": "Evidence-Constrained LLMs for Microservice Decomposition: An Empirical Study on a Reconstructed Legacy System",
+  "year": 2026,
+  "venue": "IEEE Access",
+  "publication_date": "2026-01-01",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7222512556",
+  "nota_triagem": "LLMs na decomposicao de monolito em microsservicos, com comparacao com arquitetos"
+ },
+ "E0894": {
+  "idx": 20,
+  "doi": "10.1109/ijcnn69854.2026.11728860",
+  "title": "DynRCA: Dynamic Sampling for Efficient Multi-Agent Reasoning in Microservice RCA",
+  "year": 2026,
+  "venue": "International Joint Conference on Neural Networks (IJCNN)",
+  "publication_date": "2026-06-01",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7222957098",
+  "nota_triagem": "DynRCA: raciocinio multiagente para analise de causa-raiz em microsservicos"
+ },
+ "E0895": {
+  "idx": 21,
+  "doi": "10.1007/978-3-032-30756-9_27",
+  "title": "User Query Recognition Driven by Large Language Models Towards Microservices Interface Calling",
+  "year": 2026,
+  "venue": "Smart innovation, systems and technologies",
+  "publication_date": "2026-09-02",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7222986489",
+  "nota_triagem": "LLM para reconhecer consultas e chamar interfaces de microsservicos (sem resumo; decidido pelo titulo)"
+ },
+ "E0896": {
+  "idx": 22,
+  "doi": "10.1145/3829216.3829314",
+  "title": "LLM-Assisted Reverse Engineering of Legacy Databases for Microservices Architectures",
+  "year": 2026,
+  "venue": "Pan-Hellenic Conference on Progress in Computing and Informatics (PCI)",
+  "publication_date": "2026-04-24",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7223055349",
+  "nota_triagem": "LLM apoia a engenharia reversa de bancos legados para arquiteturas de microsservicos"
+ },
+ "E0897": {
+  "idx": 23,
+  "doi": "10.18653/2026.emnlp-industry.135",
+  "title": "TRACE: Traceable Root-cause Analysis with Calibrated Evidence-grounded agents",
+  "year": 2026,
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "publication_date": "2026-01-01",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7224513755",
+  "nota_triagem": "agentes de analise de causa-raiz em sistema com milhares de microsservicos"
+ },
+ "E0898": {
+  "idx": 25,
+  "doi": "10.55041/ijsrem63304",
+  "title": "Research Canvas: A Privacy-Preserving, RAG-Powered Intelligent Research Assistant Platform Built on Local LLM Inference and Microservice Architecture",
+  "year": 2026,
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "publication_date": "2026-05-01",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7161387461",
+  "nota_triagem": "plataforma de assistente com RAG e LLM local construida em arquitetura de microsservicos; fronteira (aplicacao de dominio)"
+ },
+ "E0899": {
+  "idx": 29,
+  "doi": "10.4230/lipics.esem.2026.62",
+  "title": "Can Agents Reconstruct Microservice Architecture?",
+  "year": 2026,
+  "venue": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+  "publication_date": "2026-01-01",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7223751501",
+  "nota_triagem": "agente LLM reconstroi a arquitetura de microsservicos a partir do codigo"
+ },
+ "E0900": {
+  "idx": 34,
+  "doi": "10.1109/iotcct71357.2026.11781075",
+  "title": "From Natural-Language Policies to SLO-Aware Scheduling in Bursty Backends",
+  "year": 2026,
+  "venue": "International Conference on Internet of Things and Cloud Computing Technology (IoTCCT)",
+  "publication_date": "2026-09-01",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7234976568",
+  "nota_triagem": "LLM traduz politicas em linguagem natural para agendamento de servicos; conferir presenca de microsservicos no texto"
+ },
+ "E0901": {
+  "idx": 35,
+  "doi": "10.1109/iotcct71357.2026.11781058",
+  "title": "DriftShield: Counterfactual Risk Scoring for Pre-Deployment Microservice Configuration Updates",
+  "year": 2026,
+  "venue": "International Conference on Internet of Things and Cloud Computing Technology (IoTCCT)",
+  "publication_date": "2026-09-01",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7235023090",
+  "nota_triagem": "LLM analisa mudancas de configuracao (IaC) em microsservicos antes da implantacao"
+ },
+ "E0902": {
+  "idx": 36,
+  "doi": "10.1109/twc.2026.3740879",
+  "title": "Unleashing Chain-of-Thought at the Network Edge: A Robust Microservice Framework",
+  "year": 2026,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "publication_date": "2026-01-01",
+  "direcao": [
+   "forward"
+  ],
+  "oa_id": "https://openalex.org/W7220707866",
+  "nota_triagem": "servico de raciocinio em cadeia de pensamento virtualizado em microsservicos na borda"
+ }
+}

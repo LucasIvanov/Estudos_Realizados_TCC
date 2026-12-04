@@ -8,7 +8,7 @@
   ],
   "decisao": "E",
   "criterio": "CE-3",
-  "nota": "Levantamento (estudo secundario) sem componente de LLM"
+  "nota": "decisao anterior (05/10/2026): Levantamento (estudo secundario) sem componente de LLM"
  },
  {
   "doi": "10.1109/iwqos52092.2021.9521340",
@@ -19,7 +19,7 @@
   ],
   "decisao": "E",
   "criterio": "CE-4",
-  "nota": "Localizacao de causa-raiz por analise de traces, sem LLM"
+  "nota": "decisao anterior (05/10/2026): Localizacao de causa-raiz por analise de traces, sem LLM"
  },
  {
   "doi": "10.1007/978-3-031-15116-3_12",
@@ -30,7 +30,18 @@
   ],
   "decisao": "E",
   "criterio": "CE-4",
-  "nota": "Desenvolvimento generativo orientado a modelos (LEMMA); sem resumo no OpenAlex, sem indicio de LLM no titulo. CONFERIR"
+  "nota": "decisao anterior (05/10/2026): Desenvolvimento generativo orientado a modelos (LEMMA); sem resumo no OpenAlex, sem indicio de LLM no titulo. CONFERIR"
+ },
+ {
+  "doi": "10.1016/j.jss.2023.111906",
+  "title": "Monitoring tools for DevOps and microservices: A systematic grey literature review",
+  "year": 2023,
+  "direcao": [
+   "backward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-3",
+  "nota": "revisao sistematica de literatura cinza (estudo secundario), sem LLM"
  },
  {
   "doi": "10.1145/3674726",
@@ -41,7 +52,7 @@
   ],
   "decisao": "E",
   "criterio": "CE-4",
-  "nota": "Analise de causa-raiz por correlacao de Spearman, sem LLM"
+  "nota": "decisao anterior (05/10/2026): Analise de causa-raiz por correlacao de Spearman, sem LLM"
  },
  {
   "doi": "10.1145/3660805",
@@ -52,18 +63,7 @@
   ],
   "decisao": "E",
   "criterio": "CE-4",
-  "nota": "Causa-raiz por deteccao de pontos de mudanca bayesiana, sem LLM"
- },
- {
-  "doi": "10.5220/0013391000003928",
-  "title": "LLM-Generated Microservice Implementations from RESTful API Definitions",
-  "year": 2025,
-  "direcao": [
-   "backward"
-  ],
-  "decisao": "I",
-  "criterio": "",
-  "nota": "LLMs geram microsservicos RESTful a partir de OpenAPI; avaliacao por entrevistas com 6 profissionais"
+  "nota": "decisao anterior (05/10/2026): Causa-raiz por deteccao de pontos de mudanca bayesiana, sem LLM"
  },
  {
   "doi": "10.1109/nca61908.2024.00034",
@@ -74,28 +74,354 @@
   ],
   "decisao": "E",
   "criterio": "CE-4",
-  "nota": "Diagnostico por gemeo digital parcial, sem LLM"
+  "nota": "decisao anterior (05/10/2026): Diagnostico por gemeo digital parcial, sem LLM"
  },
  {
-  "doi": "10.21275/sr251102171820",
-  "title": "Agentic AI as the Next Evolution of Microservices",
+  "doi": "10.5753/sbcars.2025.14591",
+  "title": "Toward Generating Microservice Architectures from Textual Requirements with Large Language Models",
+  "year": 2025,
+  "direcao": [
+   "backward",
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "GPT-4 O3 gera arquiteturas de microsservicos a partir de requisitos (zero-shot e few-shot)",
+  "id": "E0886"
+ },
+ {
+  "doi": "10.56975/ijrti.v10i9.206339",
+  "title": "Agentic AI Executors in Java Microservices for Autonomous Task Decomposition and Orchestration",
   "year": 2025,
   "direcao": [
    "backward"
   ],
-  "decisao": "E",
-  "criterio": "CE-4",
-  "nota": "Artigo conceitual sobre IA agentica, sem LLM explicito no resumo (regra de desempate do protocolo). CONFERIR"
+  "decisao": "I",
+  "criterio": "",
+  "nota": "agentes de IA em microsservicos Java para decomposicao e orquestracao de tarefas; conferir a qualidade do periodico",
+  "id": "E0887"
  },
  {
-  "doi": "10.5753/semish.2026.21828",
-  "title": "Cloud Microservices: An Empirical Study of MCP-Orchestrated LLM Agents for Incident Triage",
+  "doi": "10.1145/3832783.3834335",
+  "title": "GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "fora do periodo",
+  "nota": "publicado depois da data da busca (02/10/2026); nao triado"
+ },
+ {
+  "doi": "10.1145/3832783.3834468",
+  "title": "KRCA: An Efficient Root Cause Analysis System in Hyper-scale Microservice Systems via Agentic AI",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "fora do periodo",
+  "nota": "publicado depois da data da busca (02/10/2026); nao triado"
+ },
+ {
+  "doi": "10.1109/iotcct71357.2026.11780819",
+  "title": "Can AI Remediate Backend Failures Safely? GuardedAct with Blast-Radius-Aware Sandboxing",
   "year": 2026,
   "direcao": [
    "forward"
   ],
   "decisao": "I",
   "criterio": "",
-  "nota": "Agentes LLM orquestrados por MCP para analise de causa-raiz em Kubernetes; experimento controlado"
+  "nota": "LLM gera acoes de remediacao para falhas de microsservicos, com sandbox de verificacao",
+  "id": "E0888"
+ },
+ {
+  "doi": "10.56726/irjmets83974",
+  "title": "Generative AI–Assisted Migration: A Framework for Transforming Monolithic Healthcare Systems into Cloud-Native Microservices",
+  "year": 2025,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "IA generativa apoia a migracao de monolitos de saude para microsservicos; conferir a qualidade do periodico",
+  "id": "E0889"
+ },
+ {
+  "doi": "10.17762/jidmis.v3.4765",
+  "title": "Stochastic Workload Synthesis via Constrained Generative AI: Enhancing Resilience Diagnostics in Containerized Microservices",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "LLM gera cenarios de falha e carga para engenharia do caos em microsservicos",
+  "id": "E0890"
+ },
+ {
+  "doi": "10.61424/zngee941",
+  "title": "Process-Aware LLM-Agent Scaffolds for Metric-Based Microservice Root-Cause Analysis with Evidence-Trace Scoring",
+  "year": 2025,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "agentes LLM para analise de causa-raiz em microsservicos (RCAEval)",
+  "id": "E0891"
+ },
+ {
+  "doi": "10.63956/jitar.v1i1.65",
+  "title": "Automated Incident Runbook Generation via LLMs: An Open Framework and Benchmark",
+  "year": 2025,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-5",
+  "nota": "microsservicos aparecem so como contexto; o tema e a geracao de runbooks de incidentes"
+ },
+ {
+  "doi": "",
+  "title": "Secure Enterprise Cybersecurity through Generative AI and Cloud- Native Architecture for Threat Intelligence",
+  "year": 2025,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-5",
+  "nota": "ciberseguranca com IA generativa em ambientes cloud-native; microsservicos nao sao o foco"
+ },
+ {
+  "doi": "10.1145/3832783.3837509",
+  "title": "HERO: Hypothesis-Centered Root-Cause Analysis for Microservice Incidents",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "fora do periodo",
+  "nota": "publicado depois da data da busca (02/10/2026); nao triado"
+ },
+ {
+  "doi": "10.32743/unitech.2026.150.9.23417",
+  "title": "Improving microservice failure diagnosis with llms and observability evidence",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "EG-RCA: LLM com verificacao de evidencias para diagnostico de falhas em microsservicos",
+  "id": "E0892"
+ },
+ {
+  "doi": "10.1109/access.2026.3744313",
+  "title": "Evidence-Constrained LLMs for Microservice Decomposition: An Empirical Study on a Reconstructed Legacy System",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "LLMs na decomposicao de monolito em microsservicos, com comparacao com arquitetos",
+  "id": "E0893"
+ },
+ {
+  "doi": "10.1109/ijcnn69854.2026.11728860",
+  "title": "DynRCA: Dynamic Sampling for Efficient Multi-Agent Reasoning in Microservice RCA",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "DynRCA: raciocinio multiagente para analise de causa-raiz em microsservicos",
+  "id": "E0894"
+ },
+ {
+  "doi": "10.1007/978-3-032-30756-9_27",
+  "title": "User Query Recognition Driven by Large Language Models Towards Microservices Interface Calling",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "LLM para reconhecer consultas e chamar interfaces de microsservicos (sem resumo; decidido pelo titulo)",
+  "id": "E0895"
+ },
+ {
+  "doi": "10.1145/3829216.3829314",
+  "title": "LLM-Assisted Reverse Engineering of Legacy Databases for Microservices Architectures",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "LLM apoia a engenharia reversa de bancos legados para arquiteturas de microsservicos",
+  "id": "E0896"
+ },
+ {
+  "doi": "10.18653/2026.emnlp-industry.135",
+  "title": "TRACE: Traceable Root-cause Analysis with Calibrated Evidence-grounded agents",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "agentes de analise de causa-raiz em sistema com milhares de microsservicos",
+  "id": "E0897"
+ },
+ {
+  "doi": "10.5753/jserd.2026.7957",
+  "title": "From Textual Requirements to Microservice Architectures: A Comprehensive Evaluation of LLM-Based Design Synthesis",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "fora do periodo",
+  "nota": "publicado depois da data da busca (02/10/2026); nao triado"
+ },
+ {
+  "doi": "10.55041/ijsrem63304",
+  "title": "Research Canvas: A Privacy-Preserving, RAG-Powered Intelligent Research Assistant Platform Built on Local LLM Inference and Microservice Architecture",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "plataforma de assistente com RAG e LLM local construida em arquitetura de microsservicos; fronteira (aplicacao de dominio)",
+  "id": "E0898"
+ },
+ {
+  "doi": "10.63721/26jpair0134",
+  "title": "Towards Autonomous Zero-Downtime Migration: AI-Driven Patterns of Safe Monolith Decomposition",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-3",
+  "nota": "revisao de literatura multivocal (estudo secundario)"
+ },
+ {
+  "doi": "10.1145/3832783.3834441",
+  "title": "MicroAgent: Context-Augmented Multi-agent Framework for Automatic Microservice Decomposition",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "fora do periodo",
+  "nota": "publicado depois da data da busca (02/10/2026); nao triado"
+ },
+ {
+  "doi": "",
+  "title": "Observability and Fault-Tolerance Techniques for LLM-Agent Pipelines: A Systematic Comparison with Traditional Microservice Architectures",
+  "year": 2025,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-3",
+  "nota": "revisao sistematica comparativa (estudo secundario)"
+ },
+ {
+  "doi": "10.4230/lipics.esem.2026.62",
+  "title": "Can Agents Reconstruct Microservice Architecture?",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "agente LLM reconstroi a arquitetura de microsservicos a partir do codigo",
+  "id": "E0899"
+ },
+ {
+  "doi": "",
+  "title": "Distributed Edge Intelligence And Secure Microservice Orchestration For Privacy-Preserving Real-Time Fintech In The Internet Of Things Era",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-6",
+  "nota": "possivel repeticao de E0??? (Edge-AI microservice orchestration for private, real-time generative FinTech), com titulo e tema quase iguais; conferir"
+ },
+ {
+  "doi": "",
+  "title": "Applying Intelligent Cloud Systems and Digital Transformation",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-5",
+  "nota": "nuvem inteligente e transformacao digital em geral; microsservicos nao sao o foco"
+ },
+ {
+  "doi": "",
+  "title": "Edge-Intelligent Microservice Orchestration For Privacy-Preserving, Real-Time Generative Financial Technologies",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-6",
+  "nota": "possivel repeticao do estudo de Hebbar et al. (Edge-AI microservice orchestration for private, real-time generative FinTech), ja incluido; conferir"
+ },
+ {
+  "doi": "10.1038/s41598-026-71780-z",
+  "title": "A novel cloud-enabled enterprise information systems framework for accelerating digital transformation strategies",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "E",
+  "criterio": "fora do periodo",
+  "nota": "publicado depois da data da busca (02/10/2026); nao triado"
+ },
+ {
+  "doi": "10.1109/iotcct71357.2026.11781075",
+  "title": "From Natural-Language Policies to SLO-Aware Scheduling in Bursty Backends",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "LLM traduz politicas em linguagem natural para agendamento de servicos; conferir presenca de microsservicos no texto",
+  "id": "E0900"
+ },
+ {
+  "doi": "10.1109/iotcct71357.2026.11781058",
+  "title": "DriftShield: Counterfactual Risk Scoring for Pre-Deployment Microservice Configuration Updates",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "LLM analisa mudancas de configuracao (IaC) em microsservicos antes da implantacao",
+  "id": "E0901"
+ },
+ {
+  "doi": "10.1109/twc.2026.3740879",
+  "title": "Unleashing Chain-of-Thought at the Network Edge: A Robust Microservice Framework",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "servico de raciocinio em cadeia de pensamento virtualizado em microsservicos na borda",
+  "id": "E0902"
  }
 ]

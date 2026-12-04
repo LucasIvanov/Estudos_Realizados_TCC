@@ -1,0 +1,18 @@
+﻿id;chave_bibtex;status_parsifal;criterio;ano;doi;titulo
+E0886;SnowballingE0886;Accepted;;2025;10.5753/sbcars.2025.14591;Toward Generating Microservice Architectures from Textual Requirements with Large Language Models
+E0887;SnowballingE0887;Accepted;;2025;10.56975/ijrti.v10i9.206339;Agentic AI Executors in Java Microservices for Autonomous Task Decomposition and Orchestration
+E0888;SnowballingE0888;Accepted;;2026;10.1109/iotcct71357.2026.11780819;Can AI Remediate Backend Failures Safely? GuardedAct with Blast-Radius-Aware Sandboxing
+E0889;SnowballingE0889;Accepted;;2025;10.56726/irjmets83974;Generative AI–Assisted Migration: A Framework for Transforming Monolithic Healthcare Systems into Cloud-Native Microservices
+E0890;SnowballingE0890;Accepted;;2026;10.17762/jidmis.v3.4765;Stochastic Workload Synthesis via Constrained Generative AI: Enhancing Resilience Diagnostics in Containerized Microservices
+E0891;SnowballingE0891;Rejected;CE-4;2025;10.61424/zngee941;Process-Aware LLM-Agent Scaffolds for Metric-Based Microservice Root-Cause Analysis with Evidence-Trace Scoring
+E0892;SnowballingE0892;Accepted;;2026;10.32743/unitech.2026.150.9.23417;Improving microservice failure diagnosis with llms and observability evidence
+E0893;SnowballingE0893;Accepted;;2026;10.1109/access.2026.3744313;Evidence-Constrained LLMs for Microservice Decomposition: An Empirical Study on a Reconstructed Legacy System
+E0894;SnowballingE0894;Accepted;;2026;10.1109/ijcnn69854.2026.11728860;DynRCA: Dynamic Sampling for Efficient Multi-Agent Reasoning in Microservice RCA
+E0895;SnowballingE0895;Rejected;CE-2;2026;10.1007/978-3-032-30756-9_27;User Query Recognition Driven by Large Language Models Towards Microservices Interface Calling
+E0896;SnowballingE0896;Accepted;;2026;10.1145/3829216.3829314;LLM-Assisted Reverse Engineering of Legacy Databases for Microservices Architectures
+E0897;SnowballingE0897;Rejected;CE-5;2026;10.18653/2026.emnlp-industry.135;TRACE: Traceable Root-cause Analysis with Calibrated Evidence-grounded agents
+E0898;SnowballingE0898;Accepted;;2026;10.55041/ijsrem63304;Research Canvas: A Privacy-Preserving, RAG-Powered Intelligent Research Assistant Platform Built on Local LLM Inference and Microservice Architecture
+E0899;SnowballingE0899;Accepted;;2026;10.4230/lipics.esem.2026.62;Can Agents Reconstruct Microservice Architecture?
+E0900;SnowballingE0900;Accepted;;2026;10.1109/iotcct71357.2026.11781075;From Natural-Language Policies to SLO-Aware Scheduling in Bursty Backends
+E0901;SnowballingE0901;Accepted;;2026;10.1109/iotcct71357.2026.11781058;DriftShield: Counterfactual Risk Scoring for Pre-Deployment Microservice Configuration Updates
+E0902;SnowballingE0902;Accepted;;2026;10.1109/twc.2026.3740879;Unleashing Chain-of-Thought at the Network Edge: A Robust Microservice Framework

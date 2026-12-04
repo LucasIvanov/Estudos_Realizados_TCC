@@ -13,7 +13,8 @@
   "abstract": "The proliferation of services and service interactions within microservices and cloud-native applications, makes it harder to detect failures and to identify their possible root causes, which is, on the other hand crucial to promptly recover and fix applications. Various techniques have been proposed to promptly detect failures based on their symptoms, viz., observing anomalous behaviour in one or more application services, as well as to analyse logs or monitored performance of such services to determine the possible root causes for observed anomalies. The objective of this survey is to provide a structured overview and qualitative analysis of currently available techniques for anomaly detection and root cause analysis in modern multi-service applications. Some open challenges and research directions stemming out from the analysis are also discussed.",
   "direcao": [
    "backward"
-  ]
+  ],
+  "publication_date": "2022-02-03"
  },
  {
   "oa_id": "https://openalex.org/W3198081460",
@@ -21,7 +22,7 @@
   "title": "Practical Root Cause Localization for Microservice Systems via Trace Analysis",
   "year": 2021,
   "tipo": "conference-paper",
-  "venue": "IEEE/ACM International Symposium on Quality of Service (IWQoS)",
+  "venue": "International Workshop on Quality of Service",
   "authors": [
    "Zeyan Li",
    "Junjie Chen",
@@ -42,7 +43,8 @@
   "abstract": "Microservice architecture is applied by an increasing number of systems because of its benefits on delivery, scalability, and autonomy. It is essential but challenging to localize root-cause microservices promptly when a fault occurs. Traces are helpful for root-cause microservice localization, and thus many recent approaches utilize them. However, these approaches are less practical due to relying on supervision or other unrealistic assumptions. To overcome their limitations, we propose a more practical root-cause microservice localization approach named TraceRCA. The key insight of TraceRCA is that a microservice with more abnormal and less normal traces passing through it is more likely to be the root cause. Based on it, TraceRCA is composed of trace anomaly detection, suspicious microservice set mining and microservice ranking. We conducted experiments on hundreds of injected faults in a widely-used open-source microservice benchmark and a production system. The results show that TraceRCA is effective in various situations. The top-1 accuracy of TraceRCA outperforms the state-of-the-art unsupervised approaches by 44.8%. Besides, TraceRCA is applied in a large commercial bank, and it helps operators localize root causes for real-world faults accurately and efficiently. We also share some lessons learned from our real-world deployment.",
   "direcao": [
    "backward"
-  ]
+  ],
+  "publication_date": "2021-06-25"
  },
  {
   "oa_id": "https://openalex.org/W4300754262",
@@ -60,7 +62,40 @@
   "abstract": "",
   "direcao": [
    "backward"
-  ]
+  ],
+  "publication_date": "2022-08-19"
+ },
+ {
+  "oa_id": "https://openalex.org/W4388914159",
+  "doi": "10.1016/j.jss.2023.111906",
+  "title": "Monitoring tools for DevOps and microservices: A systematic grey literature review",
+  "year": 2023,
+  "tipo": "article",
+  "venue": "Journal of Systems and Software",
+  "authors": [
+   "Luca Giamattei",
+   "A. Guerriero",
+   "Roberto Pietrantuono",
+   "Stefano Russo",
+   "Ivano Malavolta",
+   "Tanjina Islam",
+   "Madalina Dinga",
+   "Anne Koziolek",
+   "Sandeep Singh",
+   "Martin Armbruster",
+   "José María Gutiérrez Martínez",
+   "Sergio Caro‐Álvaro",
+   "Daniel Rodríguez",
+   "Sebastian Weber",
+   "J. Henss",
+   "E. Fernandez Vogelin",
+   "F. Simon Panojo"
+  ],
+  "abstract": "Microservice-based systems are usually developed according to agile practices like DevOps, which enables rapid and frequent releases to promptly react and adapt to changes. Monitoring is a key enabler for these systems, as they allow to continuously get feedback from the field and support timely and tailored decisions for a quality-driven evolution. In the realm of monitoring tools available for microservices in the DevOps-driven development practice, each with different features, assumptions, and performance, selecting a suitable tool is an as much difficult as impactful task. This article presents the results of a systematic study of the grey literature we performed to identify, classify and analyze the available monitoring tools for DevOps and microservices. We selected and examined a list of 71 monitoring tools, drawing a map of their characteristics, limitations, assumptions, and open challenges, meant to be useful to both researchers and practitioners working in this area. Results are publicly available and replicable.",
+  "direcao": [
+   "backward"
+  ],
+  "publication_date": "2023-11-22"
  },
  {
   "oa_id": "https://openalex.org/W4400212265",
@@ -75,10 +110,11 @@
    "Xiaoying Tang",
    "Pinjia He"
   ],
-  "abstract": "Microservices architecture improves software scalability, resilience, and agility but also poses significant challenges to system reliability due to their complexity and dynamic nature. Identifying and resolving anomalies promptly is crucial because they can quickly propagate to other microservices and cause severe damage to the system. Existing root-cause metric localization approaches rely on metrics or metrics-anomalies correlations but overlook other monitoring data sources (e.g., traces). We are the first to identify and leverage the anomaly-aware monotonic correlation between heterogeneous monitoring data, motivated by which we propose a novel framework, Heterogeneous data sources in Microservice systems for Root Cause Analysis (HeMiRCA) , for hierarchical root cause analysis using Spearman correlation. HeMiRCA is based on the key observation that the microservice responsible for a particular type of fault exhibits a monotonic correlation between the trends of its associated metrics and the trace-based anomaly score of the system. HeMiRCA first calculates time-series anomaly scores using traces and then exploits the correlations between multivariate metrics and the scores to rank the suspicious metrics and microservices. HeMiRCA has been evaluated on two datasets collected from widely used microservice systems. The results show that HeMiRCA outperforms the state-of-the-art approaches by a large margin in identifying root causes at both service level and metric level, achieving a top-1 hit ratio of 82.7% and 74% on average, respectively.",
+  "abstract": "Microservices architecture improves software scalability, resilience, and agility but also poses significant challenges to system reliability due to their complexity and dynamic nature. Identifying and resolving anomalies promptly is crucial because they can quickly propagate to other microservices and cause severe damage to the system. Existing root-cause metric localization approaches rely on metrics or metrics-anomalies correlations but overlook other monitoring data sources (e.g., traces). We are the first to identify and leverage the anomaly-aware monotonic correlation between heterogeneous monitoring data, motivated by which we propose a novel framework, Heterogeneous data sources in Microservice systems for Root Cause Analysis (HeMiRCA), for hierarchical root cause analysis using Spearman correlation. HeMiRCA is based on the key observation that the microservice responsible for a particular type of fault exhibits a monotonic correlation between the trends of its associated metrics and the trace-based anomaly score of the system. HeMiRCA first calculates time-series anomaly scores using traces and then exploits the correlations between multivariate metrics and the scores to rank the suspicious metrics and microservices. HeMiRCA has been evaluated on two datasets collected from widely used microservice systems. The results show that HeMiRCA outperforms the state-of-the-art approaches by a large margin in identifying root causes at both service level and metric level, achieving a top-1 hit ratio of 82.7% and 74% on average, respectively.",
   "direcao": [
    "backward"
-  ]
+  ],
+  "publication_date": "2024-11-21"
  },
  {
   "oa_id": "https://openalex.org/W4400582267",
@@ -92,31 +128,11 @@
    "Huong Ha",
    "Hongyu Zhang"
   ],
-  "abstract": "Detecting failures and identifying their root causes promptly and accurately is crucial for ensuring the availability of microservice systems. A typical failure troubleshooting pipeline for microservices consists of two phases: anomaly detection and root cause analysis. While various existing works on root cause analysis require accurate anomaly detection, there is no guarantee of accurate estimation with anomaly detection techniques. Inaccurate anomaly detection results can significantly affect the root cause localization results. To address this challenge, we propose BARO , an end-to-end approach that integrates anomaly detection and root cause analysis for effectively troubleshooting failures in microservice systems. BARO leverages the Multivariate Bayesian Online Change Point Detection technique to model the dependency within multivariate time-series metrics data, enabling it to detect anomalies more accurately. BARO also incorporates a novel nonparametric statistical hypothesis testing technique for robustly identifying root causes, which is less sensitive to the accuracy of anomaly detection compared to existing works. Our comprehensive experiments conducted on three popular benchmark microservice systems demonstrate that BARO consistently outperforms state-of-the-art approaches in both anomaly detection and root cause analysis.",
+  "abstract": "Detecting failures and identifying their root causes promptly and accurately is crucial for ensuring the availability of microservice systems. A typical failure troubleshooting pipeline for microservices consists of two phases: anomaly detection and root cause analysis. While various existing works on root cause analysis require accurate anomaly detection, there is no guarantee of accurate estimation with anomaly detection techniques. Inaccurate anomaly detection results can significantly affect the root cause localization results. To address this challenge, we propose BARO, an end-to-end approach that integrates anomaly detection and root cause analysis for effectively troubleshooting failures in microservice systems. BARO leverages the Multivariate Bayesian Online Change Point Detection technique to model the dependency within multivariate time-series metrics data, enabling it to detect anomalies more accurately. BARO also incorporates a novel nonparametric statistical hypothesis testing technique for robustly identifying root causes, which is less sensitive to the accuracy of anomaly detection compared to existing works. Our comprehensive experiments conducted on three popular benchmark microservice systems demonstrate that BARO consistently outperforms state-of-the-art approaches in both anomaly detection and root cause analysis.",
   "direcao": [
    "backward"
-  ]
- },
- {
-  "oa_id": "https://openalex.org/W4409640073",
-  "doi": "10.5220/0013391000003928",
-  "title": "LLM-Generated Microservice Implementations from RESTful API Definitions",
-  "year": 2025,
-  "tipo": "conference-paper",
-  "venue": "International Conference on Evaluation of Novel Approaches to Software Engineering",
-  "authors": [
-   "Saurabh Chauhan",
-   "Zeeshan Rasheed",
-   "Abdul Malik Sami",
-   "Zheying Zhang",
-   "Jussi Rasku",
-   "Kai‐Kristian Kemell",
-   "Pekka Abrahamsson"
   ],
-  "abstract": "The growing need for scalable, maintainable, and fast-deploying systems has made microservice architecture widely popular in software development. This paper presents a system that uses Large Language Models (LLMs) to automate the API-first development of RESTful microservices. This system assists in creating OpenAPI specification, generating server code from it, and refining the code through a feedback loop that analyzes execution logs and error messages. By focusing on the API-first methodology, this system ensures that microservices are designed with well-defined interfaces, promoting consistency and reliability across the development life-cycle. The integration of log analysis enables the LLM to detect and address issues efficiently, reducing the number of iterations required to produce functional and robust services. This process automates the generation of microservices and also simplifies the debugging and refinement phases, allowing developers to focus on higher-level design and integration tasks. This system has the potential to benefit software developers, architects, and organizations to speed up software development cycles and reducing manual effort. To assess the potential of the system, we conducted surveys with six industry practitioners. After surveying practitioners, the system demonstrated notable advantages in enhancing development speed, automating repetitive tasks, and simplifying the prototyping process. While experienced developers appreciated its efficiency for specific tasks, some expressed concerns about its limitations in handling advanced customizations and larger-scale projects. The code is publicly available at https://github.com/sirbh/code-gen.",
-  "direcao": [
-   "backward"
-  ]
+  "publication_date": "2024-07-12"
  },
  {
   "oa_id": "https://openalex.org/W4409103308",
@@ -124,7 +140,7 @@
   "title": "Online Diagnosis of Microservices Based Applications Via Partial Digital Twin",
   "year": 2024,
   "tipo": "conference-paper",
-  "venue": null,
+  "venue": "IEEE International Symposium on Network Computing and Applications (NCA)",
   "authors": [
    "Sourav Das",
    "Jit Gupta",
@@ -133,37 +149,556 @@
   "abstract": "The increasing adoption of DevOps and microservices paradigm in enterprise software has not only brought about several benefits but also a host of challenges. In particular, such applications may suffer from frequent misconfigurations and other faults that need to be diagnosed promptly. In this paper, we propose a novel framework centered around the concept of Partial Digital Twin (PDT) to enable isolated testing without disrupting the main infrastructure. Our framework employs a systematic methodology to replicate the chain of dependencies relevant to reported faults, facilitating efficient root cause analysis. Additionally, we introduce a hierarchical categorization of faults leading to the selection of tests tailored to specific fault types. Through empirical evaluation, we demonstrate that the median number of tests required to diagnose a misconfiguration using our approach is only 7% above the ideal scenario.",
   "direcao": [
    "backward"
-  ]
- },
- {
-  "oa_id": "https://openalex.org/W4415958029",
-  "doi": "10.21275/sr251102171820",
-  "title": "Agentic AI as the Next Evolution of Microservices",
-  "year": 2025,
-  "tipo": "article",
-  "venue": "International Journal of Science and Research (IJSR)",
-  "authors": [
-   "Akash Verma"
   ],
-  "abstract": "Microservice architecture has become the de facto standard for designing distributed, scalable, and resilient enterprise systems. However, microservices remain fundamentally reactive, executing only when triggered by external requests. With increasing demands for adaptability, autonomy, and real-time intelligence, a paradigm shift is emerging: agentic artificial intelligence (AI). This paper argues that agentic AI can be viewed as the next evolution of microservices. By drawing parallels between the two paradigms, we show how autonomous, context-aware, and self-governing AI agents extend microservice principles from modularity and isolation toward proactivity and cognitive resilience. This article presents a conceptual framework for embedding agentic AI within cloud-native ecosystems and discusses opportunities and challenges in enterprise adoption.",
-  "direcao": [
-   "backward"
-  ]
+  "publication_date": "2024-10-24"
  },
  {
-  "oa_id": "https://openalex.org/W7204238529",
-  "doi": "10.5753/semish.2026.21828",
-  "title": "Cloud Microservices: An Empirical Study of MCP-Orchestrated LLM Agents for Incident Triage",
-  "year": 2026,
+  "oa_id": "https://openalex.org/W4414348532",
+  "doi": "10.5753/sbcars.2025.14591",
+  "title": "Toward Generating Microservice Architectures from Textual Requirements with Large Language Models",
+  "year": 2025,
   "tipo": "conference-paper",
   "venue": null,
   "authors": [
-   "Reinan Gabriel dos Santos Souza",
-   "Methanias Colaço Júnior"
+   "J. R. Pereira",
+   "Danyllo Wagner Albuquerque",
+   "Mirko Perkusich",
+   "Guillermo Rodríguez",
+   "Jorge Andres Diaz-Pace",
+   "Kyller Gorgônio",
+   "Ângelo Perkusich"
   ],
-  "abstract": "Context: The growing complexity of cloud microservices imposes significant challenges for Site Reliability Engineering (SRE), contributing to delayed incident resolution and increased operational effort. Objective: This study evaluated the effectiveness of autonomous agents based on Large Language Models (LLMs), orchestrated via the Model Context Protocol (MCP), for root cause analysis in a cloud-native setting. Method: We conducted a controlled Randomized Complete Block Design (RCBD) experiment in Kubernetes with automated fault injection, covering three distinct failure scenarios and multiple LLM configurations across 360 executions. Results: A high-performing configuration (Gemini 2.5 Flash at low temperature) achieved a 71.1% root-cause identification success rate, substantially above a random-chance baseline (≈ 0.91%). Smaller models exhibited higher token and step volatility (CV = 2.17) and more repeated tool-call cycles, challenging the assumption that lower-parameter models are inherently more cost-effective for SRE workflows. Conclusion: The results provide empirical evidence that MCP-orchestrated LLM agents can support root cause analysis in cloud-native environments and offer practical guidance for model selection in AIOps/SRE workflows.",
+  "abstract": "Large Language Models (LLMs) have demonstrated strong performance in natural language understanding and generation, opening new possibilities for automating software engineering tasks. This study evaluates whether the GPT-4 O3 model can generate microservice-oriented architectures directly from textual requirements. We applied two prompting strategies—zero-shot (ZS) and few-shot (FS)—to two real-world-inspired systems (Bookstore and PetClinic) and compared the outputs against their reference architectures. In ZS, GPT-4 identified 11 out of 14 expected services (precision, recall, and F1 ≈ 0.79) and recovered 33 out of 38 interservice links (precision ≈ 0.50, recall ≈ 0.87, F1 ≈ 0.64), but also introduced 34 unsupported links. Under FS, it matched all 14 services (precision ≈ 0.93, recall = 1.00, F1 ≈ 0.97) and recovered every expected link, while reducing spurious connections to 12 (precision ≈ 0.76, recall = 1.00, F1 ≈ 0.86). A mixed-methods evaluation by four senior architects confirmed these trends. The FS received the best expert scores (avg. correctness ≈ 4.6/5, plausibility ≈ 4.5/5) because they balanced full requirement coverage with sound modularity, whereas the ZS versions, though complete, were downgraded for dense bidirectional coupling (plausibility ≈ 2/5). The reference architecture sat in between, structurally tidy but functionally sparse. Overall, the study shows that supplying even a single exemplar can transform GPT-4 from a rough sketch generator into a credible assistant for microservice decomposition, giving architects a rapid and reliable starting point for design.",
+  "direcao": [
+   "backward",
+   "forward"
+  ],
+  "publication_date": "2025-09-22"
+ },
+ {
+  "oa_id": "https://openalex.org/W4414544350",
+  "doi": "10.56975/ijrti.v10i9.206339",
+  "title": "Agentic AI Executors in Java Microservices for Autonomous Task Decomposition and Orchestration",
+  "year": 2025,
+  "tipo": "article",
+  "venue": "International Journal for Research Trends and Innovation",
+  "authors": [
+   "Sohith Sri Ammineedu Yalamati"
+  ],
+  "abstract": "With the growing complexity of enterprise systems, software engineering as well as artificial intelligence circles are converging towards newer paradigms of automating not just the creation of codes, but also the handling and coordination of tasks. The recent development that is worth noting is the combination of Agentic AI and Java-based microservice architecture to create autonomous task decomposition and orchestration. Older microservices have always offered a high degree of modularity, scalability and independence among services, but they are extremely manual in nature and they have no cognitive capabilities. Conversely, Agentic AI proposes self-directed AI systems, which can learn and comprehend high-level objectives and formulate plans to achieve them, attention to tools, and can change strategies according to real-time feedback. This study discusses an innovative model that integrates Agentic AI Executors into Java microservices to make the statical service boundaries dynamically and intelligently active agents. The architecture is based on architectural concepts of MAPE-K (Monitor, Analyze, Plan, Execute with Knowledge), includes the autonomous agent developed on the basis of LLMs, and provides easy interoperability with developer tools, CI/CD pipelines, and external APIs. One of the contributions of this paper is the creation of a modular framework that enables Agentic Executors to manage autonomously task decomposition, inter-agent coordination and fault-tolerant coordination in a microservice environment. This study assesses the performance of the proposed system based on execution metrics, recovery time standards, and task throughput in comparison with conventional orchestrated services through a case study examining tenant refactoring of legacy systems. The results show measurable benefits in terms of scalability, adaptability and reducing developer effort. The combination of Agentic AI and Java microservices creates a new trajectory for intelligent service ecosystems characterized by autonomous reasoning, distributed control and self-healing behavior. The paper concludes with implications for DevOps practices; challenges for agent safety and explainability; and future directions for hybrid cognitive microservices.",
+  "direcao": [
+   "backward"
+  ],
+  "publication_date": "2025-01-01"
+ },
+ {
+  "oa_id": "https://openalex.org/W7202167048",
+  "doi": "10.1145/3832783.3834335",
+  "title": "GALA: Graph-Augmented LLM Agents for Root Cause Analysis and Incident Response in Microservices",
+  "year": 2026,
+  "tipo": "conference-paper",
+  "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+  "authors": [
+   "Yifang Tian",
+   "Yaming Liu",
+   "Zichun Chong",
+   "Zihang Huang",
+   "Yiran Li",
+   "Hans‐Arno Jacobsen"
+  ],
+  "abstract": "Microservice root cause analysis (RCA) requires correlating failures across heterogeneous telemetry within complex service dependency graphs. Existing methods often rely on a single telemetry modality; recent LLM-based approaches can suffer from unconstrained exploration and hallucination; and most systems stop at fault ranking without producing actionable incident response. We present GALA+, a graph-augmented LLM agentic framework centered on graph-guided investigation, which uses service dependencies to bound exploration and refine diagnosis through localized multi-modal evidence. For initial hypothesis generation, GALA+ combines complementary telemetry signals with STRIX, a novel trace- and graph-structure-aware scoring module. GALA+ then produces ranked diagnoses, incident summaries, and stratified action recommendations. We further introduce SURE-Score, a human-guided evaluation framework co-developed with industry SRE experts for assessing RCA-specific output quality beyond conventional text similarity metrics. On two microservice benchmarks, GALA+ consistently achieves the strongest overall results, surpassing the best LLM-based baseline by more than 25 percentage points in AC@1, while also receiving the highest ratings from both SURE-Score and independent human SRE evaluation.",
   "direcao": [
    "forward"
-  ]
+  ],
+  "publication_date": "2026-10-07"
+ },
+ {
+  "oa_id": "https://openalex.org/W7167257360",
+  "doi": "10.1145/3832783.3834468",
+  "title": "KRCA: An Efficient Root Cause Analysis System in Hyper-scale Microservice Systems via Agentic AI",
+  "year": 2026,
+  "tipo": "conference-paper",
+  "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+  "authors": [
+   "J Jiang",
+   "Jingfei Feng",
+   "Yu Luo",
+   "Qingliang Zhang",
+   "Y W Su",
+   "Wenwei Gu",
+   "Shenglin Zhang",
+   "Tianyu Cui",
+   "Yao Wu",
+   "Jielong Huang",
+   "Nan Qi",
+   "Dan Pei"
+  ],
+  "abstract": "Hyper-scale microservice systems have become the standard infrastructure for large-scale Internet companies. These systems consist of numerous loosely coupled microservices that evolve independently through continuous development and deployment. Such complexity makes failures unavoidable, necessitating efficient Root Cause Analysis (RCA) to help Site Reliability Engineers (SREs) quickly localize root cause services and classify failure types. However, existing RCA methods often struggle to adapt to the extreme dynamism and massive scale of these systems. In this paper, we present KRCA, an end-to-end RCA system designed for hyper-scale microservice systems. To manage the vast search space, KRCA employs a multi-stage pipeline that begins with an API-level drilldown to isolate suspicious services. It then instantiates a skeleton-based causal graph from anomalous metrics to serve as a high-recall structural prior, before utilizing a memory-augmented multi-agent framework to verify causality and generate the final failure report. By combining structured causal constraints with multi-agent reasoning, KRCA balances diagnostic accuracy with the efficiency requirements of real-time production use. Experimental results show that KRCA achieves AC@1 scores of 0.88 and 0.79 for root cause service localization and failure type classification, outperforming the strongest baseline by at least 31% in absolute gains. KRCA has been deployed in Kuaishou's production environment for over six months, reducing the average diagnosis time by 77.3%.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-10-07"
+ },
+ {
+  "oa_id": "https://openalex.org/W7212271385",
+  "doi": "10.1109/iotcct71357.2026.11780819",
+  "title": "Can AI Remediate Backend Failures Safely? GuardedAct with Blast-Radius-Aware Sandboxing",
+  "year": 2026,
+  "tipo": "conference-paper",
+  "venue": "International Conference on Internet of Things and Cloud Computing Technology (IoTCCT)",
+  "authors": [
+   "蔡宛蓉",
+   "Tianyu Yu",
+   "Shaorui Pi",
+   "Xiaoxuan Sun",
+   "Wenrui Ma"
+  ],
+  "abstract": "Large Language Models (LLMs) have shown promising capabilities in generating remediation actions for microservice failures. However, directly executing AI-generated repair actions in production risks cascading collateral damage. We propose GuardedAct, a sandbox-first remediation framework that interposes a blast-radius-aware verification layer between the LLM action generator and the production environment. GuardedAct operates in four phases: (1) ingesting a diagnosis report together with the live system topology and recent telemetry, (2) prompting an LLM to produce a ranked list of candidate remediation actions, (3) simulating each action in a lightweight digital-twin sandbox that estimates the blast radius and assigns a risk label, and (4) enforcing a rollback-confidence gate that auto-executes only low-risk actions while escalating high-risk ones for human review. We evaluate GuardedAct on five fault scenarios injected into the DeathStarBench social-network application. Experimental results show that GuardedAct achieves an overall recovery rate of 87.4% while reducing collateral damage by 79.7% relative to direct LLM execution (from 25.6% to 5.2%), at the cost of a modest sandbox-induced increase in mean time to recovery$(\\approx \\text{8 ~ s})$. Ablation studies confirm that each component contributes meaningfully to the safety-speed trade-off.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-09-01"
+ },
+ {
+  "oa_id": "https://openalex.org/W4417049372",
+  "doi": "10.56726/irjmets83974",
+  "title": "Generative AI–Assisted Migration: A Framework for Transforming Monolithic Healthcare Systems into Cloud-Native Microservices",
+  "year": 2025,
+  "tipo": "article",
+  "venue": "International Research Journal of Modernization in Engineering Technology and Science",
+  "authors": [],
+  "abstract": "Legacy monolithic systems in healthcare are significant barriers to innovation, scalability, and regulatory compliance. These applications were built with the same type of rigid single-tier architecture, making them just as expensive to maintain and a critical risk to introduce agility at an operational level.A multi-stage implementation methodology, initiated under this paper as Generative AI-Assisted Migration (GAIAM) Framework, will modernize these legacy systems into resilient cloud-native microservices. The framework leverages the power of generative AI in automating tasks that were traditionally manual and cognitiveintensive, including strategic service boundary identification based on Domain-Driven Design (DDD) principles and production-ready APIs scaffolding. The GAIAM framework runs in a cloud-native environment utilizing Amazon Web Services (AWS) for all its HIPAA-eligible services within a containerized architecture through Docker and Kubernetes. The key aspect of the framework involves implementing governance based on the Human-in-the-Loop (HITL), which requires human oversight and enables establishing a verifiable chain of custody of all AI-generated code to enforce full compliance with standards such as HIPAA and FHIR.Prescriptive empirical validation is provided by a subject system that delivers measurable performance indicators after migration under this framework, including up to 40% average latency mitigation accompanied by strong throughput and resource utilization uplift over its monolithic counterpart. The GAIAM framework thus provides healthcare organizations modernizing their critical IT infrastructures with an actionable pathway that scales securely.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2025-12-05"
+ },
+ {
+  "oa_id": "https://openalex.org/W7166573626",
+  "doi": "10.17762/jidmis.v3.4765",
+  "title": "Stochastic Workload Synthesis via Constrained Generative AI: Enhancing Resilience Diagnostics in Containerized Microservices",
+  "year": 2026,
+  "tipo": "article",
+  "venue": "Journal of Intelligent Decision Making and Information Science",
+  "authors": [
+   "Satish Chavali"
+  ],
+  "abstract": "Background: Chaos engineering has become the standard method for probing resilience in containerized microservice deployments, but handcrafting workload profiles and fault scenarios does not cover the high-dimensional fault space that production systems inhabit. Recent progress in large language models (LLMs) and stochastic generative modeling offers a path toward automating and diversifying this exploration. Methods: We propose SynthChaos, a constrained generative AI pipeline that combines prompt-engineered LLM fault specification with stochastic variational sampling (TimeVAE) to produce diverse, semantically valid workload profiles. The pipeline was evaluated on a 12-service Kubernetes/Istio/Prometheus testbed across 960 total experiment runs (4 conditions × 4 fault categories × 3 services × 4 workload profiles × 5 replications). All comparisons use Mann-Whitney U tests with Bonferroni correction; effect sizes are Cliff’s delta. Results: Note: Cliff’s delta computed directly from rank sums (n₁ = n₂ = 5 replications per condition for entropy); U statistics omitted as they are not directly interpretable at this sample size. SynthChaos achieves 23.4% higher coverage entropy than the handcrafted baseline (H = 3.96 vs. 3.21 bits; p < 0.001, δ = 1.00), reduces mean time to detect (MTTD) by 17.2% (29.9 vs. 36.1 s; p < 0.001, δ = 0.68), and improves anomaly detection F1 from 0.785 to 0.836 (p = 0.003, δ = 0.42). Critically, unconstrained LLM generation degrades detection performance (F1: 0.734 vs. 0.785), MTTD (40.6 s vs. 36.1 s), and scenario usability (73.4% vs. 100%) below the handcrafted baseline — while achieving higher raw coverage entropy (3.89 vs. 3.21 bits) at the cost of high variance (SD = 0.31 vs. SD = 0.09 for SynthChaos). RCA top-1 accuracy was 62.5% (SynthChaos) vs. 69.2% (handcrafted), a −6.7 percentage-point difference that was not statistically significant (p = 0.124, Mann-Whitney U), indicating no material RCA degradation at the current sample size. This confirms that structural constraints, not stochastic diversity alone, drive reliable performance gains. Scenario usability reaches 97.6% with only 2.5% generation overhead. Conclusions: Constrained generative AI provides a reproducible and statistically robust foundation for scalable resilience diagnostics. Code, manifests, and raw per-run data are deposited at Zenodo (https://doi.org/10.5281/zenodo.21450971).",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-10-01"
+ },
+ {
+  "oa_id": "https://openalex.org/W7169731679",
+  "doi": "10.61424/zngee941",
+  "title": "Process-Aware LLM-Agent Scaffolds for Metric-Based Microservice Root-Cause Analysis with Evidence-Trace Scoring",
+  "year": 2025,
+  "tipo": "article",
+  "venue": "Stout in Computer Science and Technology Studies",
+  "authors": [
+   "Matthew Liao"
+  ],
+  "abstract": "Root-cause analysis in microservice systems increasingly relies on agents that retrieve telemetry, form hypotheses, and explain a diagnosis. Final-answer accuracy alone does not reveal whether the cited evidence supports the conclusion. This study evaluated a process-aware diagnostic scaffold for large-language-model agents on the metric-only RE1-OB corpus from RCAEval. The corpus contains 125 fault-injection cases arranged as five root services, five fault types, and five repetitions. Each case was represented by equal 300-second pre-injection and post-injection windows. To prevent acquisition and schema leakage, the primary predictors were restricted to 35 CPU, memory, and workload streams present in every case; timestamps, file duration, column count, and missingness patterns were excluded. Five leave-one-repetition-out folds compared six conventional classifiers with a tri-head tree ensemble that combined joint service–fault prediction with separate localization and fault-identification heads. The process-aware model achieved 0.960 joint accuracy (95% bootstrap confidence interval [0.920, 0.992]), 0.957 macro-F1, 0.968 service accuracy, 0.992 fault accuracy, and 0.992 top-three accuracy. Injection-aligned evidence retrieval reached 0.952 root-service recall at five. Reranking evidence against the predicted service increased recall to 1.000, reason score from 0.653 to 0.719, and evidence-trace score from 0.871 to 0.893. Five errors remained, dominated by loss-fault service confusion. The findings show that strong diagnosis and auditable evidence are separable objectives: a structured retrieval and verification layer added measurable grounding without changing the underlying top-one predictions.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2025-12-30"
+ },
+ {
+  "oa_id": "https://openalex.org/W7171696281",
+  "doi": "10.63956/jitar.v1i1.65",
+  "title": "Automated Incident Runbook Generation via LLMs: An Open Framework and Benchmark",
+  "year": 2025,
+  "tipo": "article",
+  "venue": "JITAR Journal of Information Technology and Applications Research",
+  "authors": [
+   "Akhil Reddy Mandadi"
+  ],
+  "abstract": "This is due to the fact that today's software architectures rely heavily on highly-distributed cloud-native systems, micro services architectures and automated operational environments which are constantly creating complex incidents. Incident runbooks are a critical component of production systems that lend structure to procedures and are of great help to engineers on diagnosis, mitigation and recovery. Traditional runbook creation is however still largely manual, involves lots of knowledge and effort from experts and the need to keep track of happenings in the infrastructure as it is integrated, configured and developed. This means that operational documentation is often ill-structured, out of date and hard to maintain. This study aims to create and assess a generative framework of incident runbooks (IRs) based on Large Language Models (LLMs). To achieve this, the following specific aims are set for this study: (1) To strip down incident artifacts (mortem, resolution transcript, or log from operational communication) into an actionable, systemized runbook and to provide an open benchmark for a systematic evaluation. Design/methodology/approach: The proposed framework has three elements, all linked together. Structured incident feature extraction techniques extract important operational elements like symptoms, triggering events, root causes, mitigation activities, etc., and also the resolution timelines from incident artifacts. Second, extracted features are then fed into LLM-based procedural synthesis mechanism to generate runbook automatically. Third, a rubric-based framework for the validation of generated outputs using an LLM-as-judge evaluates the outputs based on the specified rubric attributes: completeness, coherence, correctness and operational usefulness. An open benchmark of over 200 publishable incident reports was developed to enable experimentation by drawing on reports from cloud service providers and software platforms. Several different LLM configurations were tried with synthesized gold-standard runbooks. Findings: The results indicated that using a structured extraction along with an LLM-based synthesis approach enhances the procedural uniformity and contextual appropriateness of the generated runbooks. Results from the experiments showed that there are measurable differences in performance between the models evaluated and that the rubric-based approach to assessment is effective as an effective tool for assessing operational documentation quality. Research limitations/implications: Relying on data from incidents one of the basic public data sets available is used, and this data is reported differently and varies in how complete it is. In addition, the outputs produced are still dependent on model reasoning features and variations of prompts. Practical implications: The proposed approach can significantly decrease documentation maintenance expenses, enhance incident readiness, speed up operational knowledge sharing, and enable scalable incident response processes within an enterprise. Originality/value/Novelty: This research circumvents the need for human experts to evaluate the quality of OpsDocs and presents a new validation method for OpsDocs: rubric validation using LLM-as-judge.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2025-10-01"
+ },
+ {
+  "oa_id": "https://openalex.org/W7217990138",
+  "doi": "",
+  "title": "Secure Enterprise Cybersecurity through Generative AI and Cloud- Native Architecture for Threat Intelligence",
+  "year": 2025,
+  "tipo": "article",
+  "venue": "International Journal of Recent Advances in Science and Technology",
+  "authors": [
+   "M. Vijay Anand"
+  ],
+  "abstract": "Enterprise cybersecurity has become increasingly complex as organizations migrate workloads, data, and applications tocloud-native environments while facing sophisticated and rapidly evolving cyber threats. Conventional security mechanismsbased on static rules, signature detection, and manually curated threat intelligence are often insufficient against polymorphicmalware, zero-day vulnerabilities, identity-based attacks, supply-chain compromises, and highly coordinated advancedpersistent threats. Generative artificial intelligence (GenAI) introduces new capabilities for cybersecurity by enabling automatedanalysis of heterogeneous security data, natural-language threat investigation, contextual reasoning, synthetic threat-datageneration, security-code analysis, and adaptive incident-response support. At the same time, cloud-native architectureprovides scalable computing, distributed security controls, containerization, microservices, immutable infrastructure, andcontinuous integration and deployment capabilities that can support intelligent cybersecurity operations. The integration ofGenAI with cloud-native security architecture can therefore establish a more adaptive and proactive approach to enterprisethreat intelligence. However, this integration also creates new risks, including prompt injection, model manipulation, dataleakage, hallucinated intelligence, adversarial attacks against AI models, excessive automation, and inadequate governance. This study proposes a research framework for examining how generative AI and cloud-native architecture can be combinedto strengthen enterprise threat intelligence and cybersecurity resilience. The research focuses on architectural integration,automated threat detection, intelligence correlation, incident response, security governance, and responsible AI practices. Itargues that secure enterprise cybersecurity requires not merely deploying GenAI tools but embedding them within a zero-trust,cloud-native, human-supervised security ecosystem capable of continuously learning from evolving threats while maintainingconfidentiality, integrity, availability, accountability, and regulatory compliance.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2025-12-30"
+ },
+ {
+  "oa_id": "https://openalex.org/W7220965434",
+  "doi": "10.1145/3832783.3837509",
+  "title": "HERO: Hypothesis-Centered Root-Cause Analysis for Microservice Incidents",
+  "year": 2026,
+  "tipo": "conference-paper",
+  "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+  "authors": [
+   "Jiewei Lyu",
+   "Junquan Yi",
+   "Shu Liang",
+   "Pengfei Chen",
+   "Long Pan"
+  ],
+  "abstract": "Root-cause analysis (RCA) in cloud-native microservice systems is challenging because it requires integrating heterogeneous observability signals and deciding what to inspect next under limited diagnosis budgets. Existing large language model (LLM)-based RCA agents either rely heavily on predefined workflows, whose effectiveness is constrained by incomplete Standard Operating Procedure (SOP) coverage, or adopt open-ended diagnosis, which remains brittle when multiple plausible root-cause hypotheses are consistent with the observed evidence. We present Hero, a hypothesis-centered RCA framework that formulates diagnosis as controlled discrimination among competing hypotheses via bounded hypothesis-space instantiation, explicit belief-state tracking, and ambiguity-guided evidence acquisition. We evaluate Hero on OpenRCA and a real-world industrial incident dataset against representative workflow-based and open-ended baselines. On OpenRCA with DeepSeek-V3, Hero achieves an SR of 79.77, outperforming the strongest ReAct-style baseline by 23.20 points while using 1.04 fewer actions on average. On the industrial dataset, it reaches an SR of 85.00 and remains the best-performing method. These results suggest that explicitly controlling competing hypotheses is an effective and practically promising abstraction for microservice RCA, especially in real-world, production-style incidents with incomplete workflow coverage and high diagnostic ambiguity.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-10-07"
+ },
+ {
+  "oa_id": "https://openalex.org/W7222280323",
+  "doi": "10.32743/unitech.2026.150.9.23417",
+  "title": "Improving microservice failure diagnosis with llms and observability evidence",
+  "year": 2026,
+  "tipo": "article",
+  "venue": "Universum Technical sciences",
+  "authors": [
+   "Stanislav Zazhogin"
+  ],
+  "abstract": "Large language model agents can synthesize heterogeneous operational telemetry, but a plausible explanation may still cite the wrong entity, confuse a downstream symptom with the initiating fault, or rely on observations that do not support a valid propagation path. The objective of this study is to develop and evaluate EG-RCA (Evidence Guided Root Cause Analysis), an architecture separating LLM hypothesis selection from deterministic evidence verification. The method normalizes metrics, logs, traces, events, and alerts; ranks observations with semantic, temporal, anomaly, topology, modality, and alert-relevance signals; exposes a bounded set of competing hypotheses to the LLM; and checks the selected explanation against propagation paths, timestamps, cited evidence, and numeric constraints. The evaluation methodology includes a reproducible controlled comparison of five deterministic strategies on 480 incidents in a 15-entity microservice topology, with 12 fault types, six operational categories, and 31,855 observations. Under a matched 12-observation evidence budget, the controlled candidate-ranking mechanism reaches an overall score of 67.5, compared with 60.9 for temporal retrieval and 55.9 for flat retrieval, with comparable estimated prompt contexts of 403–428 tokens. A separate production-cluster evaluation uses 500 logical entities, 2,066 runtime instances, and 24 incident windows containing 2,296,172 observations in total. A frozen LLM-in-the-loop pilot additionally records single-pass GPT-5.6 Sol Pro outputs on 12 held-out incidents. In that pilot, Evidence F1 is 75.4 with candidate-aware context and 57.0 with flat retrieval, while localization and fault-type accuracy are unchanged. The production-cluster evaluation complements the controlled study; broader validation across additional clusters and expert-labeled datasets remains necessary.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-09-28"
+ },
+ {
+  "oa_id": "https://openalex.org/W7222512556",
+  "doi": "10.1109/access.2026.3744313",
+  "title": "Evidence-Constrained LLMs for Microservice Decomposition: An Empirical Study on a Reconstructed Legacy System",
+  "year": 2026,
+  "tipo": "article",
+  "venue": "IEEE Access",
+  "authors": [
+   "Blend Arifaj",
+   "Isak Shabani"
+  ],
+  "abstract": "Reengineering monolithic architectures into microservices is an architectural decision problem in which observed dependencies may reflect both the intended service affinity and accidental legacy coupling. We present EDU-R, a controlled reconstruction of an existing university information system, and compare deterministic, graph-based, LLM-based, and human approaches to a six-service evaluation reference. This study used 24 components, five independent software architects, three LLM families, and four evidence conditions. Under semantic identifiers, the minimal-evidence C0 condition was the highest or tied for the highest across the three models; after anonymization, C0 fell to 0.249 for Gemini 3.8 Flash, 0.131 for GPT-4o-mini, and 0.192 for Llama 3.1 8 B. Gemini then recovered to 0.822 at C2 with richer architectural evidence. A focused external validation of the independently developed Spring PetClinic added 60 valid generations over 15 components and three preexisting business services. Under minimal evidence, semantic identifiers outperformed anonymized identifiers for all three model families, whereas structural evidence improved anonymized boundary recovery for all three. Five architects achieved pairwise F1 scores between 0.8468 and 0.9245, with high mutual agreement (mean pairwise Cohen’s kappa = 0.8584). The results indicate that identifier semantics materially affect LLM decomposition, and that evidence utility depends on the representation, model family, and system context.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-01-01"
+ },
+ {
+  "oa_id": "https://openalex.org/W7222957098",
+  "doi": "10.1109/ijcnn69854.2026.11728860",
+  "title": "DynRCA: Dynamic Sampling for Efficient Multi-Agent Reasoning in Microservice RCA",
+  "year": 2026,
+  "tipo": "conference-paper",
+  "venue": "International Joint Conference on Neural Networks (IJCNN)",
+  "authors": [
+   "Yuke Liu",
+   "Yitao Xiao",
+   "Guoming Yang",
+   "Shaoyong Guo",
+   "Feng Qi"
+  ],
+  "abstract": "The intricate invocation dependencies and fault cascades within microservice architectures pose significant challenges for Large Language Model (LLM)-based Root Cause Analysis (RCA). Prevailing methodologies are often constrained by static sampling, which fail to adapt reasoning width to fault complexity, leading to redundant trajectory exploration and accumulation of decisional noise. To address these limitations, we propose DynRCA, a multi-agent collaborative framework featuring adaptive reasoning trajectory optimization tailored for root cause analysis of microservice environments. DynRCA introduces a dynamic width sampling mechanism that leverages high-dimensional embeddings and density-based clustering to identify and consolidate redundant reasoning steps in real-time. This approach effectively prunes the search space while preserving diverse, high-value diagnostic paths. Experimental evaluations on the 2025 AIOps Challenge and RE2-OnlineBoutique datasets demonstrate that DynRCA achieves high accuracy of 64.25% while reducing reasoning overhead by 28.5%, striking an optimal balance between diagnostic depth and computational efficiency.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-06-01"
+ },
+ {
+  "oa_id": "https://openalex.org/W7222986489",
+  "doi": "10.1007/978-3-032-30756-9_27",
+  "title": "User Query Recognition Driven by Large Language Models Towards Microservices Interface Calling",
+  "year": 2026,
+  "tipo": "conference-paper",
+  "venue": "Smart innovation, systems and technologies",
+  "authors": [
+   "Shanshan Fu",
+   "Ensheng Chen",
+   "Xiaowei Lin",
+   "Xinmin Fan"
+  ],
+  "abstract": "",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-09-02"
+ },
+ {
+  "oa_id": "https://openalex.org/W7223055349",
+  "doi": "10.1145/3829216.3829314",
+  "title": "LLM-Assisted Reverse Engineering of Legacy Databases for Microservices Architectures",
+  "year": 2026,
+  "tipo": "conference-paper",
+  "venue": "Pan-Hellenic Conference on Progress in Computing and Informatics (PCI)",
+  "authors": [
+   "Antonios Mparmpoutis",
+   "George Kakarontzas"
+  ],
+  "abstract": "Modernizing legacy software is a resource-intensive task that is often more costly than developing new systems from scratch. Nevertheless, long-running production systems remain critical enterprise assets, and their modernization typically involves moving from monolithic architectures to modular microservices. Existing migration frameworks frequently rely on complex tasks such as static code analysis, dynamic behavior tracing, heuristic rules, and complex classification techniques, all of which require specialized expertise. This paper investigates whether Large Language Models can support an earlier modernization step: the decomposition of legacy relational database schemas to a structure that is suited to support microservice architecture. We propose a schema-driven methodology and evaluate it through a real-world case study involving a business-to-business e-commerce platform.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-04-24"
+ },
+ {
+  "oa_id": "https://openalex.org/W7224513755",
+  "doi": "10.18653/2026.emnlp-industry.135",
+  "title": "TRACE: Traceable Root-cause Analysis with Calibrated Evidence-grounded agents",
+  "year": 2026,
+  "tipo": "conference-paper",
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "authors": [
+   "Aniket Joshi",
+   "Cyrus Andre DSouza",
+   "Sejal Jain",
+   "Manjunath Channappagoudar"
+  ],
+  "abstract": "Root Cause Analysis (RCA) for defects in large e-commerce enterprises is manual and slow: a single defect spanning thousands of microservices and SOPs takes experts one to two weeks to diagnose. Generic agentic RCA frameworks fail on this workload because they stop at proximate causes, cannot verify numeric claims, ignore past reviewer decisions, and return enumerated hypotheses rather than the quantified narratives business teams act on. We present Trace, an end-to-end agentic RCA system that combines supervised hypothesis-driven investigation with recursive why-drilling, an evidence-traceable multi-tool suite with stable artifact identifiers, a feedback retrieval and ingestion pipeline, and a two-layer confidence framework combining six mechanistic checks with an LLM judge - including a novel numerical-traceability score. Across several thousand cohorts spanning eight use cases in three metric categories (cost, quality, and inventory), Trace achieves 65.4% expert acceptance; on a 240-cohort head-to-head benchmark it reaches 67.1% vs. 38.8% for a matched ReAct baseline (+28.3pp, p<0.001) with calibrated confidence (AUC 0.819, ECE 0.041).",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-01-01"
+ },
+ {
+  "oa_id": "https://openalex.org/W7171937703",
+  "doi": "10.5753/jserd.2026.7957",
+  "title": "From Textual Requirements to Microservice Architectures: A Comprehensive Evaluation of LLM-Based Design Synthesis",
+  "year": 2026,
+  "tipo": "article",
+  "venue": "Journal of Software Engineering Research and Development",
+  "authors": [
+   "Danyllo Albuquerque",
+   "José Renán",
+   "G. Rodriguez",
+   "Jorge Andres Diaz-Pace",
+   "Emanuel Dantas",
+   "Ademar França",
+   "Mirko Perkusich",
+   "Kyller Gorgônio",
+   "Ângelo Perkusich"
+  ],
+  "abstract": "[Context]. Microservice architectures have become a dominant paradigm for modernizing monolithic systems. However, identifying appropriate services remains a challenging and largely manual task. Existing decomposition approaches are predominantly code-centric, limiting their applicability in early design stages where only textual requirements are available. [Problem]. Despite recent advances in Large Language Models (LLMs), there is still limited empirical evidence regarding their ability to synthesize complete microservice architectures directly from natural-language requirements, including both service definitions and inter-service interactions. [Goal]. This study investigates whether an LLM can bridge the gap between requirements engineering and architectural design by generating microservice architectures solely from textual requirements, and evaluates the structural agreement and perceived quality of the generated solutions. [Method]. We conduct a mixed-method study using the OpenAI o3 model under zero-shot (ZS) and few-shot (FS) prompting strategies across two systems (Bookstore and PetClinic), with one execution per system and prompting condition. Generated architectures are evaluated through (i) quantitative comparison with implemented reference architectures using precision, recall, and F1-score for service identification and communication recovery, and (ii) a blinded expert assessment of correctness, completeness, modularity, and plausibility, supplemented by a structured descriptive synthesis of open-ended feedback. [Results]. The findings indicate that OpenAI o3 can identify services from requirements, achieving higher agreement with the references under FS prompting (F1 ≈ 0.79 for ZS and ≈ 0.97 for FS). Communication recovery is more challenging, with ZS producing overly dense architectures characterized by high recall but low precision (F1 ≈ 0.61). FS prompting improves structural agreement and perceived architectural quality, achieving F1 ≈ 0.82 for communication recovery while reducing unsupported dependencies. Expert evaluation corroborates these findings, indicating that FS-generated architectures are consistently perceived as more modular, coherent, and plausible than ZS outputs. [Conclusion]. Within the evaluated scope, OpenAI o3 shows potential to support requirements-driven architectural synthesis, particularly when guided by minimal exemplar-based prompting. The results should be interpreted as model- and context-specific evidence from two relatively small systems and a single execution per condition, rather than as model-independent proof of effectiveness.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-10-06"
+ },
+ {
+  "oa_id": "https://openalex.org/W7161387461",
+  "doi": "10.55041/ijsrem63304",
+  "title": "Research Canvas: A Privacy-Preserving, RAG-Powered Intelligent Research Assistant Platform Built on Local LLM Inference and Microservice Architecture",
+  "year": 2026,
+  "tipo": "article",
+  "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+  "authors": [
+   "Saurabh Sunil Bagade Saurabh Sunil Bagade"
+  ],
+  "abstract": "The exponential growth of scholarly literature has created a critical bottleneck for researchers who must efficiently locate, synthesize, and leverage knowledge across vast document corpora. This paper presents Research Canvas, an integrated, privacy-preserving research assistance platform that combines Retrieval-Augmented Generation (RAG), Named Entity Recognition (NER), local large language model (LLM) inference, and a microservice architecture to support the full research lifecycle—from document ingestion and conversational knowledge retrieval to automated literature review generation. The system adopts a “local-first” design philosophy, deploying open-source models (e.g., Gemma4 via Ollama) to ensure that sensitive, unpublished research data never leaves the user’s environment. Through JWT-authenticated isolated workspaces, asynchronous task queues, and multimodal enhancements including text-to-speech, Research Canvas addresses the dual challenges of information overload and data privacy that pervade modern academic work. This paper details the system’s architecture, data flow methodology, and security mechanisms, contextualizing the design within the current landscape of AI-assisted research tools, RAG systems, and microservice-based NLP pipelines.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-05-01"
+ },
+ {
+  "oa_id": "https://openalex.org/W7166329168",
+  "doi": "10.63721/26jpair0134",
+  "title": "Towards Autonomous Zero-Downtime Migration: AI-Driven Patterns of Safe Monolith Decomposition",
+  "year": 2026,
+  "tipo": "article",
+  "venue": "Journal of Pioneering Artificial Intelligence Research",
+  "authors": [
+   "Thomas Paul"
+  ],
+  "abstract": "Autonomous or AI-assisted modernization of legacy monoliths is gaining attention as organizations seek to migrate to microservices without interrupting mission-critical services. However, decomposing a monolith safely remains difficult because the process introduces architectural risk, dependency uncertainty, data-consistency challenges, and operational failure modes that can directly affect availability. This paper presents a multivocal literature review of AI-driven approaches that support safe monolith decomposition and enable zero or near-zero downtime migration. Across the synthesized evidence, recurring patterns include runtime-informed partition discovery with explainable clustering, AI-guided dependency analysis to expose coupling risks, quality-driven decomposition approaches that treat migration as an optimization problem, AI-driven partitioning frameworks for service boundary design, and integrated toolchains that combine static and dynamic signals to recommend candidate microservices. Emerging directions further include large language model representations and contrastive learning to improve boundary quality, generative AI–driven code transformation for modernization, and systematic evidence mapping of AI methods and research gaps. Findings are presented as design propositions rather than universal claims, reflecting heterogeneity in evaluation settings and limited end-to-end migration validation under real operational constraints. The review contributes a structured pattern catalog linking AI capabilities (discovery, ranking, validation support) to safety goals (explainability, incremental rollout, rollback readiness), and it identifies future work needed to operationalize autonomy for continuous migration [1-7].",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-05-15"
+ },
+ {
+  "oa_id": "https://openalex.org/W7166684958",
+  "doi": "10.1145/3832783.3834441",
+  "title": "MicroAgent: Context-Augmented Multi-agent Framework for Automatic Microservice Decomposition",
+  "year": 2026,
+  "tipo": "conference-paper",
+  "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+  "authors": [
+   "Zishan Su",
+   "J W Huang",
+   "Shiwen Shan",
+   "Xingyan Chen",
+   "Hui Zeng",
+   "Yuxin Su",
+   "Yanlin Wang",
+   "Michael R. Lyu"
+  ],
+  "abstract": "The adoption of Microservice Architecture (MSA) has revolutionized software engineering by enhancing scalability, agility, and maintainability over traditional monolithic applications. As more developers transition their legacy systems to microservice-based architectures, effective microservice decomposition—partitioning monolithic applications into highly cohesive services—becomes vital. However, this decomposition task presents significant challenges. Manual approaches are time-consuming and labor-intensive. Existing automated methods often fail to capture the necessary semantic insights from complex applications, while naive applications of Large Language Models tend to overlook crucial contextual information and design principles, leading to suboptimal results. To address these challenges, we propose MicroAgent , a Context-Augmented Multi-Agent Framework for Microservice Decomposition. Our framework divides the decomposition process into five distinct subtasks and assigns each to a specialized agent. To enhance the effectiveness of each agent, we provide tailored, multi-granularity context that keeps its analysis focused and mitigates information overload. Furthermore, to ensure the decomposition adheres to established design principles, we integrate analytical tools that guide the agents’ decision-making. Experimental evaluations on 10 Java Web applications demonstrate that MicroAgent achieves an average decomposition accuracy of 89.2%, outperforming the state-of-the-art method by 24.6%. We also conduct a case study to highlight the practical benefits of our design.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-10-07"
+ },
+ {
+  "oa_id": "https://openalex.org/W7221580455",
+  "doi": "",
+  "title": "Observability and Fault-Tolerance Techniques for LLM-Agent Pipelines: A Systematic Comparison with Traditional Microservice Architectures",
+  "year": 2025,
+  "tipo": "article",
+  "venue": "International Journal of Intelligent Systems and Applications in Engineering",
+  "authors": [
+   "Niharika Srivastav"
+  ],
+  "abstract": "The deterministic failure and observability assumptions of blocking concurrent systems, such as microservice systems, impose hard constraints on introducing the non-deterministic failures that Large Language Model (LLM) agents can introduce into enterprise automation pipelines. This paper systematically reviews and compares key techniques, determines which can be adapted, and which should be developed as novel techniques used to support the adoption of LLM agents. The researchers then conducted an extensive literature search and analysed 170 artefacts using a systematic approach: 85 peer-reviewed articles, 30 technical reports, 50 open-source data repositories, and 5 benchmark data sets. The findings showed that by the end of the AI Workflow, distributed tracing captured 92% of microservice failures and 78% of LLM-agent failures, compared with health checks, which dropped from 95% at the start of the AI Workflow. LLM-aware retry mechanisms boosted recovery by 85% over the conventional ones, and checkpointing lowered restart overhead by approximately 30%. The results indicate that traditional observability tools remain valuable but must be complemented with semantic observability, hallucination evaluation, and AI-specific evaluation. They propose a risk-oriented strategy for selecting observability based on the complexity of LLM agents and operational requirements. When deploying agents to autonomous applications in a complex real-world environment, reliability requirements are strict. They should be studied to implement a hybrid approach that combines distributed systems engineering and AI-native practices.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2025-06-07"
+ },
+ {
+  "oa_id": "https://openalex.org/W7223751501",
+  "doi": "10.4230/lipics.esem.2026.62",
+  "title": "Can Agents Reconstruct Microservice Architecture?",
+  "year": 2026,
+  "tipo": "article",
+  "venue": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+  "authors": [
+   "Venla Liljas",
+   "Matteo Esposito",
+   "Valentina Lenarduzzi",
+   "Davide Taibi"
+  ],
+  "abstract": "Microservice architectures are increasingly becoming the standard design for cloud-native applications, yet their complex dependency structures make architectural understanding a challenge. Our research explores how Large Language Models (LLMs) can be leveraged to automatically reconstruct microservice architectures directly from source code, a task that requires both high-level architectural reasoning and fine-grained code understanding. We introduce a Minimum Viable Agent (MVA) as a single-agent that combines tool-assisted repository exploration with role-guided prompting to infer the services, inter-service connections, and exposed endpoints in Java microservice systems. We evaluate two state-of-the-art LLMs, GPT-4o and Llama4-16:17B, on 17 open-source microservice applications with 20 independent runs per system. GPT-4o achieves a mean F1 score of 0.604, outperforming Llama4 (F1 = 0.254). Both models show higher precision than recall, suggesting a tendency to under-represent architectural relationships rather than hallucinate them. Results also reveal substantial variation across applications and architectural element types. Analysis by architectural element indicates that service-to-service connections are the most challenging to recover for both models, while large performance differences emerge from endpoint reconstruction. Overall, our findings suggest that LLMs show promise for automated architecture recovery, but current capabilities remain insufficient for fully reliable reverse engineering. We discuss implications for integrating LLMs into architecture analysis workflows and outline directions for future research.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-01-01"
+ },
+ {
+  "oa_id": "https://openalex.org/W7216834725",
+  "doi": "",
+  "title": "Distributed Edge Intelligence And Secure Microservice Orchestration For Privacy-Preserving Real-Time Fintech In The Internet Of Things Era",
+  "year": 2026,
+  "tipo": "article",
+  "venue": "International journal of modern medicine",
+  "authors": [
+   "Adrian Keller"
+  ],
+  "abstract": "The unprecedented convergence of Internet of Things ecosystems, edge computing, and generative artificial intelligence is reshaping the operational foundations of contemporary financial technology systems. FinTech platforms that increasingly rely on real-time analytics, personalized decision engines, and autonomous generative services face a fundamental dilemma: how to maintain privacy, security, and regulatory compliance while simultaneously delivering ultra-low latency and high-throughput intelligent services at scale. Cloud-centric models, once the dominant paradigm, are proving structurally inadequate for this emerging class of applications because of their inherent dependence on centralized data aggregation, excessive communication delays, and vulnerability to large-scale breaches. In response to these systemic limitations, distributed edge intelligence has emerged as a viable architectural alternative, enabling computational intelligence to be embedded closer to data sources while preserving operational efficiency and privacy. This study develops a comprehensive theoretical and analytical framework for edge-AI microservice orchestration in privacy-sensitive real-time generative FinTech environments. The conceptual foundation of the article is grounded in recent advances in microservice-based Edge-AI architectures for private financial applications as articulated by Hebbar, Sharma, and Maheshkar (2026), whose work establishes orchestration, model isolation, and local inference as central pillars of trustworthy generative FinTech systems. Building on this foundation, the present research integrates a wide spectrum of scholarly perspectives from fog computing, secure IoT communications, blockchain-enabled trust management, federated learning, and cooperative edge resource management to construct a unified interpretive model of distributed financial intelligence. Through an extensive theoretical synthesis of prior work, this article demonstrates how decentralized orchestration mechanisms transform FinTech services into dynamically adaptive ecosystems in which generative models, transaction processors, and anomaly detectors operate as loosely coupled yet cryptographically verifiable microservices. These microservices can be securely deployed across heterogeneous edge environments, enabling personalized financial intelligence while preventing unauthorized data leakage and systemic exposure. The article further argues that privacy-preserving generative finance is not merely a technological challenge but also an epistemic shift in how financial intelligence is produced, validated, and trusted. By interpreting empirical and conceptual insights from blockchain-based access control, fog-enabled workload distribution, anomaly detection, and federated reinforcement learning, this study positions edge-AI microservice orchestration as the structural backbone of future FinTech infrastructures. The analysis reveals that such architectures fundamentally reconfigure economic agency by enabling financial decision-making to occur autonomously at the periphery of digital networks, thereby reducing dependency on centralized platforms while enhancing resilience and compliance. The article concludes that the integration of Edge-AI orchestration and privacy-aware generative modeling represents a paradigm shift that will define the next generation of financial computing.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-02-17"
+ },
+ {
+  "oa_id": "https://openalex.org/W7217914248",
+  "doi": "",
+  "title": "Applying Intelligent Cloud Systems and Digital Transformation",
+  "year": 2026,
+  "tipo": "article",
+  "venue": "European International Journal of Multidisciplinary Research and Management Studies",
+  "authors": [
+   "Amirul Hakim Ismail"
+  ],
+  "abstract": "Digital transformation has become a strategic imperative for organizations seeking operational efficiency, business resilience, and sustainable competitive advantage. Intelligent cloud systems, integrating artificial intelligence (AI), machine learning (ML), cloud-native architectures, edge intelligence, automation, and cybersecurity, have emerged as foundational technologies supporting this transformation. Unlike conventional cloud environments that primarily provide scalable computing resources, intelligent cloud ecosystems enable autonomous decision-making, predictive analytics, adaptive resource allocation, and continuous optimization across enterprise infrastructures. Recent developments in generative AI, zero-trust security, Infrastructure as Code (IaC), cloud orchestration, cloud-native microservices, event-driven architectures, and intelligent scheduling have significantly expanded the capabilities of modern digital enterprises. However, organizations continue to encounter challenges associated with legacy system integration, governance, regulatory compliance, operational resilience, security threats, resource optimization, and AI explainability. This research-review paper synthesizes contemporary studies addressing intelligent cloud technologies and digital transformation across multiple industrial sectors including finance, healthcare, manufacturing, automotive engineering, retail, hospitality, cloud infrastructure, cybersecurity, and enterprise information systems. A conceptual framework is developed to explain how cloud intelligence, AI-driven automation, secure software engineering practices, and adaptive governance collectively enable organizational transformation. The study critically evaluates technological trends, identifies research gaps, and proposes a multidimensional methodology emphasizing cloud-native architectures, intelligent automation, cybersecurity governance, and operational resilience. Findings indicate that organizations combining AI-enabled cloud services with secure DevOps practices, intelligent orchestration, predictive analytics, and zero-trust architectures achieve superior operational performance, scalability, security, and business agility. The paper contributes an integrated academic perspective that bridges cloud computing research, enterprise AI adoption, cybersecurity engineering, and digital transformation while identifying future research opportunities involving autonomous cloud management, explainable AI, distributed edge intelligence, and self-adaptive enterprise systems.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-07-21"
+ },
+ {
+  "oa_id": "https://openalex.org/W7218288725",
+  "doi": "",
+  "title": "Edge-Intelligent Microservice Orchestration For Privacy-Preserving, Real-Time Generative Financial Technologies",
+  "year": 2026,
+  "tipo": "article",
+  "venue": "International Journal of Advance Scientific Research",
+  "authors": [
+   "Matteo Rinaldi"
+  ],
+  "abstract": "The convergence of artificial intelligence, microservices, and edge computing has produced a transformative paradigm for the development of modern financial technology platforms. In particular, the rapid rise of generative artificial intelligence in financial services has exposed deep architectural tensions between performance, privacy, scalability, and regulatory compliance. Traditional centralized cloud infrastructures are increasingly insufficient for applications that require real-time decision making, ultra-low latency, and the protection of highly sensitive personal and transactional data. Edge-AI microservice orchestration has emerged as a critical response to these challenges, allowing computational intelligence to be distributed closer to data sources while maintaining modular, scalable, and resilient service structures. This research presents a comprehensive theoretical and analytical investigation into how edge-based orchestration of AI-powered microservices can support private, real-time generative financial applications. The study is grounded in contemporary scholarly work on microservice orchestration, AI-driven resource allocation, hybrid cloud-edge infrastructures, and adaptive service coordination, with particular emphasis on recent FinTech-oriented edge AI architectures (Hebbar, Sharma, and Maheshkar, 2026). The article develops a holistic conceptual framework that explains how generative models, microservice lifecycles, orchestration engines, and edge intelligence interact in complex financial ecosystems. Rather than treating AI as a monolithic service, this research conceptualizes generative AI capabilities as dynamically orchestrated microservices that adapt to fluctuating data loads, security requirements, and regulatory constraints. The theoretical foundations of orchestration and choreography are revisited to explain how decentralized control models enable high-speed and fault-tolerant financial workflows, particularly in environments where data locality and privacy preservation are paramount (Singhal, Sakthivel, and Raj, 2019; Zeb et al., 2023). Using a qualitative, literature-grounded analytical methodology, this study synthesizes insights from AI-driven resource allocation, deep reinforcement learning for self-adaptive systems, and next-generation edge networking to interpret how microservices evolve from static deployment units into intelligent, self-regulating entities (Magableh and Almiani, 2019; Barua and Kaiser, 2024). The results demonstrate that edge-oriented orchestration enhances financial application reliability, regulatory compliance, and computational efficiency, particularly for generative services such as real-time fraud detection, personalized investment advisory, and conversational banking. The discussion further explores how these architectures reconfigure institutional power, data governance, and technological sovereignty within financial systems, addressing ongoing debates about centralization versus decentralization in digital economies. The paper concludes that edge-AI microservice orchestration represents not merely a technical optimization but a structural transformation of financial computation, enabling a new generation of trustworthy, intelligent, and scalable FinTech infrastructures.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-02-17"
+ },
+ {
+  "oa_id": "https://openalex.org/W7222926517",
+  "doi": "10.1038/s41598-026-71780-z",
+  "title": "A novel cloud-enabled enterprise information systems framework for accelerating digital transformation strategies",
+  "year": 2026,
+  "tipo": "article",
+  "venue": "Scientific Reports",
+  "authors": [
+   "Wenjin Xu"
+  ],
+  "abstract": "The co-evolution of micro-frontend UIs and backend microservices in cloud-native environments is complicated by UI–API semantic drift, dynamic workloads, and safe-deployment constraints. A tripartite agentic AI framework is introduced that combines reinforcement-learning (RL) agents for adaptive runtime control, large-language-model (LLM) synthesizers for automated artifact generation, and policy-as-code governors for security and compliance enforcement. The co-evolution process is formulated as a drift-aware Markov decision process, while Kubernetes-native traffic shifting supports progressive rollout and rollback. KubeSim was used for offline policy training; the reported performance results were obtained from live AWS EKS, Google GKE, and Azure AKS clusters. Across five benchmarks, the framework achieved a mean resolution success rate of 91.4%, compared with 62.0% for rule-based control, 71.1% for a controlled zero-shot LLM baseline, and 79.0% for partial RL. The framework also reduced normalized mean time to recovery by 80%, normalized change failure rate by 75%, and CPU utilization by 30 percentage points, while attaining a 98% audit pass rate. Component-removal and counterfactual-return analyses indicate complementary contributions from adaptive control, artifact synthesis, and policy enforcement. These results support the effectiveness, scalability, and governability of the framework for cloud-native enterprise digital transformation.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-10-19"
+ },
+ {
+  "oa_id": "https://openalex.org/W7234976568",
+  "doi": "10.1109/iotcct71357.2026.11781075",
+  "title": "From Natural-Language Policies to SLO-Aware Scheduling in Bursty Backends",
+  "year": 2026,
+  "tipo": "conference-paper",
+  "venue": "International Conference on Internet of Things and Cloud Computing Technology (IoTCCT)",
+  "authors": [
+   "Zhimin Qiu",
+   "Zixiao Huang",
+   "Yilang Liang",
+   "Chao Wang",
+   "Fangyi Chen"
+  ],
+  "abstract": "Modern cloud backends face a fundamental tension: operations teams express service-level objectives (SLOs) and cost constraints in natural language, yet schedulers require precise numerical specifications. We present PolicyComp, a policy-compiler/optimizer hybrid that bridges this gap. An LLM compiler translates free-form operations policies into a structured intermediate representation (IR) comprising hard SLO constraints, soft cost objectives, and fallback rules. A downstream optimizer—combining a constrained solver and a proximal-policy-optimization (PPO) agent—consumes the IR to perform placement, scaling, and queue control in bursty microservice environments. When workload spikes arrive or policies change mid-run, PolicyComp automatically recompiles the scheduling objective without operator intervention. We evaluate the framework on the DeathStarBench social-network microservice under synthetic burst traces with four competing baselines. PolicyComp reduces the mean SLO violation rate by 60.7% compared to rule-based autoscaling (7.2% vs. 18.3%) and the mean P99 tail latency by 37.2% relative to rule-based and 21.0% relative to DRL-only scheduling, while maintaining a policy satisfaction score above 0.80 for single- through cost-plus-SLO policies under up to 2 × peak load. Adaptation latency after an on-the-fly policy change stays below 8 s on average, compared to 12-33 s for rule-based and DRL-only approaches.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-09-01"
+ },
+ {
+  "oa_id": "https://openalex.org/W7235023090",
+  "doi": "10.1109/iotcct71357.2026.11781058",
+  "title": "DriftShield: Counterfactual Risk Scoring for Pre-Deployment Microservice Configuration Updates",
+  "year": 2026,
+  "tipo": "conference-paper",
+  "venue": "International Conference on Internet of Things and Cloud Computing Technology (IoTCCT)",
+  "authors": [
+   "Kang Yang",
+   "Muzi Li",
+   "Fengjiao Sheng",
+   "Yiqi Wang",
+   "Shijie Li"
+  ],
+  "abstract": "A large fraction of production incidents in microservice systems originate from a single, seemingly harmless change to an Infrastructure-as-Code (IaC) manifest or trafficpolicy file whose blast radius was not foreseen. Existing work either detects drift after the fact or diagnoses incidents after they fire. We propose DriftShield, a pre-deployment framework that performs counterfactual risk scoring for configuration updates. DriftShield (i) uses a large language model (LLM) to parse the diff into a structured change-intent vector over seven canonical operations, (ii) projects this vector onto a change-to-impact graph augmenting the service-call DAG with shared-resource and SLO edges, and (iii) runs a lightweight counterfactual rollout simulation on recent telemetry. The three sub-scores are fused by a constrained linear model, isotonically calibrated, and thresholded into a rollout recommendation (full / canary / block). On a Kubernetes deployment of DeathStarBench instrumented through AIOpsLab with 1000 injected changes, DriftShield achieves AUC 0.91 and avoids 78% of unsafe rollouts, versus 0.78 / 51% for an LLM-only judge and 0.61 / 33% for a rule-based checklist, with a blast-radius MAE of 0.72 services versus 1.83. We frame these results as an early-warning signal for controlled screening, not a production-ready guarantee.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-09-01"
+ },
+ {
+  "oa_id": "https://openalex.org/W7220707866",
+  "doi": "10.1109/twc.2026.3740879",
+  "title": "Unleashing Chain-of-Thought at the Network Edge: A Robust Microservice Framework",
+  "year": 2026,
+  "tipo": "article",
+  "venue": "IEEE Transactions on Wireless Communications",
+  "authors": [
+   "Zixin Wang",
+   "Yuanming Shi",
+   "Khaled B. Letaief"
+  ],
+  "abstract": "Foundation models (FMs) utilizing Chain-of-Thought (CoT) reasoning are pivotal for next-generation Edge Intelligence but incur substantial computational overheads. To address the latency and privacy limitations of centralized cloud inference, collaborative edge inference offers a promising solution by virtualizing reasoning steps into distinct microservices across heterogeneous devices. However, the generative uncertainty of CoT and the volatility of wireless channels pose significant challenges to system reliability and efficiency. In this paper, we propose a robust microservice orchestration and radio resource allocation framework for edge CoT reasoning. To mitigate the non-stationarity of workloads during inference, a token-oriented Lyapunov optimization framework is developed to track sequential energy consumption under dynamic CoT workloads. Furthermore, motivated by an R-contamination uncertainty model, we formulate a robust decision model for jointly balancing latency and energy consumption. To obtain an implementable scheduler without explicit transition kernels, we develop a robust SAC-based method with an LSE-conservative critic target and establish a finite-time stationarity result for the implemented smoothed surrogate under stated assumptions. Simulation results show that the proposed scheduler attains the target average J/token in the main evaluation and achieves a favorable latency–energy trade-off against the considered benchmarks.",
+  "direcao": [
+   "forward"
+  ],
+  "publication_date": "2026-01-01"
  }
 ]

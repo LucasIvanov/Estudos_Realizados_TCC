@@ -60,7 +60,7 @@ box(XL, 3.2, WL, 0.75, "Estudos para busca do texto completo\n(n = %d)\n%d das b
 box(XR, 3.2, WR, 0.75, "Textos completos não obtidos\n(CE-2) (n = %d)" % M["nExclAcesso"], fc="white")
 seta(XL + WL, 3.57, XR, 3.57)
 seta(XL + WL / 2, 3.2, XL + WL / 2, 2.85)
-box(XL, 2.05, WL, 0.8, "Textos completos avaliados\nquanto à elegibilidade\n(n = %d)" % M["nIncluidosPosTexto"], fc="#DCE6F2")
+box(XL, 2.05, WL, 0.8, "Textos completos avaliados\nquanto à elegibilidade\n(n = %d)" % (M["nIncluidosAntesTexto"] - M["nExclAcesso"]), fc="#DCE6F2")
 box(XR, 2.05, WR, 0.8, "Excluídos após a leitura (n = %d)\nCE-5: %d | CE-4: %d | CI-2: %d" % (M["nExclTexto"], M["nExclTextoCEcinco"], M["nExclTextoCEquatro"], M["nExclTextoCIdois"]), fc="white")
 seta(XL + WL, 2.45, XR, 2.45)
 seta(XL + WL / 2, 2.05, XL + WL / 2, 1.7)
