@@ -1,0 +1,345 @@
+[
+ {
+  "id": "E0372",
+  "modelos": [
+   {
+    "nome": "Qwen",
+    "tamanho_ou_versao": "Qwen-7B, quantizado em 4 bits (bitsandbytes)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "BERT Chinese (base do módulo IADocRE)",
+    "tamanho_ou_versao": "12 camadas, 768 dimensões ocultas, 12 cabeças",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "Arquitetura de microsserviços orientada a API (API gateway, fila de mensagens assíncrona)",
+   "Motor de workflow com BPMN 2.0",
+   "Python 3.9",
+   "PyTorch 2.0.1",
+   "Transformers 4.30.0",
+   "bitsandbytes (quantização de 4 bits)",
+   "Formato de documento OFD",
+   "Interface JSON entre Qwen e IADocRE"
+  ],
+  "avaliacao": "Conjunto de 15.000 documentos jurídicos reais em formato OFD (contratos, sentenças, pareceres), divisão estratificada 70/15/15. Métricas: acurácia da tarefa, taxa de conclusão, recall, F1, tempo de processamento e proporção de intervenção manual (sem baseline externo, apenas comparação antes/depois do sistema). Resultados: acurácia 75% para 92% (p.5); taxa de conclusão 70% para 98% (p.5; o texto cita 95% antes da otimização do escalonamento); intervenção manual reduzida em 76,5% (valor só no resumo, p.1; Figura 6 sem número no texto).",
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "Autores reconhecem suporte limitado a textos jurídicos multilíngues no sistema atual.",
+    "pagina": 8,
+    "ancora": "limited support for multilingual legal texts, and there is still room"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Há espaço para otimizar o atraso de resposta da API ao processar grandes conjuntos de dados OFD.",
+    "pagina": 8,
+    "ancora": "for optimization of API response delay when dealing with large"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Ampliar a capacidade multilíngue do Qwen",
+   "Otimizar o desempenho de inferência em tempo real",
+   "Aumentar a robustez em cenários de alta concorrência e grandes volumes de dados"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0373",
+  "modelos": [],
+  "ferramentas": [
+   "Model Context Protocol (MCP)",
+   "Docker (servidores de ferramentas conteinerizados)",
+   "gVisor",
+   "Firecracker",
+   "gRPC",
+   "Padrão Blackboard (MCP State Server)",
+   "LangChain e LlamaIndex (citados como alternativas, não usados)",
+   "Biopython e PyMOL (estudo de caso ilustrativo)"
+  ],
+  "avaliacao": "Sem avaliação empírica. Os autores apenas sugerem um quadro de métricas (taxa de sucesso, qualidade da saída, latência de descoberta de ferramentas, sobrecarga de cold-start, otimalidade da seleção, vazão do registro, concorrência do sandbox, consumo de tokens e custo computacional, p.5) e descrevem um estudo de caso conceitual de descoberta científica multiagente (p.5), sem resultados numéricos. Nenhum LLM específico é nomeado.",
+  "desafios_declarados": [
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Integração de ferramentas por agentes é descrita como ad hoc, fortemente acoplada e frequentemente insegura, motivando o framework proposto.",
+    "pagina": 1,
+    "ancora": "tightly coupled, and frequently insecure means of external"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A maior dificuldade é a sobrecarga de desempenho da arquitetura distribuída (latência de descoberta e cold-start), que pode inviabilizar requisitos de tempo real.",
+    "pagina": 4,
+    "ancora": "The greatest challenge is performance overhead from a"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O registro dinâmico de capacidades é um desafio de sistemas distribuídos que exige governança contra spam, registros maliciosos e controle de qualidade.",
+    "pagina": 4,
+    "ancora": "The Dynamic Capability Registry is also a distributed"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Sistemas distribuídos são mais complexos que monolíticos e exigem conhecimento especializado e monitoramento sofisticado.",
+    "pagina": 5,
+    "ancora": "Increased Complexity: Distributed systems are more com-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Muitos microsserviços em produção geram sobrecarga operacional em implantação, versionamento, dependências e depuração.",
+    "pagina": 5,
+    "ancora": "Operational Overhead:Too many microservices in pro-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Cada serviço com dados próprios pode causar conflitos de sincronização e consistência eventual entre serviços.",
+    "pagina": 5,
+    "ancora": "Data Management Challenges: Each service under mi-"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Ferramentas agênticas que gerenciam o próprio ciclo de vida (autoatualização e reregistro)",
+   "Frameworks econômicos de uso de ferramentas com orçamento computacional",
+   "Integrar o padrão Blackboard baseado em MCP com protocolos agente a agente como A2A"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0418",
+  "modelos": [
+   {
+    "nome": "GPT-4 (OpenAI)",
+    "tamanho_ou_versao": "não informado (citado como GPT-4)",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Mistral-7B-Instruct-v0.3",
+    "tamanho_ou_versao": "7B (testado apenas na discussão, desempenho inferior)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Gemma-7B-Instruct",
+    "tamanho_ou_versao": "7B (testado apenas na discussão, desempenho inferior)",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "Hipstershop (aplicação de microsserviços, 10 serviços)",
+   "PyTorch",
+   "PyTorch-Geometric",
+   "Graph Attention Network (GAT)",
+   "TransformerEncoder",
+   "Drain (parsing de logs)",
+   "TF-IDF",
+   "Mixup (aumento de dados)"
+  ],
+  "avaliacao": "Três conjuntos públicos (A, B, C) de um desafio AIOps sobre Hipstershop (treino com 300 injeções de falha, teste com 241), cenário one-shot (um exemplo por tipo de falha). Métricas: AC@1/3/5 para localização de entidade e precisão/recall/F1 micro e macro para tipo de falha. Resultados: no conjunto A, AC@1 de 79,54% contra 55,22% do melhor baseline (DejaVu) (p.9); rotulagem por LLM equivale a 3 a 4 vezes a quantidade de rótulos manuais (p.8); LasRCA usa cerca de 1/10 das entidades da análise totalmente por LLM, com treino de cerca de 16 min e ganho de cerca de meio minuto por inferência (p.9).",
+  "desafios_declarados": [
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Usar LLM sozinho para toda a análise é caro e lento (cerca de US$ 0,04 e 15 s por entrada), inviável em sistemas com centenas de entidades.",
+    "pagina": 3,
+    "ancora": "However, the high financial and time costs make them"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "LLMs podem gerar texto sem sentido ou infiel à entrada (alucinação), levando a rótulos de falha errados que exigem correção por SREs.",
+    "pagina": 6,
+    "ancora": "LLMs may generate nonsensical or unfaithful text to the provided"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O Mistral-7B apresenta alucinações e deixa de detectar tendência crescente numérica, errando a identificação da falha.",
+    "pagina": 10,
+    "ancora": "exhibits hallucinations, failing to detect the upward trend in"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "A abordagem ainda exige LLMs grandes, com muitos parâmetros, o que impõe restrições computacionais.",
+    "pagina": 10,
+    "ancora": "Consequently, LasRCA still requires large-scale LLMs with"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A eficácia do método depende fortemente da capacidade do LLM utilizado.",
+    "pagina": 10,
+    "ancora": "Since LasRCA is an LLM-driven approach, its effectiveness is highly"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaça à validade de conclusão: possível sobreajuste ou subajuste pela ausência de conjunto de validação no cenário one-shot.",
+    "pagina": 10,
+    "ancora": "The main threat to conclusion validity arises from potential over-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaça à validade externa decorrente dos objetos de estudo (três tipos de entidade de recurso em uma única aplicação).",
+    "pagina": 10,
+    "ancora": "The main threat to external validity arises from study objects."
+   }
+  ],
+  "trabalhos_futuros": [
+   "Usar rótulos e explicações do GPT-4 para ajustar (fine-tuning) LLMs menores",
+   "Ampliar a aplicabilidade e reduzir ainda mais o custo de LLMs"
+  ],
+  "correcao_da_classificacao": "modelo_categoria: o resumo não nomeava modelo, mas o texto completo usa GPT-4 (API proprietária) como LLM principal; deve ser proprietario_api (LLMs abertos de 7B foram só testados e descartados). abordagens: não era 'nao_informado'; o método usa prompting com guias de solução e exemplos one-shot (prompts), em colaboração com um classificador pequeno."
+ },
+ {
+  "id": "E0426",
+  "modelos": [
+   {
+    "nome": "GPT-4 (OpenAI)",
+    "tamanho_ou_versao": "gpt-4-1106-preview, temperature 0,6 e Top-P 1,0",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Ansible (playbooks)",
+   "Kubernetes e kubectl",
+   "Ansible Galaxy e GitHub (coleta de playbooks)",
+   "Robot-shop (aplicação de microsserviços)",
+   "QoTD (aplicação de microsserviços)",
+   "Few-shot learning com prompts estruturados",
+   "Engenharia do caos (falhas operacionais injetadas)",
+   "AWS EC2 t2.2xlarge com Ubuntu"
+  ],
+  "avaliacao": "Conjunto KubePlaybook com 130 prompts em linguagem natural e playbooks (10 para few-shot e 120 avaliados), testados manualmente em Robot-shop e QoTD. Métrica: Average Correctness (AC) por tarefa do playbook; BLEU e BERTScore não usados por falta de ground truth. Resultados: 98,86% de acurácia para comandos kubectl (p.4); 92,36% em 24 falhas em tempo real (p.4); 60% para código escrito por humanos do GitHub (p.4).",
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "Resultados podem não se generalizar para outras aplicações de microsserviços e ferramentas além das usadas na avaliação.",
+    "pagina": 4,
+    "ancora": "may not universally apply to different microservice applications"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Mesmo com GPT-4 ajustado por instruções, resultados e acurácia podem variar em outros conjuntos de dados.",
+    "pagina": 4,
+    "ancora": "and evaluated to generate a specific dataset, variations in results"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "A criação manual do prompt em linguagem natural para cada script é meticulosa e demorada.",
+    "pagina": 4,
+    "ancora": "of corresponding NL prompts for each script, a meticulous and"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Aumentar a qualidade dos playbooks com mais exemplos de falhas em tempo real",
+   "Geração automática de prompts para autorremediação",
+   "Investigar desempenho e adaptabilidade de diferentes LLMs na geração de playbooks"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0445",
+  "modelos": [
+   {
+    "nome": "LLM de código aberto não nomeado no texto (SCELM)",
+    "tamanho_ou_versao": "7B (melhor desempenho, usado no sistema)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "LLM de código aberto não nomeado no texto (SCELM)",
+    "tamanho_ou_versao": "2B (desempenho degradado em RCCA)",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "Retrieval-Augmented Generation (RAG) com banco vetorial",
+   "Ollama 0.1.48 (implantação local)",
+   "LangChain 0.2.10",
+   "PyTorch 2.3.0 e scikit-learn 1.5.1",
+   "Prometheus (coleta de KPIs)",
+   "Drain (parsing de templates de log)",
+   "Hipster Shop (benchmark de microsserviços)",
+   "GPU NVIDIA RTX A6000"
+  ],
+  "avaliacao": "Dois conjuntos: D1 (54 casos de mudança de um e-commerce, privado) e D2 (Hipster Shop com mudanças injetadas, 364 instâncias), tarefas de detecção de mudança errônea (ECD), triagem de falha (FT) e análise de causa raiz (RCCA). Métricas: precisão, recall, F1, TopK, AVG@5, tempo e similaridade de cosseno. Resultados: ECD com F1 de 1,0 (D1) e 0,942 (D2) contra cerca de 0,86 a 0,89 dos baselines (p.7); FT com F1 de 0,964 em D1 contra 0,461 do MicroCBR (p.8); RCCA com Top1 de 0,775 (D1) e 0,879 (D2); em produção por mais de 11 meses, redução de 90% no tempo de resolução (p.9).",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "LLMs tendem a gerar saídas factualmente incorretas ou sem sentido (alucinação), o que ameaça sua implantação.",
+    "pagina": 3,
+    "ancora": "A major issue is their tendency to generate factu-"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "RAG não está imune a alucinações: documentos recuperados de baixa qualidade ou irrelevantes podem prejudicar a resposta.",
+    "pagina": 3,
+    "ancora": "However, RAG is not immune"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Confidencialidade dos dados motivou o uso de modelos abertos em vez de LLMs comerciais.",
+    "pagina": 3,
+    "ancora": "To address data confidentiality concerns and the high costs of com-"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "O alto custo de LLMs comerciais motivou o uso de modelos abertos de pequeno porte.",
+    "pagina": 3,
+    "ancora": "the high costs of com-"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "LLMs maiores rodam muito lentamente na GPU disponível, não atendendo aos requisitos de tempo das mudanças.",
+    "pagina": 9,
+    "ancora": "due to our graphics card bottleneck, LLMs with"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O modelo de 2B parâmetros sofre degradação notável na etapa de análise de causa raiz.",
+    "pagina": 9,
+    "ancora": "but there is a notable degradation in performance during"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A escassez de dados, sobretudo na partida a frio, pode levar a resultados imprecisos.",
+    "pagina": 10,
+    "ancora": "One of the lessons we learned is the scarcity of data, especially"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Engenheiros às vezes não registram as causas reais das falhas, comprometendo a confiabilidade dos dados históricos.",
+    "pagina": 10,
+    "ancora": "Engineers sometimes fail to report the true causes of failures."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaça à validade: o desempenho varia conforme a capacidade dos grandes modelos, dados de treino, parâmetros e arquiteturas.",
+    "pagina": 10,
+    "ancora": "Threats to validity mainly arise from variations in the capabilities of"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Combinar fine-tuning com RAG para otimizar o desempenho em mais cenários",
+   "Usar aprendizado por transferência e aumento de dados para mitigar a partida a frio"
+  ],
+  "correcao_da_classificacao": "modelo_categoria: o resumo não informava, mas o texto completo declara uso de modelos de código aberto (7B e 2B) implantados localmente via Ollama; deve ser aberto_local (nome do modelo não é citado)."
+ },
+ {
+  "id": "E0883",
+  "modelos": [
+   {
+    "nome": "LLM generativo do módulo de IA (não nomeado; latência comparada a implantações de classe GPT-4)",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Microsoft FHIR Server (HL7 FHIR R4)",
+   "Orthanc PACS (DICOM)",
+   "LangChain",
+   "Cornerstone3D",
+   "MONAI",
+   "Jitsi",
+   "Apache JMeter",
+   "SonarQube"
+  ],
+  "avaliacao": "Validação técnica em TRL 6 com Apache JMeter (10 usuários virtuais, 8 configurações), análise estática SonarQube (1.214 mil linhas) e testes de aceitação com quatro cenários clínicos. Resultados: leituras FHIR, visualização 3D e segmentação abaixo de 15 ms em média (p.2); chat generativo com média de 23.629 ms (p.2); 0,00% de erro nas oito configurações (p.2). O texto é um resumo estendido de 2 páginas, sem seção de limitações.",
+  "desafios_declarados": [],
+  "trabalhos_futuros": [],
+  "correcao_da_classificacao": ""
+ }
+]

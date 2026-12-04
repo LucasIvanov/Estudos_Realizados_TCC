@@ -1,0 +1,801 @@
+[
+ {
+  "id": "E0224",
+  "modelos": [
+   {
+    "nome": "Llama-3-70B",
+    "tamanho_ou_versao": "70B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Llama-3-70B-Tool-Use (Groq)",
+    "tamanho_ou_versao": "70B",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "MicroMiner",
+   "MIT (Microservices Identification Tool)",
+   "LlamaIndex (query engines e roteador)",
+   "Análise de sensibilidade de Sobol",
+   "k-medoids com índice Omega",
+   "MDS (projeção 2D)",
+   "Ragas (métrica answer relevancy)"
+  ],
+  "avaliacao": {
+   "cenario": "Duas aplicações Java monolíticas (JPetStore, 24 classes; Cargo, 100 classes) decompostas por MicroMiner e MIT; 27 perguntas sintéticas por aplicação geradas por Llama-3-70B segundo perfis de desenvolvedores; sem estudo com usuários.",
+   "metricas": [
+    "Índices de Sobol sobre modularidade e número de partições",
+    "Answer relevancy (similaridade de cosseno entre embeddings, via Ragas)",
+    "Percentual de respostas relevantes por categoria (CC, DD, QA, SG)"
+   ],
+   "resultados": [
+    {
+     "descricao": "Relevância média das respostas da camada semântica de 74%; Cargo 0,67 e JPetStore 0,81 (o texto cita 0,8).",
+     "pagina": 18
+    },
+    {
+     "descricao": "Perguntas de coesão/acoplamento (CC) obtiveram 100% de relevância nas duas aplicações; QA e SG ficaram entre 66,7% e 77,8%.",
+     "pagina": 19
+    },
+    {
+     "descricao": "Sobol: m_threshold e m_fuzzy explicam mais de 55% da variância da modularidade no MicroMiner (JPetStore); resolution explica mais de 90% no MIT.",
+     "pagina": 7
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A natureza estocástica dos LLMs dificulta a camada semântica de perguntas e respostas; ampliar ferramentas, métricas e metadados poderia reduzir alucinações nas respostas.",
+    "pagina": 20,
+    "ancora": "makes the question-answering process challenging."
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O mapeamento das perguntas dos desenvolvedores para as análises pode introduzir vieses de interpretação quando o mecanismo baseado em LLM não interpreta a pergunta corretamente.",
+    "pagina": 21,
+    "ancora": "could inadvertently introduce interpretation biases in cases in"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Perguntas sobre tamanho/granularidade e atributos de qualidade tiveram as menores relevâncias, pois as métricas de qualidade disponíveis são insuficientes para questões como reusabilidade.",
+    "pagina": 18,
+    "ancora": "as well as quality attributes, consistently achieved the lowest"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A sensibilidade dos LLMs à formulação do prompt pode enviesar o benchmark sintético de perguntas, ameaçando a validade de construto.",
+    "pagina": 20,
+    "ancora": "the inherent sensitivity of LLMs to prompt formulation might bias"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Usar o mesmo LLM para gerar as perguntas de avaliação e implementar a camada semântica pode introduzir viés interno na avaliação.",
+    "pagina": 21,
+    "ancora": "is the usage of the same LLM for both generating evaluation questions"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Não houve estudo com usuários; a relevância foi medida com perguntas sintéticas, e os autores planejam envolver profissionais da indústria.",
+    "pagina": 20,
+    "ancora": "we did not conduct a user study to test the semantic layer"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Apenas duas aplicações e duas ferramentas de decomposição foram usadas; experimentos adicionais são necessários para validar as conclusões (validade externa).",
+    "pagina": 22,
+    "ancora": "additional approaches and applications are necessary to validate our claims."
+   }
+  ],
+  "trabalhos_futuros": [
+   "Técnicas de otimização robusta para amostrar de forma mais eficiente espaços maiores de parâmetros e decomposições",
+   "Métrica de estabilidade (info-gap) e aprendizado por reforço (RLDec) para recomendar decomposições",
+   "Geração automática de resumos dos espaços como explicações e estudo com profissionais da indústria"
+  ],
+  "correcao_da_classificacao": "Abordagem 'nao_informado' está incompleta: a camada semântica é um agente LLM com chamada de funções e roteador de query engines (LlamaIndex) sobre os dados de parâmetros e decomposições (agente com ferramentas, com recuperação sobre dados estruturados). Modelo não é 'nao_informado': Llama-3-70B e Llama-3-70B-Tool-Use (pesos abertos, referenciados no Hugging Face; a forma de execução não é descrita). Fase (design_decomposicao) e avaliação quantitativa estão corretas."
+ },
+ {
+  "id": "E0240",
+  "modelos": [
+   {
+    "nome": "CodeBERT",
+    "tamanho_ou_versao": "125M",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "GraphCodeBERT",
+    "tamanho_ou_versao": "125M",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "UniXcoder",
+    "tamanho_ou_versao": "125M",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "CodeT5+ (encoder)",
+    "tamanho_ou_versao": "110M",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "CuBERT",
+    "tamanho_ou_versao": "340M",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Meta Llama 3",
+    "tamanho_ou_versao": "8B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "SFR Mistral / E5 Mistral",
+    "tamanho_ou_versao": "7B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "CodeLlama",
+    "tamanho_ou_versao": "7B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "DeepSeek Coder",
+    "tamanho_ou_versao": "6.7B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "GritLM / NV-Embed",
+    "tamanho_ou_versao": "7B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "LLM2Vec (MNTP Llama 3)",
+    "tamanho_ou_versao": "8B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "VoyageAI / OpenAI / Cohere (modelos de embedding)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "MonoEmbed (ME-llm2vec, ME-SFR-Mistral, ME-unixcoder, ME-gritlm, ME-codet5+)",
+    "tamanho_ou_versao": "ajustados com LoRA (UniXcoder e CodeT5+ com ajuste total)",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "Aprendizado contrastivo (triplet loss)",
+   "LoRA",
+   "MTEB (referência de ranking)",
+   "API do GitHub (coleta de repositórios)",
+   "Affinity Propagation, K-Means, Hierarchical, HDBSCAN, OPTICS, DBSCAN, Mean-Shift",
+   "UMAP",
+   "Mono2Micro, CHGNN, Deeply, Code2VecDec, MSExtractor, TopicDec (baselines)",
+   "APIs de embedding VoyageAI, OpenAI e Cohere"
+  ],
+  "avaliacao": {
+   "cenario": "RQ1-RQ3 em 6 aplicações (PetClinic, AcmeAir, ESKanban, CESource, SEMod, SEMicro) com microsserviços conhecidos; treino com cerca de 340 mil triplas extraídas de repositórios Java de microsserviços; RQ4 em 8 monólitos Java, comparando com 6 abordagens de decomposição.",
+   "metricas": [
+    "Embedding Quality Score (perda binária balanceada; menor é melhor)",
+    "F-beta (beta = 0,25) para a clusterização",
+    "CHM, CHD, BCP, ICP, NED, COV e escore agregado SCORE"
+   ],
+   "resultados": [
+    {
+     "descricao": "Entre os modelos pré-treinados, VoyageAI teve o melhor escore médio (0,6387), seguido de NVEmbed (0,6405) e SFR Mistral (0,6409).",
+     "pagina": 6
+    },
+    {
+     "descricao": "Após o ajuste fino, ME-llm2vec obteve escore médio 0,5626 (34 mil amostras) contra 0,6387 do VoyageAI; com 340 mil amostras, 0,5483.",
+     "pagina": 7
+    },
+    {
+     "descricao": "Na comparação com benchmarks, MonoEmbed obteve SCORE médio 6,061 contra 3,485 do Mono2Micro e 1,107 do Code2VecDec.",
+     "pagina": 9
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "A falta de dados para aprendizado supervisionado é um dos maiores desafios da decomposição de monólitos, pois raramente há uma decomposição única de referência.",
+    "pagina": 5,
+    "ancora": "lack of data for supervised learning solutions"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Por limitação de recursos computacionais, não foi possível ajustar o NVEmbed com a mesma configuração de treino dos demais modelos.",
+    "pagina": 7,
+    "ancora": "we were not able to fine-tune NVEmbed on"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Os LLMs foram ajustados com LoRA para reduzir de forma significativa o custo computacional e os requisitos de memória do ajuste fino.",
+    "pagina": 4,
+    "ancora": "to significantly reduce the computational cost and"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A abordagem gera decomposições mais coesas, porém com maior acoplamento entre microsserviços (ICP acima da média).",
+    "pagina": 9,
+    "ancora": "average ICP score suggests increased inter-microservice coupling."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Aumentar as amostras de treino traz retornos decrescentes; melhorar mais exigiria mais repositórios ou uma seleção de amostras mais complexa.",
+    "pagina": 7,
+    "ancora": "showcases the diminishing returns of scaling up the number"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Hiperparâmetros dos algoritmos de agrupamento e das abordagens de decomposição afetam o desempenho (ameaça interna), mitigada comparando várias configurações.",
+    "pagina": 10,
+    "ancora": "approaches have hyper-parameters that can affect performance on"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "As métricas de avaliação podem ameaçar a validade de construto; os autores usam métricas consolidadas de aprendizado supervisionado e de pesquisa em decomposição.",
+    "pagina": 10,
+    "ancora": "6.3.3 Construct Validity. This threat can potentially be in the form"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Mesmo o melhor modelo falhou, no estudo de caso, com a classe PetRequest, que ficou mais próxima do API-Gateway do que do serviço Customers.",
+    "pagina": 10,
+    "ancora": "it failed with PetRequest."
+   }
+  ],
+  "trabalhos_futuros": [
+   "Integrar os modelos a métodos de decomposição existentes (ex.: trocar o CodeBERT do MicroMiner por ME-LLM2Vec)",
+   "Explorar novas granularidades e modalidades de representação",
+   "Ampliar o número de repositórios e refinar a seleção de amostras de treino"
+  ],
+  "correcao_da_classificacao": "modelo_categoria 'nao_informado' está errado: o texto detalha cerca de 15 modelos. A maioria tem pesos abertos (CodeBERT, UniXcoder, CodeT5+, Llama 3, Mistral, LLM2Vec) e foi ajustada pelos autores; há ainda três APIs proprietárias de embedding (VoyageAI, OpenAI, Cohere). A categoria correta é mista. A abordagem 'ajuste_fino' (aprendizado contrastivo + LoRA) está correta, mas os LLMs atuam como codificadores de embeddings seguidos de clusterização, não como geradores. Avaliação apenas em código Java."
+ },
+ {
+  "id": "E0266",
+  "modelos": [],
+  "ferramentas": [
+   "AutoGen",
+   "MetaGPT",
+   "LangGraph",
+   "CrewAI",
+   "MCP (Model Context Protocol)",
+   "A2A (Agent-to-Agent protocol)",
+   "Kubernetes",
+   "Prometheus, OpenTelemetry, Langfuse, LangSmith (monitoramento citado)"
+  ],
+  "avaliacao": {
+   "cenario": "Sem avaliação empírica: estudo comparativo conceitual de microsserviços (MS) e LLM-MAS em oito dimensões arquiteturais, com arquitetura de referência em camadas (L1-L5) e quatro questões de pesquisa.",
+   "metricas": [],
+   "resultados": []
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Agentes em LLM-MAS têm comportamento estocástico no raciocínio e na decisão, o que torna a reprodutibilidade um desafio central.",
+    "pagina": 4,
+    "ancora": "stochastic behaviour in reasoning and decision-making, which"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A comunicação entre agentes pode introduzir latência e virar gargalo em escala, pela troca de dados e de intenção.",
+    "pagina": 4,
+    "ancora": "communication between agents can introduce latency and"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "LLM-MAS sofrem de forte indeterminismo, pela natureza probabilística do LLM e pela interação assíncrona; a hibridização pode violar o determinismo esperado dos microsserviços.",
+    "pagina": 11,
+    "ancora": "MAS suffer from extensive indeterminism primarily due to"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Vários agentes com metas próprias podem invocar um microsserviço com propósitos contraditórios, chamando APIs com funcionalidades conflitantes sobre os mesmos dados.",
+    "pagina": 10,
+    "ancora": "Challenge 2) Reasoning Inconsistency: Multiple agents"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Quando um agente falha por raciocínio ruim, alucinação ou mau uso de ferramenta, é preciso um mecanismo de contingência; o failover em LLM-MAS segue como área aberta.",
+    "pagina": 6,
+    "ancora": "whether due to poor reasoning, hallucination, or tool misuse,"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Vários agentes podem competir para invocar a mesma API de um microsserviço comum, alterando dados ao mesmo tempo; falta controle de concorrência do lado dos agentes.",
+    "pagina": 10,
+    "ancora": "Challenge 1) Agent Racing: Multiple agents can compete"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Sistemas híbridos exigem observação dupla (aspectos de serviço e propriedades dinâmicas dos agentes); as ferramentas atuais cobrem apenas um dos lados.",
+    "pagina": 10,
+    "ancora": "Challenge 1) Requirement of Extensive Observability:"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Faltam métricas de avaliação híbridas: as de microsserviços ignoram comportamento emergente e as de LLM-MAS carecem de métricas operacionais.",
+    "pagina": 10,
+    "ancora": "Challenge 2) Lack of Hybrid Evaluation Metrics: Stan-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Modelos caixa-preta limitam a explicabilidade; atribuir causa-raiz entre agentes estocásticos e microsserviços determinísticos é muito desafiador.",
+    "pagina": 11,
+    "ancora": "Challenge 2) Lack of Explainability: Microservices are"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Agentes que minerem e mantenham dinamicamente a semântica e as dependências implícitas dos microsserviços",
+   "Controle de concorrência e políticas adaptativas de agentes (ex.: aprendizado por reforço) contra corridas e inconsistências",
+   "Observabilidade, métricas, explicabilidade e determinismo limitado (bounded determinism) para sistemas híbridos"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0274",
+  "modelos": [
+   {
+    "nome": "Claude-3.5-Sonnet (LLM professor para destilação)",
+    "tamanho_ou_versao": "3.5 Sonnet",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Llama3.2-3B (base do RCALite)",
+    "tamanho_ou_versao": "3B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Qwen-2.5-Plus (base dos baselines RCAgent e mABC)",
+    "tamanho_ou_versao": "2.5 Plus",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "LLM maior do Diagnosis Synthesizer",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Causalidade de Granger",
+   "Distância de Wasserstein",
+   "PageRank orientado a serviços",
+   "Destilação por SFT e ajuste por reforço (GRPO)",
+   "Modelo leve de hipóteses (aprendizado de máquina)",
+   "Análise de logs, métricas e traces",
+   "Conjunto AIOps 2022"
+  ],
+  "avaliacao": {
+   "cenario": "Avaliação preliminar do SpecRCA no conjunto AIOps 2022, comparado a RCAgent e mABC; RCALite apenas com destilação SFT, sem a etapa RFT.",
+   "metricas": [
+    "Recall@1/3/5",
+    "MRR",
+    "Velocidade (segundos por consulta)"
+   ],
+   "resultados": [
+    {
+     "descricao": "SpecRCA obteve Recall@1 de 61,34% contra 34,19% do mABC e 22,10% do RCAgent; Recall@5 de 81,63%.",
+     "pagina": 4
+    },
+    {
+     "descricao": "Tempo de 9,89 s por consulta contra 83,17 s (mABC) e 52,79 s (RCAgent).",
+     "pagina": 4
+    },
+    {
+     "descricao": "A introdução afirma ganho de cerca de 12,14% na localização e diagnóstico completo em até 20 s (valores diferentes dos da tabela).",
+     "pagina": 2
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Métodos de RCA com LLM tendem a convergir para caminhos de raciocínio parecidos, deixando hipóteses alternativas pouco exploradas e limitando a acurácia.",
+    "pagina": 2,
+    "ancora": "Limited Exploration Diversity Leading to Suboptimal Ac-"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A dependência de LLMs grandes (fechados ou de muitos parâmetros) e a comunicação multiagente em várias rodadas causam inferência lenta, impraticável para RCA em tempo real.",
+    "pagina": 2,
+    "ancora": "Overreliance on Large-Scale LLMs Resulting in Slow In-"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O Diagnosis Synthesizer, único estágio com LLM maior, é o principal gargalo de velocidade de inferência do SpecRCA.",
+    "pagina": 4,
+    "ancora": "Synthesizer currently represents the primary bottleneck in"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A avaliação é preliminar: o RCALite passou apenas pela destilação SFT, sem a etapa posterior de ajuste por reforço.",
+    "pagina": 4,
+    "ancora": "we have not yet performed the subsequent RFT process."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A avaliação usa um único conjunto de dados; os autores planejam mais conjuntos para avaliar o desempenho de forma abrangente.",
+    "pagina": 4,
+    "ancora": "conducting additional experiments across more datasets to"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Aplicar RFT ao RCALite e avaliar em mais conjuntos de dados",
+   "Usar LLMs baseados em difusão (decodificação paralela) para acelerar o Diagnosis Synthesizer"
+  ],
+  "correcao_da_classificacao": "Abordagem 'nao_informado' está incompleta: há ajuste fino por destilação SFT do Claude-3.5-Sonnet para o Llama3.2-3B (RFT/GRPO apenas planejado) e orquestração de modelos de tamanhos distintos, com verificação paralela de hipóteses. O modelo é misto (professor proprietário + modelo aberto de 3B), não 'nao_informado'. É trabalho NIER com avaliação preliminar em um único conjunto."
+ },
+ {
+  "id": "E0291",
+  "modelos": [
+   {
+    "nome": "Llama 3.2 1B (quantizado, cerca de 1,32 GB em disco)",
+    "tamanho_ou_versao": "1B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "all-MiniLM-L6-v2 (embeddings padrão do ChromaDB)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "MLX / MLX-LM (Apple Silicon)",
+   "FastAPI",
+   "ChromaDB",
+   "sentence-transformers (all-MiniLM-L6-v2)",
+   "Docker (conteinerização; o MLX não executa no Docker)",
+   "UV (gerenciador de dependências)",
+   "Python e Matplotlib",
+   "Apple Silicon M-series com 16 GB"
+  ],
+  "avaliacao": {
+   "cenario": "Teste em laptop Apple Silicon de 16 GB com várias aplicações abertas: ingestão serial de 100 PDFs (0,07 a 13,03 MB) no ChromaDB e testes de chat com o Llama 3.2 1B local; qualidade factual das respostas não avaliada.",
+   "metricas": [
+    "Tempo de inserção vs tamanho do PDF e do texto",
+    "Tempo de execução do LLM",
+    "Tokens de entrada e saída",
+    "Memória de pico"
+   ],
+   "resultados": [
+    {
+     "descricao": "Todas as inserções de PDFs tiveram sucesso; arquivos abaixo de 2 MB levaram em geral menos de 100 s, e alguns maiores passaram de 200 s, com um outlier acima de 300 s.",
+     "pagina": 12
+    },
+    {
+     "descricao": "Com entradas de 67 a 75 tokens, o tempo de execução variou de cerca de 35 a 150 s.",
+     "pagina": 15
+    },
+    {
+     "descricao": "Memória de pico média de cerca de 1,6 GB, estável com o tamanho da entrada e da saída (até mais de 700 tokens).",
+     "pagina": 17
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Modelos maiores ou vários serviços simultâneos esgotam a memória do dispositivo; a implantação local de modelos de grande escala pode sobrecarregar os recursos do sistema.",
+    "pagina": 4,
+    "ancora": "deployment of large-scale models can still strain system resources."
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Demandas concorrentes dos microsserviços (embeddings, recuperação, banco de dados) podem criar gargalos e degradar o desempenho.",
+    "pagina": 4,
+    "ancora": "can create bottlenecks and degrade performance."
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Equilibrar privacidade e escalabilidade é difícil: guardar dados sensíveis localmente reduz a exposição, mas complica a gestão em escala.",
+    "pagina": 4,
+    "ancora": "Balancing privacy with scalability poses further difficulties."
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Mesmo com implantação local, persiste a ameaça de ataques internos ou de endpoints comprometidos na rede local, exigindo reforço extenso de segurança.",
+    "pagina": 4,
+    "ancora": "Although local deployment reduces external exposure, the threat of internal attacks or"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Manter conjuntos de dados de recuperação precisos em ambientes locais isolados é difícil e aumenta o risco de saídas desatualizadas ou imprecisas.",
+    "pagina": 4,
+    "ancora": "the risk of outdated or inaccurate outputs."
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A precisão e a correção factual das respostas do LLM não foram testadas nem validadas; a avaliação cobre apenas desempenho.",
+    "pagina": 11,
+    "ancora": "correctness of the LLM responses was not explicitly tested or validated"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O tempo de execução variou muito com entradas de tamanho quase igual; o teste em laptop com aplicações concorrentes pode ter introduzido variabilidade.",
+    "pagina": 15,
+    "ancora": "times vary substantially, from around 35 seconds to 150 seconds."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O Docker não executa o LLM baseado em MLX no Apple Silicon; a inferência precisa rodar nativamente no host, limitando a conteinerização.",
+    "pagina": 9,
+    "ancora": "Docker cannot currently execute the MLX-based LLM on Apple"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O uso do MLX reduz a portabilidade frente a PyTorch/Keras e exige ajuste manual com conhecimento específico do hardware Apple.",
+    "pagina": 4,
+    "ancora": "beneficial for performance optimisation for Apple Silicon, it reduces portability compared"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ciclo de vida e monitoramento (atualizações, versionamento, rollout) ficaram fora do escopo do estudo.",
+    "pagina": 10,
+    "ancora": "The microservice lifecycle and monitoring are out of scope for this study."
+   }
+  ],
+  "trabalhos_futuros": [
+   "Investigar a gestão do ciclo de vida (atualizações automáticas, migrações e rollout)",
+   "Otimizar desempenho e memória do ChromaDB ou substituí-lo",
+   "Avaliação funcional com requisitos formais, ajuste fino do modelo, precisão de recuperação e segurança avançada"
+  ],
+  "correcao_da_classificacao": "Modelo registrado como 'MLX-LM' está incorreto: MLX-LM é o framework de execução; o modelo é o Llama 3.2 1B quantizado (acesso aberto_local está correto). A avaliação mede apenas desempenho (inserção, tempo, memória), sem avaliar a qualidade das respostas do RAG; a recuperação usa o próprio LLM para gerar 5 palavras-chave e busca no ChromaDB."
+ },
+ {
+  "id": "E0376",
+  "modelos": [
+   {
+    "nome": "o4-mini",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "gpt-5-codex",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "mistral-medium-3.1",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "deepseek-r1",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "gpt-oss-120b",
+    "tamanho_ou_versao": "120B (pelo nome)",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "LangGraph (Python 3.12)",
+   "Kubernetes",
+   "Prometheus (alertas)",
+   "Jaeger e OpenTelemetry (traces)",
+   "Tree-sitter e CLDK (PDG; WALA/RTA para Java, CodeQL/Scalpel para Python)",
+   "ITBench (Code-Cloud-RCA Benchmark integrado)",
+   "OpenTelemetry Demo (Astronomy Shop)",
+   "Chaos Mesh e Flagd (injeção de falhas)"
+  ],
+  "avaliacao": {
+   "cenario": "Code-Cloud-RCA Benchmark com 30 incidentes de nuvem (OpenTelemetry Demo em Kubernetes, 8 modelos de falha); 5 LLMs, 5 repetições com sementes distintas (2.250 trajetórias); baselines SRE-Agent e SRE-Agent+CT (ReAct); ablação com 300 trajetórias.",
+   "metricas": [
+    "RCI Pass@1 (microsserviço correto)",
+    "RCR Pass@1 (explicação correta da falha)",
+    "MTTC, MTTD e consumo médio de tokens (ATC e ATC efetivo)"
+   ],
+   "resultados": [
+    {
+     "descricao": "Com gpt-5-codex, Praxis obteve RCR 61,54% e RCI 73,85% contra 0,00% e 11,43% do SRE-Agent.",
+     "pagina": 9
+    },
+    {
+     "descricao": "Ablação: RCR de 61,54% no Praxis completo contra 32,65% (código bruto) e 12,93% (só observabilidade).",
+     "pagina": 10
+    },
+    {
+     "descricao": "ATC efetivo de 166,46 mil tokens contra 884,87 mil do SRE-Agent (cerca de 5,3 vezes menos); MTTD de 1.474,54 s.",
+     "pagina": 11
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "A eficácia depende da disponibilidade e da qualidade dos dados de observabilidade; sinais fracos ou ambíguos limitam o alinhamento com os caminhos de dependência.",
+    "pagina": 11,
+    "ancora": "is contingent on the availability and quality of observability data"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Sem sinal observável claro na camada de aplicação, o sistema tende a atribuir falsamente o incidente a caminhos de código ou configurações sem falha, gerando falsos positivos.",
+    "pagina": 11,
+    "ancora": "tends to falsely attribute the incident to fault-free"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Coletar dados de observabilidade exaustivos mitigaria o problema, mas imporia sobrecarga significativa em produção.",
+    "pagina": 11,
+    "ancora": "would incur significant production overheads."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Grafos de dependência incorretos ou incompletos (PDG desatualizado, microsserviço ausente no SDG) impedem o diagnóstico da causa-raiz.",
+    "pagina": 11,
+    "ancora": "Dependency graphs that are incorrect or incomplete (e.g., an"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Acurácia quase nula em incidentes de manifesto de implantação e de infraestrutura/recursos, sem observabilidade na camada de aplicação nem dependências capturadas nos grafos.",
+    "pagina": 11,
+    "ancora": "achieve near-zero accuracy on deployment-manifest"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Bugs de concorrência e temporização ficam fora de escopo: a abordagem atual não tem análise dinâmica de execução.",
+    "pagina": 11,
+    "ancora": "in its current form lacks dynamic runtime"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A análise estática não captura bindings dinâmicos (ex.: reflexão em Java), deixando lacunas no PDG.",
+    "pagina": 11,
+    "ancora": "An inherent limitation of static code"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Condicionar demais ao contexto de código estático arrisca viés, atribuindo a falha a blocos de código quando a causa é externa (implantação ou recursos).",
+    "pagina": 12,
+    "ancora": "too strongly on static code context risks unintended bias"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Com contexto de código acima de 200 mil tokens, a variante com código bruto sofreu os fenômenos de agulha no palheiro e context rot, degradando a acurácia.",
+    "pagina": 10,
+    "ancora": "needle in a haystack [51] and context rot [52] phenomena,"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O mistral-medium-3.1 teve baixa acurácia por não seguir as instruções de formato de saída, gerando erros de parsing.",
+    "pagina": 9,
+    "ancora": "inability to follow output format instructions, which resulted"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Regenerar todos os PDGs levou 116,42 s; a integração com CI/CD e a atualização incremental são previstas para reduzir essa sobrecarga.",
+    "pagina": 12,
+    "ancora": "Regenerating all PDGs in our case took 116.42 seconds."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O benchmark de 30 incidentes não garante cobertura abrangente, e a eficácia em tipos de falha não avaliados permanece não verificada.",
+    "pagina": 8,
+    "ancora": "benchmark, comprehensive coverage cannot be guaranteed, and"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Diagnosticar incidentes de recursos, infraestrutura e implantação com grafos adicionais de dependências",
+   "Incorporar análise dinâmica e instrumentação em tempo de execução para bugs de concorrência e redução de falsos positivos",
+   "Integrar ao CI/CD com atualização incremental e cache de PDGs por commit"
+  ],
+  "correcao_da_classificacao": "Abordagem 'multiagente' é imprecisa: o texto descreve um workflow agêntico orquestrado (LangGraph) em que um LLM percorre iterativamente os grafos SDG e PDG com ferramentas, sem apresentar múltiplos agentes cooperantes. Modelo 'nao_informado' está incorreto quanto à identificação: cinco LLMs são nomeados (o4-mini, gpt-5-codex, mistral-medium-3.1, deepseek-r1, gpt-oss-120b), mas a forma de acesso não é declarada. Fase e avaliação estão corretas."
+ },
+ {
+  "id": "E0383",
+  "modelos": [
+   {
+    "nome": "Modelos GPT da OpenAI (planejados)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Modelos de pesos abertos, ex.: Llama (planejados)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "LangGraph (orquestração de estado dos agentes)",
+   "Selenium (testes gerados)",
+   "Cypress (baseline do OpenTelemetry Demo)",
+   "TrainTicket",
+   "eShop",
+   "OpenTelemetry Demo",
+   "Traces de execução para cobertura de endpoints",
+   "Saídas JSON entre agentes (extrator de jornadas, gerador de suíte, executor)"
+  ],
+  "avaliacao": {
+   "cenario": "Proposta de 2 páginas (resultados não apresentados): avaliação planejada em três sistemas de código aberto (TrainTicket, eShop, OpenTelemetry Demo) contra suítes manuais, com injeção de falhas.",
+   "metricas": [
+    "Mutation score",
+    "Cobertura de microsserviços e endpoints via traces",
+    "Número de testes executáveis, estabilidade, tamanho da suíte e tempo de execução",
+    "Tempo até a primeira suíte executável, intervenção humana e iterações"
+   ],
+   "resultados": []
+  },
+  "desafios_declarados": [],
+  "trabalhos_futuros": [
+   "Desenvolver o fluxo multiagente (extrator de jornadas, gerador de suíte, executor) e avaliá-lo nos três sistemas planejados"
+  ],
+  "correcao_da_classificacao": "Classificação como 'validacao' com 'experimento_quantitativo' está errada: o texto completo é uma proposta de 2 páginas (pesquisa de doutorado) em que método e avaliação são apenas planejados ('will be used', 'we will develop'); não há resultados nem avaliação executada. Os desafios mencionados são do domínio de teste E2E (manutenção custosa, necessidade de oráculos confiáveis), não limitações dos LLMs, por isso a lista de desafios ficou vazia. Modelos citados apenas como GPT e Llama, sem versão."
+ },
+ {
+  "id": "E0416",
+  "modelos": [
+   {
+    "nome": "GPT-4o-2024-11-20 (backbone de todos os componentes LLM)",
+    "tamanho_ou_versao": "2024-11-20",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "GAT de duas camadas (8 cabeças)",
+   "Vector Quantization (codebook K=128)",
+   "Alinhamento multimodal contrastivo (MOMA)",
+   "Memória hierárquica de incidentes e adaptação em tempo de teste",
+   "HipsterShop2 em Kubernetes (AIOps Challenge)",
+   "GPU NVIDIA A100 80 GB",
+   "Baselines: Nezha, Eadro, HolisticRCA, TAMO, RCAgent, mABC"
+  ],
+  "avaliacao": {
+   "cenario": "Dataset A: benchmark público do AIOps Challenge (HipsterShop2, 10 serviços, 15 tipos de falha injetada; níveis serviço, pod e nó); Dataset B: produção real de uma plataforma de gestão de projetos (12 microsserviços, 48 pods, 5 categorias de falha).",
+   "metricas": [
+    "Acc@1/3/5 e MRR",
+    "Precisão, revocação e F1 micro/macro na classificação do tipo de falha",
+    "Latência fim a fim e fidelidade topológica (declaradas, mas sem resultados apresentados)"
+   ],
+   "resultados": [
+    {
+     "descricao": "No nível de serviço (As), TopoEvo atingiu Acc@1 de 73,10%, Acc@3 de 83,05% e Acc@5 de 89,20%, contra 71,87% de Acc@1 do TAMO.",
+     "pagina": 8
+    },
+    {
+     "descricao": "No Dataset B, Acc@1 de 75,66% do TopoEvo contra 72,22% do TAMO (o texto afirma que o TAMO é mais forte em Acc@1/3 no B).",
+     "pagina": 8
+    },
+    {
+     "descricao": "Ablação: sem HET o Acc@1 cai de 73,10% para 57,36% (As); sem VQ, 60,92%; sem MOMA, 62,84%; sem SEM, 65,42%.",
+     "pagina": 9
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Agentes LLM de RCA tendem a ser agnósticos à topologia e sofrem de viés de amplificação de sintomas, atribuindo a causa-raiz a vítimas downstream salientes.",
+    "pagina": 1,
+    "ancora": "yet they often remain topology-agnostic and suffer"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Observabilidade multimodal heterogênea (frequência, esparsidade, ruído) dificulta o alinhamento entre modalidades; concatenação ingênua gera representações instáveis e correlações espúrias.",
+    "pagina": 1,
+    "ancora": "naive concatenation often yields unstable"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ambientes de microsserviços são não estacionários (autoscaling, rolling updates); modelos estáticos e heurísticas fixas degradam bastante sob deriva.",
+    "pagina": 1,
+    "ancora": "reasoning heuristics often degrade sharply under such drift,"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O desempenho é sensível ao tamanho do codebook de VQ: melhora até K=128 e piora com K maior (256 e 512).",
+    "pagina": 9,
+    "ancora": "then degrades when K becomes larger (256/512)."
+   }
+  ],
+  "trabalhos_futuros": [
+   "Fortalecer a validação causal além da consistência topológica (verificações com intervenção)",
+   "Políticas de adaptação contínua mais seguras e conscientes de custo sob deriva",
+   "Estender a avaliação a plataformas de microsserviços e condições de observabilidade mais heterogêneas"
+  ],
+  "correcao_da_classificacao": "Abordagem 'multiagente' está correta, mas o texto a combina com aprendizado de representação (GAT, VQ, alinhamento contrastivo) antes do workflow Hipótese-Evidência-Teste. Modelo 'nao_informado' é incorreto quanto à identificação: GPT-4o-2024-11-20 é o backbone de todos os componentes LLM (acesso não declarado). Não há seção de limitações ou ameaças; os desafios listados são os que motivam a proposta. Latência e fidelidade topológica são declaradas como métricas, mas não reportadas."
+ }
+]

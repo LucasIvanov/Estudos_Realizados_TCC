@@ -1,0 +1,225 @@
+[
+  {
+    "id": "E0424",
+    "modelos": [
+      {"nome": "Llama3.2", "tamanho_ou_versao": "3B", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["LangGraph", "FastAPI (Python)", "RetailBen (benchmark de 9 microsserviços, 13 APIs)", "Métricas de grafo (fan-out, betweenness centrality)", "Métricas de código (complexidade ciclomática e cognitiva)", "Nó HPC com 2 GPUs NVIDIA Tesla P6 e 32 GB", "Regressão de QA inline com humano no laço (HITL)"],
+    "avaliacao": {
+      "conjunto": "RetailBen: sistema de varejo/supply chain com 9 microsserviços e 13 APIs; 5.000 requisições por execução; compara ordem de migração por ranking de risco, ordem reversa e aleatória",
+      "metricas": ["consistência", "latência de cauda p95", "custo (tokens LLM + armazenamento)", "rollbacks", "intervenções humanas (HITL)"],
+      "resultados": [
+        {"texto": "Migração ranqueada melhora consistência, latência e custo em 2%, 21% e 23% sobre a ordem aleatória e em 6%, 25% e 31% sobre a ordem reversa", "pagina": 2},
+        {"texto": "Ranqueada: sete transições aceitas com dois rollbacks; reversa: sete rollbacks e cinco intervenções humanas; aleatória: quatro rollbacks", "pagina": 8},
+        {"texto": "Híbrido ranqueado mantém 100% de consistência com aumento de 85% na latência p95 em concorrência 10, mas fica 30% abaixo da latência do baseline de microsserviços em concorrência maior", "pagina": 8}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Agentes LLM introduzem não determinismo, latência de raciocínio variável e modos de falha próprios (ex.: descoordenação entre agentes), ameaçando a estabilidade de microsserviços determinísticos.", "pagina": 2, "ancora": "LLM-MAS introduces non-determinism, variable reasoning la-"},
+      {"categoria": "outro", "descricao": "Principal obstáculo da migração: manter consistência e latência de cauda dentro dos limites do baseline; desvios disparam rollbacks ou intervenção humana e aumentam o atrito.", "pagina": 6, "ancora": "Stability Challenge. The primary hurdle in this migration is"},
+      {"categoria": "desempenho_latencia", "descricao": "Migrar cedo serviços centrais (orquestradores) amplifica a variância estocástica e propaga decisões não determinísticas, causando inflação de latência e violações de consistência.", "pagina": 8, "ancora": "sions across downstream components, resulting in latency inflation"},
+      {"categoria": "custo_recursos", "descricao": "Refatorar serviços de alta influência estrutural eleva o custo operacional por maior consumo de tokens do LLM em planejamento e raciocínio e por mais observabilidade.", "pagina": 8, "ancora": "LLM token consumption for planning and decision reasoning, and"}
+    ],
+    "trabalhos_futuros": ["Estender o arcabouço a sistemas de maior escala", "Estudos de ablação das métricas do ranking", "Políticas de migração adaptativas guiadas por violações de invariantes e tendências de latência"],
+    "correcao_da_classificacao": "modelo_categoria estava nao_informado: o texto informa Llama3.2-3B (agentes em LangGraph) rodando em GPUs de um nó HPC local, ou seja, modelo aberto/local. Fase (design_decomposicao/migração) e abordagem multiagente conferem."
+  },
+  {
+    "id": "E0432",
+    "modelos": [
+      {"nome": "GPT-4o", "tamanho_ou_versao": "nao_informado", "acesso": "nao_informado"},
+      {"nome": "DeepSeek-V3", "tamanho_ou_versao": "nao_informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Base de conhecimento de workflows estilo árvore de comportamento (a partir de TSGs/SOPs)", "Gerenciador de ramos inspirado em Git (Brancher)", "Agentes Planner, Coordinator, Executor, Analyzer e Reflection", "Recuperação semântica por similaridade de embeddings", "Ambiente Python isolado para código analítico gerado", "Benchmark OpenRCA (Bank, Market, Telecom)", "Baselines mABC, Flow-of-Action, RCA-agent, CoT, ReAct"],
+    "avaliacao": {
+      "conjunto": "Três conjuntos do OpenRCA (Bank, Market, Telecom), dados reais de sistemas empresariais com logs, métricas e traces",
+      "metricas": ["Correct accuracy", "Partial accuracy", "Average Path Length (APL)"],
+      "resultados": [
+        {"texto": "No Bank, RCAFlow atinge 41,91% Correct com GPT-4o e 40,44% com DeepSeek-V3, contra 27,94% e 27,21% do melhor baseline (Flow-of-Action)", "pagina": 6},
+        {"texto": "No Market (mais difícil), 34,46% Correct e 49,32% Partial com DeepSeek-V3, contra 24,32% e 34,46% do Flow-of-Action", "pagina": 6},
+        {"texto": "Ablação (Bank, DeepSeek-V3): sem a base de conhecimento K o Correct cai de 40,44% para 12,50%", "pagina": 6}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A dependência de vários passos de detecção de anomalia dificulta capturar a estrutura causal global e acompanhar tarefas intermediárias, gerando inconsistências lógicas em interações multi-turno.", "pagina": 2, "ancora": "diate tasks, often leading to logical inconsistencies during"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O projeto visa mitigar alucinação e instabilidade no raciocínio complexo dos LLMs por meio de workflows estruturados e planejamento hierárquico.", "pagina": 2, "ancora": "aims to mitigate hallucination and instability in complex rea-"},
+      {"categoria": "outro", "descricao": "Volume de logs, métricas e traces (acima de 68 GB) excede muito o contexto dos LLMs, tornando impraticável e instável raciocinar sobre dados brutos.", "pagina": 5, "ancora": "of logs, metrics, and traces can exceed 68GB, far beyond the"},
+      {"categoria": "outro", "descricao": "Os resultados dos baselines reproduzidos podem apresentar leves desvios em relação às implementações originais, por diferenças de configuração experimental (ameaça à validade).", "pagina": 6, "ancora": "inal methods faithfully; however, the results may exhibit"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A geração de workflows por LLM pode falhar em produzir workflows precisos para TSGs complexos; avaliação limitou-se a regras simples e fica como trabalho futuro.", "pagina": 7, "ancora": "tem may struggle to produce accurate and effective work-"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A natureza estocástica dos LLMs exigiu repetir a geração de workflows em múltiplos testes para avaliar a variância dos resultados.", "pagina": 7, "ancora": "to account for the stochastic nature of LLMs. As"}
+    ],
+    "trabalhos_futuros": ["Melhorar a geração automática de workflows para TSGs complexos"],
+    "correcao_da_classificacao": "modelo_categoria estava nao_informado: o texto cita GPT-4o e DeepSeek-V3 como modelos de base (acesso não detalhado no texto). Fase (monitoramento/análise de causa raiz) e abordagem multiagente conferem."
+  },
+  {
+    "id": "E0435",
+    "modelos": [
+      {"nome": "gpt-4.1", "tamanho_ou_versao": "nao_informado", "acesso": "api_proprietaria"},
+      {"nome": "gpt-4.1-mini", "tamanho_ou_versao": "nao_informado", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Base de conhecimento hierárquica em linguagem natural (resumos de arquivo, diretório e repositório)", "Busca em duas fases (roteamento de repositório e localização top-down)", "Prompts com Chain-of-Thought", "GitHub Copilot v1.104 (extensão VS Code)", "Cursor v1.5", "UniXcoder", "GraphCodeBERT", "Pipeline de resumo multimodal de documentos do repositório"],
+    "avaliacao": {
+      "conjunto": "DNext: sistema industrial Java com 46 repositórios (microsserviços), 1,1 M de linhas de código e 87 tickets de bug (média de 7,2 arquivos defeituosos por ticket)",
+      "metricas": ["Pass@k", "Recall@k", "MRR", "tokens médios por consulta"],
+      "resultados": [
+        {"texto": "Localização de arquivos: Pass@10 de 0,82 e MRR de 0,50, contra Cursor (0,57; 0,27) e GitHub Copilot (0,61; 0,25)", "pagina": 5},
+        {"texto": "Roteamento de repositório: Pass@3 de 0,93 contra 0,91 (Cursor) e 0,82 (Copilot)", "pagina": 4},
+        {"texto": "Ablação: sem filtragem por diretório o MRR cai 54% e o consumo de tokens sobe 44% (37K para 108K)", "pagina": 5}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Janela de contexto finita do LLM impede compreender a base de código inteira, limitando abordagens RAG sobre código-fonte bruto em sistemas industriais.", "pagina": 2, "ancora": "the LLM’s finite context window, which prevents them from"},
+      {"categoria": "custo_recursos", "descricao": "Sem a filtragem hierárquica, o prompt cresce 44% em tokens, tornando a abordagem proibitivamente cara.", "pagina": 5, "ancora": "increase in prompt tokens, making it prohibitively expensive"},
+      {"categoria": "custo_recursos", "descricao": "A geração inicial da base de conhecimento é intensiva em computação (cerca de US$ 80 para o DNext); custo e agendamento de atualização crescem com o porte dos projetos.", "pagina": 7, "ancora": "non-negligible computational cost (≈$80 for DNext). In our"},
+      {"categoria": "outro", "descricao": "Avaliação feita em um único projeto industrial Java; generalização para outras linguagens e padrões arquiteturais (ex.: monolitos) ainda não foi validada.", "pagina": 7, "ancora": "on a single large-scale industrial Java project. Validating the"}
+    ],
+    "trabalhos_futuros": ["Algoritmos de agendamento para atualizar os resumos de forma eficiente e sustentável", "Validar a abordagem em outras linguagens (Python, Go) e arquiteturas (monolíticas)"],
+    "correcao_da_classificacao": "modelo_categoria estava nao_informado: o texto informa gpt-4.1 (todos os métodos baseados em LLM) e gpt-4.1-mini (construção da base, custo em dólares). Abordagem 'rag' é parcial: o método proposto não usa recuperação vetorial, e sim navegação por LLM sobre resumos hierárquicos em linguagem natural (RAG agêntico só aparece como baseline); tarefa 'outra' corresponde a localização de bugs."
+  },
+  {
+    "id": "E0450",
+    "modelos": [
+      {"nome": "GPT-5", "tamanho_ou_versao": "temperatura 0", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Palladio Component Model (PCM)", "RDSEFF e Performance Metric Properties (PMP)", "TeaStore (aplicação de microsserviços)", "Google Kubernetes Engine (GKE)", "Prompts baseados em papéis (role-based prompting)", "Grafo de dependência de carga de trabalho", "Plano Goal-Question-Metric (GQM)"],
+    "avaliacao": {
+      "conjunto": "TeaStore em GKE: cenário de 4 requisições (startPage, login, cartAdd, logout) a 20 req/s; 14 RDSEFFs de referência criados manualmente; 10 modelos gerados por operação (150 no total); baseline com LLM de passagem única",
+      "metricas": ["similaridade de Jaccard (LCS)", "% de correspondências perfeitas", "erro absoluto da média de CPU", "cobertura do intervalo", "nitidez (largura) do intervalo", "taxa de pré-preenchimento do questionário"],
+      "resultados": [
+        {"texto": "150 modelos comportamentais: Jaccard médio de 0,97 e 84,2% de correspondências perfeitas", "pagina": 6},
+        {"texto": "Pré-preenchimento automático de 76,1% dos itens do questionário; cobertura tipicamente acima de 85% nos passos webui e auth", "pagina": 6},
+        {"texto": "Intervalos 2,2 vezes mais nítidos que o baseline (1,59 ms contra 3,53 ms de largura média nos endpoints webui)", "pagina": 7}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O LLM pode confundir tempo de espera de chamada externa ao banco com tempo de CPU, superestimando demandas de endpoints de persistência.", "pagina": 6, "ancora": "The LLM estimating the PMPs could conflate"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Operações com demanda de CPU submilissegundo tendem a produzir estimativas menos acuradas e larguras de intervalo inconsistentes.", "pagina": 6, "ancora": "sub-millisecond CPU demand tend to yield less accurate"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Por depender de LLMs, o não determinismo pode introduzir aleatoriedade; mitigado com configuração fixa e múltiplas execuções independentes (ameaça à validade interna).", "pagina": 7, "ancora": "nondeterminism can introduce randomness. We mitigate this"},
+      {"categoria": "outro", "descricao": "Validade externa limitada pelo tamanho dos sistemas avaliados e pelo foco apenas em demanda de CPU.", "pagina": 7, "ancora": "External validity is limited by the size of evaluated systems"},
+      {"categoria": "outro", "descricao": "Outras dimensões de recurso (ex.: latência) não foram avaliadas e somente o GPT-5 foi testado.", "pagina": 8, "ancora": "(e.g., latency) were not assessed. Moreover, only GPT-5 was"}
+    ],
+    "trabalhos_futuros": ["Ampliar a aplicabilidade a outras aplicações de microsserviços", "Melhorar a estimativa de demandas de recurso muito pequenas", "Enriquecer os PMPs com justificativas explicativas (explicabilidade)"],
+    "correcao_da_classificacao": "modelo_categoria e abordagem estavam nao_informado: o texto informa GPT-5 (temperatura 0), em fluxo de trabalho de LLM com prompts baseados em papéis, entradas normalizadas e laço de realimentação com verificações determinísticas. Fase design_decomposicao (modelagem de desempenho em projeto inicial) confere."
+  },
+  {
+    "id": "E0465",
+    "modelos": [
+      {"nome": "GPT-4o", "tamanho_ou_versao": "nao_informado", "acesso": "api_proprietaria"},
+      {"nome": "GPT-4o-mini", "tamanho_ou_versao": "nao_informado", "acesso": "api_proprietaria"},
+      {"nome": "o1-preview", "tamanho_ou_versao": "nao_informado", "acesso": "api_proprietaria"},
+      {"nome": "neural-chat", "tamanho_ou_versao": "4,1 GB", "acesso": "aberto_local"},
+      {"nome": "Llama3.2", "tamanho_ou_versao": "2,0 GB", "acesso": "aberto_local"},
+      {"nome": "Outros modelos via Ollama (gemma2, qwen2.5, mistral, phi3.5, vicuna, granite3, etc.)", "tamanho_ou_versao": "1,6 a 5,4 GB", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Apache Kafka", "Ollama", "OpenAI API", "PostgreSQL", "Keycloak", "Nginx", "VueJS e backend Go/Gin", "Centrifugo (WebSocket)"],
+    "avaliacao": {
+      "conjunto": "DynaWrite (tutor gramatical em 6 microsserviços): triagem de 21 LLMs com 8 frases de aprendizes japoneses; depois 200 frases (100 com erro) para GPT-4o e neural-chat; testes de desempenho em MacBook Pro M2 Pro",
+      "metricas": ["precisão", "revocação", "F1", "falsos positivos e negativos", "uso do feedback (consistência, gradação, resolução)", "tempo médio de resposta, desvio-padrão e percentis"],
+      "resultados": [
+        {"texto": "F1 de 0,743 (GPT-4o) contra 0,735 (neural-chat); revocação 0,861 contra 0,820; precisão 0,654 contra 0,667", "pagina": 9},
+        {"texto": "Feedback utilizável em 59 de 87 verdadeiros positivos do GPT-4o (cerca de 68%) contra cerca de 7 de 59 do neural-chat (menos de 9%)", "pagina": 9},
+        {"texto": "Tempos de resposta dos dois modelos finais dentro dos limites para interação em tempo real e uso concorrente (valores apenas em figuras)", "pagina": 11}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Falsos positivos continuam sendo preocupação, pois a correção excessiva pode minar a confiança do aprendiz; é preciso refinar a confiabilidade da detecção automática.", "pagina": 11, "ancora": "the presence of false positives remains a concern, par-"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A capacidade de gerar feedback gradual e pedagogicamente útil varia muito entre modelos e ainda não é generalizada.", "pagina": 11, "ancora": "capacity is not yet widespread across models. In terms"},
+      {"categoria": "outro", "descricao": "O sistema cobre apenas parte dos LLMs disponíveis e não acompanha a rápida evolução de novos modelos.", "pagina": 12, "ancora": "First, the system offers only partial coverage of avail-"},
+      {"categoria": "custo_recursos", "descricao": "Modelos acessados pela API da OpenAI dependem de serviços pagos, podendo limitar o uso por instituições com restrição orçamentária.", "pagina": 12, "ancora": "depend on paid services, potentially limiting usabil-"},
+      {"categoria": "custo_recursos", "descricao": "Implantação local de modelos com Ollama exige hardware de alto desempenho (GPU), barreira para organizações pequenas e pesquisadores individuais.", "pagina": 12, "ancora": "demands high-performance hardware, including"},
+      {"categoria": "desempenho_latencia", "descricao": "Implantação em larga escala ainda exige melhorias de infraestrutura (monitoramento, balanceamento de carga, armazenamento otimizado) para garantir responsividade e estabilidade.", "pagina": 12, "ancora": "ment still requires substantial infrastructure enhance-"}
+    ],
+    "trabalhos_futuros": ["Migrar para orquestração com Kubernetes, com monitoramento e autoescalonamento", "Ampliar a cobertura de modelos e automatizar benchmarking", "Otimizar implantação local para dispositivos com poucos recursos e funcionamento offline"],
+    "correcao_da_classificacao": "Escopo duvidoso: o foco é avaliação dinâmica de escrita em inglês (domínio educacional); a arquitetura de microsserviços é apenas o substrato da aplicação e o LLM não é usado para projetar, implantar ou operar microsserviços. Sugere-se revisar a inclusão. Se mantido: fase orquestracao_implantacao é frágil (o estudo avalia LLMs em uma aplicação, não orquestração de microsserviços); abordagem nao_informado corresponde a uso direto de LLMs por prompt, com backends trocáveis via Kafka; a lista de modelos estava incompleta (21 modelos, entre OpenAI e Ollama)."
+  },
+  {
+    "id": "E0879",
+    "modelos": [
+      {"nome": "Llama-3.2 (backbone do ThinkFL, ajuste fino por reforço)", "tamanho_ou_versao": "3B", "acesso": "aberto_local"},
+      {"nome": "Qwen2.5 e Llama3 (backbones alternativos do ThinkFL)", "tamanho_ou_versao": "0,5B, 3B e 8B", "acesso": "aberto_local"},
+      {"nome": "Claude-3.5-Sonnet (baseline e oráculo para SFT)", "tamanho_ou_versao": "nao_informado", "acesso": "api_proprietaria"},
+      {"nome": "Qwen-2.5-Plus (baseline LLM)", "tamanho_ou_versao": "nao_informado", "acesso": "nao_informado"},
+      {"nome": "Qwen-2.5-Max (baseline LLM)", "tamanho_ou_versao": "nao_informado", "acesso": "nao_informado"},
+      {"nome": "Llama3.1 (baseline LLM)", "tamanho_ou_versao": "70B", "acesso": "nao_informado"},
+      {"nome": "DeepSeek-R1-Qwen (baseline LLM)", "tamanho_ou_versao": "32B", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["OpenRLHF v0.6.1.post1", "GRPO em múltiplos estágios", "Recursion-of-Thought (RoT)", "Dataset AIOPS 2022", "Sistema Train-Ticket (41 microsserviços)", "Servidor com 2 GPUs NVIDIA A800 de 80 GB", "Baselines CRISP, TraceContrast, TraceRank, MicroRank, RUN, Microscope, mABC, RCAgent"],
+    "avaliacao": {
+      "conjunto": "AIOPS 2022: e-commerce com 7 microsserviços, 44 pods e 6 nós, seis subconjuntos; generalização em Train-Ticket com 41 microsserviços e 10 tipos de falha injetados, sem retreinamento",
+      "metricas": ["Recall@1, 2, 3, 5 e 10", "MRR", "tempo de inferência por consulta"],
+      "resultados": [
+        {"texto": "Recall@1 médio 13,05% acima do Claude-3.5-Sonnet (melhor LLM baseline); MRR médio 10,08% acima", "pagina": 23},
+        {"texto": "Tempo médio de 3,40 s por tarefa, cerca de 673% mais rápido que o Qwen-2.5-Plus (segundo melhor) e ordens de grandeza abaixo de modelos pesados", "pagina": 25},
+        {"texto": "Train-Ticket sem retreino: Recall@1 de 61,23% contra 44,89% (mABC) e 41,33% (RCAgent); MRR de 76,32", "pagina": 31}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "custo_recursos", "descricao": "Métodos LLM anteriores usam modelos ultragrandes (70B ou mais) ou fechados, o que limita velocidade de inferência e custo, inviável quando falhas ocorrem a cada poucos minutos.", "pagina": 3, "ancora": "The models employed in these approaches are generally"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Durante o treinamento, LLMs leves ocasionalmente geraram informação alucinada ao encontrar dados desconhecidos (causas raiz fora do caminho de raciocínio ou repetidas), exigindo penalidade de alucinação.", "pagina": 19, "ancora": "we observed that lightweight LLMs occasionally"},
+      {"categoria": "outro", "descricao": "Desempenho depende de observabilidade de microsserviços (spans, traces, métricas) e é sensível à escala do sistema e à complexidade das falhas.", "pagina": 32, "ancora": "its sensitivity to system scale and fault complexity."},
+      {"categoria": "outro", "descricao": "Traces e invocações recursivas poderiam teoricamente exceder a janela de contexto; mitigado por consulta iterativa e limite de 20 rodadas de ferramenta.", "pagina": 32, "ancora": "such situations could theoretically occur; however, our framework was explicitly"},
+      {"categoria": "outro", "descricao": "A avaliação isola capacidades técnicas e não mede interação humana; estudo sistemático com mais SREs e incidentes reais ficou para trabalho futuro por restrição de recursos.", "pagina": 32, "ancora": "evaluation with a larger SRE cohort and real incident-management scenarios"},
+      {"categoria": "outro", "descricao": "Baselines reimplementados a partir dos artigos podem desviar levemente dos originais (ameaça à validade).", "pagina": 33, "ancora": "implementations may deviate slightly from the originals."},
+      {"categoria": "outro", "descricao": "Uso do arcabouço OpenRLHF: configurações padrão não totalmente alinhadas ao objetivo poderiam afetar o desempenho do treinamento.", "pagina": 33, "ancora": "could affect the final training performance."},
+      {"categoria": "outro", "descricao": "Definição simplificada de falha (latência acima de 100 vezes o normal), sem detecção de anomalias, pode perder falhas sutis ou introduzir ruído de rótulo.", "pagina": 33, "ancora": "any request whose latency exceeds 100 times the normal threshold"}
+    ],
+    "trabalhos_futuros": ["Estender modelos com raciocínio para recuperação automatizada em sistemas de microsserviços em execução", "Avaliação sistemática com coorte maior de SREs e cenários reais de gestão de incidentes", "Estender o ThinkFL a outros sistemas distribuídos com traces e métricas comparáveis"],
+    "correcao_da_classificacao": "modelo_categoria estava nao_informado: o texto informa backbones abertos ajustados localmente (Llama-3.2-3B principal; Qwen2.5-0.5B/3B e Llama3-8B) e baselines Claude-3.5-Sonnet, Qwen-2.5-Plus/Max, Llama3.1-70B e DeepSeek-R1-Qwen-32B; ou seja, 'ambos'. Fase, tarefa e abordagem (ajuste fino por reforço) conferem."
+  },
+  {
+    "id": "E0881",
+    "modelos": [
+      {"nome": "Qwen3 (cliente AutoEDA, ajuste fino supervisionado local)", "tamanho_ou_versao": "0,6B", "acesso": "aberto_local"},
+      {"nome": "gpt-4o (baselines de geração direta e ICL)", "tamanho_ou_versao": "nao_informado", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Model Context Protocol (MCP)", "Servidores MCP em microsserviços (síntese, posicionamento, CTS, roteamento)", "Tcl", "Synopsys Design Compiler", "Cadence Innovus", "FreePDK45", "Decodificação restrita por gramática", "CodeBLEU-Tcl (métrica estendida)"],
+    "avaliacao": {
+      "conjunto": "10 mil pares prompt-Tcl gerados por pipeline de benchmark; projetos RTL em Verilog e VHDL (b14, des, spi, s13207, s38584); fluxos de estágio único e multiestágio",
+      "metricas": ["CodeBLEU-Tcl", "BLEU", "tokens", "taxa de sucesso de execução"],
+      "resultados": [
+        {"texto": "CodeBLEU médio de 98,901 contra 9,961 do baseline de geração direta e 98,810 do baseline com ICL", "pagina": 5},
+        {"texto": "Média de 378 tokens contra 12.870 do ICL (redução de 97%) e 2.075 da geração direta (82%)", "pagina": 6},
+        {"texto": "Fluxo RTL-GDSII completo: 100% de sucesso de execução contra média de 37% do baseline com ICL", "pagina": 6}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "LLMs gerando Tcl produzem scripts sintática ou semanticamente inválidos por pouco treinamento de domínio, causando falhas na execução das ferramentas.", "pagina": 2, "ancora": "to limited domain-specific training, causing tool execution failures."},
+      {"categoria": "privacidade_seguranca", "descricao": "Depender de APIs externas gera risco de propriedade intelectual para empresas de semicondutores que lidam com projetos proprietários.", "pagina": 2, "ancora": "which pose intellectual property risks for semiconductor companies"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O protótipo com modelos fechados frequentemente falhou em produzir representações intermediárias válidas conforme o esquema do servidor, mesmo com engenharia de prompt.", "pagina": 3, "ancora": "models often failed to produce valid"},
+      {"categoria": "privacidade_seguranca", "descricao": "Usar APIs externas exigia transferir arquivos de projeto e ativos de PDK para fora da empresa, inaceitável em produção.", "pagina": 3, "ancora": "required transferring design files and PDK assets outside the enter-"},
+      {"categoria": "custo_recursos", "descricao": "O baseline com ICL depende de modelo fechado poderoso, caro e com preocupações de privacidade.", "pagina": 6, "ancora": "that is costly and raises privacy concerns. In contrast, AutoEDA"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Scripts do baseline com templates em contexto frequentemente contêm erros sutis de parâmetros, suficientes para falhar a execução; similaridade quase perfeita não garante executabilidade.", "pagina": 6, "ancora": "often contain subtle parameter errors. In the EDA domain, even"},
+      {"categoria": "outro", "descricao": "A ausência de benchmarks padronizados impede avaliação sistemática e comparação justa entre abordagens de automação de EDA com LLMs.", "pagina": 2, "ancora": "Third, the lack of standardized benchmarks makes systematic eval-"}
+    ],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": "O texto lido é a versão arXiv v2 (fev/2026), sem seção de limitações nem trabalhos futuros; os desafios listados são do campo e dos baselines, não limitações próprias. abordagem 'multiagente' é duvidosa: o sistema é um único agente cliente com servidores MCP determinísticos (cliente ajustado + ferramentas), mais adequado a ajuste_fino + agente com ferramentas. modelo_categoria aberto_local é parcial: Qwen3-0.6B local, mas os baselines usam gpt-4o (ambos). Domínio é automação de projeto de chips (EDA); 'microsserviços' descreve só o backend de servidores MCP, o que torna a pertinência ao escopo discutível."
+  },
+  {
+    "id": "E0882",
+    "modelos": [
+      {"nome": "Enterprise-LLM (modelo de raciocínio não divulgado, em nuvem privada)", "tamanho_ou_versao": "nao_informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Captura de tráfego HTTP (formato HAR)", "Agentes LLM (alinhamento semântico, intenção de asserção, geração de código)", "Filtragem determinística de ruído por regras", "Validação de dependências por consistência de valores", "Validação de caminhos de asserção", "Esquemas JSON e conjuntos permitidos para restringir saídas", "Implantação em nuvem privada"],
+    "avaliacao": {
+      "conjunto": "51 cenários de regressão industriais de uma grande empresa de internet (cinco séries, até mais de 300 requisições brutas por cenário) e implantação em produção por 9 meses (3.196 testes gerados)",
+      "metricas": ["Exact Match", "Partial Match", "taxa de acerto total", "tokens", "tempo de geração", "taxa de adoção", "usuários ativos mensais"],
+      "resultados": [
+        {"texto": "Taxa de acerto total de 98,0% (50/51), com 82,4% (42/51) de correspondência exata", "pagina": 12},
+        {"texto": "Média de 265 s por script e 42,6 mil tokens por caso (35,4 mil de entrada e 7,2 mil de saída)", "pagina": 13},
+        {"texto": "Produção: 3.196 testes gerados e 2.730 adotados (85,4%); economia de cerca de 30 pessoas-dia a cada duas semanas", "pagina": 14}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Geração de testes em passagem única sem restrições pode alucinar endpoints, parâmetros, campos ou asserções, produzindo testes executáveis porém irrelevantes, instáveis ou incorretos.", "pagina": 2, "ancora": "an unconstrained single-pass NL-to-test approach may hallucinate endpoints,"},
+      {"categoria": "custo_recursos", "descricao": "Enviar todas as requisições capturadas ao LLM aumenta o custo de tokens e dispersa o agente de alinhamento semântico, tornando-o menos estável.", "pagina": 6, "ancora": "increases token cost and may distract the semantic-"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O único caso incorreto mostra limite da ferramenta com padrões repetitivos e ruído extremo (mais de 300 requisições de fundo), que confundiram o alinhamento de passos.", "pagina": 12, "ancora": "reveals the tool’s limitations when facing Repetitive Patterns"},
+      {"categoria": "desempenho_latencia", "descricao": "A latência média de cerca de quatro minutos é maior que a de completação instantânea de código, embora considerada prática para geração de testes de integração.", "pagina": 14, "ancora": "an average latency of around four minutes is longer than instantaneous"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Em domínios com conteúdo muito dinâmico, a ferramenta gera a sequência de requisições, mas tem dificuldade de produzir asserções determinísticas precisas, forçando reescrita manual.", "pagina": 15, "ancora": "it struggles to generate precise, deterministic assertions for the rapidly changing data,"},
+      {"categoria": "outro", "descricao": "Com protocolos binários não padrão ou callbacks assíncronos, o módulo de remoção de ruído falha em isolar passos de negócio e os scripts são rejeitados (adoção de 0% a 30,8%).", "pagina": 15, "ancora": "denoising module fails to isolate valid business steps from the protocol overhead,"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O LLM é útil para interpretação semântica, mas pouco confiável para operações exatas; por isso essas tarefas foram delegadas a procedimentos determinísticos.", "pagina": 17, "ancora": "expected outcomes, but unreliable for exact operations."},
+      {"categoria": "outro", "descricao": "Resultados vêm de uma única implantação industrial; a validade externa permanece incerta e a aplicabilidade a capturas incompletas é desconhecida.", "pagina": 18, "ancora": "external validity of NL2Test remains uncertain."},
+      {"categoria": "privacidade_seguranca", "descricao": "Os dados não são públicos por conterem endpoints de serviço proprietários e dados empresariais potencialmente sensíveis; o modelo foi implantado em nuvem privada para isolar dados.", "pagina": 18, "ancora": "The data is not publicly available due to the inclusion of proprietary"}
+    ],
+    "trabalhos_futuros": ["Oráculos mais fortes para estados dinâmicos", "Integração mais profunda com CI/CD", "Estudar aplicabilidade com capturas incompletas e padrões de interação diferentes"],
+    "correcao_da_classificacao": "abordagem estava nao_informado: o texto descreve fluxo de trabalho baseado em agentes (alinhamento semântico, intenção de asserção, geração de código) combinado com validação determinística, ou seja, multiagente híbrido. O modelo é um 'Enterprise-LLM' não divulgado, implantado em nuvem privada (acesso nao_informado). Fase, tipo (relato de experiência) e tarefa conferem."
+  }
+]

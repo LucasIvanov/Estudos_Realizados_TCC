@@ -1,0 +1,454 @@
+@inproceedings{acmoa0001,
+  author = {Komal Sarda and Zakeya Namrud and Marin Litoiu and Larisa Shwartz and Ian Watts},
+  title = {Leveraging Large Language Models for the Auto-remediation of Microservice Applications: An Experimental Study},
+  year = {2024},
+  doi = {10.1145/3663529.3663855},
+  abstract = {Runtime auto-remediation is crucial for ensuring the reliability and efficiency of distributed systems, especially within complex microservice-based applications. However, the complexity of modern microservice deployments often surpasses the capabilities of traditional manual remediation and existing autonomic computing methods. Our proposed solution harnesses large language models (LLMs) to generate and execute Ansible playbooks automatically to address issues within these complex environments. Ansible playbooks, a widely adopted markup language for IT task automation, facilitate critical actions such as addressing network failures, resource constraints, configuration errors, and application bugs prevalent in managing microservices. We apply in-context learning on pre-trained LLMs using our custom-made Ansible-based remediation dataset, equipping these models to comprehend diverse remediation tasks within microservice environments. Then, these tuned LLMs efficiently generate precise Ansible scripts tailored to specific issues encountered, surpassing current state-of-the-art techniques with high functional correctness (95.45\%) and average correctness (98.86\%).},
+  note = {ACM DL via OpenAlex W4400484851}
+}
+
+@inproceedings{acmoa0002,
+  author = {Ahmed Saeed Alsayed and Hoa Khanh Dam and Chau Nguyen},
+  title = {MicroRec: Leveraging Large Language Models for Microservice Recommendation},
+  year = {2024},
+  doi = {10.1145/3643991.3644916},
+  abstract = {The increasing adoption of microservices in software development requires effective recommendation systems that guide developers to relevant microservices. In this paper, we introduce MicroRec, a novel microservice recommender framework which leverages insights from Stack Overflow posts and the power of Large Language Models (LLMs). MicroRec utilizes a dual-encoder architecture that combines contrastive learning and semantic similarity learning, allowing us to achieve robust and accurate retrieval and ranking of relevant posts based on user queries. Using LLMs, MicroRec builds up a deep understanding of both user queries and microservices through the information they provide (e.g., README files and Dockerfiles). Our empirical evaluations demonstrate significant improvements brought by MicroRec over the existing methods across a variety of performance metrics including MRR, MAP, and precision@k. In addition, the results returned by MicroRec were fourteen times more accurate than those provided by the existing recommendation tool on the widely-used Docker Hub platform.},
+  note = {ACM DL via OpenAlex W4400241944}
+}
+
+@inproceedings{acmoa0003,
+  author = {Fabio Martinelli and Francesco Mercaldo and Luca Petrillo and Antonella Santone},
+  title = {Security Policy Generation and Verification through Large Language Models: A Proposal},
+  year = {2024},
+  doi = {10.1145/3626232.3658635},
+  abstract = {The ability to manage and enforce security policies in a rapidly changing digital environment is vital. When enforcing and verifying policies on complex systems, it can be challenging for them to be understood by humans. Furthermore, updating access control rules or configurations that are translated from natural language documents might take considerable time and eventually cause errors and damage. It is crucial for the rules and configurations to be modified with care in order to prevent such mistakes. The aim of the following proposal is the design of a method to convert security policies written in natural language into a machine-understandable format that can easily be enforced, verified as well and understood by machines. To this end, we propose using advanced policy languages like XACML and Rego to translate security policies into formats that are automatically enforceable and verifiable by the system. In addition, this transformation will facilitate the implementation of security policies within modern application architectures including micro-services and cloud-native environments. Therefore, under its auspices, a framework that eases policy enforcement and minimizes human errors while ensuring conformity to safety standards set out shall be born out of this research proposal.},
+  note = {ACM DL via OpenAlex W4399477749}
+}
+
+@inproceedings{acmoa0004,
+  author = {Yongqi Han and Qingfeng Du and Ying Huang and Jiaqi Wu and Fulong Tian and Cheng He},
+  title = {The Potential of One-Shot Failure Root Cause Analysis: Collaboration of the Large Language Model and Small Classifier},
+  year = {2024},
+  doi = {10.1145/3691620.3695475},
+  abstract = {Failure root cause analysis (RCA), which systematically identifies underlying faults, is essential for ensuring the reliability of widely adopted microservice-based applications and cloud-native systems. However, manual analysis by simple rules faces significant burdens due to the heterogeneous nature of resource entities and the massive amount of observability data. Furthermore, existing approaches for automating RCA struggle to perform in-depth fault analysis without extensive fault labels. To address the scarcity of fault labels, we examine an extreme RCA scenario where each fault type has only one example (one-shot). We propose LasRCA, a framework for one-hot RCA in cloud-native systems that leverages the collaboration of the large language model (LLM) and the small classifier. In the training stage, LasRCA initially trains a small classifier based on one-shot fault examples. The small classifier then iteratively selects high-confusion samples and receives feedback on their fault types from LLM-driven fault labeling. These samples are applied to retrain the small classifier. In the inference stage, LasRCA performs a joint RCA through the collaboration of the LLM and small classifier, achieving a trade-off between effectiveness and cost. Experiment results on public datasets with heterogeneous nature and prevalent fault types show the effectiveness of LasRCA in one-shot RCA.},
+  note = {ACM DL via OpenAlex W4403537005}
+}
+
+@inproceedings{acmoa0005,
+  author = {Chen Wang and Tingzhou Yuan and Cancan Hua and Lu Chang and Xiao Yang and Zhimin Qiu},
+  title = {Integrating Large Language Models with Cloud-Native Observability for Automated Root Cause Analysis and Remediation},
+  year = {2025},
+  doi = {10.1145/3797161.3797213},
+  abstract = {Cloud-native systems based on microservices, containers, and serverless architectures present unprecedented challenges for observability and incident management. Traditional rule-based monitoring and manual root cause analysis are increasingly inadequate for handling the complexity and scale of modern distributed systems. This paper presents a novel framework that leverages large language models (LLMs) to enhance cloud-native observability, enabling automated root cause analysis and self-healing capabilities. Our system integrates OpenTelemetry-based telemetry collection with a domain-adapted LLM capable of performing multimodal analysis over metrics, logs, and traces. Through fine-tuning on operational data and chain-of-thought reasoning, the LLM generates explainable root cause hypotheses and actionable remediation plans. Experimental evaluation on public microservice datasets demonstrates that our approach reduces mean time to resolution (MTTR) by 84.2\% compared to rule-based methods, achieving 95\% F1-score in anomaly detection while maintaining low computational overhead. The system successfully automated 91\% of common incidents without human intervention, significantly improving service reliability and reducing operational burden.},
+  note = {ACM DL via OpenAlex W7137868871}
+}
+
+@inproceedings{acmoa0006,
+  author = {Jue Wang and Shuxiang Chen and Yu Liu and Yuan Deng and Lei Zhang and Yuanchang Fu and Bo Liu},
+  title = {TestGPT-Server: Automatically Testing Microservices with Large Language Models at ByteDance},
+  year = {2025},
+  doi = {10.1145/3696630.3728545},
+  abstract = {Despite the advantages of the microservice architecture, there is an urgent need for automated testing microservice APIs, ensuring that each API functions correctly and reliably without exhaustive manual effort. This paper introduces TestGPT-Server, a novel, fully automated testing system for microservice APIs developed and deployed at ByteDance, leveraging the capabilities of large language models (LLMs) to enhance test request generation and bug detection. TestGPT-Server utilizes an LLM-enhanced interface analyzer and a code analyzer to extract syntactic and semantic information of the API under test. Based on the extracted information, it employs a targeted request generator and a guided stochastic fuzzer to produce comprehensive test requests. After sending generated test requests to the API, an LLM-assisted response analyzer identifies potential service crashes, and an assertion miner automatically mines functional assertions to detect functional bugs. Deployed at ByteDance, the evaluation results demonstrate that TestGPT-Server is effective, achieving a 40.52\% improvement over existing test requests and identifying 50 crash bugs and 2 functional bugs across 14,366 microservice APIs, with minimal manual effort.},
+  note = {ACM DL via OpenAlex W4413267843}
+}
+
+@inproceedings{acmoa0007,
+  author = {Yongqian Sun and Tinghua Zheng and Xidao Wen and Weihua Kuang and Heng Liu and Shenglin Zhang and Chao Shen and Bo Wu and Dan Pei},
+  title = {A Multimodal Intelligent Change Assessment Framework for Microservice Systems Based on Large Language Models},
+  year = {2025},
+  doi = {10.1145/3696630.3728561},
+  abstract = {Frequent changes in large-scale online service systems often lead to failures, threatening system reliability. To overcome the limitations of existing techniques in erroneous change detection, failure triage, and root cause change analysis, this paper presents a multimodal intelligent change assessment framework based on large language models. Our framework integrates retrieval-augmented generation techniques and leverages unified representation of multimodal data, enhanced knowledge access, and domain-specific LLMs to automate the entire change management lifecycle. Experiments on two microservice system datasets show that our method outperforms state-of-the-arts in accuracy, efficiency, and minimizing manual intervention. Furthermore, SCELM has been operational for over 11 months in real world, reducing response and resolution times for erroneous changes by 90\%, significantly improving incident handling efficiency. This work provides a robust solution for change management and valuable insights into improving system stability and optimizing operational workflows.},
+  note = {ACM DL via OpenAlex W4413267884}
+}
+
+@inproceedings{acmoa0008,
+  author = {Gagan Somashekar and Rajat Kumar},
+  title = {Enhancing the Configuration Tuning Pipeline of Large-Scale Distributed Applications Using Large Language Models (Idea Paper)},
+  year = {2023},
+  doi = {10.1145/3578245.3585032},
+  abstract = {The performance of distributed applications implemented using microservice architecture depends heavily on the configuration of various parameters, which are hard to tune due to large configuration search space and inter-dependence of parameters. While the information in product manuals and technical documents guides the tuning process, manual collection of meta-data for all application parameters is laborious and not scalable. Prior works have largely overlooked the automated use of product manuals, technical documents and source code for extracting such meta-data. In the current work, we propose using large language models for automated meta-data extraction and enhancing the configuration tuning pipeline. We further ideate on building an in-house knowledge system using experimental data to learn important parameters in configuration tuning using historical data on parameter dependence, workload statistics, performance metrics and resource utilization. We expect productionizing the proposed system will reduce the total time and experimental iterations required for configuration tuning in new applications, saving an organization both developer time and money.},
+  note = {ACM DL via OpenAlex W4362489870}
+}
+
+@inproceedings{acmoa0009,
+  author = {Miriam Ugarte and Pablo Valle and José Antonio Parejo and Sergio Segura and Aitor Arrieta},
+  title = {ASTRAL: A Tool for the Automated Safety Testing of Large Language Models},
+  year = {2025},
+  doi = {10.1145/3713081.3731733},
+  abstract = {In this paper, we present ASTRAL, a tool that automates the generation and execution of test inputs (i.e., prompts) to evaluate the safety of Large Language Models (LLMs). ASTRAL consists of three microservice modules. The first is a test generator, which employs a novel black-box coverage criterion to create balanced and diverse unsafe test inputs across a wide range of safety categories and linguistic characteristics (e.g., different writing styles and persuasion techniques). Additionally, the test generator incorporates an LLM-based approach that leverages Retrieval-Augmented Generation (RAG), few-shot prompting strategies, and web browsing to produce up-to-date test inputs. The second module is the test executor, which runs the generated test inputs on the LLM under test. Finally, the test evaluator acts an oracle to assess the execution outputs to identify unsafe responses, enabling a fully automated LLM testing process.},
+  note = {ACM DL via OpenAlex W4411087241}
+}
+
+@inproceedings{acmoa0010,
+  author = {Lecheng Zheng and Zhengzhang Chen and Jingrui He and Haifeng Chen},
+  title = {MULAN: Multi-modal Causal Structure Learning and Root Cause Analysis for Microservice Systems},
+  year = {2024},
+  doi = {10.1145/3589334.3645442},
+  abstract = {Effective root cause analysis (RCA) is vital for swiftly restoring services, minimizing losses, and ensuring the smooth operation and management of complex systems. Previous data-driven RCA methods, particularly those employing causal discovery techniques, have primarily focused on constructing dependency or causal graphs for backtracking the root causes. However, these methods often fall short as they rely solely on data from a single modality, thereby resulting in suboptimal solutions. In this work, we propose Mulan, a unified multi-modal causal structure learning method designed to identify root causes in microservice systems. We leverage a log-tailored language model to facilitate log representation learning, converting log sequences into time-series data. To explore intricate relationships across different modalities, we propose a contrastive learning-based approach to extract modality-invariant and modality-specific representations within a shared latent space. Additionally, we introduce a novel key performance indicator-aware attention mechanism for assessing modality reliability and co-learning a final causal graph. Finally, we employ random walk with restart to simulate system fault propagation and identify potential root causes. Extensive experiments on three real-world datasets validate the effectiveness of our proposed method.},
+  note = {ACM DL via OpenAlex W4396758707}
+}
+
+@inproceedings{acmoa0011,
+  author = {Alessandro Cornacchia and Iliyas Alabdulaal and Ibraheem Saghier and Albaraa Mirdad and Omar Fayoumi and Marco Canini},
+  title = {Between Promise and Pain: The Reality of Automating Failure Analysis in Microservices with LLMs},
+  year = {2025},
+  doi = {10.1145/3725783.3764388},
+  abstract = {Large Language Models (LLMs) are increasingly explored as general-purpose assistants for infrastructure operations, helping automate tasks like querying data, analyzing logs, and suggesting fixes. In this paper, we consider the more general and ambitious problem of fully automating root cause analysis (RCA) in microservice systems, where LLMs must collect information, reason about it, and interact with the environment to detect, localize and resolve issues. Anecdotal evidence offers useful insights and partial solutions, but the broader challenge remains unresolved. We systematically evaluate multiple LLM agent architectures across a range of incident scenarios. We study how different tool-augmented agents perform, and shed light on common failure modes, including hallucinated reasoning paths and inefficient use of context. Our findings reveal both the promise and the limitations of current approaches, and point to concrete directions for more robust and effective use of LLMs in this domain.},
+  note = {ACM DL via OpenAlex W4415004580}
+}
+
+@inproceedings{acmoa0012,
+  author = {Yuan Li and Can Qu},
+  title = {Research on Lightweight Compression Algorithms and Deployment Optimization for Large Language Models on Mobile Terminals},
+  year = {2025},
+  doi = {10.1145/3745238.3745267},
+  abstract = {With the development of artificial intelligence technology, Large Language Models (LLMs) have made significant achievements in the field of natural language processing. However, their large model size and computational complexity limit their application on resource constrained mobile devices. In this study, LLM is lightweighted through quantisation, pruning, knowledge distillation and other techniques to reduce model size and computational complexity. Combined with microservice architecture and cross platform compatibility optimization, it achieves rapid deployment and efficient operation of LLM on mobile devices. The experimental results of this study indicate that the lightweight compression algorithm effectively reduces the model size, improves deployment performance, and enhances user experience. It is of great significance to promote the widespread application of LLM on mobile intelligent devices.},
+  note = {ACM DL via OpenAlex W4412789846}
+}
+
+@inproceedings{acmoa0013,
+  author = {Changhua Pei and Zexin Wang and Fengrui Liu and Zeyan Li and Yang Liu and Xiao He and Rong Kang and Tieying Zhang and Jianjun Chen and Jianhui Li and Gaogang Xie and Dan Pei},
+  title = {Flow-of-Action: SOP Enhanced LLM-Based Multi-Agent System for Root Cause Analysis},
+  year = {2025},
+  doi = {10.1145/3701716.3715225},
+  abstract = {In the realm of microservices architecture, the occurrence of frequent incidents necessitates the employment of Root Cause Analysis (RCA) for swift issue resolution. It is common that a serious incident can take several domain experts hours to identify the root cause. Consequently, a contemporary trend involves harnessing Large Language Models (LLMs) as automated agents for RCA. Though the recent ReAct framework aligns well with the Site Reliability Engineers (SREs) for its thought-action-observation paradigm, its hallucinations often lead to irrelevant actions and directly affect subsequent results. Additionally, the complex and variable clues of the incident can overwhelm the model one step further. To confront these challenges, we propose Flow-of-Action, a pioneering Standard Operation Procedure (SOP) enhanced LLM-based multi-agent system. By explicitly summarizing the diagnosis steps of SREs, SOP imposes constraints on LLMs at crucial junctures, guiding the RCA process towards the correct trajectory. To facilitate the rational and effective utilization of SOPs, we design an SOP-centric framework called SOP flow. SOP flow contains a series of tools, including one for finding relevant SOPs for incidents, another for automatically generating SOPs for incidents without relevant ones, and a tool for converting SOPs into code. This significantly alleviates the hallucination issues of ReAct in RCA tasks. We also design multiple auxiliary agents to assist the main agent by removing useless noise, narrowing the search space, and informing the main agent whether the RCA procedure can stop. Compared to the ReAct method's 35.50\% accuracy, our Flow-of-Action method achieves 64.01\%, meeting the accuracy requirements for RCA in real-world systems.},
+  note = {ACM DL via OpenAlex W4410636386}
+}
+
+@inproceedings{acmoa0014,
+  author = {Tian Guan},
+  title = {A Multi-Agent Coding Assistant for Cloud-Native Development: From Requirements to Deployable Microservices},
+  year = {2025},
+  doi = {10.1145/3795154.3795362},
+  abstract = {The rapid adoption of cloud-native architectures has created an urgent demand for automated development tools that can translate natural language requirements into deployable cloud-native microservices. While recent advances in large language models (LLMs) have enabled AI-assisted code generation, existing approaches predominantly focus on isolated code completion tasks rather than end-to-end software delivery. This paper presents CloudMAS, a multi-agent coding assistant framework that orchestrates specialized agents to transform user requirements into deployable cloud-native applications. Our system comprises six specialized agents: an Architect Agent for service decomposition and API design, three parallel Coder Agents specialized in backend, frontend, and infrastructure-as-code (IaC) generation respectively, a Tester Agent for automated test synthesis and execution, and an Ops Agent for container configuration and Kubernetes manifest generation. These agents are coordinated by a dedicated Orchestrator Agent that manages workflow execution and conflict resolution. We introduce a novel conflict resolution mechanism that enables agents to iteratively refine outputs through structured feedback loops. To address the lack of systematic benchmarks for end-to-end cloud-native development, we construct CloudDevBench, a publicly available evaluation dataset containing 50 real-world development tasks with associated test suites and deployment validation criteria. Experimental results demonstrate that CloudMAS achieves 92\% compilation success, 81\% test pass rate, and 84\% deployment success rate, substantially outperforming single-LLM and single-agent baselines across all metrics.},
+  note = {ACM DL via OpenAlex W7147701522}
+}
+
+@article{acmoa0015,
+  author = {Lingzhe Zhang and Yunpeng Zhai and Tong Jia and Chiming Duan and Siyu Yu and Jinyang Gao and Bolin Ding and Zhonghai Wu and Ying Li},
+  title = {ThinkFL: Self-Refining Failure Localization for Microservice Systems via Reinforcement Fine-Tuning},
+  year = {2026},
+  journal = {ACM Transactions on Software Engineering and Methodology},
+  doi = {10.1145/3789262},
+  abstract = {As modern microservice systems grow increasingly popular and complex—often consisting of hundreds or even thousands of interdependent components—they are becoming more susceptible to frequent and subtle failures. Ensuring system reliability therefore hinges on accurate and efficient failure localization. Traditional failure localization approaches based on small models lack the flexibility to adapt to diverse failure scenarios, while recent LLM-based methods suffer from two major limitations: they often rely on rigid invocation workflows that constrain the model’s ability to dynamically explore effective localization paths, and they require resource-intensive inference, making them cost-prohibitive for real-world deployment. To address these challenges, we explore the use of reinforcement fine-tuning to equip lightweight LLMs with reasoning and self-refinement capabilities, significantly improving the cost-effectiveness and adaptability of LLM-based failure localization. We begin with an empirical study to identify three key capabilities essential for accurate localization. Building on these insights, we propose a progressive multi-stage GRPO fine-tuning framework, which integrates a multi-factor failure localization grader and a recursion-of-thought actor module. The resulting model, ThinkFL , not only outperforms existing state-of-the-art LLMs and baseline methods in localization accuracy but also reduces end-to-end localization latency from minutes to seconds, demonstrating strong potential for real-world applications.},
+  note = {ACM DL via OpenAlex W4416888443}
+}
+
+@inproceedings{acmoa0016,
+  author = {Lingzhe Zhang and Tong Jia and Yunpeng Zhai and Leyi Pan and Chiming Duan and Minghua He and P. Xiao and Ying Li},
+  title = {Hypothesize-Then-Verify: Speculative Root Cause Analysis for Microservices with Pathwise Parallelism},
+  year = {2026},
+  doi = {10.1145/3786582.3786803},
+  abstract = {Microservice systems have become the backbone of cloud-native enterprise applications due to their resource elasticity, loosely coupled architecture, and lightweight deployment. Yet, the intrinsic complexity and dynamic runtime interactions of such systems inevitably give rise to anomalies. Ensuring system reliability therefore hinges on effective root cause analysis (RCA), which entails not only localizing the source of anomalies but also characterizing the underlying failures in a timely and interpretable manner. Recent advances in intelligent RCA techniques, particularly those powered by large language models (LLMs), have demonstrated promising capabilities, as LLMs reduce reliance on handcrafted features while offering cross-platform adaptability, task generalization, and flexibility. However, existing LLM-based methods still suffer from two critical limitations: (a) limited exploration diversity, which undermines accuracy, and (b) heavy dependence on large-scale LLMs, which results in slow inference. To overcome these challenges, we propose SpecRCA, a speculative root cause analysis framework for microservices that adopts a hypothesize-then-verify paradigm. SpecRCA first leverages a hypothesis drafting module to rapidly generate candidate root causes, and then employs a parallel root cause verifier to efficiently validate them. Preliminary experiments on the AIOps 2022 dataset demonstrate that SpecRCA achieves superior accuracy and efficiency compared to existing approaches, highlighting its potential as a practical solution for scalable and interpretable RCA in complex microservice environments.},
+  note = {ACM DL via OpenAlex W7118827999}
+}
+
+@inproceedings{acmoa0017,
+  author = {Lingzhe Zhang and Tong Jia and Yunpeng Zhai and Leyi Pan and Chiming Duan and Minghua He and Mengxi Jia and Ying Li},
+  title = {Agentic Memory Enhanced Recursive Reasoning for Root Cause Localization in Microservices},
+  year = {2026},
+  doi = {10.1145/3786583.3786853},
+  abstract = {As contemporary microservice systems become increasingly popular and complex—often comprising hundreds or even thousands of fine-grained, interdependent subsystems—they are experiencing more frequent failures. Ensuring system reliability thus demands accurate root cause localization. While many traditional graph-based and deep learning approaches have been explored for this task, they often rely heavily on pre-defined schemas that struggle to adapt to evolving operational contexts. Consequently, a number of LLM-based methods have recently been proposed. However, these methods still face two major limitations: shallow, symptom-centric reasoning that undermines accuracy, and a lack of cross-alert reuse that leads to redundant reasoning and high latency. In this paper, we conduct a comprehensive study of how Site Reliability Engineers (SREs) localize the root causes of failures, drawing insights from professionals across multiple organizations. Our investigation reveals that expert root cause analysis exhibits three key characteristics: recursiveness, multi-dimensional expansion, and cross-modal reasoning. Motivated by these findings, we introduce AMER-RCL, an agentic memory enhanced recursive reasoning framework for root cause localization in microservices. AMER-RCL employs the Recursive Reasoning RCL engine, a multi-agent framework that performs recursive reasoning on each alert to progressively refine candidate causes, while Agentic Memory incrementally accumulates and reuses reasoning from prior alerts within a time window to reduce redundant exploration and lower inference latency. Experimental results demonstrate that AMER-RCL consistently outperforms state-of-the-art methods in both localization accuracy and inference efficiency.},
+  note = {ACM DL via OpenAlex W7118847430}
+}
+
+@inproceedings{acmoa0018,
+  author = {Haoming Luo and Wanting Yang and Pengfei Chen},
+  title = {MicroGuard:Non-Intrusive Dynamic Analysis for Inter-Service Access Control of Microservices},
+  year = {2025},
+  doi = {10.1145/3755881.3755916},
+  abstract = {Cloud-native systems enable high-scalibility for application development and deployment with loosely coupled microservices that interact over the network, but they also introduce security risks, potentially leading to unauthorized inter-service access.To mitigate such risks, existing approaches rely on manual policy configuration or static code analysis.However, these methods are time-consuming for policy maintainance, require code avalibility and fail to support access control for hidden service invocations.To address these limitations, we propose MicroGuard, an access control system that automatically generates and enforces access control policies in microservices.During microservice development and testing, MicroGuard captures and analyzes inter-service communication packets to identify hidden runtime service invocations.MicroGuard leverages a bidirectional prefix tree (Trie) and pretrained language models to extract comprehensive access control policies.During execution of microservice systems, MicroGuard enforces these policies to detect and block unauthorized access requests.Our experimental results show that MicroGuard effectively captures and rejects all unauthorized attempts, introducing an average processing delay of only 2\% to the original response time of microservice systems.},
+  note = {ACM DL via OpenAlex W4415584129}
+}
+
+@inproceedings{acmoa0019,
+  author = {Lingzhe Zhang and Yunpeng Zhai and Tong Jia and Minghua He and Chiming Duan and Z. Liu and Bolin Ding and Yong Yang},
+  title = {E2E-REME: Towards End-to-End Microservices Auto-Remediation via Experience-Simulation Reinforcement Fine-Tuning},
+  year = {2026},
+  doi = {10.1145/3803437.3805206},
+  abstract = {Contemporary microservice systems continue to grow in scale and complexity, leading to increasingly frequent and costly failures. While recent LLM-based auto-remediation approaches have emerged, they primarily translate textual instructions into executable Ansible playbooks and rely on expert-crafted prompts, lacking runtime knowledge guidance and depending on large-scale general-purpose LLMs, which limits their accuracy and efficiency. We introduce End-to-End Microservice Remediation (E2E-MR), a new task that requires directly generating executable playbooks from diagnosis reports to autonomously restore faulty systems. To enable rigorous evaluation, we build MicroRemed, a benchmark that automates microservice deployment, failure injection, playbook execution, and post-repair verification. We further propose E2E-REME, an end-to-end auto-remediation model trained via experience-simulation reinforcement fine-tuning. Experiments on public and industrial microservice platforms, compared with nine representative LLMs, show that E2E-REME achieves superior accuracy and efficiency.},
+  note = {ACM DL via OpenAlex W7169513788}
+}
+
+@inproceedings{acmoa0020,
+  author = {Tong Zhou and Xin Peng and Jie Zhang and Chaofeng Sha and Chenxi Zhang and Zicheng Yuan and Senyu Xie},
+  title = {TraceLLM: Evaluating and Exploring Large Language Models on Trace Analysis in Microservice-based Web Applications},
+  year = {2026},
+  doi = {10.1145/3774904.3792164},
+  abstract = {Trace analysis is essential for understanding system behaviors, detecting anomalies, and diagnosing faults in complex microservice-based web applications. Existing trace analysis approaches face several challenges in industrial microservice-based systems, including high manual overhead, limited functionality, unfriendly interaction mechanisms, and difficulties in deployment and integration. The strong capabilities of large language models (LLMs) in natural language understanding, reasoning, and multi-task generalization provide new opportunities for a more intelligent and flexible trace analysis approach. However, the trace analysis capabilities of LLMs remain underexplored and underdeveloped. To bridge this gap, we conduct the first comprehensive evaluation on the trace analysis capabilities of LLMs. In particular, we construct the first instruction\&response benchmark dataset for trace analysis, named TraceBench. It involves a wide range of trace analysis tasks, allowing us to systematically evaluate the capabilities of LLMs in this area. Experimental results show that LLMs have potential in handling trace analysis tasks, but there leaves room for improvement. To this end, we propose TraceLLM, an approach that significantly enhances the capabilities of LLMs via fine-tuning, outperforming the open-source LLMs by 34.77\% on average in terms of accuracy, and outperforming the closed-source model by 21.66\% in the best case. The generalization and robustness of TraceLLM are also confirmed in our experiments. To the best of our knowledge, TraceLLM is the first LLM which is specialized for handling various types of trace analysis tasks. This work provides a foundation for future research to further explore the trace analysis capabilities of LLMs.},
+  note = {ACM DL via OpenAlex W7156065498}
+}
+
+@article{acmoa0021,
+  author = {Nicola Bena and Marco Anisetti and Ernesto Damiani and Alex Della Bruna and Chan Yeob Yeun and Claudio A. Ardagna},
+  title = {A Certification Scheme for Large Language Models-Based Applications},
+  year = {2026},
+  journal = {ACM Transactions on Intelligent Systems and Technology},
+  doi = {10.1145/3819077},
+  abstract = {The advent of Large Language Models (LLMs) is revolutionizing the design and deployment of modern applications, enabling intelligent, adaptive, and context-aware services across a wide range of domains. AI-driven services now coexist with legacy systems, microservices, and nanoservices, forming complex and evolving environments. While LLMs offer unprecedented capabilities, they also introduce new risks related to security, privacy, and ethics, especially due to their probabilistic nature and reliance on vast, often opaque, training sets. This paradigm shift calls for robust mechanisms to assess the non-functional behavior of LLM-based applications. In the last decades, assurance has emerged as a key strategy to assess the non-functional properties of complex distributed systems and applications. However, traditional assurance methods prove inadequate to assess LLM-based applications, while existing assurance approaches tailored to LLMs are still in their infancy. In this paper, we propose a multi-dimensional certification scheme for LLM-based applications that initially captures the broader context and dynamic behavior introduced by LLMs. To this aim, after proposing a taxonomy of LLM-based applications and discussing the current gaps in LLM assessment, we develop a certification process that accounts for the peculiarities of the different types of applications in the taxonomy. The certification process builds on a hypergraph that represents a specific behavior supporting the property to be certified and guides the corresponding evidence collection process. We experimentally evaluate our scheme using an LLM-based application that implements an assessment process for cloud systems.},
+  note = {ACM DL via OpenAlex W7162493690}
+}
+
+@inproceedings{acmoa0022,
+  author = {Jarett Forzano and Omar Almatov and Langston Nashold and Nikil Ravi and Orestes Kassian},
+  title = {Valkyrie: A Microservice-Based Framework for Scalable Evaluation of AI Agents},
+  year = {2026},
+  doi = {10.1145/3786335.3813231},
+  note = {ACM DL via OpenAlex W7162113567}
+}
+
+@inproceedings{acmoa0023,
+  author = {Fengxi Gao},
+  title = {Research on Key Technologies of Intelligent Review Based on Large Language Model Business Scenarios},
+  year = {2025},
+  doi = {10.1145/3773365.3773367},
+  abstract = {It has a significant advantage in terms of foundation accumulation and strategic alignment. Since 2023, it has begun the construction of large-scale application of artificial intelligence, possessing two levels of intelligent computing centers and high-quality sample libraries. By 2025, the platform will be upgraded to meet the requirements of the company's digitalization work conference for strengthening the application of artificial intelligence, reflecting the concept of "unified planning across the entire network". It covers a wide range and has powerful functions, building six intelligent agents, covering multiple fields such as enterprise management, laws and regulations, and portal information, supporting various input and output methods such as natural language and voice, and possessing functions such as multi-round conversations, image recognition, and dynamic prompt word libraries, precisely aligning with different business needs. The technology is advanced and compliant and reliable, following the State Grid's digitalization architecture and unified data model, using microservices and middle platform technologies, developed based on multiple mature technology stacks, ensuring stable and efficient operation. The benefits are significant, enhancing compliance operation, information circulation, management decision-making and work efficiency, strengthening the safety awareness of all staff, facilitating digital transformation, and enhancing core competitiveness.},
+  note = {ACM DL via OpenAlex W4417494833}
+}
+
+@article{acmoa0024,
+  author = {Yiyi Lu and Hoi Ian Au and Junyao Zhang and Jingyu Pan and Guanglei Zhou and Yiting Wang and Jingwei Sun and Ang Li and Jianyi Zhang and Hai Li and Yiran Chen},
+  title = {AutoEDA: Enabling EDA Flow Automation through Microservice-Based LLM Agents},
+  year = {2026},
+  journal = {ACM Transactions on Design Automation of Electronic Systems},
+  doi = {10.1145/3842675},
+  abstract = {Electronic Design Automation (EDA) remains heavily reliant on tool command language (Tcl) scripting to drive complex RTL-to-GDSII flows. This scripting-based paradigm is labor-intensive, error-prone, and difficult to scale across large design projects. Recent advances in large language models (LLMs) suggest a new paradigm of natural language–driven automation. However, existing EDA efforts remain limited and face key challenges, including the absence of standardized interaction protocols and dependence on external APIs that introduce privacy risks. We present AutoEDA , a framework that leverages the Model Context Protocol (MCP) to support natural-language construction and execution of evaluated RTL-to-GDSII design flows. AutoEDA combines a locally fine-tuned intent-to-IR client with stage-level MCP tools and deterministic server procedures for validation, template rendering, artifact management, execution, and report collection. We further contribute a benchmark generation pipeline for diverse EDA scenarios and extend CodeBLEU with Tcl-specific enhancements for domain-aware script-fidelity evaluation. Empirical results show that AutoEDA achieves up to 9.9 × higher CodeBLEU than the direct-generation baseline while reducing token usage by approximately 97\% compared with in-context learning. Our evaluation focuses on the reliability layer of natural-language EDA automation: generating executable Tcl flows that preserve stage dependencies and produce reports for downstream timing, area, power, and routing analysis. It does not claim closed-loop QoR optimization or industrial sign-off quality.},
+  note = {ACM DL via OpenAlex W4417163103}
+}
+
+@inproceedings{acmoa0025,
+  author = {Dominik Scheinert and Alexander Acker and Thorsten Wittkopp and Soeren Becker and Hamza Yous and Karnakar Reddy and Ibrahim Farhat and Hakim Hacid and Odej Kao},
+  title = {Beyond Microservices: Testing Web-Scale RCA Methods on GPU-Driven LLM Workloads},
+  year = {2026},
+  doi = {10.1145/3777911.3800637},
+  abstract = {Large language model (LLM) services have become an integral part of search, assistance, and decision-making applications. However, unlike traditional web or microservices, the hardware and software stack enabling LLM inference deployment is of higher complexity and far less field-tested, making it more susceptible to failures that are difficult to resolve. Keeping outage costs and quality of service degradations in check depends on shortening mean time to repair, which in practice is gated by how quickly the fault is identified, located, and diagnosed. Automated root cause analysis (RCA) accelerates failure localization by identifying the system component that failed and tracing how the failure propagated. Numerous RCA methods have been developed for traditional services, using request path tracing, resource metric and log data analysis. Yet, existing RCA methods have not been designed for LLM deployments that present distinct runtime characteristics. In this study, we evaluate the effectiveness of RCA methods on a best-practice LLM inference deployment under controlled failure injections. Across 24 methods—20 metric-based, two trace-based, and two multi-source—we find that multi-source approaches achieve the highest accuracy, metric-based methods show fault-type-dependent performance, and trace-based methods largely fail. These results reveal that existing RCA tools do not generalize to LLM systems, motivating tailored analysis techniques and enhanced observability, for which we formulate guidelines.},
+  note = {ACM DL via OpenAlex W7155363704}
+}
+
+@inproceedings{acmoa0026,
+  author = {RENAN ALVES and Danyllo Wagner Albuquerque and GUILLERMO RODRIGUEZ and Jorge Andres Diaz-Pace and Mirko Perkusich and Kyller Gorgônio and Ângelo Perkusich},
+  title = {Do LLMs Agree on Microservice Decompositions? A Multi–Model Study from Textual Requirements},
+  year = {2026},
+  doi = {10.1145/3748522.3780005},
+  note = {ACM DL via OpenAlex W7164016109}
+}
+
+@inproceedings{acmoa0027,
+  author = {Peyman Yazdanian and Yan Liu and Zheng Li},
+  title = {Complexity-Ranked Iterative Refactoring from Microservices to LLM-based Multi-Agent Systems},
+  year = {2026},
+  doi = {10.1145/3803437.3805531},
+  abstract = {Retail supply chain management is increasingly reliant on complex SaaS-based microservice systems (MS). While integrating LLM-powered agents offers a significant opportunity for intent-based orchestration, the transition from deterministic microservices to non-deterministic Multi-Agent Systems (MAS) lacks a structured migration path and risks severe system instability. In this paper, we propose a systematic refactoring methodology that prioritizes service migration based on quantified complexity criteria. As the architecture evolves, we embed Quality Assurance (QA)-based regression analysis inline to ensure functional parity between legacy service logic and probabilistic agentic reasoning. To safeguard against logic failures, our framework incorporates a Human-in-the-loop (HITL) mechanism that resolves decision-making gaps when agent outputs violate predefined QA invariants. We evaluated our approach on a supply chain benchmark of 9 microservices with 13 APIs. Our results reveal that complexity-ranked refactoring improves consistency, latency, and cost by 2\%, 21\%, and 23\% over random migration, and by 6\%, 25\%, and 31\% over reverse-ranked order migration, respectively. Furthermore, this ranked approach minimizes rollbacks and human interventions. This work contributes a robust process for containing agentic non-determinism within microservice boundaries through continuous QA alignment and strategic human intervention.},
+  note = {ACM DL via OpenAlex W7169575574}
+}
+
+@inproceedings{acmoa0028,
+  author = {Amirkia Rafiei Oskooei and S. Selcan Yukcu and Mehmet Cevheri Bozoglan and Mehmet S. Aktaş},
+  title = {Natural Language Summarization Enables Multi-Repository Bug Localization by LLMs in Microservice Architectures},
+  year = {2026},
+  doi = {10.1145/3786181.3788726},
+  abstract = {Bug localization in multi-repository microservice architectures is challenging due to the semantic gap between natural language bug reports and code, LLM context limitations, and the need to first identify the correct repository. We propose reframing this as a natural language reasoning task by transforming codebases into hierarchical NL summaries and performing NL-to-NL search instead of cross-modal retrieval. Our approach builds context-aware summaries at file, directory, and repository levels, then uses a two-phase search: first routing bug reports to relevant repositories, then performing top-down localization within those repositories. Evaluated on DNext, an industrial system with 46 repositories and 1.1M lines of code, our method achieves Pass@10 of 0.82 and MRR of 0.50, significantly outperforming retrieval baselines and agentic RAG systems like GitHub Copilot and Cursor. This work demonstrates that engineered natural language representations can be more effective than raw source code for scalable bug localization, providing an interpretable repository → directory → file search path, which is vital for building trust in enterprise AI tools by providing essential transparency.},
+  note = {ACM DL via OpenAlex W4417144684}
+}
+
+@inproceedings{acmoa0029,
+  author = {Rensi Chen and Ziming Chen and Yueqi Tian},
+  title = {Building a Generative AI Comment Review System for Content Compliance},
+  year = {2025},
+  doi = {10.1145/3772326.3774720},
+  abstract = {With the rapid development of online social platforms, compliance review of comment content faces unprecedented challenges. Efficient and accurate review mechanisms are crucial for maintaining a healthy online environment. This study proposes and implements an intelligent comment review system based on generative AI technology, utilising deep learning models to achieve content comprehension and violation identification. Employing a distributed microservices architecture, the system integrates the BERT-Large pre-trained model for semantic comprehension. It further combines XGBoost and GPT-3.5 to achieve precise identification of non-compliant content and generate moderation recommendations. Experimental results demonstrate the system's stable performance when processing large-scale comment datasets, achieving an accuracy rate of 94.8\%. In practical social platform applications, it can process over 10 million comments daily. Implementation outcomes reveal a 62.5\% reduction in manual review costs, a 400\% increase in processing efficiency, and significantly enhanced detection accuracy for spam and harmful content. This provides efficient and reliable technical support for online content governance.},
+  note = {ACM DL via OpenAlex W7115726059}
+}
+
+@inproceedings{acmoa0030,
+  author = {Yanfeng Deng and Xiang Li},
+  title = {Construction of a Generative AI Interactive Teaching Platform for Art Education},
+  year = {2025},
+  doi = {10.1145/3788910.3789031},
+  abstract = {The fast progress of artificial intelligence technology creates exciting new possibilities for art education. This paper presents an analysis of current art education practices and requirements and proposes the development of a generative AI interactive teaching platform. It helps with artistic creation, giving feedback right away and planning personal learning pathways. Improved conditional generative adversarial networks and diffusion model algorithms are employed by the platform, combined with microservice architecture design, to enable efficient artistic style transfer and creative guidance to be realised. The experimental results show that the platform makes it much quicker for students to learn and improves the quality of the work they produce, especially for those who are less strong at the start. A practical model and technical pathway for AI-assisted art education is provided by the research findings, and the development of an open and inclusive art education ecosystem is supported.},
+  note = {ACM DL via OpenAlex W7130534381}
+}
+
+@inproceedings{acmoa0031,
+  author = {Tao Wen and Guangdong Li},
+  title = {Interaction Design and Implementation of Digital Humans Based on Generative AI},
+  year = {2026},
+  doi = {10.1145/3801438.3802734},
+  abstract = {To establish a digital human interaction system maintaining high consistency across semantic, motion, facial expression, and speech dimensions, this research explores three dimensions: multimodal semantic understanding, conditional generative modeling, and real-time system implementation. This forms an end-to-end interaction chain spanning "perception-semantics-generation-rendering." A cross-modal Transformer fusion model was developed to derive unified semantic vectors. A diffusion-based conditional generation network was employed to reconstruct temporally coherent lip-sync and facial expressions. A Transformer-based autoregressive structure generated full-body 3D motion sequences aligned with semantic and prosodic rhythms. Concurrently, the speech generation module maintained synchronized associations between voice timbre, prosody, and motion through style vector and rhythm feature constraints. The system implements multimodal streaming inference and real-time frontend rendering under a microservices architecture, forming a deployable online interactive format. Experiments on 2,000 multimodal paired samples demonstrate a semantic-motion alignment score of 86.4\%, lip-sync error below 0.38, and end-to-end interaction latency maintained within the real-time range of 184 ms. Analysis indicates that the unified multimodal semantic vector and rhythm coupling mechanism plays a crucial role in enhancing generative consistency. The cross-module asynchronous inference structure effectively reduces system latency and enhances deployment stability, providing a reliable technical pathway for ensuring continuity and naturalness in digital human interactions under complex input conditions.},
+  note = {ACM DL via OpenAlex W7208783384}
+}
+
+@inproceedings{acmoa0032,
+  author = {Cyrus Rahgoshay and Nicolas Gaffiero and Patrick Sauvageau and Maxim Parisee and Jaeeun Cho and Alessandro Bernardi},
+  title = {From Brief to Scene: Agentic AI for Asset Production at Ubisoft},
+  year = {2026},
+  doi = {10.1145/3819990.3820033},
+  abstract = {We present an end-to-end agentic AI pipeline for 3D asset production at Ubisoft, spanning three stages: creative brief analysis, intelligent asset discovery, and scene layout assembly. Building on the USD microservices infrastructure we presented at DigiPro 2022, we describe the intelligence layer that now sits on top of it. A workflow automation platform (N8N) with a ComfyUI image generation pipeline converts meeting transcripts and creative briefs into structured asset casting lists with concept previz imagery in minutes. A YOLO-World open-vocabulary detection and CLIP-based semantic search pipeline retrieves matching assets from a library of over 30k production-indexed USD assets—each embedded across six viewpoints—in under a second. An AI agent connected to Blender via the Model Context Protocol (MCP) populates a scene with retrieved assets through natural language direction. Applied primarily to rapid prototyping and placeholder population for in-development content, this pipeline reduces pre-production asset work from days to minutes, freeing creative directors, VFX supervisors, and layout artists to focus their time on the decisions that require genuine craft.},
+  note = {ACM DL via OpenAlex W7167336429}
+}
+
+@misc{acmoa0033,
+  author = {Andila Asim and Nour Alí},
+  title = {Simulation Approaches for Supporting Microservice Architectures: A Systematic Review},
+  year = {2026},
+  booktitle = {ACM Transactions on Software Engineering and Methodology},
+  doi = {10.1145/3816152},
+  abstract = {Microservice Architecture (MSA) has become a dominant architectural style due to its scalability, modularity, and resilience. However, evaluating and optimising MSA systems remains complex, particularly in performance assessment, architectural decision-making, and system behaviour analysis. Simulation has been explored as a technique to address these challenges, yet a comprehensive synthesis of its applications, methodologies, and effectiveness in MSA research is lacking. This Systematic Literature Review (SLR) follows Kitchenham’s guidelines to investigate how simulation has been applied to MSA research, addressing 11 research questions, covering aspects such as the motivations for using simulation, architectural decisions it supports, quality attributes analysed, modelling techniques used, validation methods, and available simulation tools. After conducting a systematic search across four major digital libraries, 68 primary studies were selected for data extraction and analysis. The findings reveal persistent gaps in areas such as migration support, security and fault propagation modelling, and real-world validation with datasets. They highlight the need for more realistic and adaptive simulation frameworks that integrate authentic artefacts, support runtime calibration, and explore emerging opportunities such as LLM-assisted modelling. These directions establish an agenda for advancing simulation as a proactive capability in microservice system design and resiliency.},
+  note = {ACM DL via OpenAlex W7162079223}
+}
+
+@inproceedings{acmoa0034,
+  author = {郑明卓 and Guoquan Wu and Jinbo Zhang and Jun Wei and Wei Chen and Jiaxin Zhu and Zheheng Liang},
+  title = {FaultWeave: Bounded Resilience Testing with Failure Diagnosis Capability for Microservice Applications},
+  year = {2026},
+  doi = {10.1145/3803437.3805257},
+  abstract = {Microservice architecture has become the de-facto standard for developing cloud-native applications, yet its complex inter-service dependencies make systems highly fragile to cascading failures. Resilience testing, which validates system behavior by injecting various faults, is therefore critical to improve the robustness of target systems. We present FaultWeave, a practical and effective resilience testing framework with failure diagnosis capability for microservice applications. Based on the small scope hypothesis, Fault-Weave designs an efficient fault space exploration technique which incrementally explores fault combinations up to a bounded depth, taking full advantage of previous fault injection results to speed up test execution and reduce redundant test scenarios. This incremental strategy naturally identifies Minimal Failure Sets (MFS)—the smallest fault combinations that trigger resilience failures—which provide structured differential profiles for LLM-assisted failure diagnosis. Industrial deployment on an enterprise-level cloud-native application (containing 512 microservices) at a large power grid company in China over three months discovered 237 resilience vulnerabilities. The evaluation demonstrates significant improvements in testing efficiency and discovered resilience failures compared to existing manual practices.},
+  note = {ACM DL via OpenAlex W7169584359}
+}
+
+@inproceedings{acmoa0035,
+  author = {Komal Sarda and Honggeun Ji and Amr M. Zaki and Ian Watts and Larisa Shwartz and Marin Litoiu},
+  title = {Leveraging LLMs for Alert Summarization and Mitigation Plan Generation},
+  year = {2026},
+  doi = {10.1145/3803437.3805255},
+  abstract = {Site Reliability Engineers (SREs) face growing challenges in maintaining resilient cloud systems, as large-scale microservice deployments generate continuous streams of logs, metrics, traces, and alerts. Alerts are critical for Root Cause Analysis (RCA), but their volume often causes fatigue, fragmented context, and delayed fault resolution. Existing approaches rarely produce actionable recovery steps or semantic summaries. We propose Agentic Incident Mitigation (AIM), an adaptive, LLM-driven framework that unifies multimodal data to generate concise alert summaries, RCA insights, and executable mitigation plans. AIM further uses mitigation plans as prompts for code-generation LLMs to produce remediation scripts, employing in-context learning with adaptive prompt selection to improve reasoning and output quality without costly fine-tuning. In an empirical study comparing cloud-hosted (GPT-4o) and on-premise models, adaptive prompting improved RCA accuracy and mitigation quality by 7–10\% across ROUGE and cosine similarity metrics while reducing token cost. Using Task Completion Rate, TCR, we found that LLM-generated playbooks achieved 71.9\% task completion, though binary remediation success was 25\%, with dataset characteristics affecting reliability. AIM transforms raw alerts into interpretable RCA narratives and executable actions, establishing a human-in-the-loop, AI-guided, privacy-preserving paradigm for intelligent cloud fault management.},
+  note = {ACM DL via OpenAlex W7169503155}
+}
+
+@inproceedings{acmoa0036,
+  author = {Yann Wiesinger and Marcus Engelhardt and Roman Laas},
+  title = {Leveraging Low-Parameter LLMs for Self-Healing in Kubernetes-Based Container Orchestration},
+  year = {2026},
+  doi = {10.1145/3788550.3794882},
+  abstract = {The growing complexity of runtime management in containerized clusters makes manual fault debugging time-consuming and costly. Self-healing aims to automate fault detection and recovery. A recent approach is to use large language models (LLMs), but most existing systems rely on large proprietary models with high computational or service costs. This paper investigates the feasibility of using low-parameter, on-premise LLMs for self-healing of containerized applications in Kubernetes clusters. Our proposed prototype leverages prompt chaining by splitting failure management tasks into root cause analysis and auto-remediation prompts, where each prompt is augmented with in-context examples. We allow the LLM to iteratively refine its output based on cluster feedback until remediation execution and recovery are successful. Evaluated on a microservice benchmark system with 15 real-time faults, our prototype achieves 96.67\% overall accuracy. Results show that prompt chaining and iterative refinement significantly improve recovery effectiveness, while in-context learning yields limited benefit.},
+  note = {ACM DL via OpenAlex W7169794169}
+}
+
+@article{acmoa0037,
+  author = {Farnaz Behrang and Zhizhou Zhang and Georgian-Vlad Saioc and Peng Liu and Milind Chabbi},
+  title = {DR.FIX: Automatically Fixing Data Races at Industry Scale},
+  year = {2025},
+  journal = {Proceedings of the ACM on Programming Languages},
+  doi = {10.1145/3729265},
+  abstract = {Data races are a prevalent class of concurrency bugs in shared-memory parallel programs, posing significant challenges to software reliability and reproducibility. While there is an extensive body of research on detecting data races and a wealth of practical detection tools across various programming languages, considerably less effort has been directed toward automatically fixing data races at an industrial scale. In large codebases, data races are continuously introduced and exhibit myriad patterns, making automated fixing particularly challenging. In this paper, we tackle the problem of automatically fixing data races at an industrial scale. We present Dr.Fix , a tool that combines large language models (LLMs) with program analysis to generate fixes for data races in real-world settings, effectively addressing a broad spectrum of racy patterns in complex code contexts. Implemented for Go—the programming language widely used in modern microservice architectures where concurrency is pervasive and data races are common— Dr.Fix seamlessly integrates into existing development workflows. We detail the design of Dr.Fix and examine how individual design choices influence the quality of the fixes produced. Over the past 18 months, Dr.Fix has been integrated into developer workflows at Uber demonstrating its practical utility. During this period, Dr.Fix produced patches for 224 (55\%) from a corpus of 404 data races spanning various categories; 193 of these patches (86\%) were accepted by more than a hundred developers via code reviews and integrated into the codebase.},
+  note = {ACM DL via OpenAlex W4411260330}
+}
+
+@inproceedings{acmoa0038,
+  author = {Junwei Zhou and Yuyang Gao and Cheng Tan and Yanchao Yang and Jianwen Xiang},
+  title = {Poster: GLog: Self-Evolving Log Anomaly Type Prediction via Instruction-Tuned LLM and Clustering},
+  year = {2025},
+  doi = {10.1145/3719027.3760727},
+  abstract = {Log anomaly detection is critical for maintaining system reliability and observability in complex cloud and microservice environments. However, existing methods often remain limited to binary classification, struggle to adapt to dynamic log patterns, and suffer from semantic loss due to log parsing. To address these challenges, we propose GLog, an end-to-end framework that enables dynamic anomaly type prediction without requiring manual type labels. GLog first fine-tunes instruction-tuned large language models using normal/abnormal labels to achieve high-accuracy anomaly detection on raw, unparsed log sequences. It then clusters the detected anomalies to automatically generate pseudo anomaly type labels and descriptions, which are further used for second-stage fine-tuning, enabling the model to predict specific anomaly types with interpretable outputs. By leveraging full log semantics and dynamically updating its anomaly type repository, GLog reduces manual annotation costs and adapts to evolving system behaviors in large-scale environments.},
+  note = {ACM DL via OpenAlex W4416549612}
+}
+
+@article{acmoa0039,
+  author = {Haozhen You and Zhen Dong and Jingjing Wang and Qiang Li and Xin Peng},
+  title = {Industrial Practice of LLM-Based Test Case Carving and Assertion Generation (Experience Paper)},
+  year = {2026},
+  journal = {Proceedings of the ACM on software engineering.},
+  doi = {10.1145/3832099},
+  abstract = {Enterprise regression testing for microservice systems is often constrained by incomplete or outdated documentation. In practice, QA engineers frequently rely on real execution traffic to reconstruct business scenarios; however, turning raw traffic into replayable regression tests with stable validation logic remains labor-intensive and error-prone. This paper presents NL2Test, an end-to-end approach and tool that generates executable API regression tests from (i) a natural-language scenario description and (ii) a traffic capture recorded while executing the scenario. NL2Test addresses two coupled tasks: test case carving, which extracts a minimal replayable request sequence and reconstructs data dependencies so that dynamic values are bound from their responses rather than hard-coded; and assertion generation, which produces assertions aligned with business intent while avoiding non-deterministic fields and hallucinated paths. To improve reliability, NL2Test uses LLMs for semantic interpretation and constrained code synthesis, and uses deterministic algorithms for request filtering, dependency confirmation via value consistency, and assertion-path validation. We evaluate NL2Test on 51 industrial regression scenarios extracted from a large consumer-facing Internet company. NL2Test achieves an exact-match rate of 82.4\% (42/51), and produces a functionally usable draft in 98.0\% (50/51) of scenarios when allowing minor post-edits. In a 9-month production deployment starting in March 2025, NL2Test generated 3,196 test cases with an overall code adoption rate of 85.4\%. These results indicate that traffic-grounded generation with deterministic guardrails can substantially reduce manual effort while improving regression automation in complex microservice environments.},
+  note = {ACM DL via OpenAlex W7171708620}
+}
+
+@inproceedings{acmoa0040,
+  author = {Kaiqi Ding and Zijian Song and Kaigui Bian},
+  title = {Few-shot Multimodal Anomaly Detection via Dynamic Intra-modal Sparsity Attention and Quality-aware Cross-modal Fusion in Microservice System},
+  year = {2026},
+  doi = {10.1145/3770854.3780304},
+  abstract = {The dynamic nature of microservice architectures necessitates robust few-shot anomaly detection (AD) systems to prevent cascading failures. However, current multimodal approaches remain inadequate for cold-start scenarios due to their dependence on extensive training data. The fundamental challenge in few-shot AD lies in two critical aspects: (1) effective feature extraction from intra-modalities, and (2) the alignment of heterogeneous multimodal representations, particularly the distribution discrepancy between discrete token embeddings from logs and continuously evolving representations from traces and metrics. To overcome these challenges, we present FuseGuard, an LLM-enhanced framework that pioneers quality-aware multimodal fusion for few-shot AD. First, our intra-modal feature extraction employs a Dynamic Sparse Correlation Attention mechanism for metrics, Spatio-temporal Encoding for traces, and LLM-enhanced semantic-frequency encoding for logs, enabling adaptive representation of time-evolving patterns. Second, we introduce hierarchical cross-modal alignment via token projection, layer-wise distillation, and consistency learning to preserve modality-specific features while enabling effective knowledge transfer. Finally, a quality-aware fusion mechanism dynamically weights modalities based on uncertainty estimation. Evaluated on three open-source platforms (MSDS, GAIA, TrainTicket) and a production system, FuseGuard's few-shot capability outperforms SOTA by 19.69\%-77.07\% F1-score across four datasets.},
+  note = {ACM DL via OpenAlex W7172002014}
+}
+
+@inproceedings{acmoa0041,
+  author = {Elias Binder and Xiaozhou Li and Andrea Janes},
+  title = {An Agent-Based Approach to Automating Software Performance Testing (Work In Progress Paper)},
+  year = {2026},
+  doi = {10.1145/3777911.3801107},
+  abstract = {Performance testing is essential for contemporary software systems because it ensures reliability and user satisfaction (while keeping operational costs under control). Conventional performance testing activities still require expert knowledge, laborious scripting, and substantial time investment within modern DevOps workflows. Recent advances in generative and agentic AI create the opportunity to automate these processes. This work-in-progress paper explores the use of agentic AI to support end-to-end automation of software performance testing. We present an initial prototype that coordinates multiple specialized agents to extract contextual information from existing project artifacts, generate realistic performance test scenarios, execute tests using an established performance testing framework, and provide structured interpretations of the resulting metrics. We report early results from exploratory case studies of microservice-based systems from the DeathStarBench benchmark suite, which suggest that agentic workflows can autonomously produce executable performance tests and meaningful performance reports with limited human intervention, even when available context is incomplete or partially misleading. Such results illustrate the feasibility of agent-based performance testing and motivate a broader research agenda on AI-augmented performance engineering.},
+  note = {ACM DL via OpenAlex W7155403704}
+}
+
+@inproceedings{acmoa0042,
+  author = {Afonso Ferreira and Cleber Zanchettin and Rômulo César Dias de Andrade and Byron Leite Dantas Bezerra},
+  title = {The Di2Win Document Intelligence Platform},
+  year = {2025},
+  doi = {10.1145/3704268.3748679},
+  abstract = {We present the Di2Win Document Intelligence Platform (DIP). This modular AI-driven pipeline transforms raw document images --- captured by scanners or mobile phones --- into structured data and business actions in a single pass. The system comprises five loosely-coupled micro-services: (1) image-quality verification using a contrast-invariant model that flags blur, skew, and illumination issues above 100 ms per page; (2) document classification via a Transformer-base model with layout embeddings, delivering top-k types with calibrated confidence; (3) information extraction through i) Dilbert, a multimodal Token-Layout-Language model fine-tuned on weakly-labeled forms or ii) Delfos, a Large Language Model Mixture of Experts fine-tuned with well-defined prompts; (4) DataDrift, a powerful rules engine to avoid inconsistent outputs concerning the business process; and (5) process automation orchestrated by a Business Process Model Notation (BPMN) plus a Robot Process Automation (RPA) engine that routes results to databases, APIs, or human-review queues. All AI components are orchestrated through a messaging service to control the information flow, and the application exposes REST/gRPC endpoints to communicate with outside consumers. This enables the hot-swapping of models without downstream code changes by plugging a new message consumer into the messaging system. This also provides horizontal scalability since to increase the application throughput, we only need to add new AI engine consumers to the messaging system. Deployed in banking, insurance, and healthcare, the Di2Win DIP has processed more than 30 million pages, reducing average handling time by 79\% and re-keying errors by 86 \%, speeding up the workflows up to ten times. Our DocEng demonstration allows attendees to upload documents, observe live quality and confidence dashboards, and edit extracted fields with immediate feedback to the active-learning loop.},
+  note = {ACM DL via OpenAlex W4413756808}
+}
+
+@inproceedings{acmoa0043,
+  author = {Xiarun Chen and Weiping Wen and Chenglin Xie and Jiaxing Xu},
+  title = {SAGA: Detecting Business Logic Flaws by Aligning Documentation and Codebase},
+  year = {2026},
+  doi = {10.1145/3813822.3813855},
+  abstract = {As software architectures shift toward microservices and frontend-backend decoupling, traditional automated auditing tools suffer from a critical blind spot: semantic business logic flaws. Specifically, vulnerabilities such as Insecure Direct Object References (IDOR) remain elusive to Static Application Security Testing (SAST) because they require understanding implicit ownership contexts rather than explicit data flows. Similarly, emerging Large Language Model (LLM) auditing tools, while improving on code comprehension, typically operate under the assumption that the implementation reflects the correct design. This leads to missed vulnerabilities when the implementation diverges from the intended business rules, or conversely, when the code faithfully implements a design that inherently violates global security primitives.},
+  note = {ACM DL via OpenAlex W7204954183}
+}
+
+@inproceedings{acmoa0044,
+  author = {Du Y and Shangyue Yang},
+  title = {System for Omni-modal AI No-code Generation Technology-Driven Library Personalized Services},
+  year = {2026},
+  doi = {10.1145/3802607.3802630},
+  abstract = {Addressing the structural contradiction between “standardized supply” and “differentiated demand” in academic libraries, this study proposes a personalized service system architecture driven by omni-modal AI no-code generation technology. Integrating microservice architecture and value co-creation theory, the research constructs a six-layer loosely-coupled technical framework and explores the implementation of trillion-parameter large language models for reader intent parsing and automated code generation. Based on scenario modeling methodology, three demand hierarchies—basic, advanced, and innovative—are identified, with freshman academic orientation serving as a prototype to validate technical feasibility. At the theoretical level, the study reveals the intrinsic mechanism of readers’ transformation from service recipients to co-creative producers, proposes a five-stage progressive implementation pathway, and facilitates librarians’ transition toward “AI application curators.” This solution provides a theoretical framework and practical paradigm for resolving resource constraints and constructing a self-growing service ecosystem, thereby expanding the application domain of artificial intelligence in library science.},
+  note = {ACM DL via OpenAlex W7155604299}
+}
+
+@inproceedings{acmoa0045,
+  author = {Francesco De Rose and Francesco Dattola and Catia Grazioso and Pasquale Iaquinta and Miriam Iusi and Simona De Leo and Martina Francesca Maiorano and Francesco Pelle and Ivana Pellegrino and Giorgio Veltri and Mario Cannataro and Chiara Zucco},
+  title = {SupportAI: A Multimodal AI Platform for Clinical Decision Support},
+  year = {2026},
+  doi = {10.1145/3807503.3817441},
+  abstract = {Healthcare digitalization demands platforms capable of integrating heterogeneous biomedical data and delivering AI-powered clinical decision support at scale [1, 2]. The SupportAI project, funded by the Italian National Recovery and Resilience Plan (PNRR) through the Tech4You program (grant ECS 00000009, Spoke 6, Line B, Project 2.1), addresses this challenge through a comprehensive modular platform that unifies real-time clinical data integration, advanced 3D imaging, generative AI assistance, and collaborative tools within a standards-compliant architecture. The platform’s core architectural innovation is the embedding of Retrieval-Augmented Generation (RAG) directly within live HL7 FHIR R4 and DICOM infrastructure. Unlike offline RAG systems that operate on pre-exported or periodically updated datasets, SupportAI queries the Microsoft FHIR Server and Orthanc PACS at inference time, ensuring AI-generated responses always reflect the patient’s current multimodal record with full traceability to FHIR resource IDs and DICOM study UIDs. Additional contributions include Fourier frequency-domain imaging for anomaly detection beyond the spatial domain, an AI-assisted 3D bioprinting pipeline converting DICOM studies into patient-specific STL anatomical models, and a Jitsi-based telecollaboration infrastructure for multidisciplinary remote consultation. The platform comprises seven interconnected microservices: a Multimodal Data Source Module with automated ETL pipelines and GDPR pseudonymization; a FHIR Server organizing clinical information via RESTful APIs; an Orthanc PACS for DICOMweb-compatible image access; an Advanced 3D Imaging Module with GPU-accelerated Cornerstone3D rendering; a 3D Bioprinting Module supporting AI-assisted MONAI segmentation and manual VTK workflows for STL generation; an AI Module implementing LangChain-orchestrated generative assistance grounded in live clinical records; and a Collaboration Module providing Jitsi-based video consultation in virtual 3D laboratory environments. Security is enforced through TLS 1.3, OAuth 2.0/OpenID Connect, and role-based access control. Technical validation at Technology Readiness Level 6 was conducted using Apache JMeter with 10 concurrent virtual users. Results demonstrate platform robustness across all modules. 3D imaging visualization, AI segmentation, and FHIR patient reads achieved sub-15 ms mean response times; the 3D bioprinting pipeline completed end-to-end within minutes even for complex studies; and the generative chat pipeline averaged 23,629 ms, consistent with GPT-4-class deployments under equivalent context complexity. All eight tested configurations achieved a 0.00\% error rate under concurrent load. Static code analysis (SonarQube) on the full 1,214k-line codebase achieved Quality Gate: Passed with zero open security issues. Functional correctness was confirmed through complete User Acceptance Testing across all modules and four representative clinical scenarios: 3D imaging and bioprinting, generative AI clinical assistance, AI-assisted image segmentation, and telecollaboration. Physician evaluators reported substantially increased trust in AI outputs due to transparent source attribution, and post-segmentation manual correction requirements were markedly reduced compared to purely manual workflows. These results confirm the technical feasibility of unified multimodal biomedical data integration within a standards-compliant clinical AI platform and establish SupportAI as a solid foundation for AI-powered decision support targeting personalized, accessible healthcare.},
+  note = {ACM DL via OpenAlex W7171514606}
+}
+
+@inproceedings{acmoa0046,
+  author = {Xin Tang and Dongxue Bao and Lin Shi and Jiaying Li and Zihao Zhu and Yulin Wong and Kaili Wei},
+  title = {Architecture Design and Implementation Exploration of a Neural Machine Translation System for China-Malaysia Cross-Cultural Communication},
+  year = {2026},
+  doi = {10.1145/3838457.3838550},
+  abstract = {In response to language barriers in China–Malaysia cross-cultural communication under the “Belt and Road” initiative, as well as challenges faced by Malay as a low-resource language in machine translation—such as scarce parallel corpora and insufficient model generalization—this paper designs a neural machine translation (NMT) system architecture that integrates multimodal input and transfer learning techniques. First, the agglutinative characteristics of the Malay language are analyzed. Second, based on the Transformer architecture, an improved scheme incorporating learnable positional encoding and a hybrid attention mechanism is proposed. Then, to address the issue of data scarcity, a dual-path optimization strategy combining pivot-language translation, back-translation-based data augmentation, and transfer learning is developed. Finally, a highly available deployment solution is designed using a front-end/back-end separated microservices architecture. At present, the basic microservices framework has been established, core components of the improved Transformer model have been developed, and preliminary corpus selection has been completed. The proposed architecture demonstrates a clear technical pathway in addressing key challenges such as multimodal input adaptation and low-resource language modeling. The improved model is expected to achieve a 2–3 point increase in BLEU score on the Chinese–Malay test set. This design can provide a reference for the development of similar low-resource machine translation systems.},
+  note = {ACM DL via OpenAlex W7213227404}
+}
+
+@inproceedings{acmoa0047,
+  author = {Esther Hahyeon Kim and Antheas Kapenekakis and Bent Thomsen and Dragoș Ionescu and Michele Albano and Søren Kejser Jensen},
+  title = {Green Architectural Reconstruction: Bridging the Gap Between Code Efficiency and Sustainable Design},
+  year = {2026},
+  doi = {10.1145/3774748.3795873},
+  abstract = {As the carbon footprint of the Information and Communication Technology (ICT) sector continues to grow, Sustainability is increasingly recognized as a critical non-functional requirement in software engineering. While existing research predominantly focuses on Green Code, which targets implementation-level optimizations, such micro-level improvements can be undermined by architectural inefficiencies. This vision paper articulates the concept of Green Architectural Reconstruction, advocating a shift from performance-centric code optimization to energy-centric architectural reasoning. To address structural inefficiencies that cannot be resolved at the implementation level, we propose an LLM-driven method to reverse-engineer legacy software architectures and support architectural reasoning about energy-related design trade-offs. Specifically, we explore how AI-assisted architectural distillation can identify architectural energy anti-patterns (e.g., over-provisioned or overly chatty microservices) and inform refactoring decisions toward more sustainable designs. We outline a research roadmap and an experimental framework for architectural energy analysis, providing a conceptual basis for defining architectural energy metrics and guiding future empirical validation. By positioning energy efficiency as a first-class architectural concern, this work contributes a foundation for future research on sustainability-aware software architecture.},
+  note = {ACM DL via OpenAlex W7212075439}
+}
+
+@misc{acmoa0048,
+  author = {Marcel Meyer and Sascha Kaltenpoth and Henrik Albers and Kevin Zalipski and Oliver Müller},
+  title = {TS-Arena -- A Live Forecast Pre-Registration Platform},
+  year = {2025},
+  booktitle = {arXiv (Cornell University)},
+  doi = {10.1145/3770855.3817515},
+  abstract = {Time Series Foundation Models (TSFMs) are transforming the field of forecasting. However, evaluating them on historical data is increasingly difficult due to the risks of train-test sample overlaps and temporal overlaps between correlated train and test time series. To address this, we introduce TS-Arena, a live forecasting platform that shifts evaluation from the known past to the unknown future. Building on the concept of continuous benchmarking, TS-Arena evaluates models on future data. Crucially, we introduce a strict forecasting pre-registration protocol: models must submit predictions before the ground-truth data physically exists. This makes test-set contamination impossible by design. The platform relies on a modular microservice architecture that harmonizes and structures data from different sources and orchestrates containerized model submissions. By enforcing a strict pre-registration protocol on live data streams, TS-Arena prevents information leakage offers a faster alternative to traditional static, infrequently repeated competitions (e.g. the M-Competitions). First empirical results derived from operating TS-Arena over one year of energy time series demonstrate that established TSFMs accumulate robust longitudinal scores over time, while the continuous nature of the benchmark simultaneously allows newcomers to demonstrate immediate competitiveness. TS-Arena provides the necessary infrastructure to assess the true generalization capabilities of modern forecasting models. The platform and corresponding code are available at https://ts-arena.live/.},
+  note = {ACM DL via OpenAlex W7117339541}
+}
+
+@inproceedings{acmoa0049,
+  author = {Marcel Meyer and Sascha Kaltenpoth and Henrik Albers and Kevin Zalipski and Oliver Müller},
+  title = {TS-Arena -- A Live Forecast Pre-Registration Platform},
+  year = {2026},
+  doi = {10.1145/3770855.3817515},
+  abstract = {Time Series Foundation Models (TSFMs) are transforming the field of forecasting. However, evaluating them on historical data is increasingly difficult due to the risks of train-test sample overlaps and temporal overlaps between correlated train and test time series. To address this, we introduce TS-Arena, a live forecasting platform that shifts evaluation from the known past to the unknown future. Building on the concept of continuous benchmarking, TS-Arena evaluates models on future data. Crucially, we introduce a strict forecasting pre-registration protocol: models must submit predictions before the ground-truth data physically exists. This makes test-set contamination impossible by design. The platform relies on a modular microservice architecture that harmonizes and structures data from different sources and orchestrates containerized model submissions. By enforcing a strict pre-registration protocol on live data streams, TS-Arena prevents information leakage offers a faster alternative to traditional static, infrequently repeated competitions (e.g. the M-Competitions). First empirical results derived from operating TS-Arena over one year of energy time series demonstrate that established TSFMs accumulate robust longitudinal scores over time, while the continuous nature of the benchmark simultaneously allows newcomers to demonstrate immediate competitiveness. TS-Arena provides the necessary infrastructure to assess the true generalization capabilities of modern forecasting models. The platform and corresponding code are available at https://ts-arena.live/.},
+  note = {ACM DL via OpenAlex W7196943735}
+}
+
+@inproceedings{acmoa0050,
+  author = {Henrik Barestrand and Axel Kärnebro and Richa Upadhyay and Jonathan L. Summers and Cagatay Yilmaz},
+  title = {A Modular Digital Twin Framework for Waste Heat Recovery and Workload Orchestration in Data Centres},
+  year = {2026},
+  doi = {10.1145/3765611.3815066},
+  abstract = {Data centres consumed roughly 2 \% of European electricity in 2024, rising to approximately 3 \% within the EU alone (International Energy Agency, 2025). Demand is projected to grow a further 70 \% by 2030, yet nearly all input energy is dissipated as heat that is seldom recovered. The EU Energy Efficiency Directive (2023/1791) now mandates waste heat reporting for facilities above 500 kW of installed IT capacity, but reporting alone does not deliver heat to nearby buildings or district networks. Doing so requires linked monitoring and control across weather forecasts, building demand, the cooling plant, and IT workload. This paper presents the software architecture of a modular digital twin platform that integrates these four domains, evaluated at a laboratory-scale liquid-cooled pilot at the RISE ICE Datacenter. Heat to workload coordination today runs through policy-based planning rules, with a numerical optimiser variant under development. Developed within the EU Horizon Europe HEATWISE project, the platform is built from a pipeline of Julia and Go microservices behind a reactive web dashboard. Its contributions are architectural: a server-authoritative reactive model shared across all connected operators via WebSockets; a deployment split that withholds hardware credentials from simulation containers, so what-if analysis cannot reach pumps, fans, or valves; an in-process Model Context Protocol (MCP) server that gives AI agents the same state view as human operators; and a centralised MQTT bridge for all hardware communication. Each model in the pipeline (weather forecasting, building heat demand, cooling loop simulation, workload–heat coordination) occupies a replaceable service slot behind a defined HTTP contract (endpoints and schemas), so that site-specific models can be substituted without altering the platform. The platform is deployed at the RISE ICE Datacenter in Luleå, Sweden, with ZutaCore HyperCool two-phase direct-to-chip cooling across blade servers and thermal load emulators. Prior characterisation on Open Compute Project (OCP) servers reached up to 90 \% liquid-side heat capture at full load [13], and the project targets an Energy Reuse Factor (ERF) of 95 \% or above pending system-level measurement.},
+  note = {ACM DL via OpenAlex W7165371736}
+}

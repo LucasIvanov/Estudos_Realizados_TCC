@@ -1,0 +1,692 @@
+[
+ {
+  "id": "E0670",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0671",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Gestão O-RAN por intenções; sem LLM/microsserviços substantivos"
+ },
+ {
+  "id": "E0672",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fine-tuning GPT-2 servido via FastAPI/Docker; microsserviços tangencial"
+ },
+ {
+  "id": "E0673",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0674",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0675",
+  "d": "D",
+  "r": "CI-1",
+  "n": "RCA híbrido com raciocínio LLM em Kubernetes; microsserviços implícitos"
+ },
+ {
+  "id": "E0676",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0677",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0678",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0679",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Agentes LLM, contexto Kubernetes/service mesh; vínculo com microsserviços limítrofe"
+ },
+ {
+  "id": "E0680",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Segurança de microsserviços sem componente LLM/IA generativa"
+ },
+ {
+  "id": "E0681",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0682",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey arquitetural sobre descoberta de serviços 6G; estudo secundário"
+ },
+ {
+  "id": "E0683",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Autoscaler para servir LLMs em Kubernetes (llm-d); limítrofe"
+ },
+ {
+  "id": "E0684",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Decomposição funcional em engenharia de sistemas; não microsserviços"
+ },
+ {
+  "id": "E0685",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0686",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Modelagem UML de microsserviços sem LLM"
+ },
+ {
+  "id": "E0687",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0688",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0689",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Position paper sobre evolução orientada a serviços da IA; sem microsserviços"
+ },
+ {
+  "id": "E0690",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0691",
+  "d": "D",
+  "r": "AGENTIC",
+  "n": "Multiagente AIOps cloud-native; LLM não explícito"
+ },
+ {
+  "id": "E0692",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0693",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0695",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0696",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0697",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Word2Vec+BiLSTM em logs de microsserviços; sem LLM"
+ },
+ {
+  "id": "E0698",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Gradient boosting para risco de canary; IA tradicional"
+ },
+ {
+  "id": "E0699",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0700",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0701",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM só para classificar intenção; microsserviços não substantivos"
+ },
+ {
+  "id": "E0702",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0703",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Gestão de issues em microsserviços sem LLM"
+ },
+ {
+  "id": "E0704",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Agentes LLM para exploração de arquitetura; microsserviços não explícitos"
+ },
+ {
+  "id": "E0707",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Microsserviços sem componente LLM/IA generativa"
+ },
+ {
+  "id": "E0708",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0709",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Claude prevê pods para autoscaling Kubernetes; microsserviços implícitos"
+ },
+ {
+  "id": "E0710",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Agentes LLM que reutilizam APIs corporativas; arquitetura modular limítrofe"
+ },
+ {
+  "id": "E0711",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0712",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0713",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0714",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Autoencoders de grafo em microsserviços de borda; sem LLM"
+ },
+ {
+  "id": "E0715",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Rastreamento causal de multiagentes LLM; sem microsserviços"
+ },
+ {
+  "id": "E0716",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Sistema médico em microsserviços com modelos NLP; LLM incerto"
+ },
+ {
+  "id": "E0717",
+  "d": "D",
+  "r": "AGENTIC",
+  "n": "Estado de agentes de IA em Kubernetes; LLM não explícito"
+ },
+ {
+  "id": "E0718",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0719",
+  "d": "D",
+  "r": "CI-1",
+  "n": "RCA com LLM Qwen+LoRA em sistemas distribuídos; microsserviços implícitos"
+ },
+ {
+  "id": "E0720",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Processo de identificação de microsserviços sem IA"
+ },
+ {
+  "id": "E0721",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Pipelines DataOps com ML; microsserviços só como detalhe"
+ },
+ {
+  "id": "E0722",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Orquestração declarativa de serving de LLMs em Kubernetes; limítrofe"
+ },
+ {
+  "id": "E0723",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0724",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0725",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0726",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0727",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0728",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0729",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0730",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0731",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Microsserviços Spring Boot sem LLM"
+ },
+ {
+  "id": "E0732",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0733",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Código de microsserviços via DDD sem LLM"
+ },
+ {
+  "id": "E0734",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0735",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Assistentes LLM no SDLC; microsserviços não abordados"
+ },
+ {
+  "id": "E0736",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes de IA em CI/CD; sem microsserviços nem LLM explícito"
+ },
+ {
+  "id": "E0737",
+  "d": "D",
+  "r": "AGENTIC",
+  "n": "Agentic AI para orquestração de serviços 6G; LLM/microsserviços incertos"
+ },
+ {
+  "id": "E0738",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0739",
+  "d": "E",
+  "r": "CE-5",
+  "n": "GPT-4 consumido em app médica; arquitetura event-driven tangencial"
+ },
+ {
+  "id": "E0740",
+  "d": "E",
+  "r": "CE-5",
+  "n": "GenAI em migração on-prem para nuvem; sem microsserviços"
+ },
+ {
+  "id": "E0741",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Política de difusão para migração de serviços; sem LLM"
+ },
+ {
+  "id": "E0742",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0744",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLM gera políticas de segurança Kubernetes; manifestos, limítrofe"
+ },
+ {
+  "id": "E0745",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Provisionamento de segurança por intenções; sem LLM"
+ },
+ {
+  "id": "E0746",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Llama ajustado para SLI/SLO em serviços cloud-native; limítrofe"
+ },
+ {
+  "id": "E0747",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0748",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLMs ajustados geram network policies de contêineres; limítrofe"
+ },
+ {
+  "id": "E0749",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Aprendizado contrastivo para RCA em microsserviços; sem LLM"
+ },
+ {
+  "id": "E0750",
+  "d": "D",
+  "r": "CI-1",
+  "n": "GNN e IA generativa (não LLM) para anomalias em microsserviços"
+ },
+ {
+  "id": "E0751",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0752",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0753",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Plataforma ASR em microsserviços sem LLM"
+ },
+ {
+  "id": "E0754",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLM gera Terraform (IaC); microsserviços não explícitos"
+ },
+ {
+  "id": "E0755",
+  "d": "E",
+  "r": "CE-4",
+  "n": "ML clássico para falhas; microsserviço só implementação"
+ },
+ {
+  "id": "E0756",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0757",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0758",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0759",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0760",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0761",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0762",
+  "d": "E",
+  "r": "CE-4",
+  "n": "ML para predição de garbage collection em Kubernetes"
+ },
+ {
+  "id": "E0763",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0764",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0765",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Modelo pré-treinado em logs de Spark/nuvem; sem microsserviços"
+ },
+ {
+  "id": "E0766",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0767",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Modelagem orientada a aspectos de MSA sem IA"
+ },
+ {
+  "id": "E0768",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0769",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0770",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0771",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Critérios ISO para cloud-native sem LLM"
+ },
+ {
+  "id": "E0772",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0773",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Padrões IEEE para agentes LLM; sem microsserviços"
+ },
+ {
+  "id": "E0775",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Temporal Fusion Transformer em métricas para VPA"
+ },
+ {
+  "id": "E0776",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Agentes FinOps em orquestração cloud para cargas LLM; limítrofe"
+ },
+ {
+  "id": "E0777",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0778",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0779",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0780",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0781",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0782",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0783",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Políticas de elasticidade cloud-native sem LLM"
+ },
+ {
+  "id": "E0784",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0785",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0786",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0787",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ },
+ {
+  "id": "E0788",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM apenas explica análise forense; plug-in trivial em Kubernetes"
+ },
+ {
+  "id": "E0789",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sem relação substantiva entre LLM/IA generativa e microsserviços"
+ }
+]

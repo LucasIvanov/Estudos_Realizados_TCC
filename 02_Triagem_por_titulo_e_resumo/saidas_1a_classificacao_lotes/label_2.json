@@ -1,0 +1,692 @@
+[
+ {
+  "id": "E0351",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLaVA em padrões de implantação (microsserviços) ROS 2; LLM como carga, limítrofe"
+ },
+ {
+  "id": "E0357",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Agentes multiagente com estudo em app de microsserviços; LLM não explícito"
+ },
+ {
+  "id": "E0359",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Rede neural para predição de defeitos, sem LLM"
+ },
+ {
+  "id": "E0363",
+  "d": "D",
+  "r": "AGENTIC",
+  "n": "Agentes de resposta a intrusão, app de microsserviços; LLM pouco claro"
+ },
+ {
+  "id": "E0369",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agente de remediação LLM em microsserviços (DeathStarBench)"
+ },
+ {
+  "id": "E0370",
+  "d": "E",
+  "r": "CE-5",
+  "n": "CI/CD em K8s para microsserviços, sem LLM"
+ },
+ {
+  "id": "E0372",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLM Qwen em arquitetura de microsserviços via API; limítrofe"
+ },
+ {
+  "id": "E0373",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Servidores MCP como microsserviços para agentes de IA"
+ },
+ {
+  "id": "E0378",
+  "d": "D",
+  "r": "CI-1",
+  "n": "RAG/LLM com microsserviços containerizados; limítrofe"
+ },
+ {
+  "id": "E0379",
+  "d": "D",
+  "r": "AGENTIC",
+  "n": "Agentes de IA em arquitetura de microsserviços; LLM não explícito"
+ },
+ {
+  "id": "E0382",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Completação de código; microsserviços só tangencial"
+ },
+ {
+  "id": "E0386",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes LLM financeiros; microsserviço só detalhe de implantação"
+ },
+ {
+  "id": "E0387",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Agentic AI com CNN/LSTM/DQN, sem LLM"
+ },
+ {
+  "id": "E0398",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs geram manifestos Kubernetes para microsserviços"
+ },
+ {
+  "id": "E0405",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Framework de agentes em microsserviços com decisão por LLM"
+ },
+ {
+  "id": "E0406",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Toolkit de diálogo com LLM; sem microsserviços"
+ },
+ {
+  "id": "E0409",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Question answering de KBQA; sem LLM/microsserviços substantivos"
+ },
+ {
+  "id": "E0410",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Detecção de fraude em ERP; sem microsserviços"
+ },
+ {
+  "id": "E0412",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agente LLM remedia incidentes em microsserviços Kubernetes"
+ },
+ {
+  "id": "E0419",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Microsserviços orientados a eventos com MCP e LLM; limítrofe"
+ },
+ {
+  "id": "E0422",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Geração de problemas com SLM; microsserviço só detalhe"
+ },
+ {
+  "id": "E0423",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Refatoração JavaScript com LLM; sem microsserviços"
+ },
+ {
+  "id": "E0426",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLM gera playbooks Ansible para remediação em Kubernetes"
+ },
+ {
+  "id": "E0427",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey de AIOps (estudo secundário)"
+ },
+ {
+  "id": "E0428",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agente para engenharia de perfuração; fora de escopo"
+ },
+ {
+  "id": "E0429",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Geração de testes com Gemini via proxy de microsserviços; limítrofe"
+ },
+ {
+  "id": "E0434",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Microsserviços baseados em LLM em composição de serviços; limítrofe"
+ },
+ {
+  "id": "E0439",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Framework LLM de manutenção avaliado em microsserviços; limítrofe"
+ },
+ {
+  "id": "E0444",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Garantia de qualidade de microsserviços com validação generativa; limítrofe"
+ },
+ {
+  "id": "E0446",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Classificação de vídeo; microsserviços só implantação"
+ },
+ {
+  "id": "E0448",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes inteligentes de rede 2021; sem LLM"
+ },
+ {
+  "id": "E0453",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Arquitetura orientada a eventos orquestrando LLMs; microsserviços implícito"
+ },
+ {
+  "id": "E0454",
+  "d": "E",
+  "r": "CE-5",
+  "n": "OCR com ML; fora de escopo"
+ },
+ {
+  "id": "E0456",
+  "d": "D",
+  "r": "CI-1",
+  "n": "IA generativa na modernização de aplicações; resumo genérico"
+ },
+ {
+  "id": "E0459",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Microsserviços orientados a eventos com inferência LLM local"
+ },
+ {
+  "id": "E0461",
+  "d": "D",
+  "r": "CI-1",
+  "n": "RAG local com arquitetura de microsserviços; limítrofe"
+ },
+ {
+  "id": "E0462",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey de segurança em sistemas distribuídos"
+ },
+ {
+  "id": "E0463",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sistema multiagente LLM; microsserviços Docker só detalhe"
+ },
+ {
+  "id": "E0464",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Revisão LLM4SOC (estudo secundário)"
+ },
+ {
+  "id": "E0467",
+  "d": "I",
+  "r": "CI-1",
+  "n": "RCA com agente LLM em microsserviços Kubernetes"
+ },
+ {
+  "id": "E0468",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Escalabilidade em plataforma bancária de microsserviços; LLM duvidoso"
+ },
+ {
+  "id": "E0472",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Inferência distribuída de LLM em microsserviços containerizados"
+ },
+ {
+  "id": "E0473",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Copilotos LLM multiagente orquestrando microsserviços REST"
+ },
+ {
+  "id": "E0475",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Arquitetura de microsserviços com LLM e agente LangGraph"
+ },
+ {
+  "id": "E0482",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Geração de conteúdo educacional com LLM; sem microsserviços"
+ },
+ {
+  "id": "E0483",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Plataforma IDP com microsserviços; IA híbrida sem foco LLM"
+ },
+ {
+  "id": "E0484",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Chatbot RAG para órgão de trânsito; sem microsserviços"
+ },
+ {
+  "id": "E0485",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Análise de impacto com LLM; microsserviços ausentes"
+ },
+ {
+  "id": "E0486",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Tutorial sobre orquestração serverless"
+ },
+ {
+  "id": "E0487",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Revisão de LLMs em engenharia de software"
+ },
+ {
+  "id": "E0488",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Detecção de anomalias em logs com RAG; sem microsserviços"
+ },
+ {
+  "id": "E0489",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Avatares educacionais com LLM; microsserviços tangencial"
+ },
+ {
+  "id": "E0490",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Serviço de inferência de LLM com service mesh"
+ },
+ {
+  "id": "E0491",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Revisão sistemática LLM, IoT e mineração de processos"
+ },
+ {
+  "id": "E0492",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Chatbot universitário com RAG; sem microsserviços"
+ },
+ {
+  "id": "E0493",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Geração de código com LLM; sem microsserviços"
+ },
+ {
+  "id": "E0494",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Testes de aceitação com GPT-4; sem microsserviços"
+ },
+ {
+  "id": "E0495",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Segurança de LLM multimodal; sem microsserviços"
+ },
+ {
+  "id": "E0496",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Benchmark de LLMs em arquitetura cloud-native; microsserviços incerto"
+ },
+ {
+  "id": "E0497",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey de localização de falhas com LLM"
+ },
+ {
+  "id": "E0498",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Agentes LLM em AIOps para RCA; microsserviços não explícito"
+ },
+ {
+  "id": "E0499",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Detecção de risco com LLM no Bedrock; sem microsserviços"
+ },
+ {
+  "id": "E0500",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLM atrás de API gateways corporativos; limítrofe"
+ },
+ {
+  "id": "E0501",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Resposta a emergências urbanas; fora de escopo"
+ },
+ {
+  "id": "E0502",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Análise de logs SaaS com LLM; sem microsserviços"
+ },
+ {
+  "id": "E0503",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Zero Trust em DevOps de LLM; microsserviços tangencial"
+ },
+ {
+  "id": "E0504",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Reengenharia de sistema legado com GPT-4/Claude; arquitetura incerta"
+ },
+ {
+  "id": "E0505",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Monitoramento com LLM e Zabbix; sem microsserviços"
+ },
+ {
+  "id": "E0506",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Impacto ambiental de servir LLMs; sem microsserviços"
+ },
+ {
+  "id": "E0507",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sistema operacional predial com LLM; sem microsserviços"
+ },
+ {
+  "id": "E0508",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLM valida IaC Kubernetes em CI/CD; microsserviços implícito"
+ },
+ {
+  "id": "E0509",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Análise de logs de segurança com LLM; sem microsserviços"
+ },
+ {
+  "id": "E0510",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Benchmark de GenAI em tarefas de arquitetura; microsserviços incerto"
+ },
+ {
+  "id": "E0511",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Depuração com LLM; sem microsserviços"
+ },
+ {
+  "id": "E0512",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Assessor jurídico agentic; sem microsserviços"
+ },
+ {
+  "id": "E0513",
+  "d": "I",
+  "r": "CI-1",
+  "n": "SLM e RAG para detecção de intrusão em microsserviços"
+ },
+ {
+  "id": "E0514",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Agentes LLM com MCP para RCA em nuvem-borda; microsserviços incerto"
+ },
+ {
+  "id": "E0515",
+  "d": "E",
+  "r": "CE-5",
+  "n": "RAG para busca de código; sem microsserviços"
+ },
+ {
+  "id": "E0517",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Documentação com n8n e LLM; sem microsserviços"
+ },
+ {
+  "id": "E0518",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Revisão da literatura de arquiteturas LLM (secundário)"
+ },
+ {
+  "id": "E0519",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Incidentes com LLM e execução limitada; microsserviços incerto"
+ },
+ {
+  "id": "E0520",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Ciberameaças com GenAI e RL; sem microsserviços"
+ },
+ {
+  "id": "E0521",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Microsserviços inspirados em MCP para contexto de LLM"
+ },
+ {
+  "id": "E0522",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Chatbot dual-LLM de segurança; sem microsserviços"
+ },
+ {
+  "id": "E0523",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Plataforma de microsserviços com RAG e LLM local"
+ },
+ {
+  "id": "E0524",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Chatbot educacional; arquitetura em nuvem genérica"
+ },
+ {
+  "id": "E0525",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Autocorreção de pipelines multiagente LLM com escalonamento de réplicas"
+ },
+ {
+  "id": "E0526",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Analytics CRM multi-cloud com LLM; sem microsserviços"
+ },
+ {
+  "id": "E0527",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLM gera especificações e implantações containerizadas; limítrofe"
+ },
+ {
+  "id": "E0528",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey de segurança de APIs REST"
+ },
+ {
+  "id": "E0529",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLM compõe APIs distribuídas na borda; limítrofe"
+ },
+ {
+  "id": "E0530",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Claude com MCP gerencia incidentes em Kubernetes"
+ },
+ {
+  "id": "E0531",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Avaliação de alinhamento de LLM cloud-native; sem microsserviços"
+ },
+ {
+  "id": "E0532",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs geram configurações Kubernetes a partir de intenções"
+ },
+ {
+  "id": "E0533",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Gêmeos digitais de saúde com LLM; sem microsserviços"
+ },
+ {
+  "id": "E0534",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Tutorial de arquitetura e agentic AI"
+ },
+ {
+  "id": "E0535",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Assistente RAG em simulador logístico; sem microsserviços"
+ },
+ {
+  "id": "E0536",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLM e Kubernetes para orquestração intent-based; limítrofe"
+ },
+ {
+  "id": "E0538",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Grafos temporais e GenAI preditiva sem foco LLM"
+ },
+ {
+  "id": "E0539",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Teste de desempenho de LLM em MaaS; sem microsserviços"
+ },
+ {
+  "id": "E0540",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLM e AST impõem DDD; microsserviços implícito"
+ },
+ {
+  "id": "E0541",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Alerta de risco agrícola com LLM; fora de escopo"
+ },
+ {
+  "id": "E0542",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Testes unitários com LLMs; sem microsserviços"
+ },
+ {
+  "id": "E0543",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM para traces distribuídos, RCA e anomalias entre serviços"
+ },
+ {
+  "id": "E0544",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Analytics com RAG e agentes; microsserviços ausentes"
+ },
+ {
+  "id": "E0545",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM gera descrições de API para microsserviços de aviação"
+ },
+ {
+  "id": "E0546",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes LLM de trading; serviços tangencial"
+ },
+ {
+  "id": "E0547",
+  "d": "E",
+  "r": "CE-5",
+  "n": "CI/CD agentic genérico; sem microsserviços"
+ },
+ {
+  "id": "E0548",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Padrões arquiteturais distribuídos para sistemas multiagente LLM"
+ },
+ {
+  "id": "E0549",
+  "d": "E",
+  "r": "CE-5",
+  "n": "IAM para agentes de IA; microsserviços ausentes"
+ },
+ {
+  "id": "E0550",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Predição de carga com LLM; microsserviços tangencial"
+ },
+ {
+  "id": "E0551",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes de fraude na AWS; microsserviços tangencial"
+ },
+ {
+  "id": "E0552",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Observabilidade de aplicações LLM; sem microsserviços"
+ },
+ {
+  "id": "E0553",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agente LLM sobre logs de telemetria; microsserviços ausentes"
+ },
+ {
+  "id": "E0554",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentes LLM para RCA em microsserviços"
+ }
+]

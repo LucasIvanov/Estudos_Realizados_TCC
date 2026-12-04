@@ -1,0 +1,314 @@
+[
+ {
+  "id": "E0002",
+  "d": "E",
+  "r": "CE-5",
+  "n": "GenAI multimodal; 'under a microservices architecture' citado apenas como forma de implantação, sem foco arquitetural."
+ },
+ {
+  "id": "E0017",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Título 'Hybrid Microservice'; SkillGraph-Service usa LLMs para ranking restrito e explicações."
+ },
+ {
+  "id": "E0019",
+  "d": "E",
+  "r": "CE-4",
+  "n": "RCA em microsserviços via GNN (PM-GAT); LLM aparece só como baseline."
+ },
+ {
+  "id": "E0026",
+  "d": "E",
+  "r": "CE-4",
+  "n": "IA para anomalias e regras; LLM apenas como trabalho futuro."
+ },
+ {
+  "id": "E0029",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Framework conceitual de adoção de GenAI; microsserviços apenas um dos padrões de EA citados."
+ },
+ {
+  "id": "E0066",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Gateway de governança para agentes LLM com sidecar proxies e microsserviços especializados de assinatura."
+ },
+ {
+  "id": "E0099",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agente LLM financeiro; 'NVIDIA NIM microservices' é só tecnologia de implantação."
+ },
+ {
+  "id": "E0106",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Título cita AIGC e há framework de microsserviços, mas resumo não descreve componente generativo."
+ },
+ {
+  "id": "E0113",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Agentic AI baseada em Deep Q-Network (RL clássico), sem LLM."
+ },
+ {
+  "id": "E0129",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Núcleo YOLO/visão computacional; LLM só interface conversacional; microsserviço FastAPI como backend."
+ },
+ {
+  "id": "E0133",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Detecção de falhas de lógica; microsserviços só como motivação; LLM não explícito no método."
+ },
+ {
+  "id": "E0157",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Busca ontológica baseada em microsserviços; LLM/RAG só nas palavras-chave, ausente do resumo."
+ },
+ {
+  "id": "E0159",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Plataforma esportiva; chatbot RAG periférico; microsserviços Python como detalhe de implementação."
+ },
+ {
+  "id": "E0161",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Red teaming com Graph RAG; microsserviços apenas como contexto de complexidade das redes."
+ },
+ {
+  "id": "E0164",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM para hipertensão; 'dedicated microservice' serve diretrizes, detalhe periférico."
+ },
+ {
+  "id": "E0169",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Data paper de banco arqueológico; 'hybrid cloud microservice' low-code com ChatGPT tangencial."
+ },
+ {
+  "id": "E0171",
+  "d": "E",
+  "r": "CE-5",
+  "n": "GPT-4o para feedback de pronúncia; microsserviços stateless no AWS Lambda só implantação."
+ },
+ {
+  "id": "E0189",
+  "d": "E",
+  "r": "CE-5",
+  "n": "GPT-2 gera perguntas; microsserviço RabbitMQ só para e-mail, tangencial."
+ },
+ {
+  "id": "E0192",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Deepseek resume notícias; 'Built with Flask microservices' é detalhe de implementação."
+ },
+ {
+  "id": "E0205",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM-GSL usa LLM para convergência de alertas entre microsserviços; avaliado em RCAEval de microsserviços."
+ },
+ {
+  "id": "E0229",
+  "d": "E",
+  "r": "CE-5",
+  "n": "DeepSeek fine-tuned para saúde mental; Flask microservices/Docker só pilha tecnológica."
+ },
+ {
+  "id": "E0231",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Posicionamento automático de microsserviços de IA em redes NextG para humanos virtuais com LLMs."
+ },
+ {
+  "id": "E0260",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Benchmark de scripts de teste gerados por LLMs sobre SUT com microsserviços congelados e cobertura backend."
+ },
+ {
+  "id": "E0267",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Software de histórias com DeepSeek-V3; 'Flask-based microservice architecture' só front-back."
+ },
+ {
+  "id": "E0289",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Identificação de microsserviços usando BERT para similaridade textual (encoder, não generativo)."
+ },
+ {
+  "id": "E0293",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Título 'microservices-based platform'; LLM fornece instruções de remediação de vulnerabilidades."
+ },
+ {
+  "id": "E0307",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Sistema SAR com LLMs; 'microservice architecture' integra sumarização, linking e geração (palavra-chave)."
+ },
+ {
+  "id": "E0309",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agente Gemini para gêmeo digital; microsserviço desacoplado citado só na conclusão."
+ },
+ {
+  "id": "E0311",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Recomendação de orquestração de microsserviços via GNN e TF-WF-IDF; sem LLM generativo."
+ },
+ {
+  "id": "E0327",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM para SSRF em PHP; microsserviços só como motivação da superfície de ataque."
+ },
+ {
+  "id": "E0328",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM/RAG geológico; arquitetura RuoYi-Cloud-Plus de microsserviços é só plataforma base."
+ },
+ {
+  "id": "E0393",
+  "d": "E",
+  "r": "CE-5",
+  "n": "PerfSpark LLM+TCN; 'microservice-based environments' apenas contexto de motivação."
+ },
+ {
+  "id": "E0433",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "AIOps com IA generativa e autorremediação; papel de microsserviços e da GenAI indeterminado no resumo."
+ },
+ {
+  "id": "E0446",
+  "d": "E",
+  "r": "CE-5",
+  "n": "VideoXAI com explicação via LLM; execução 'microservice-based' é só modo de implantação."
+ },
+ {
+  "id": "E0454",
+  "d": "E",
+  "r": "CE-5",
+  "n": "OCR com YOLO e Ollama LLM; 'modular microservices architecture' Flask como detalhe de implementação."
+ },
+ {
+  "id": "E0514",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes LLM para RCA em cloud-edge/IoT com Kubernetes; microsserviços não explícitos."
+ },
+ {
+  "id": "E0527",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM gera infraestrutura cloud e contêineres; sem arquitetura de microsserviços explícita."
+ },
+ {
+  "id": "E0538",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Transformers geradores de sequências sobre telemetria com TGN; sem LLM."
+ },
+ {
+  "id": "E0544",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentic RAG/LLM para analytics carbono-consciente; apenas 'cloud-native', sem microsserviços explícitos."
+ },
+ {
+  "id": "E0564",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agente LLM de automação cloud com Kubernetes/service mesh; microsserviços não explícitos."
+ },
+ {
+  "id": "E0583",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Benchmark de agentes LLM em Open5GS/Kubernetes; 'cloud-native', sem microsserviços explícitos."
+ },
+ {
+  "id": "E0595",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Cura GraphQL via DQN e GNN; LLM só embeddings de logs; SOA, não microsserviços."
+ },
+ {
+  "id": "E0603",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes generativos LLM para IIoT com blockchain; sem microsserviços."
+ },
+ {
+  "id": "E0607",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Balanceamento de carga para inferência LLM na borda; sem microsserviços."
+ },
+ {
+  "id": "E0609",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Manifesto/agenda de pesquisa sobre Agentic Service-Oriented Computing; não é estudo primário."
+ },
+ {
+  "id": "E0612",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM para predição de carga em contêineres cloud; sem microsserviços explícitos."
+ },
+ {
+  "id": "E0689",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Position paper por raciocínio analógico sobre evolução da IA; não primário."
+ },
+ {
+  "id": "E0694",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Recomendador com BERT para NER/RE integrado em microsserviços; sem LLM generativo."
+ },
+ {
+  "id": "E0706",
+  "d": "E",
+  "r": "CE-5",
+  "n": "DDD com transformação modelo-texto em microsserviços; nenhum LLM/IA generativa."
+ },
+ {
+  "id": "E0722",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Orquestração Kubernetes para servir LLMs cloud-native; microsserviços não explícitos."
+ },
+ {
+  "id": "E0739",
+  "d": "E",
+  "r": "CE-5",
+  "n": "GPT-4 analisa laudos em arquitetura orientada a eventos; sem microsserviços."
+ },
+ {
+  "id": "E0750",
+  "d": "E",
+  "r": "CE-4",
+  "n": "GNN com módulo generativo probabilístico sobre telemetria; sem LLM."
+ }
+]

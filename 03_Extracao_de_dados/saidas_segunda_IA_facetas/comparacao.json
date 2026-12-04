@@ -1,0 +1,377 @@
+{
+ "tipo_pesquisa": {
+  "concordancia": 0.92,
+  "kappa": 0.8548621190130625,
+  "divergentes": [
+   [
+    "E0028",
+    "proposta_de_solucao",
+    "relato_de_experiencia"
+   ],
+   [
+    "E0201",
+    "visao_ou_opiniao",
+    "proposta_de_solucao"
+   ],
+   [
+    "E0248",
+    "proposta_de_solucao",
+    "validacao"
+   ],
+   [
+    "E0281",
+    "proposta_de_solucao",
+    "validacao"
+   ],
+   [
+    "E0331",
+    "validacao",
+    "avaliacao"
+   ],
+   [
+    "E0337",
+    "proposta_de_solucao",
+    "validacao"
+   ],
+   [
+    "E0392",
+    "proposta_de_solucao",
+    "validacao"
+   ],
+   [
+    "E0402",
+    "visao_ou_opiniao",
+    "proposta_de_solucao"
+   ]
+  ]
+ },
+ "fase": {
+  "concordancia": 0.84,
+  "kappa": 0.7783933518005539,
+  "divergentes": [
+   [
+    "E0028",
+    "orquestracao_implantacao",
+    "design_decomposicao"
+   ],
+   [
+    "E0069",
+    "orquestracao_implantacao",
+    "monitoramento_autoadaptacao"
+   ],
+   [
+    "E0071",
+    "orquestracao_implantacao",
+    "design_decomposicao"
+   ],
+   [
+    "E0084",
+    "orquestracao_implantacao",
+    "monitoramento_autoadaptacao"
+   ],
+   [
+    "E0092",
+    "orquestracao_implantacao",
+    "desenvolvimento_testes"
+   ],
+   [
+    "E0105",
+    "orquestracao_implantacao",
+    "design_decomposicao"
+   ],
+   [
+    "E0131",
+    "orquestracao_implantacao",
+    "design_decomposicao"
+   ],
+   [
+    "E0160",
+    "design_decomposicao",
+    "monitoramento_autoadaptacao"
+   ],
+   [
+    "E0233",
+    "design_decomposicao",
+    "desenvolvimento_testes"
+   ],
+   [
+    "E0246",
+    "design_decomposicao",
+    "monitoramento_autoadaptacao"
+   ],
+   [
+    "E0308",
+    "design_decomposicao",
+    "orquestracao_implantacao"
+   ],
+   [
+    "E0331",
+    "design_decomposicao",
+    "orquestracao_implantacao"
+   ],
+   [
+    "E0380",
+    "design_decomposicao",
+    "monitoramento_autoadaptacao"
+   ],
+   [
+    "E0392",
+    "design_decomposicao",
+    "desenvolvimento_testes"
+   ],
+   [
+    "E0405",
+    "design_decomposicao",
+    "orquestracao_implantacao"
+   ],
+   [
+    "E0419",
+    "design_decomposicao",
+    "monitoramento_autoadaptacao"
+   ]
+  ]
+ },
+ "tarefa": {
+  "concordancia": 0.77,
+  "kappa": 0.7465285430901477,
+  "divergentes": [
+   [
+    "E0013",
+    "iac_configuracao_implantacao",
+    "operacao_conversacional"
+   ],
+   [
+    "E0023",
+    "projeto_de_arquitetura",
+    "decomposicao_migracao"
+   ],
+   [
+    "E0028",
+    "arquitetura_para_servir_llm",
+    "outra"
+   ],
+   [
+    "E0084",
+    "arquitetura_para_servir_llm",
+    "outra"
+   ],
+   [
+    "E0104",
+    "arquitetura_para_servir_llm",
+    "operacao_conversacional"
+   ],
+   [
+    "E0131",
+    "arquitetura_para_servir_llm",
+    "projeto_de_arquitetura"
+   ],
+   [
+    "E0145",
+    "arquitetura_para_servir_llm",
+    "autoscaling_recursos"
+   ],
+   [
+    "E0178",
+    "iac_configuracao_implantacao",
+    "autoscaling_recursos"
+   ],
+   [
+    "E0210",
+    "projeto_de_arquitetura",
+    "decomposicao_migracao"
+   ],
+   [
+    "E0233",
+    "outra",
+    "geracao_de_codigo"
+   ],
+   [
+    "E0245",
+    "outra",
+    "geracao_de_codigo"
+   ],
+   [
+    "E0246",
+    "outra",
+    "analise_causa_raiz"
+   ],
+   [
+    "E0248",
+    "outra",
+    "projeto_de_arquitetura"
+   ],
+   [
+    "E0268",
+    "outra",
+    "iac_configuracao_implantacao"
+   ],
+   [
+    "E0281",
+    "outra",
+    "iac_configuracao_implantacao"
+   ],
+   [
+    "E0314",
+    "arquitetura_para_servir_llm",
+    "projeto_de_arquitetura"
+   ],
+   [
+    "E0331",
+    "outra",
+    "operacao_conversacional"
+   ],
+   [
+    "E0336",
+    "outra",
+    "projeto_de_arquitetura"
+   ],
+   [
+    "E0372",
+    "outra",
+    "projeto_de_arquitetura"
+   ],
+   [
+    "E0377",
+    "operacao_conversacional",
+    "iac_configuracao_implantacao"
+   ],
+   [
+    "E0444",
+    "outra",
+    "geracao_de_testes"
+   ],
+   [
+    "E0478",
+    "outra",
+    "autoscaling_recursos"
+   ],
+   [
+    "E0793",
+    "outra",
+    "geracao_de_testes"
+   ]
+  ]
+ },
+ "modelo_categoria": {
+  "concordancia": 0.97,
+  "kappa": 0.9310661764705882,
+  "divergentes": [
+   [
+    "E0096",
+    "proprietario_api",
+    "ambos"
+   ],
+   [
+    "E0257",
+    "nao_informado",
+    "proprietario_api"
+   ],
+   [
+    "E0281",
+    "proprietario_api",
+    "ambos"
+   ]
+  ]
+ },
+ "avaliacao": {
+  "concordancia": 0.95,
+  "kappa": 0.8913279721799607,
+  "divergentes": [
+   [
+    "E0010",
+    "nao_informado",
+    "sem_avaliacao"
+   ],
+   [
+    "E0202",
+    "estudo_de_caso",
+    "prova_de_conceito"
+   ],
+   [
+    "E0281",
+    "nao_informado",
+    "experimento_quantitativo"
+   ],
+   [
+    "E0377",
+    "nao_informado",
+    "prova_de_conceito"
+   ],
+   [
+    "E0419",
+    "estudo_de_caso",
+    "experimento_quantitativo"
+   ]
+  ]
+ },
+ "abordagens": {
+  "por_rotulo": {
+   "prompts": {
+    "concordancia": 0.95,
+    "kappa": 0.8648648648648647,
+    "n1": 24,
+    "n2": 25
+   },
+   "rag": {
+    "concordancia": 0.98,
+    "kappa": 0.9375390381011867,
+    "n1": 19,
+    "n2": 21
+   },
+   "multiagente": {
+    "concordancia": 0.96,
+    "kappa": 0.9048072346501665,
+    "n1": 31,
+    "n2": 29
+   },
+   "ajuste_fino": {
+    "concordancia": 1.0,
+    "kappa": 1.0,
+    "n1": 10,
+    "n2": 10
+   },
+   "nao_informado": {
+    "concordancia": 0.95,
+    "kappa": 0.8893805309734513,
+    "n1": 34,
+    "n2": 35
+   }
+  },
+  "conjunto_igual": 0.89
+ },
+ "desafios": {
+  "por_rotulo": {
+   "confiabilidade_alucinacao": {
+    "concordancia": 0.95,
+    "kappa": 0.7357293868921774,
+    "n1": 13,
+    "n2": 8
+   },
+   "desempenho_latencia": {
+    "concordancia": 1.0,
+    "kappa": 1.0,
+    "n1": 3,
+    "n2": 3
+   },
+   "privacidade_seguranca": {
+    "concordancia": 0.99,
+    "kappa": 0.8520710059171596,
+    "n1": 4,
+    "n2": 3
+   },
+   "custo_recursos": {
+    "concordancia": 0.95,
+    "kappa": 0.7099767981438513,
+    "n1": 11,
+    "n2": 8
+   },
+   "outro": {
+    "concordancia": 0.87,
+    "kappa": 0.5350500715307581,
+    "n1": 12,
+    "n2": 21
+   }
+  },
+  "conjunto_igual": 0.81
+ }
+}

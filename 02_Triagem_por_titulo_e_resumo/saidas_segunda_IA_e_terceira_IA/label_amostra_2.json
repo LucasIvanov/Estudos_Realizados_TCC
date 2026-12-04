@@ -1,0 +1,15 @@
+[
+ {"id":"E0007","d":"E","r":"CE-5","n":"CodeT5 gera patches, mas microsserviços só citados como ambiente de implantação possível ('cloud-native, microservice, and edge settings')."},
+ {"id":"E0061","d":"T","r":"TEXTO-COMPLETO","n":"'GPT' para anomalias em microservice systems; resumo não esclarece se é LLM pré-treinado ou Transformer sobre métricas (CE-4)."},
+ {"id":"E0080","d":"E","r":"CE-5","n":"Gateway para agentic AI em IoT; microsserviço aparece só como invocação do proxy, sem arquitetura de microsserviços."},
+ {"id":"E0168","d":"I","r":"CI-1","n":"Mistral-7B e T5 geram respostas/SPARQL; framework 'orchestrates portable analytics microservices' como arquitetura do sistema."},
+ {"id":"E0242","d":"E","r":"CE-5","n":"Foco em CNN/BioBERT; LLM só sumariza; 'microservices-based design' é detalhe de implantação escalável."},
+ {"id":"E0287","d":"I","r":"CI-1","n":"Assistente LLM com RAG para threat models 'based on a microservice architecture', avaliado com LLM-as-a-judge."},
+ {"id":"E0332","d":"I","r":"CI-1","n":"MLLM multimodal analisa vídeo de guindastes; sistema 'employs a microservices architecture' para a plataforma de monitoramento."},
+ {"id":"E0410","d":"E","r":"CE-5","n":"Contribuição central é XGBoost com features; LLM explica alertas; 'Python microservice pipeline' só detalhe de implementação."},
+ {"id":"E0476","d":"E","r":"CE-4","n":"'Generative troubleshooting' implementado com TensorFlow e clustering Scikit-learn; sem LLM; microsserviços só como motivação."},
+ {"id":"E0526","d":"E","r":"CE-5","n":"CRM multi-cloud assistido por LLM; nenhuma menção a arquitetura de microsserviços no resumo ou palavras-chave."},
+ {"id":"E0591","d":"E","r":"CE-5","n":"Chatbot GenAI multiagente com RAG para suporte de TI; microsserviços não mencionados."},
+ {"id":"E0691","d":"E","r":"CE-5","n":"Multiagente com DRL e RAG para NoOps em 'cloud-native landing zone'; sem microsserviços explícitos."},
+ {"id":"E0857","d":"E","r":"CE-4","n":"Agentes de IA com deep reinforcement learning para Kubernetes; nenhum LLM ou IA generativa indicado."}
+]

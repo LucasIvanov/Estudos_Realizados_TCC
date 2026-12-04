@@ -1,0 +1,101 @@
+[
+ {
+  "doi": "10.1145/3501297",
+  "title": "Anomaly Detection and Failure Root Cause Analysis in (Micro) Service-Based Cloud Applications: A Survey",
+  "year": 2022,
+  "direcao": [
+   "backward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-3",
+  "nota": "Levantamento (estudo secundario) sem componente de LLM"
+ },
+ {
+  "doi": "10.1109/iwqos52092.2021.9521340",
+  "title": "Practical Root Cause Localization for Microservice Systems via Trace Analysis",
+  "year": 2021,
+  "direcao": [
+   "backward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-4",
+  "nota": "Localizacao de causa-raiz por analise de traces, sem LLM"
+ },
+ {
+  "doi": "10.1007/978-3-031-15116-3_12",
+  "title": "Towards an Extensible Approach for Generative Microservice Development and Deployment Using LEMMA",
+  "year": 2022,
+  "direcao": [
+   "backward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-4",
+  "nota": "Desenvolvimento generativo orientado a modelos (LEMMA); sem resumo no OpenAlex, sem indicio de LLM no titulo. CONFERIR"
+ },
+ {
+  "doi": "10.1145/3674726",
+  "title": "HeMiRCA: Fine-Grained Root Cause Analysis for Microservices with Heterogeneous Data Sources",
+  "year": 2024,
+  "direcao": [
+   "backward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-4",
+  "nota": "Analise de causa-raiz por correlacao de Spearman, sem LLM"
+ },
+ {
+  "doi": "10.1145/3660805",
+  "title": "BARO: Robust Root Cause Analysis for Microservices via Multivariate Bayesian Online Change Point Detection",
+  "year": 2024,
+  "direcao": [
+   "backward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-4",
+  "nota": "Causa-raiz por deteccao de pontos de mudanca bayesiana, sem LLM"
+ },
+ {
+  "doi": "10.5220/0013391000003928",
+  "title": "LLM-Generated Microservice Implementations from RESTful API Definitions",
+  "year": 2025,
+  "direcao": [
+   "backward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "LLMs geram microsservicos RESTful a partir de OpenAPI; avaliacao por entrevistas com 6 profissionais"
+ },
+ {
+  "doi": "10.1109/nca61908.2024.00034",
+  "title": "Online Diagnosis of Microservices Based Applications Via Partial Digital Twin",
+  "year": 2024,
+  "direcao": [
+   "backward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-4",
+  "nota": "Diagnostico por gemeo digital parcial, sem LLM"
+ },
+ {
+  "doi": "10.21275/sr251102171820",
+  "title": "Agentic AI as the Next Evolution of Microservices",
+  "year": 2025,
+  "direcao": [
+   "backward"
+  ],
+  "decisao": "E",
+  "criterio": "CE-4",
+  "nota": "Artigo conceitual sobre IA agentica, sem LLM explicito no resumo (regra de desempate do protocolo). CONFERIR"
+ },
+ {
+  "doi": "10.5753/semish.2026.21828",
+  "title": "Cloud Microservices: An Empirical Study of MCP-Orchestrated LLM Agents for Incident Triage",
+  "year": 2026,
+  "direcao": [
+   "forward"
+  ],
+  "decisao": "I",
+  "criterio": "",
+  "nota": "Agentes LLM orquestrados por MCP para analise de causa-raiz em Kubernetes; experimento controlado"
+ }
+]

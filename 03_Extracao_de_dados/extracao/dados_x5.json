@@ -1,0 +1,826 @@
+[
+ {
+  "id": "E0001",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "ajuste_fino"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "custo_recursos"
+  ],
+  "obs": "deployed and tested on real cloud-edge-end cluster, accuracy of 97.25%; each component encapsulated as microservice"
+ },
+ {
+  "id": "E0017",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao"
+  ],
+  "obs": "Empirical evaluation on a multilingual dataset; KG-first, LLM-fallback architecture; trade-off between fluency and faithfulness"
+ },
+ {
+  "id": "E0021",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "GPT"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "developing a microservice-based Chatbot; Experimental results show GPT-ranked approach achieved 52.43% higher mean rank score"
+ },
+ {
+  "id": "E0024",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "Qwen-VL",
+   "DeepSeek-V3"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "hierarchical microservice architecture; Experiments on left ventricular and lung tumor datasets show segmentation accuracy of 84.12%"
+ },
+ {
+  "id": "E0030",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "GPT"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "containerized microservices; Evaluation demonstrates 92% accuracy, 2.1-s response time; limitations in complex legal scenarios"
+ },
+ {
+  "id": "E0037",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "desenvolvimento_testes",
+  "tarefa": "iac_configuracao_implantacao",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "proposes AI-Augmented CI/CD architecture; evaluate in enterprise-scale microservice environment; 58% reduction in build times"
+ },
+ {
+  "id": "E0039",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "modular microservices-based architecture; Experimental evaluation demonstrates ability to generate consistent, relevant travel plans"
+ },
+ {
+  "id": "E0047",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "integration into national interhospital platform, 55,000 user dialogues in deployment; 2,500 expert-annotated for validation"
+ },
+ {
+  "id": "E0048",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "GPT"
+  ],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "concept, architecture, and implementation of a microservice for intelligent search of scientific grants; use of GPT"
+ },
+ {
+  "id": "E0056",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "propose an intelligent factory framework; implement as scalable microservices; Industrial results show 20% gain in efficiency"
+ },
+ {
+  "id": "E0060",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "desempenho_latencia"
+  ],
+  "obs": "orchestration of interdependent microservice chains; extensive experiments show 97.0% service success rate, 24.2% lower latency"
+ },
+ {
+  "id": "E0066",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "seguranca",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "privacidade_seguranca"
+  ],
+  "obs": "multi-plane dual-proxy gateway; Micro-benchmarks show Wasm-mediated validation adds negligible overhead"
+ },
+ {
+  "id": "E0068",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "Gemini"
+  ],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "design and implementation of adaptive testing platform; Python microservice invokes Google Gemini LLM"
+ },
+ {
+  "id": "E0077",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "microservice-based platform; embeddings enabling RAG workflows; quantitative results demonstrating effectiveness on large-scale dataset"
+ },
+ {
+  "id": "E0085",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "seguranca",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "proposes Holistic Risk Calculus fusing static, semantic, business (LLMs) and dynamic evidence from logs and traces"
+ },
+ {
+  "id": "E0101",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "iac_configuracao_implantacao",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "estudo_de_caso",
+  "desafios": [],
+  "obs": "reference architecture embedding agentic decision points into CI/CD; industrial-style case study migrating a React 19 microservice"
+ },
+ {
+  "id": "E0107",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "multiagente",
+   "rag",
+   "prompts"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao"
+  ],
+  "obs": "multi-agent system with RAG, self-critique prompting, containerized microservices; evaluated on corpus of whitepapers"
+ },
+ {
+  "id": "E0114",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "estudo_de_caso",
+  "desafios": [],
+  "obs": "cloud-native microservice architecture integrated with LLMs; preliminary evaluation of two representative use cases"
+ },
+ {
+  "id": "E0128",
+  "tipo_pesquisa": "validacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "ambos",
+  "modelos": [
+   "GPT",
+   "Llama 3.2 3B"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "no-code platform; compared translation accuracy of 7 ASR systems; errors reduced from 5.13% to 0.54% with GPT"
+ },
+ {
+  "id": "E0162",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "integrated system platform; distributed microservice architecture and multi-tiered caching strategy; no evaluation reported"
+ },
+ {
+  "id": "E0168",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "ajuste_fino",
+   "prompts"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "T5-Base",
+   "Mistral-7B"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "modular framework; fine-tuned T5-Base, zero-shot Mistral-7B, analytics microservices; component-level execution metrics reported"
+ },
+ {
+  "id": "E0172",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "geracao_de_apis_contratos",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "ambos",
+  "modelos": [
+   "ChatGPT",
+   "Llama2",
+   "Mistral"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "benchmark effectiveness of LLMs including ChatGPT, Llama2, Mistral in predicting new method names; ChatGPT 98% Cosine accuracy"
+ },
+ {
+  "id": "E0205",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "LLM-GSL framework for alert convergence; experiments on five public datasets, including RCAEval microservice fault-injection subset, F1 96.2%"
+ },
+ {
+  "id": "E0220",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "iac_configuracao_implantacao",
+  "abordagens": [
+   "ajuste_fino",
+   "prompts"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "containerized microservices, CI/CD, Kubernetes, Terraform, MLflow; Experimental tests confirm reductions in latency"
+ },
+ {
+  "id": "E0227",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "desempenho_latencia"
+  ],
+  "obs": "incremental deployment of containerized AI microservices; experiments show 83.58% reduction in initialization startup time"
+ },
+ {
+  "id": "E0231",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "system architecture under development for intelligent management of microservices over network for holographic Virtual Humans"
+ },
+ {
+  "id": "E0237",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "presents the design of tutoring system; microservices architecture integrating DOMjudge assessment with LLM tutoring module"
+ },
+ {
+  "id": "E0260",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "geracao_de_testes",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "benchmarking framework with containerized frozen microservices; case study evaluating multiple LLMs highlights strengths and limitations"
+ },
+ {
+  "id": "E0279",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "estudo_de_caso",
+  "desafios": [],
+  "obs": "design and initial classroom usage; retrieval-assisted generation; microservice-based architecture; preliminary pilot with students"
+ },
+ {
+  "id": "E0287",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "seguranca",
+  "abordagens": [
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao"
+  ],
+  "obs": "microservice architecture with RAG; evaluated on 275 test cases with Bleu, Rouge, human and LLM-as-a-judge"
+ },
+ {
+  "id": "E0293",
+  "tipo_pesquisa": "validacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "seguranca",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "microservices-based tool for APK static analysis with LLM remediation; evaluated using DroidBench and Ghera benchmarks"
+ },
+ {
+  "id": "E0304",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "deteccao_anomalias_logs",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "FuseGuard LLM-enhanced few-shot anomaly detection in microservice systems; outperforms SOTA by 19.69%-77.07% F1 on four datasets"
+ },
+ {
+  "id": "E0305",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Agentic AI internal audit framework; scalable microservices architecture; Experimental results show near-perfect precision"
+ },
+ {
+  "id": "E0307",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "microservice architecture for SAR generation; test results show time reduced from 45 minutes to 8 seconds, accuracy above 90%"
+ },
+ {
+  "id": "E0329",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "seguranca",
+  "abordagens": [
+   "ajuste_fino"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "Sec-Llama"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "custo_recursos"
+  ],
+  "obs": "compact LLM for intrusion detection in Kubernetes; case study with 96% F1-score, 21.1ms per inference"
+ },
+ {
+  "id": "E0330",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "APE-LLM adapts graph representations; 72.1% accuracy on DGG microservice dataset from Alibaba traces; verbalization suffers context overflow"
+ },
+ {
+  "id": "E0332",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "prova_de_conceito",
+  "desafios": [],
+  "obs": "digital twin with multimodal LLMs, microservices architecture; Experimental results demonstrate capability to monitor crane operations in real time"
+ },
+ {
+  "id": "E0341",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "seguranca",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "proposes microservices-based ecosystem with multiple specialized agents using LangGraph; expected outcome beyond 95% accuracy"
+ },
+ {
+  "id": "E0342",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "monitoramento_autoadaptacao",
+  "tarefa": "geracao_de_testes",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "validated in four production deployments and beta group of 49 engineers; 30% decrease in MTTR; LLMs generate test cases"
+ },
+ {
+  "id": "E0347",
+  "tipo_pesquisa": "relato_de_experiencia",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "estudo_de_caso",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "focuses on system integration and productization experience, challenges encountered and solutions; NVIDIA ACE microservices with Kubernetes"
+ },
+ {
+  "id": "E0363",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "autorremediacao_incidentes",
+  "abordagens": [
+   "multiagente",
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "prova_de_conceito",
+  "desafios": [],
+  "obs": "agent-based framework with MAPE-K loop; assessed on real-world microservices application automating containment and compliance"
+ },
+ {
+  "id": "E0366",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "Gemini"
+  ],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "develop financial big data system using Gemini; distributed microservices architecture; no evaluation reported"
+ },
+ {
+  "id": "E0397",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "decomposicao_migracao",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "configuration-driven migration framework monolith to microservices; response time from 320 ms to 180 ms, throughput doubled"
+ },
+ {
+  "id": "E0409",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "prova_de_conceito",
+  "desafios": [],
+  "obs": "ADMUS progressive KBQA framework; dataset-related micro-service; online demonstration available"
+ },
+ {
+  "id": "E0422",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "ambos",
+  "modelos": [
+   "GPT-4",
+   "ChatGPT-4"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "custo_recursos",
+   "privacidade_seguranca",
+   "desempenho_latencia"
+  ],
+  "obs": "local microservice system; compares single model, ChatGPT-4 benchmark and multi-agent CHASE pipeline on 150 problems; 18x slower"
+ },
+ {
+  "id": "E0423",
+  "tipo_pesquisa": "validacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "geracao_de_codigo",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao"
+  ],
+  "obs": "microservice-based prototype for LLM refactoring; smell reduction of 83.96%, developer acceptance rate 91.66%"
+ },
+ {
+  "id": "E0460",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "platform combined with microservice architecture; experimental results show students learn quicker and work quality improves"
+ },
+ {
+  "id": "E0463",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "prova_de_conceito",
+  "desafios": [],
+  "obs": "multi-agent system with Langflow, Langfuse observability and Docker-based microservices; performance evaluation demonstrates potential, no metrics"
+ },
+ {
+  "id": "E0807",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "gemma4:26b",
+   "gemma4:e4b",
+   "Ollama"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "benchmark across microservice and other domains; seven local open-weight agents tested; native scores do not imply external transfer"
+ },
+ {
+  "id": "E0878",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "geracao_de_testes",
+  "abordagens": [
+   "prompts",
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "tool automating generation and execution of test inputs to evaluate LLM safety; three microservice modules, RAG, few-shot prompting"
+ }
+]

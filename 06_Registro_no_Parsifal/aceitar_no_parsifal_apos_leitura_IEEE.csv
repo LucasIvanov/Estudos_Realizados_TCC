@@ -1,0 +1,138 @@
+﻿id;status_parsifal;ano;doi;titulo
+E0003;Accepted;2026;10.1109/iwqos70441.2026.11661026;RCAgentBench: An Agent-Oriented Benchmark for Multimodal Root Cause Analysis in Microservices
+E0004;Accepted;2026;10.1109/iccci70321.2026.11666509;LLM-NSMA: An Intelligent Monitoring and Analysis Framework for Kubernetes-Based Edge Network Services
+E0005;Accepted;2025;10.1109/wimob66857.2025.11257559;A RAG-Assisted DRL Framework for Microservices Deployment in 6G Vehicular Networks
+E0006;Accepted;2025;10.1109/esai67033.2025.11438833;A Modular Framework for Transcription, Diarization, and Language-Adaptive Summarization of Multi-Party Conversations
+E0012;Accepted;2024;10.1109/wf-iot62078.2024.10811300;AI-GeneSI: Exploiting generative AI for autonomous generation of the southbound interface in the IoT
+E0015;Accepted;2025;10.1109/forge66646.2025.00022;Microservices Performance Testing with Causality-enhanced Large Language Models
+E0016;Accepted;2026;10.1109/eitce70137.2026.11634314;A Retrieval-Augmented Log-Metric-Trace Twin for Backend Failure Diagnosis
+E0018;Accepted;2026;10.1109/icsa66085.2026.00030;Let LLMs Autoscale Microservices: A Quantitative Evaluation of Architectures
+E0020;Accepted;2026;10.1109/icws72778.2026.00077;A Retrieval-Augmented Generation-Driven Auto-Scaling Method for Microservices in Cloud-Native Environments
+E0034;Accepted;2026;10.1109/icsa66085.2026.00033;LLMs for Architectural Refactoring: An Exploratory Study on Monoliths to Microservices
+E0042;Accepted;2025;10.1109/ispds67367.2025.11391017;Explainable Anomaly Detection in Cloud-Native Systems via RAG-Enhanced Vector Retrieval
+E0044;Accepted;2025;10.1109/trustcom66490.2025.00027;End-to-End Security Policy Automation with Multi-LLM Agents in Cloud-Native Systems
+E0046;Accepted;2026;10.1109/eibdct69742.2026.11566729;CausalRCA: Causal Graph-Augmented Retrieval for Root Cause Analysis in Microservice Systems
+E0049;Accepted;2026;10.1109/icc59461.2026.11587392;Harnessing LLMs with Graph Representation Learning for Anomaly Detection in Microservices
+E0057;Accepted;2025;10.1109/cloudcom67567.2025.11331438;SmartIntent: A Serverless LLM -Oriented Architecture for Intent-Driven Building Automation
+E0058;Accepted;2026;10.1109/eei70303.2026.11640489;Fuzzing Microservice Resilience under Uncertainty with LLM-Guided Scenario Generation
+E0059;Accepted;2025;10.1109/qmtisit67022.2025.11468797;Operational Testing and Error Budget Management in the Architecture for Large Language Models Integrated Systems
+E0067;Accepted;2026;10.1109/icccbda69573.2026.11676559;Supporting Root Cause Analysis Decision in Cloud Microservices Using Hybrid Ai Techniques
+E0074;Accepted;2025;10.1109/i-smac65734.2025.11597822;Semantic-Structural Microservices Decomposition: Unifying Graph Neural Networks and Large Language Models for Multi-Objective Software Architecture Transformation
+E0076;Accepted;2025;10.1109/airc64931.2025.11077484;Scaling LLM Inference Architectures: A Performance Analysis for Chatbot Applications
+E0081;Accepted;2026;10.1109/isdfs69419.2026.11458944;Integrating Generative AI Into Retail Checkout Systems: A Case Study in Cloud and Application Integration
+E0084;Accepted;2026;10.1109/tii.2025.3637313;PV-MLLM: A Generalized Intelligent Framework for Zero-Shot Photovoltaic Fault Diagnosis
+E0087;Accepted;2024;10.1109/icaiqsa64000.2024.10882424;Decentralized Generative AI Model Deployment Using Microservices
+E0092;Accepted;2024;10.1109/ic3i61595.2024.10829232;Automated Testing and Deployment Strategies for Quantum Algorithms
+E0094;Accepted;2025;10.1109/icesc65114.2025.11212528;Autonomous Recovery and Monitoring in AI Workflows with Generative AI
+E0102;Accepted;2025;10.1109/fllm67465.2025.11391105;KAG: A Scalable Knowledge-Augmented Generation System for Educational Content Management
+E0104;Accepted;2025;10.1109/icecmsn68058.2025.11382615;MedQuery: A Comprehensive AI-Powered Healthcare Platform with Multi-Model Medical Consultation and Integrated Patient Management
+E0105;Accepted;2025;10.1109/iccsie65832.2025.00113;Application of Generative AI in Predictive Analysis of Urban Energy Distribution and Traffic Congestion in Smart Cities
+E0108;Accepted;2025;10.1109/asew67777.2025.00013;Microservices Identification Using LLM
+E0109;Accepted;2026;10.1109/sose71128.2026.00014;Automated Generation of Microservice Authorization Tests Using Large Language Models
+E0125;Accepted;2025;10.1109/aixse64906.2025.00012;JAVELIN: Java-based Architecture using LangChain4j and Intelligent metadata for Automated Log Analysis and Cybersecurity
+E0130;Accepted;2026;10.1109/noms69089.2026.11668309;Demo: Intent-Driven Conversational Root Cause Analysis in Kubernetes Using LLMs and Dependency Graphs
+E0138;Accepted;2026;10.1109/tsc.2026.3700604;AgenticOTA: An Agentic AI Pipeline for Context-Aware Over-the-Air Update Deployments in Connected Autonomous Vehicles
+E0139;Accepted;2026;10.1109/comsnets67989.2026.11418075;Real-Time Topology-Aware Log-Metric Correlation for LLM-based Root Cause Analysis in Distributed Systems
+E0141;Accepted;2025;10.1109/sose67019.2025.00034;Graph-Based LLM Prompting for Scalable Microservice API Testing
+E0142;Accepted;2025;10.1109/slaai-icai68534.2025.11318459;GoalCoin: AI-Driven Personal Budget Manager
+E0144;Accepted;2025;10.1109/iccai66501.2025.00020;Research on the Application of Large Language Models with Modular Knowledge Enhancement in Automated Project Proposal Generation
+E0147;Accepted;2024;10.1109/dessert65323.2024.11122242;Extracting REST API Endpoints from Microservices Using LLM Agents
+E0153;Accepted;2025;10.1109/icac69156.2025.11361440;Agile User Story Builder: Transform Real-Time User Requirement Conversations into Well-Structured Agile User Stories
+E0155;Accepted;2026;10.1109/icsa-c68850.2026.00074;An Empirical Analysis of LLM-Driven Refactoring for Microservices
+E0156;Accepted;2026;10.1109/jcc72984.2026.00052;Context-RCA: A Context-Controlled Multi-Agent Framework for Root Cause Analysis in Microservice Systems
+E0170;Accepted;2026;10.1109/csecs69124.2026.11541580;Multi-Agent AI-Assisted Design and Validation of Complex Microservices Architectures: An Empirical Study
+E0176;Accepted;2026;10.1109/mlise70044.2026.11607508;Evidence-Verified Root Cause Localization for Microservice Incidents under Tool and Telemetry Noise
+E0178;Accepted;2025;10.1109/ijcnn64981.2025.11228064;SAMPLE: Spatiotemporal-Aware Microservice Pre-deployment with LLMs for Edge Computing
+E0193;Accepted;2024;10.1109/csit65290.2024.10982613;Cloud-Based System for Source Code Analysis of Microservices with LLM Agents
+E0202;Accepted;2025;10.1109/qrs65678.2025.00018;Beyond Decomposition: A LLM-Powered Automated Approach to Refactoring Monoliths Into Microservices
+E0207;Accepted;2025;10.1109/ciccs66437.2025.11280266;Scalable Retrieval-Augmented Generation (RAG) with Kubernetes for Enhanced Document Intelligence
+E0212;Accepted;2025;10.1109/cascon66301.2025.00069;Can AI Build Systems? an Exploratory Study on Generating Software Architecture With LLMS
+E0216;Accepted;2025;10.1109/icnp65844.2025.11192362;Demo: Conversational AI Agent for ML Infrastructure Monitoring and Analysis
+E0217;Accepted;2025;10.1109/ic-nidc67200.2025.11390523;Log-Augmented Time-LLM for Resources Prediction in Microservices Architecture
+E0218;Accepted;2026;10.1109/cisce69494.2026.11504885;Root Cause Analysis Method Based on Large Language Models with Anchor-Guided Hierarchical Fusion
+E0221;Accepted;2025;10.1109/cain66642.2025.00010;Designing and Implementing LLM Guardrails Components in Production Environments
+E0222;Accepted;2026;10.1109/gaiis69281.2026.11519347;PRISM: Pipeline for Root-cause Investigation via Specialized Multi-agents
+E0223;Accepted;2023;10.1109/acsos-c58168.2023.00025;Leveraging Large Language Models for Auto-remediation in Microservices Architecture
+E0234;Accepted;2026;10.1109/icbase70763.2026.11619406;An LLM-Augmented Predictive Auto-Scaling Framework for Latency-Sensitive Microservice Backends
+E0236;Accepted;2026;10.1109/icdsbs69077.2026.11634895;LogNexus: Autonomous Log Analytics Engine for Cloud-Native Distributed Systems
+E0239;Accepted;2025;10.1109/icoct64433.2025.11118674;Composable AI Workflows with LLMOps: Automating Data-Driven Decisions in Event-Heavy Applications
+E0243;Accepted;2024;10.1109/niles63360.2024.10753165;An Innovated Microservices Identification Approach Based on Database and Source Code Analysis
+E0244;Accepted;2026;10.1109/ms.2026.3668669;From User Stories to Architectures: Using LLM-powered Agents to Design and Improve Microservice-based Software
+E0257;Accepted;2023;10.1109/smartcloud58862.2023.00038;Formulating an Korean LLM-based Interactive Assistant for Enhanced IT Collaboration in Microservice Environments
+E0264;Accepted;2026;10.1109/iccbi68589.2026.11619809;Generative AI-Driven Enterprise Content Management: A Microservices Framework Leveraging Reinforcement Learning for Scalable and Resilient Financial Systems
+E0265;Accepted;2026;10.1109/mlise70044.2026.11607533;VeriTrail-RCA: Evidence-Verified Root Cause Localization for Microservice Backends
+E0271;Accepted;2025;10.1109/icecet63943.2025.11472574;A Modular Microservice Architecture for Retrieval-Augmented Chatbot Systems
+E0277;Accepted;2026;10.1109/southeastcon63549.2026.11476133;A Cloud-Native Generative AI Agent Architecture for Predictive Cardiovascular Health Analytics
+E0278;Accepted;2026;10.1109/sse72781.2026.00016;Leveraging Architectural Context in LLM-based Access Control Policy Generation for Microservices
+E0280;Accepted;2026;10.1109/tccn.2026.3715900;Hyperbolic Spatio-Temporal Graph Learning with Agent Reasoning for Root Cause Localization in Cloud-Edge Microservices
+E0281;Accepted;2025;10.1109/iconstem65670.2025.11374414;AI-Powered Cloud Architecture, Agile Analytics, and Enterprise DevOps -Enabled Framework for Healthcare and Insurance Ecosystem Optimisation
+E0299;Accepted;2025;10.1109/icaice68195.2025.11382395;An Intelligent Predictive Resource Management Framework for Cloud-Native Systems Based on Large Language Models
+E0300;Accepted;2026;10.1109/imcet69180.2026.11503766;PharmaBot: A Multimodal AI System for Drug Interaction Detection
+E0303;Accepted;2026;10.1109/it67293.2026.11435753;Design and Implementation of a Real-Time RAG-Based Customer Relationship Management System Using Event-Driven Knowledge Updates and Vector Embeddings
+E0308;Accepted;2025;10.1109/niles68063.2025.11231978;Aduvia: A Multi-Purpose AI-Powered Learning Management System (LMS)
+E0312;Accepted;2025;10.1109/reacs67479.2025.11413456;AI Agentic Systems with Microservices Architecture: Bridging Software Engineering Lifecycle Gaps in Large-Scale Applications
+E0315;Accepted;2025;10.1109/icctdc64446.2025.11158069;Cloud-Native LLMOps Meets DataOps: A Unified Framework for High-Volume Analytical Systems
+E0331;Accepted;2026;10.1109/iisec69317.2026.11418498;A Multimodal LLM-Based AI Assistant for Intelligent Exploration of Airport Baggage Records
+E0335;Accepted;2025;10.1109/iaict65714.2025.11100313;LLMs for Microservice Generation: Capabilities, Challenges, and Advancements
+E0343;Accepted;2026;10.1109/aaiml67890.2026.11498111;LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures
+E0344;Accepted;2026;10.1109/compsac69091.2026.00453;CausaLLM-Graph: An Explainable LLM-based Fault Diagnosis Framework for Microservice Applications with Causal Graphs
+E0345;Accepted;2026;10.1109/bdai70753.2026.11655115;Semantic Trace Intelligence for Early Drift Detection in AIOps Platforms Using Large Language Models
+E0349;Accepted;2025;10.1109/ccnc54725.2025.10976116;Llama-Recipe - Fine-Tuned Meta's Llama LLM, PBOM and NFT Enabled 5G Network-Slice Orchestration and End-to-End Supply-Chain Verification Platform
+E0350;Accepted;2026;10.1109/cait70489.2026.11553922;CloudHeal: LLM-Driven Fault Self-Healing in Aerospace Cloud Platforms via Structured Recovery Knowledge
+E0355;Accepted;2025;10.1109/icbaie66852.2025.11326640;Cross-Modal Causal Fusion and Bidirectional Reasoning for Microservice Root-Cause Analysis
+E0358;Accepted;2026;10.1109/aiei69164.2026.11497393;Autonomous Performance Diagnosis Using LLMBased Agents in Cloud-Scale Systems
+E0362;Accepted;2025;10.1109/comsnets63942.2025.10885751;AutoPAC: Exploring LLMs for Automating Policy to Code Conversion in Business Organizations
+E0364;Accepted;2026;10.1109/tse.2026.3656819;iRUC: Reducing Inter-Microservice Data Communication in Data-Intensive Systems via Unified Computation
+E0365;Accepted;2024;10.1109/aqtr61889.2024.10554146;Microservice-Based Interface to ChatGPT
+E0367;Accepted;2025;10.1109/icws67624.2025.00099;Learning-based Automated Generation of Critical Workload Configurations for Microservices Performance Testing
+E0369;Accepted;2026;10.1109/icipai70034.2026.11605678;Can We Trust the Metrics? Safe Remediation under Adversarial and Noisy Observability
+E0371;Accepted;2024;10.1109/icebe62490.2024.00014;Test Case Migration from Monolith to Microservices Using Large Language Models
+E0374;Accepted;2024;10.1109/trustcom63139.2024.00128;LLM4MDG: Leveraging Large Language Model to Construct Microservices Dependency Graph
+E0377;Accepted;2025;10.1109/icebe68123.2025.00012;LLM-Powered ChatOps Approach to Microservice Deployment Pipeline Automation and Monitoring
+E0378;Accepted;2026;10.1109/otcon69332.2026.11629799;Agentic Enterprise Intelligence: A Unified Architecture for Secure RAG-Enabled LLM Automation in Insurance Risk and Fraud Ecosystems
+E0380;Accepted;2026;10.1109/ccwc67433.2026.11393711;AI-Driven Immersive Emulation for Tabletop Scenarios
+E0385;Accepted;2024;10.1109/icdcsw63686.2024.00011;Towards LLM-Assisted System Testing for Microservices
+E0398;Accepted;2026;10.1109/noms69089.2026.11668116;From Source Code to Kubernetes Manifests: Guiding LLMs with Structured Metadata
+E0400;Accepted;2026;10.1109/icws72778.2026.00101;SCALER: LLM-Based Cross-Modal Alignment for Microservice Root Cause Analysis
+E0401;Accepted;2024;10.1109/icsme58944.2024.00091;iRisk: A Scalable Microservice for Classifying Issue Risks Based on Crowdsourced App Reviews
+E0404;Accepted;2024;10.1109/ispa63168.2024.00241;Power Microservices Troubleshooting by Pretrained Language Model with Multi-source Data
+E0412;Accepted;2026;10.1109/icipai70034.2026.11605740;Evidence-Verified LLM Agents for Safe Backend Incident Remediation
+E0417;Accepted;2025;10.1109/icctdc64446.2025.11158822;Real-Time ML and LLM Optimization: Orchestrating Scalable Workflows in Distributed Commerce Environments
+E0419;Accepted;2026;10.1109/icsmech69390.2026.11647116;Design of a Context-Aware Decision Support System for Smart Greenhouse Using IoT and MCP
+E0421;Accepted;2026;10.1109/ccwc67433.2026.11393712;TAMO-FoA: Tool-Augmented AIOps for Reliable RCA in Cloud-Native Systems
+E0430;Accepted;2025;10.1109/icecet63943.2025.11472176;A Framework for Generative AI-Driven Application Modernization: Strategies and Case Studies
+E0434;Accepted;2026;10.1109/icws72778.2026.00086;MMC-Rec: A Memory-Based Multi-Agent Coordination Framework for Recommendation
+E0436;Accepted;2026;10.1109/gast67799.2026.11523264;DocQA-MS: A Privacy-Preserving Microservices Architecture for Medical Document Question-Answering Using Local RAG
+E0437;Accepted;2026;10.1109/rmkmate69073.2026.11518954;Modernizing Legacy Enterprise Platforms Using LLM-Driven Refactoring and AI-Assisted Architecture Transformation
+E0444;Accepted;2026;10.1109/icsa-c68850.2026.00041;A No-Code Composable Pipeline for Holistic Microservice Assurance
+E0451;Accepted;2026;10.1109/southeastcon63549.2026.11476571;AIDR-Cloud: An Agentic AI - Driven Incident Response Framework for Cloud Failures
+E0453;Accepted;2026;10.1109/icsa66085.2026.00036;ARGUS: A Context-Aware Software Architecture for Smart Environments
+E0458;Accepted;2025;10.1109/gcwkshps68340.2025.11590982;Large Language Models for Microservice Deployment in Space Computing Power Networks
+E0459;Accepted;2026;10.1109/otcon69332.2026.11629993;Design of a Distributed Reactive Framework for Localized LLM-Driven Financial Sentiment Analysis
+E0461;Accepted;2026;10.1109/icici68773.2026.11580969;Privacy-Preserving RAG: A Local System for Enterprise Document Retrieval
+E0466;Accepted;2025;10.1109/milcom64451.2025.11309999;PhantomRift: A Novel Framework for Stealthy Microservice Disruption via Inferred Gateway Semantics and Deep Dependency Mapping
+E0467;Accepted;2026;10.1109/conit69683.2026.11621638;KubeAIOps: An AIOps Framework for Proactive Anomaly and Incident Detection and Root Cause Analysis in Kubernetes
+E0468;Accepted;2026;10.1109/southeastcon63549.2026.11476075;ScalePulse: Combinatorial Llm Framework for Scalability Constraint
+E0469;Accepted;2023;10.1109/wetice57085.2023.10477777;An Approach for Software Development Effort Estimation Using ChatGPT
+E0473;Accepted;2026;10.1109/blackseacom69760.2026.11598129;Multi-Agent LLM Copilots for System of Systems Management
+E0478;Accepted;2025;10.1109/hpcc67675.2025.00030;Multi-Dimensional Series Forecasting for Multi-Node Microservices: Leveraging Specialized Embedding in LLMs
+E0479;Accepted;2026;10.1109/tsc.2026.3676262;LLM-Enhanced Failure Localization in Microservices: Integrating Multi-Modal Data and Expert Interpretation
+E0481;Accepted;2025;10.1109/noms57970.2025.11073647;Multi-Agentic Plan-and-Solve Engine for Managing System of Systems via Natural Language
+E0490;Accepted;2026;10.1109/icetci68937.2026.11610760;A High-Concurrency Inference Service Framework for Large Language Models Based on Service Mesh and Model Pooling
+E0513;Accepted;2026;10.1109/conecct68978.2026.11700607;Defense in Depth: Intrusion Detection and Orchestrated Mitigation for Microservices
+E0521;Accepted;2026;10.1109/tensymp68909.2026.11704070;Centralized Behavior Aware AI Context Management Framework: An MCP Inspired Cross-Platform LLM Personalization System
+E0523;Accepted;2026;10.1109/ies71033.2026.11702720;A Preliminary Study of On-Premises Hospital Operational Analytics Using Microservice Architecture and Local Generative AI
+E0525;Accepted;2026;10.1109/sustech67720.2026.11536606;Predictive Self-Healing for Multi-Agent LLM Pipelines Using Model Predictive Control
+E0530;Accepted;2026;10.1109/icemcsi67638.2026.11603148;LLM Based Cognitive AIOps Autonomous Cloud Incident Management
+E0537;Accepted;2025;10.1109/chilecon66915.2025.11476563;Leveraging Llms for Functional Clustering of Microservices
+E0543;Accepted;2025;10.1109/etncc66224.2025.11299622;TraceAI: Intelligent Distributed Tracing Using Large Language Models
+E0545;Accepted;2026;10.1109/cisat71030.2026.11682397;An Expert Collaboration Framework for Automated API Description Generation from Requirement Specifications in Aviation Microservices
+E0548;Accepted;2026;10.1109/fine71157.2026.00045;Architectural Patterns for Scalable Multi-Agent LLM Systems: A Software Engineering Perspective
+E0554;Accepted;2026;10.1109/aiotc71250.2026.11689122;RCAgentOps: Evidence-Grounded LLM Agents for Root Cause Analysis in AIOPs
+E0624;Accepted;2026;10.1109/cmss69636.2026.11689473;ReplenishGPT: Agentic AI for Autonomous Store-Level Replenishment Decision in Cloud-Native Retail Supply Networks
+E0628;Accepted;2026;10.1109/mapr72750.2026.11685760;Artifact-driven Alignment of Project Planning and DevSecOps Pipelines in Microservice Systems
+E0648;Accepted;2026;10.1109/southeastcon63549.2026.11476537;KubeNetLLM: An Architectural Framework for Context-Aware Kubernetes Network Configuration Using LLMS and MCP
+E0675;Accepted;2026;10.1109/bdai70753.2026.11655159;AI-Driven Root Cause Analysis for Kubernetes Clusters
+E0744;Accepted;2025;10.1109/ictc66702.2025.11388772;KubeScribe: LLM-Driven Automation of Runtime Security Policies in Cloud-Native Environments
+E0748;Accepted;2025;10.1109/infocom55648.2025.11044592;KUBETEUS: An Intelligent Network Policy Generation Framework for Containers
+E0793;Accepted;2026;10.1109/iccta70480.2026.11706444;Synapse CI: A Closed-Loop DevOps Framework for Intelligent Test Prioritization and Context-Aware Chaos Engineering using Qwen 2.5 Coder

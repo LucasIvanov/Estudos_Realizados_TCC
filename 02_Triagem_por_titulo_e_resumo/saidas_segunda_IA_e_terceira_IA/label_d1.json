@@ -1,0 +1,566 @@
+[
+ {
+  "id": "E0004",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0006",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0008",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentic AI agents, but LLM not explicitly mentioned - requires full text"
+ },
+ {
+  "id": "E0010",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0027",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentic AI agents, but LLM not explicitly mentioned - requires full text"
+ },
+ {
+  "id": "E0028",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey or secondary study, not primary research"
+ },
+ {
+  "id": "E0029",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0036",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0037",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0041",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0054",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0060",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0061",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0062",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentic AI agents, but LLM not explicitly mentioned - requires full text"
+ },
+ {
+  "id": "E0066",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentic AI with LLM on microservices architecture"
+ },
+ {
+  "id": "E0069",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0070",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0079",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0080",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentic AI with LLM on microservices architecture"
+ },
+ {
+  "id": "E0084",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0085",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0090",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0094",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0095",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0101",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentic AI with LLM on microservices architecture"
+ },
+ {
+  "id": "E0102",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0104",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0105",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentic AI with LLM on microservices architecture"
+ },
+ {
+  "id": "E0106",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0110",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0112",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0115",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0130",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0133",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0142",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0144",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey or secondary study, not primary research"
+ },
+ {
+  "id": "E0149",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0150",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0153",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0160",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentic AI with LLM on microservices architecture"
+ },
+ {
+  "id": "E0165",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey or secondary study, not primary research"
+ },
+ {
+  "id": "E0167",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0172",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0173",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentic AI agents, but LLM not explicitly mentioned - requires full text"
+ },
+ {
+  "id": "E0179",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0190",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0195",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentic AI agents, but LLM not explicitly mentioned - requires full text"
+ },
+ {
+  "id": "E0196",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0197",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0199",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0200",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0203",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0205",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0210",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0212",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0216",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentic AI agents, but LLM not explicitly mentioned - requires full text"
+ },
+ {
+  "id": "E0220",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0223",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0226",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentic AI agents, but LLM not explicitly mentioned - requires full text"
+ },
+ {
+  "id": "E0227",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0231",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0233",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0248",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0249",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentic AI agents, but LLM not explicitly mentioned - requires full text"
+ },
+ {
+  "id": "E0250",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey or secondary study, not primary research"
+ },
+ {
+  "id": "E0255",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0260",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0262",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentic AI agents, but LLM not explicitly mentioned - requires full text"
+ },
+ {
+  "id": "E0268",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey or secondary study, not primary research"
+ },
+ {
+  "id": "E0273",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0277",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentic AI with LLM on microservices architecture"
+ },
+ {
+  "id": "E0280",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey or secondary study, not primary research"
+ },
+ {
+  "id": "E0281",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0289",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0292",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentic AI with LLM on microservices architecture"
+ },
+ {
+  "id": "E0294",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0298",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentic AI agents, but LLM not explicitly mentioned - requires full text"
+ },
+ {
+  "id": "E0300",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0304",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0308",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0310",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey or secondary study, not primary research"
+ },
+ {
+  "id": "E0311",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0314",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0315",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0316",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0324",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0329",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0330",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0331",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey or secondary study, not primary research"
+ },
+ {
+  "id": "E0333",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey or secondary study, not primary research"
+ },
+ {
+  "id": "E0334",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey or secondary study, not primary research"
+ },
+ {
+  "id": "E0337",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentic AI with LLM on microservices architecture"
+ },
+ {
+  "id": "E0338",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Explicit LLM/GenAI use in microservices architecture"
+ },
+ {
+  "id": "E0339",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentic AI agents, but LLM not explicitly mentioned - requires full text"
+ }
+]

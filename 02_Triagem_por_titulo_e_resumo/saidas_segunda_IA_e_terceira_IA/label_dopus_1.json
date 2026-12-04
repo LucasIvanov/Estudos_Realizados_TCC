@@ -1,0 +1,284 @@
+[
+ {
+  "id": "E0004",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM com RAG e function calling monitora serviços Kubernetes; palavra-chave Microservice."
+ },
+ {
+  "id": "E0006",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM com prompts estruturados para sumarização; sistema implementado em arquitetura de microsserviços explícita."
+ },
+ {
+  "id": "E0008",
+  "d": "E",
+  "r": "CE-4",
+  "n": "'GenAI' nominal: modelos transformer de deep learning e SHAP para fraude; sem LLM generativo."
+ },
+ {
+  "id": "E0010",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM com RAG reavalia anomalias de logs em sistemas de microsserviços (resumo)."
+ },
+ {
+  "id": "E0027",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Orquestração agêntica determinística baseada em políticas; nenhum LLM ou modelo de linguagem indicado."
+ },
+ {
+  "id": "E0054",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Arquitetura híbrida de microsserviços integrando serviço LLM em nuvem e serviços conteinerizados."
+ },
+ {
+  "id": "E0062",
+  "d": "E",
+  "r": "CE-4",
+  "n": "ML, NLP, visão computacional e agentes em microsserviços FastAPI; sem LLM/IA generativa explícita."
+ },
+ {
+  "id": "E0069",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM gera diffs de autorremediação em pipelines; implantado em 320 microsserviços fintech."
+ },
+ {
+  "id": "E0070",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Compressão de LLM combinada com arquitetura de microsserviços para implantação em dispositivos móveis."
+ },
+ {
+  "id": "E0084",
+  "d": "I",
+  "r": "CI-1",
+  "n": "MLLM com LoRA; contribuição inclui arquitetura baseada em microsserviços para implantação do PV-MLLM."
+ },
+ {
+  "id": "E0094",
+  "d": "I",
+  "r": "CI-1",
+  "n": "IA generativa para diagnóstico/RCA e remediação (scaling, rollback); arquitetado em microsserviços."
+ },
+ {
+  "id": "E0095",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Mistral 7B fine-tuned gera testes de segurança de API; palavra-chave 'Testing microservice'."
+ },
+ {
+  "id": "E0102",
+  "d": "I",
+  "r": "CI-1",
+  "n": "KAG: framework de RAG com LLMs baseado em microsserviços conteinerizados."
+ },
+ {
+  "id": "E0104",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Cinco LLMs orquestrados via MCP operando em configuração distribuída de microsserviços."
+ },
+ {
+  "id": "E0105",
+  "d": "E",
+  "r": "CE-4",
+  "n": "IA generativa restrita a GAN/VAE para geração de dados; sem LLM; microsserviços contextuais."
+ },
+ {
+  "id": "E0110",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs geram alt-text, resumos e traduções; plataforma em arquitetura baseada em microsserviços."
+ },
+ {
+  "id": "E0112",
+  "d": "I",
+  "r": "CI-1",
+  "n": "API GPT para geração de conteúdo personalizado em arquitetura distribuída com microsserviços."
+ },
+ {
+  "id": "E0130",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Artigo 'Demo': demonstração curta de RCA com LLM em microsserviços; não é trabalho completo."
+ },
+ {
+  "id": "E0142",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Gemini LLM e multiagentes LangGraph em arquitetura de microsserviços escalável."
+ },
+ {
+  "id": "E0150",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Sistema AIMM integra LLMs e pipeline por prompts em arquitetura modular de microsserviços."
+ },
+ {
+  "id": "E0153",
+  "d": "I",
+  "r": "CI-1",
+  "n": "RAG para geração de histórias de usuário integrado em arquitetura de microsserviços."
+ },
+ {
+  "id": "E0160",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Microsserviços de IA orquestrados por agentes baseados em LLM para fraude e compliance."
+ },
+ {
+  "id": "E0173",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Agentic AI sem LLM indicado; classificador baseado em grafos (GNN) sobre traces de microsserviços."
+ },
+ {
+  "id": "E0179",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM embutido na camada de orquestração de agentes encapsulados como microsserviços."
+ },
+ {
+  "id": "E0195",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Agente de IA Opsani para right-sizing em microsserviços; sem LLM ou IA generativa."
+ },
+ {
+  "id": "E0196",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Framework multiagente baseado em LLM gera estratégias de implantação de microsserviços na borda."
+ },
+ {
+  "id": "E0200",
+  "d": "I",
+  "r": "CI-1",
+  "n": "IA generativa e agentes em arquitetura de aprendizagem coordenada por design baseado em microsserviços."
+ },
+ {
+  "id": "E0210",
+  "d": "I",
+  "r": "CI-1",
+  "n": "ChatGPT e NLP para gerar nomes de microsserviços a partir de requisitos funcionais."
+ },
+ {
+  "id": "E0212",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs (o3, Gemini, Llama) geram arquitetura de software; palavra-chave Microservice architecture."
+ },
+ {
+  "id": "E0223",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Proposta de tese (verbos no futuro, sem resultados) sobre LLM em autorremediação de microsserviços."
+ },
+ {
+  "id": "E0226",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Agentes de IA autônomos para governança de releases; nenhum LLM ou modelo de linguagem indicado."
+ },
+ {
+  "id": "E0233",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM de trilhões de parâmetros para intenção e geração de código em arquitetura de microsserviços."
+ },
+ {
+  "id": "E0248",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Multiagentes com LLM e RAG; backend com microsserviços Java para orquestração."
+ },
+ {
+  "id": "E0249",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Agentes de software e microsserviços para monitoramento IoT; nenhum LLM ou IA generativa."
+ },
+ {
+  "id": "E0273",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentes baseados em LLM para análise de causa raiz em arquitetura de microsserviços."
+ },
+ {
+  "id": "E0277",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "'Generative AI agents' em microsserviços, sem LLM explícito; papel generativo indeterminado no resumo."
+ },
+ {
+  "id": "E0281",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Automação com GPT-4 em arquitetura de microsserviços orquestrada por Kubernetes (palavra-chave DevOps microservice)."
+ },
+ {
+  "id": "E0298",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Rede centrada em aplicação para borda; agentes de IA citados tangencialmente, sem LLM."
+ },
+ {
+  "id": "E0300",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Sistema baseado em microsserviços com extração por LLM e RAG sobre DrugBank."
+ },
+ {
+  "id": "E0308",
+  "d": "I",
+  "r": "CI-1",
+  "n": "RAG com Llama 3.3 em Kubernetes; implantação em microsserviços com monitoramento."
+ },
+ {
+  "id": "E0310",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Arquitetura de microsserviços para humanidades digitais; LLM apenas mencionado como motivação."
+ },
+ {
+  "id": "E0314",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Analistas virtuais baseados em LLM integrados a microsserviço de processamento de dados."
+ },
+ {
+  "id": "E0315",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMOps e processamento por LLM sobre microsserviços conteinerizados (palavra-chave Microservice)."
+ },
+ {
+  "id": "E0316",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM fine-tuned prediz syscalls para decomposição de monólitos em microsserviços."
+ },
+ {
+  "id": "E0324",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM integrado a GPHH para gerar heurísticas de implantação dinâmica de microsserviços."
+ },
+ {
+  "id": "E0334",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Apesar do título, usa classificador MobileBERT zero-shot e RNN; sem uso generativo de LLM."
+ },
+ {
+  "id": "E0337",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Work-in-progress paper; agentes geram testes de desempenho em microsserviços DeathStarBench."
+ }
+]

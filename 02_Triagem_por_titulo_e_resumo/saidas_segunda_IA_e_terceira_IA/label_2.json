@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "E0178",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0179",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0180",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0181",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0182",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0183",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0184",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0185",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0186",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0187",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0188",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0189",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0190",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional (ML, RNN, LSTM) sem foco em LLM."
+  },
+  {
+    "id": "E0191",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0192",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0193",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0194",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0195",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentes IA sem indicar claramente uso de LLM."
+  },
+  {
+    "id": "E0196",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0197",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0198",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0199",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0200",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0201",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0202",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0203",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0204",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0205",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0206",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0207",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0208",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0209",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0210",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0211",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0212",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0213",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0214",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0215",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0216",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0217",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0218",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0219",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0220",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0221",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0222",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0223",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0224",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0225",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0226",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0227",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0228",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0229",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0230",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0231",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0232",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0233",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0234",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0235",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0236",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0237",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0238",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0239",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0240",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0241",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0242",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0243",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0244",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0245",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0246",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0247",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0248",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0249",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentes IA sem indicar claramente uso de LLM."
+  },
+  {
+    "id": "E0250",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0251",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0252",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0253",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0254",
+    "d": "E",
+    "r": "CE-4",
+    "n": "Microsserviços sem abordagem de LLM ou IA Generativa."
+  },
+  {
+    "id": "E0255",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0256",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0257",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0258",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0259",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0260",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0261",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0262",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentes IA sem indicar claramente uso de LLM."
+  },
+  {
+    "id": "E0263",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0264",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0265",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0266",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0267",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0268",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0269",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0270",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0271",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0272",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0273",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0274",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0275",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0276",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM presente mas sem contexto arquitetural de microsserviços."
+  },
+  {
+    "id": "E0277",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0278",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0279",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0280",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0281",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0282",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0283",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0284",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0285",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0286",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0287",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0288",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0289",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional (ML, RNN, LSTM) sem foco em LLM."
+  },
+  {
+    "id": "E0290",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0291",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0292",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0293",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0294",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0295",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0296",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0297",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0298",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentes IA sem indicar claramente uso de LLM."
+  },
+  {
+    "id": "E0299",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0300",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0301",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0302",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0303",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0304",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0305",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0306",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0307",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0308",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0309",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0310",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0311",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0312",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentes IA sem indicar claramente uso de LLM."
+  },
+  {
+    "id": "E0313",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0314",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0315",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0316",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0317",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0318",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0319",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0320",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0321",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional (ML, RNN, LSTM) sem foco em LLM."
+  },
+  {
+    "id": "E0322",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0323",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0324",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0325",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0326",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0327",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0328",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0329",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0330",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0331",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0332",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0333",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0334",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0335",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0336",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0337",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentes IA sem indicar claramente uso de LLM."
+  },
+  {
+    "id": "E0338",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0339",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional (ML, RNN, LSTM) sem foco em LLM."
+  },
+  {
+    "id": "E0340",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0341",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0342",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0343",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0344",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0345",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0346",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0347",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0348",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0349",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0350",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0351",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM abordado explicitamente em contexto de arquitetura de microsserviços."
+  },
+  {
+    "id": "E0352",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente ou uso trivial."
+  },
+  {
+    "id": "E0353",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  },
+  {
+    "id": "E0354",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Não é trabalho primário ou é estudo secundário/terciário."
+  }
+]

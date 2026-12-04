@@ -1,0 +1,263 @@
+[
+  {
+    "id": "E0244",
+    "modelos": [
+      {"nome": "GPT-4.1", "tamanho_ou_versao": "gpt-4.1-2025-04-14 (base de todos os agentes do ArchiLLM, p.3; tambem usado para gerar user stories dos projetos open source, p.5)", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["LlamaIndex (biblioteca Python)", "RAG com banco vetorial (VectorDB) sobre o livro Microservices Patterns e o site microservices.io", "Prompt engineering com few-shot / in-context learning", "Saida estruturada em JSON", "Geracao de codigo Java (classes estilo Spring REST)", "Projetos de referencia SockShop e TeaStore"],
+    "avaliacao": {
+      "dados": "Conjunto Archi (16 de 36 projetos de MSc da Sapienza, anos 2022/23 a 2024/25) e 6 projetos open source de microsservicos (ex.: SockShop, TeaStore) com user stories geradas por GPT-4.1",
+      "metricas": "USSC e AUSM (cobertura das user stories), ALCOM e ASGM (coesao e granularidade dos endpoints); avaliacao humana de padroes (CQRS, saga, API composition, event sourcing) em escala Likert de 7 pontos",
+      "resultados": [
+        "16 dos 36 projetos academicos coletados foram incluidos no conjunto Archi (p.4)",
+        "10 participantes na avaliacao humana, todos com pelo menos 5 anos de experiencia em microsservicos (p.6-7)",
+        "Projetos complexos obtiveram USSC abaixo de 50% (p.8); os demais valores aparecem apenas em figuras, sem numeros no texto"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Os autores assumiram arbitrariamente a opcao por microsservicos, sem avaliar se seria a melhor escolha frente a um monolito no cenario pratico.", "pagina": 7, "ancora": "arbitrarily made the assumption to"},
+      {"categoria": "outro", "descricao": "As metricas atuais medem cobertura arquitetural e nao a correcao comportamental do codigo gerado, limitacao a ser tratada futuramente.", "pagina": 7, "ancora": "architectural coverage rather than"},
+      {"categoria": "outro", "descricao": "Usar projetos open source conhecidos e user stories geradas por IA pode introduzir vies ou vazamento de dados de treinamento na avaliacao.", "pagina": 5, "ancora": "may introduce some bias or poten-"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Em projetos complexos o LLM tem dificuldade de capturar a complexidade, com cobertura de user stories abaixo de 50%.", "pagina": 8, "ancora": "implying that the LLM struggles to"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Nos casos fora da media, o ArchiLLM cria microsservicos grandes demais, contrariando os principios da arquitetura de microsservicos.", "pagina": 8, "ancora": "these cases, ArchiLLM tends to create"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Selecao de padroes exige supervisao humana: alguns padroes foram aplicados incorretamente e os LLMs ainda nao sao avaliadores confiaveis nesse nivel de abstracao.", "pagina": 8, "ancora": "oversight, as LLMs are not yet re-"}
+    ],
+    "trabalhos_futuros": ["Interacao human-in-the-loop (critica da arquitetura, perguntas de acompanhamento, revisao dos requisitos)", "Agente dedicado a avaliar e refinar o codigo gerado, usando repositorios existentes via RAG como exemplos", "Testes mais amplos, inspirados em desenvolvimento orientado a comportamento, para verificar se os microsservicos atendem aos requisitos"],
+    "correcao_da_classificacao": "modelo_categoria 'nao_informado' esta incorreto: o texto informa GPT-4.1 (gpt-4.1-2025-04-14), modelo proprietario (p.3). Abordagens listadas apenas como 'multiagente' omitem RAG (agente de recuperacao de contexto com banco vetorial, p.3) e prompting few-shot (p.3)."
+  },
+  {
+    "id": "E0248",
+    "modelos": [
+      {"nome": "LLM generativo do Thesis Agent (nao nomeado)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"},
+      {"nome": "LLMs de codigo aberto via Hugging Face Transformers (nao nomeados)", "tamanho_ou_versao": "nao informado (p.3)", "acesso": "aberto_local"},
+      {"nome": "LLM baseline sem RAG (nao nomeado)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["FastAPI (backend)", "Streamlit (interface)", "LangChain ou LlamaIndex", "Hugging Face Transformers", "PostgreSQL", "ChromaDB ou Pinecone (banco vetorial)", "Alpha Vantage e SEC EDGAR (APIs de dados)", "Pandas e Scikit-learn"],
+    "avaliacao": {
+      "dados": "30 tarefas analiticas de equity research comparadas com analistas humanos; estudo com 10 a 15 participantes (SUS e entrevistas); resultados reportados sobre 1000 consultas de teste",
+      "metricas": "MAE, Precision, Recall, F1, fator de aceleracao (speed-up), SUS, Context/Answer Relevancy, Faithfulness, taxa de alucinacao",
+      "resultados": [
+        "Recall@5 de 0,92 e F1 de 0,87 contra F1 de 0,62 do baseline LLM sem RAG (p.4)",
+        "Taxa de alucinacao reduzida de 22,5% para 6,5%, queda de 71% (p.4)",
+        "Confianca do usuario de 4,3/5,0 (p.4); o texto mistura metricas de classificacao, curva de 50 epocas e matriz de confusao com a descricao do arcabouco, sem esclarecer como foram obtidas"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "LLMs de uso geral em financas sofrem de imprecisao factual (alucinacoes), falta de dados em tempo real e incapacidade de fundamentar conclusoes em evidencias.", "pagina": 2, "ancora": "factual inaccuracy (the so-called"},
+      {"categoria": "outro", "descricao": "O maior desafio de um sistema multiagente e definir protocolos de comunicacao eficientes e a ordem dos agentes para produzir resultado coerente.", "pagina": 2, "ancora": "biggest challenge of designing a MAS is defining efficient"},
+      {"categoria": "outro", "descricao": "A avaliacao foi feita sobre um conjunto de dados controlado, limitando a generalizacao dos resultados.", "pagina": 4, "ancora": "Limitations include evaluation on a controlled dataset"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Mesmo com RAG, o sistema manteve taxa de alucinacao de 6,5%, declarada como limitacao.", "pagina": 4, "ancora": "6.5% hallucination rate, and limited batch processing effi-"},
+      {"categoria": "desempenho_latencia", "descricao": "A eficiencia de processamento em lote do sistema e limitada.", "pagina": 4, "ancora": "limited batch processing effi"}
+    ],
+    "trabalhos_futuros": ["Implantacao em cenario real", "Otimizacao do RAG", "XAI aprimorada com explicacoes em nivel de coorte"],
+    "correcao_da_classificacao": "ESCOPO: microsservicos aparecem so no resumo (Java-based microservices para orquestracao, p.1); o corpo descreve backend FastAPI em pilha unificada Python e 'modular, service-oriented structure' (p.3, itens 1 a 4), sem projeto, decomposicao ou avaliacao de microsservicos. O tema e IA multiagente com RAG para analise financeira; intersecao com microsservicos nao sustentada pelo texto completo (caso limitrofe)."
+  },
+  {
+    "id": "E0257",
+    "modelos": [
+      {"nome": "kullm-polyglot-12.8b-v2 (KULLM, base polyglot-ko), ajustado com QLoRA", "tamanho_ou_versao": "12,8 bilhoes de parametros, 26 GB, quantizado em 4 bits para o ajuste (p.3)", "acesso": "aberto_local"},
+      {"nome": "ChatGPT", "tamanho_ou_versao": "ChatGPT-3.5; usado para gerar os pares pergunta-resposta e como baseline (p.3, p.5)", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["DeathStarBench (Hotel Reservation)", "wrk2 (injecao de carga)", "cAdvisor", "Prometheus", "Jaeger", "QLoRA", "Amazon Web Services e Google Cloud Platform (VMs)", "Teste Augmented Dickey-Fuller e correlacao de Pearson"],
+    "avaliacao": {
+      "dados": "Metricas de contêineres (CPU, memoria, rede de entrada e saida) de 19 microsservicos do Hotel Reservation do DeathStarBench, sob 300 usuarios virtuais e 6.000 requisicoes por segundo por 10 minutos; 483 pares pergunta-resposta gerados com ChatGPT a partir de cerca de 6.700 caracteres de conhecimento",
+      "metricas": "Comparacao qualitativa de respostas do modelo com ChatGPT-3.5 em perguntas sobre metricas; sem metrica numerica de acuracia de perguntas e respostas",
+      "resultados": [
+        "483 pares pergunta-resposta gerados a partir de cerca de 6.700 caracteres (p.3)",
+        "reserv_frontend com CPU media de 38%, a mais alta entre os microsservicos (p.3)",
+        "ChatGPT-3.5 respondeu que a informacao nao constava no contexto, enquanto o modelo ajustado respondeu com valores (p.5-6, Tabela II)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "custo_recursos", "descricao": "O modelo de 12,8 bilhoes de parametros exige recursos computacionais significativos no ajuste fino, o que motivou o uso de QLoRA com quantizacao em 4 bits.", "pagina": 3, "ancora": "it demands significant computational resources during fine-tuning"},
+      {"categoria": "outro", "descricao": "O conhecimento fundamental fornecido foi insuficiente para dar ao modelo conhecimento amplo e especializado em operacao de microsservicos.", "pagina": 5, "ancora": "the scope of fundamental knowledge"},
+      {"categoria": "outro", "descricao": "Como apenas uma pequena fracao dos parametros foi ajustada, a capacidade de responder foi limitada e a proficiencia em linguagem natural ficou abaixo da do modelo geral.", "pagina": 5, "ancora": "natural language proficiency was"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O modelo gerou ocasionalmente respostas sem relacao com o conhecimento fundamental, dependendo do prompt fornecido.", "pagina": 5, "ancora": "model occasionally generated responses that were"}
+    ],
+    "trabalhos_futuros": ["Aprimorar as estrategias de ajuste fino", "Ampliar o conhecimento fundamental para reforcar a capacidade de linguagem natural e a expertise de dominio"],
+    "correcao_da_classificacao": "modelo_categoria 'nao_informado' e abordagem 'nao_informado' estao incorretos: o texto usa ajuste fino (QLoRA) do modelo aberto kullm-polyglot-12.8b-v2 com dados sinteticos gerados via prompt engineering no ChatGPT (p.2-3); o ChatGPT-3.5 e apenas gerador de dados e baseline."
+  },
+  {
+    "id": "E0264",
+    "modelos": [
+      {"nome": "Transformer generativo ajustado por instrucoes em documentos financeiros (nao nomeado)", "tamanho_ou_versao": "nao informado; implantado como microsservico em contêiner (p.4)", "acesso": "nao_informado"},
+      {"nome": "Agente de aprendizado por reforco Deep Q-Network (orquestracao, nao e LLM)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes", "Contêineres (modelo implantado como microsservico)", "REST e gRPC", "Message broker orientado a eventos", "Deep Q-Network com replay buffer e rede alvo", "Controle de acesso por papeis (RBAC) e trilhas de auditoria criptograficas", "Regras GDPR, Basel III e SOX"],
+    "avaliacao": {
+      "dados": "Cargas sinteticas simuladas em tres niveis (5.000, 20.000 e 50.000 documentos por hora) num cluster Kubernetes; baselines: ECM monolitico e microsservicos sem RL; 5 categorias de documentos financeiros",
+      "metricas": "Acuracia de classificacao, vazao, tempo medio de recuperacao (MTTR), disponibilidade e latencia de verificacao de conformidade",
+      "resultados": [
+        "Acuracia media de 93,5% contra 75,1% do monolito (p.5)",
+        "Vazao de 429 docs/s com 16 replicas contra 86 do monolito na Tabela 2; o texto cita ganho de cerca de 3,4 vezes (p.5)",
+        "MTTR de 148 s para 49 s e disponibilidade de 99,71% (p.6-7)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "privacidade_seguranca", "descricao": "Conformidade com Basel III e SOX exige verificacao automatizada em tempo real, o que impoe obstaculos tecnicos serios a modelos de IA estaticos.", "pagina": 2, "ancora": "posing serious technical obstacles in static AI"},
+      {"categoria": "desempenho_latencia", "descricao": "A coordenacao entre microsservicos acrescenta custo de comunicacao com crescimento logaritmico, modelado como sobrecarga na vazao.", "pagina": 4, "ancora": "logarithmic communication cost growth associated with"},
+      {"categoria": "desempenho_latencia", "descricao": "Latencias de verificacao de conformidade acima de 500 ms causam falhas de auditoria a jusante, risco apontado pelo autor.", "pagina": 6, "ancora": "latencies over 500ms leading to"},
+      {"categoria": "desempenho_latencia", "descricao": "Sem orquestracao inteligente a decomposicao em microsservicos tem limites: nenhuma linha de base sem RL evitou latencia acima de 380 ms.", "pagina": 7, "ancora": "architectural decomposition has its"}
+    ],
+    "trabalhos_futuros": ["Integrar aprendizado federado ao treinamento para preservar a privacidade dos usuarios", "Validar a implantacao em ambientes institucionais reais"],
+    "correcao_da_classificacao": "abordagem 'nao_informado' esta imprecisa: o texto descreve ajuste fino por instrucoes (supervised instruction-tuning) de um transformer de dominio mais orquestracao por Deep Q-Network (p.4); nao ha secao de limitacoes nem ameacas a validade e a avaliacao usa cargas simuladas."
+  },
+  {
+    "id": "E0265",
+    "modelos": [
+      {"nome": "GPT-4o-mini", "tamanho_ou_versao": "GPT-4o-mini-2024-07-18 via API em lote, mesmo modelo em todos os metodos (p.4)", "acesso": "api_proprietaria"},
+      {"nome": "Embeddings de LLM para similaridade de cosseno (nao nomeado)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Benchmarks OpenRCA, RCAEval e AIOpsLab", "Ferramentas de telemetria (logs, metricas, tracos e arestas de dependencia)", "ReAct e RCA-Agent como baselines", "Kubernetes (implantacao do Social Network no AIOpsLab)", "Online Boutique, Sock Shop e Train Ticket (aplicacoes alvo)", "Cartao de evidencia em JSON"],
+    "avaliacao": {
+      "dados": "OpenRCA (splits Telecom e Bank), RCAEval (RE2-OB e RE2-SS) e amostra estratificada de 120 problemas do AIOpsLab Social Network",
+      "metricas": "Top-1 e Top-3, precisao e revocacao de evidencia, taxa de resolucao de contradicao, escore de processo, numero de chamadas de ferramenta",
+      "resultados": [
+        "Top-1 de 31,5% e Top-3 de 52,1%, ganho de 10,2 pontos sobre o ReAct e 3,1 sobre o MA-RCA (p.4)",
+        "Escore de processo de 0,46 (ReAct) para 0,71 (p.4)",
+        "Respostas corretas com evidencia invalida caem de 28% (ReAct) para 11% (p.5)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Com telemetria parcial ou contraditoria, alucinacoes e vies de confirmacao levam o agente a uma causa raiz plausivel mas sem suporte.", "pagina": 1, "ancora": "and confirmation bias drive the agent toward a plausible"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A acuracia absoluta continua abaixo de 35%, em linha com relatos de que a RCA com LLM em telemetria realista esta longe de resolvida.", "pagina": 5, "ancora": "remains below 35%, in line with prior reports"},
+      {"categoria": "custo_recursos", "descricao": "O verificador de contradicoes e o componente mais caro do VeriTrail-RCA.", "pagina": 5, "ancora": "The contradiction checker is the most expensive"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O verificador pode disparar demais em tracos ruidosos, com deriva de relogio entre servicos ou alta perda de amostragem de tracos.", "pagina": 5, "ancora": "component of VeriTrail-RCA and can over-trigger on noisy"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Em 6% dos casos a segunda rodada de recuperacao troca uma hipotese originalmente correta por uma incorreta.", "pagina": 5, "ancora": "retrieval round flips an originally correct hypothesis to an"},
+      {"categoria": "outro", "descricao": "Todas as avaliacoes usam um unico LLM e um conjunto fixo de ferramentas, sem alegar generalizacao entre familias de modelos.", "pagina": 5, "ancora": "all evaluations use a single backbone LLM and a fixed"}
+    ],
+    "trabalhos_futuros": ["Aprender os parametros do escore por tipo de falha (ganho esperado modesto)", "Usar a verificacao explicita de evidencia como bloco de construcao em futuros agentes de RCA"],
+    "correcao_da_classificacao": "modelo_categoria 'nao_informado' esta incorreto: o texto informa GPT-4o-mini-2024-07-18 via API (p.4), proprietario. A abordagem 'multiagente' nao se sustenta: os autores descrevem um unico agente em tres estagios (proponente de hipoteses, recuperador adaptativo, verificador de contradicoes) com ferramentas, sem multiplos agentes cooperando (p.1, p.3)."
+  },
+  {
+    "id": "E0271",
+    "modelos": [
+      {"nome": "Meta-Llama-3-8B-Instruct", "tamanho_ou_versao": "8B, GGUF com quantizacao Q4_K_M, via biblioteca Transformers (p.4)", "acesso": "aberto_local"},
+      {"nome": "gpt-3.5-turbo", "tamanho_ou_versao": "gpt-3.5-turbo-0125 via OpenAI API (p.4)", "acesso": "api_proprietaria"},
+      {"nome": "gpt-4-turbo", "tamanho_ou_versao": "GPT-4 via OpenAI API (p.4)", "acesso": "api_proprietaria"},
+      {"nome": "Modelos de embeddings Sentence-Transformers e modelos em espanhol (st-pph, st-msm, st-dis, hp-pph, hm-sss)", "tamanho_ou_versao": "5 modelos abertos do HuggingFace; padrao all-MiniLM-L12-v2 citado como exemplo (p.3-4)", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["FastAPI", "ChromaDB", "Biblioteca Unstructured (chunking)", "Biblioteca Transformers (Hugging Face)", "OpenAI API", "RabbitMQ ou Kafka com AMQP (recomendados para producao)", "Sentence Transformers", "Elo (avaliacao A/B)"],
+    "avaliacao": {
+      "dados": "Assistente universitario da Universidade de Alicante; 458 perguntas do chatbot anterior baseado em regras (Aitana); corpus em espanhol",
+      "metricas": "Precisao, revocacao, F1, Precision@K e Recall@K na recuperacao; similaridade de cosseno com respostas de referencia; teste A/B humano com rating Elo",
+      "resultados": [
+        "Melhor embedding (hp-pph): precisao 0,693, revocacao 0,435 e F1 0,534 (p.4)",
+        "Similaridade media de 0,80 (GPT-3.5), 0,81 (GPT-4) e 0,79 (Llama 3 8B) com top-5 documentos (p.4)",
+        "Elo: GPT-4 1575,02, Llama 3 8B 1532,08 e GPT-3.5 1392,89 (p.5)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Chatbots corporativos exigem respostas precisas e atualizadas, o que se mostrou um desafio para LLMs por causa de limitacoes como alucinacoes.", "pagina": 1, "ancora": "proved a challenge when using large language models (LLMs)"},
+      {"categoria": "custo_recursos", "descricao": "LLMs tem acesso apenas aos dados de treinamento e alto custo de retreinamento, o que motiva o uso de RAG.", "pagina": 1, "ancora": "due to its limitations: only access to training data, high cost"},
+      {"categoria": "desempenho_latencia", "descricao": "Persistem desafios para otimizar a latencia em aplicacoes de tempo real ao integrar RAG e microsservicos.", "pagina": 2, "ancora": "lenges persist in optimizing latency for real-time applications"},
+      {"categoria": "outro", "descricao": "A avaliacao e declarada como preliminar e o prototipo exercitou apenas a recuperacao bi-encoder, sem busca hibrida nem re-ranking previstos na arquitetura.", "pagina": 4, "ancora": "Preliminary evaluation of the prototype concentrated on"},
+      {"categoria": "outro", "descricao": "Aumentar o numero de documentos recuperados para 10 nao melhorou o desempenho de forma consistente e as vezes o reduziu.", "pagina": 4, "ancora": "of retrieved documents to 10 did not consistently improve"}
+    ],
+    "trabalhos_futuros": ["Otimizar a latencia com execucao especulativa e pipelines de re-ranking melhores", "Ampliar a generalizacao entre dominios refinando deteccao de intencao e anotacao de metadados", "Reforcar salvaguardas eticas para as respostas geradas"],
+    "correcao_da_classificacao": "modelo_categoria 'nao_informado' esta incorreto: o texto usa modelos mistos, Llama 3 8B quantizado local (aberto) e gpt-3.5-turbo-0125 e gpt-4-turbo por API (proprietarios), alem de modelos de embeddings abertos (p.4)."
+  },
+  {
+    "id": "E0277",
+    "modelos": [
+      {"nome": "Large Language Models do agente de raciocinio generativo (nao nomeados)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"},
+      {"nome": "Modelos preditivos de ensemble e redes neurais (nao LLM, nao nomeados)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes", "Contêineres e orquestracao em nuvem", "Arquitetura de microsservicos (um servico por agente)", "SHAP (atribuicao de atributos)", "Registros eletronicos de saude (EHR) e dispositivos vestiveis IoT", "Dashboards clinicos"],
+    "avaliacao": {
+      "dados": "Nenhum conjunto de dados nem cenario experimental descrito; apresenta apenas figuras (matriz de confusao, curva ROC-AUC, grafico SHAP) sem valores no texto",
+      "metricas": "Nao informadas no texto",
+      "resultados": ["Sem resultados numericos no texto completo; o resumo apenas diz que se espera maior acuracia de predicao (p.1)"]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A qualidade e a disponibilidade dos dados sao limitadas por registros incompletos, valores ausentes e desbalanceamento demografico, o que pode introduzir vies.", "pagina": 5, "ancora": "The quality and availability of data continues"},
+      {"categoria": "outro", "descricao": "A generalizacao dos modelos para populacoes diversas e pouco esperada quando o treino vem de instituicoes ou regioes especificas.", "pagina": 5, "ancora": "models to various types of populations is thus not so much"},
+      {"categoria": "outro", "descricao": "Ha exigencias regulatorias e de validacao clinica, e requisitos de explicabilidade aumentam a complexidade da validacao em ambientes criticos.", "pagina": 5, "ancora": "Complex regulatory and clinical validation issues are also"},
+      {"categoria": "privacidade_seguranca", "descricao": "Questoes de etica, regulacao e privacidade sao centrais em saude: vies de dados, transparencia, responsabilizacao e consentimento informado precisam de tratamento sistematico.", "pagina": 5, "ancora": "issue of ethics, regulations"},
+      {"categoria": "custo_recursos", "descricao": "A carga computacional do modelo generativo e a compatibilidade com sistemas legados dificultam a implantacao em ambientes clinicos reais.", "pagina": 5, "ancora": "the compatibility with the old systems, computational"},
+      {"categoria": "custo_recursos", "descricao": "A carga computacional do modelo generativo e a conformidade regulatoria sao tratadas como restricoes limitantes da arquitetura.", "pagina": 2, "ancora": "data variation quality, and generative model computational"}
+    ],
+    "trabalhos_futuros": ["Aprendizado federado para treinamento conjunto sem armazenamento comum de dados", "Agentes generativos multimodais combinando texto, sinais e imagens medicas", "Ensaios clinicos em larga escala para eficacia, seguranca e aceitacao"],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0278",
+    "modelos": [
+      {"nome": "GPT-4", "tamanho_ou_versao": "gpt-4-turbo, temperatura 0,0, max 4096 tokens, contexto 128k (Tabela VI, p.7)", "acesso": "api_proprietaria"},
+      {"nome": "Gemini 1.5 Flash", "tamanho_ou_versao": "Google, temperatura 0,0, max 4096 tokens, contexto 128k (p.7)", "acesso": "api_proprietaria"},
+      {"nome": "Codestral", "tamanho_ou_versao": "Mistral, max 2048 tokens, contexto 32k; acesso via API (p.7), sem indicar se aberto ou proprietario", "acesso": "nao_informado"},
+      {"nome": "DeepSeek-Coder", "tamanho_ou_versao": "max 2048 tokens, contexto 16k; acesso via API (p.7), sem indicar se aberto ou proprietario", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Open Policy Agent (OPA) e linguagem Rego", "opa check (validacao sintatica)", "Neo4j (grafo de conhecimento arquitetural)", "RAG para documentacao e exemplos de politicas OPA", "Casamento aproximado de strings (fuzzy matching)", "Kubernetes (contexto de politicas)", "Pacote de replicacao em Python"],
+    "avaliacao": {
+      "dados": "6 aplicacoes de microsservicos (e-commerce, gestao de funcionarios, saude, logistica, educacao online, redes sociais), de 5 a 8 servicos cada, com grafos de conhecimento montados manualmente e 4 LLMs",
+      "metricas": "Validade sintatica (opa check), correcao semantica anotada manualmente (correta, parcial, incorreta), tentativas de reparo",
+      "resultados": [
+        "Validade sintatica entre cerca de 90% e 100% por estudo de caso (p.8)",
+        "5 de 120 politicas invalidas (4,17%); 3 reparadas, 2 irreparaveis apos tres tentativas; taxa de sucesso de geracao de cerca de 95,8% (p.9)",
+        "Politicas semanticamente corretas em cerca de 75% (saude) e 70% (logistica) (p.8)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Falhas de geracao incluem uso de variaveis inseguras e funcoes nativas do Rego alucinadas, alem do uso indevido de operadores logicos.", "pagina": 9, "ancora": "and hallucinated built-in functions"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Persistem riscos como alucinacoes estruturais, sobreajuste contextual e falhas de generalizacao entre dominios, o que torna fragil a geracao totalmente automatica.", "pagina": 9, "ancora": "persistent risks, including structural hallucinations, contextual"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O reparo guiado por LLM pode introduzir erros em cascata ou nao tratar a causa raiz, exigindo ferramentas deterministicas como opa check.", "pagina": 9, "ancora": "they occasionally introduce cascading errors or fail to address root causes"},
+      {"categoria": "privacidade_seguranca", "descricao": "O uso seguro exige validacao em camadas e supervisao humana para mitigar riscos severos de seguranca e conformidade causados por desalinhamento semantico sutil.", "pagina": 9, "ancora": "severe security and compliance risks"},
+      {"categoria": "outro", "descricao": "A avaliacao semantica manual e subjetiva, e a checagem sintatica automatica pode deixar passar lacunas semanticas e regras excessivamente permissivas.", "pagina": 9, "ancora": "threatened by the manual semantic evalu"},
+      {"categoria": "outro", "descricao": "O nao determinismo dos LLMs, pequenas variacoes de prompt e atualizacoes de modelo ameacam a reprodutibilidade e causam deriva na avaliacao.", "pagina": 10, "ancora": "Internal validity is primarily affected by the inherent non"},
+      {"categoria": "outro", "descricao": "Validade externa limitada: apenas OPA como framework, grafos de conhecimento manuais para seis aplicacoes, e poucas politicas invalidas para avaliar o reparo.", "pagina": 10, "ancora": "external validity, we used a specific PaC framework (OPA)"}
+    ],
+    "trabalhos_futuros": ["Estender o contexto arquitetural com padroes de projeto e restricoes especificas de dominio", "Extrair esquemas e contexto dinamicamente de interfaces vivas e contratos de servico, com versionamento rigoroso de prompts"],
+    "correcao_da_classificacao": "modelo_categoria 'nao_informado' esta incompleto: o texto lista GPT-4 (gpt-4-turbo), Gemini 1.5 Flash, Codestral e DeepSeek-Coder, todos acessados por API (Tabela VI, p.7). Abordagens 'prompts, rag' omitem o grafo de conhecimento (Graph RAG, Neo4j) e o laco de reparo guiado por erro do compilador (p.6-7)."
+  },
+  {
+    "id": "E0280",
+    "modelos": [
+      {"nome": "deepseek-chat", "tamanho_ou_versao": "temperatura 0,1, saida restrita a ranking JSON; mesmo backend usado no baseline RCLAgent (p.10)", "acesso": "nao_informado"},
+      {"nome": "HCSTGAN (rede de atencao em grafo espaco-temporal hiperbolica, nao e LLM)", "tamanho_ou_versao": "camada oculta de 64 e 4 cabecas de atencao (p.10)", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["PyTorch 1.13.1", "dgl 0.9.1 e networkx 2.5.1", "geoopt 0.5.0 (espaco hiperbolico)", "Kubernetes e OpenYurt (testbed nuvem-borda)", "ChaosMesh e Linux Traffic Control (injecao de falhas)", "Prometheus e Jaeger (metricas e tracos)", "BIRCH (deteccao de anomalias)", "Adam e LSTM"],
+    "avaliacao": {
+      "dados": "Tres conjuntos publicos de microsservicos hibridos nuvem-borda (Bookinfo Hybrid, Hipster Hybrid e SockShop Hybrid) com quatro sistemas open source implantados simultaneamente; 6 baselines (CloudRanger, MicroRCA, CausIL, CausalRCA, MicroCERCL, RCLAgent)",
+      "metricas": "ACC@K, AVG@K, MRR e custo de tempo por caso",
+      "resultados": [
+        "ACC@1 de 62,1%, 70,6% e 73,4% nos tres conjuntos (p.1, p.10-11)",
+        "MRR de 0,696, 0,772 e 0,807 (p.12)",
+        "Tempo medio de 172,898 s por caso contra 351,736 s do RCLAgent, baseline multiagente com LLM (p.12)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Abordagens existentes assumem alertas brutos suficientes, ignorando ruido e distorcao estrutural em nuvem-borda, o que pode levar a alucinacoes do modelo com evidencias de baixa qualidade.", "pagina": 3, "ancora": "edge environments, which can lead to model hallucinations"},
+      {"categoria": "desempenho_latencia", "descricao": "Metodos com agentes LLM existentes costumam incorrer em latencia e sobrecarga computacional substanciais.", "pagina": 3, "ancora": "approaches often incur substantial latency and computational"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O disparo por margem de confianca nao captura previsoes da GNN confiantes porem erradas em tipos de falha novos.", "pagina": 8, "ancora": "catch cases where the GNN makes a confidently wrong"},
+      {"categoria": "desempenho_latencia", "descricao": "O CGARCL nao e o metodo mais rapido, embora os autores considerem aceitavel o custo adicional do agente.", "pagina": 12, "ancora": "achieve the fastest execution, we argue this cost is acceptable"},
+      {"categoria": "outro", "descricao": "A acuracia diminui gradualmente quando mais sistemas compartilham a infraestrutura, por causa do ruido de metricas.", "pagina": 12, "ancora": "the accuracy gradually decreases as"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Entre 26,6% e 37,9% dos casos ainda falham na primeira posicao, com modos recorrentes como agregadores vitima e raiz fora da profundidade de busca.", "pagina": 15, "ancora": "26.6% to 37.9% of cases are still missed at the top-1"},
+      {"categoria": "custo_recursos", "descricao": "Reduzir o limiar de confianca aumenta o custo de chamadas ao agente, e eleva-lo deixa passar mais erros: trade-off intrinseco ao desenho.", "pagina": 15, "ancora": "call cost. Raising it lets more errors through."}
+    ],
+    "trabalhos_futuros": ["Tratar dados de monitoramento incompletos", "Reduzir a sobrecarga computacional com estrategias de disparo mais eficientes", "Mecanismos de calibracao para detectar atribuicoes erradas feitas com confianca"],
+    "correcao_da_classificacao": "abordagem 'multiagente' esta imprecisa: ha um unico agente de reranqueamento com prompt estruturado, acionado so quando a margem de confianca da GNN e baixa, com fusao neurossimbolica (p.8-9); o nucleo e uma GNN hiperbolica nao generativa. modelo_categoria 'nao_informado' deve registrar deepseek-chat (p.10), sem informar se via API ou local."
+  },
+  {
+    "id": "E0281",
+    "modelos": [
+      {"nome": "GPT-4", "tamanho_ou_versao": "descrito como modelo transformer de proposito geral da camada de automacao inteligente (p.1); texto nao explica como e usado nem como e acessado", "acesso": "api_proprietaria"},
+      {"nome": "BERT ajustado em corpus medico", "tamanho_ou_versao": "ajustado com ICD-10, CPT e narrativas clinicas; precisao de classificacao de 94,3% (p.4)", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes", "Jenkins e GitOps (CI/CD)", "Terraform (IaC)", "Apache Kafka", "Azure Machine Learning", "MLflow", "Prometheus e Grafana", "Hyperledger Fabric (trilhas de auditoria)"],
+    "avaliacao": {
+      "dados": "Piloto controlado em tres redes de saude com 250.000 pacientes (p.4); registros eletronicos anonimizados, 15 anos de sinistros e dados de dispositivos IoT; 1,8 milhao de sinistros historicos para treino",
+      "metricas": "Tempo de processamento de sinistros, uptime, precisao e revocacao do NLP, taxa de falso positivo, custo operacional; testes t pareados e ANOVA com alfa de 0,05",
+      "resultados": [
+        "Tempo de processamento de sinistros de 14,2 para 3,8 dias, melhora de 73% (p.4-5)",
+        "Uptime de 99,94% em 6 meses com microsservicos orquestrados por Kubernetes (p.5)",
+        "BERT com precisao de 94,3% e revocacao de 91,7%; reducao de 58% no custo operacional (p.5)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Houve problemas de integracao com sistemas legados baseados em AS400, que exigem a criacao de gateways de API personalizados.", "pagina": 6, "ancora": "there were problems with integration with the legacy"}
+    ],
+    "trabalhos_futuros": ["Aprendizado federado para colaboracao multi-institucional com privacidade", "Criptografia resistente a computacao quantica, IA de borda para monitoramento remoto e IA explicavel (XAI)", "Gemeos digitais, telemedicina 5G e IA generativa para protocolos de tratamento personalizados"],
+    "correcao_da_classificacao": "avaliacao 'nao_informado' esta incorreta: o texto descreve piloto controlado em tres redes de saude (250.000 pacientes) com testes t pareados e ANOVA (p.4), embora com numeros inconsistentes entre secoes (por exemplo, 450.000 membros na p.6) e referencias alheias ao tema (p.7). Abordagem 'nao_informado' e modelo apenas 'GPT 4, BERT': o papel do GPT-4 no pipeline nao e descrito; a maior parte do desempenho vem de redes TensorFlow, BERT e XGBoost."
+  }
+]

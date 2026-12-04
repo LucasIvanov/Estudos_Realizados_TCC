@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "E0709",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0710",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0711",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0712",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0713",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0714",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0715",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0716",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0717",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0718",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0719",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0720",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0721",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0722",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0723",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0724",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0725",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  },
+  {
+    "id": "E0726",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0727",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0728",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0729",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0730",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0731",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "AI agents em microsserviços sem LLM explícito"
+  },
+  {
+    "id": "E0732",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0733",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0734",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0735",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0736",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0737",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0738",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0739",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0740",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0741",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0742",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0743",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0744",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0745",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0746",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  },
+  {
+    "id": "E0747",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0748",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0749",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0750",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0751",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0752",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0753",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0754",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0755",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0756",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0757",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0758",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0759",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0760",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0761",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0762",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0763",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  },
+  {
+    "id": "E0764",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0765",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  },
+  {
+    "id": "E0766",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0767",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0768",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  },
+  {
+    "id": "E0769",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0770",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0771",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0772",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0773",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0774",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0775",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0776",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0777",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0778",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0779",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0780",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0781",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0782",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  },
+  {
+    "id": "E0783",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0784",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0785",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0786",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0787",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0788",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0789",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0790",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0791",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0792",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0793",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0794",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  },
+  {
+    "id": "E0795",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0796",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0797",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0798",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0799",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0800",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0801",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0802",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0803",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0804",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0805",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  },
+  {
+    "id": "E0806",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0807",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0808",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  },
+  {
+    "id": "E0809",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0810",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0811",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0812",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0813",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0814",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  },
+  {
+    "id": "E0815",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0816",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0817",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0818",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0819",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0820",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0821",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0822",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0823",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0824",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0825",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0826",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0827",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0828",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0829",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0830",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0831",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0832",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0833",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0834",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0835",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0836",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  },
+  {
+    "id": "E0837",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0838",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0839",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0840",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0841",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0842",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0843",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0844",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0845",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0846",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0847",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0848",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0849",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0850",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0851",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0852",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0853",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0854",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0855",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0856",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0857",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0858",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0859",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0860",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0861",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0862",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0863",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0864",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  },
+  {
+    "id": "E0865",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0866",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0867",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0868",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Apenas microsserviços, sem IA Generativa ou LLM"
+  },
+  {
+    "id": "E0869",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0870",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0871",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem foco em LLM"
+  },
+  {
+    "id": "E0872",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0873",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Estudo secundário, terciário ou não-primário"
+  },
+  {
+    "id": "E0874",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM e microsserviços mencionados isoladamente"
+  },
+  {
+    "id": "E0875",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0876",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0877",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nem LLM nem microsserviços mencionados"
+  },
+  {
+    "id": "E0878",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0879",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0880",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0881",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem aplicação em microsserviços"
+  },
+  {
+    "id": "E0882",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/IA Generativa aplicada em microsserviços"
+  },
+  {
+    "id": "E0883",
+    "d": "E",
+    "r": "CE-1",
+    "n": "Trabalho não está em inglês"
+  }
+]

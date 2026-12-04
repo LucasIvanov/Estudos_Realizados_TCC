@@ -1,0 +1,16 @@
+LEITURA DE TEXTO COMPLETO de estudos incluídos em um Mapeamento Sistemático (TCC) sobre "Uso de LLMs / IA Generativa na Arquitetura de Microsserviços". Objetivo: registrar o que os AUTORES dizem sobre modelos, ferramentas, avaliação e, principalmente, desafios e limitações. NADA pode vir da sua memória: use só o texto de cada estudo.
+
+ARQUIVOS: texto extraído de PDFs (marcadores "=== PÁGINA n ===", n = índice da página no PDF) em `C:\Users\Ebcon\Desktop\LucasIvanovCosta\Busca\exportacoes\saida\extracao\textos\<ID>.txt`. Seus estudos: E0479, E0481, E0490, E0513, E0521, E0523, E0525, E0530, E0532, E0537, E0543. Os metadados (título, resumo) estão em `...\saida\extracao\estudos_extraidos.json` (procure pelo id) e servem de contexto.
+Como ler: use Grep nos .txt (limitation, threat, challenge, future work, hallucinat, latency, cost, privacy, token, model names) e Read com offset/limit nas seções de método (modelos, ferramentas), avaliação, discussão/limitações e conclusão. Não precisa ler o estudo inteiro, mas leia essas seções de fato.
+
+PARA CADA ESTUDO registre:
+1. modelos: lista de {nome, tamanho_ou_versao, acesso: "api_proprietaria"|"aberto_local"|"nao_informado"}.
+2. ferramentas: tecnologias e arcabouços citados no método (ex.: Kubernetes, LangChain, Prometheus, Ansible), até 8.
+3. avaliacao: conjunto de dados/benchmark/cenário, métricas e 1 a 3 resultados numéricos principais (com página).
+4. desafios_declarados: lista de objetos {categoria: "confiabilidade_alucinacao"|"desempenho_latencia"|"privacidade_seguranca"|"custo_recursos"|"outro", descricao: paráfrase em português (até 30 palavras), pagina: n, ancora: trecho literal de até 12 palavras copiado exatamente do texto}. Só desafios, limitações, ameaças à validade ou riscos DECLARADOS pelos autores. Se o estudo não os discute, lista vazia e diga isso.
+5. trabalhos_futuros: até 3 itens curtos.
+6. correcao_da_classificacao: se, pelo texto completo, a classificação feita pelo resumo (fase, abordagens, modelo) estava errada, diga qual e o motivo; senão "".
+
+7. escopo: se, pelo texto completo, o estudo NÃO tratar de LLM/IA generativa E de microsserviços ou arquitetura de serviços (intersecção exigida pelo protocolo), escreva em correcao_da_classificacao uma frase que comece com "ESCOPO:" e traga a evidência (página e trecho). Se estiver no escopo, não escreva "ESCOPO:".
+
+SAÍDA: grave com Write `C:\Users\Ebcon\Desktop\LucasIvanovCosta\Busca\exportacoes\saida\extracao\texto_completo_g13.json`, array com um objeto por estudo: {"id","modelos","ferramentas","avaliacao","desafios_declarados","trabalhos_futuros","correcao_da_classificacao"}. Confira com python que os 11 ids estão presentes e que cada âncora existe literalmente no .txt do estudo (se alguma não existir, corrija). RESPOSTA FINAL: 3 linhas: nº de desafios por categoria e ids com correção de classificação.

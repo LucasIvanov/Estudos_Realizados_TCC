@@ -1,0 +1,221 @@
+[
+  {
+    "id": "E0299",
+    "modelos": [
+      {"nome": "Gemini-2.5-Pro", "tamanho_ou_versao": "2.5 Pro", "acesso": "api_proprietaria"},
+      {"nome": "Qwen3", "tamanho_ou_versao": "nao_informado", "acesso": "nao_informado"},
+      {"nome": "DeepSeek Reasoner", "tamanho_ou_versao": "nao_informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes", "OpenTelemetry", "Prometheus", "Loki (Promtail)", "Jaeger", "PromQL/LogQL", "Horizontal Pod Autoscaling"],
+    "avaliacao": "Comparacao dos tres LLMs no reconhecimento de seis padroes de carga de trabalho (series temporais de numero de Pods), com analise apenas textual versus bimodal (texto + imagem do grafico); metrica: acuracia de reconhecimento de padrao (texto, imagem, geral). O resultado e apresentado apenas em figura (Fig. 2, p. 4): a acuracia bimodal e maior que a apenas textual; o texto nao traz valores numericos nem conjunto de dados descrito.",
+    "desafios_declarados": [],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": "Texto completo nao discute limitacoes, ameacas a validade nem desafios do proprio metodo (so as limitacoes do escalonamento reativo tradicional); sem trabalhos futuros declarados. A avaliacao e reportada so em grafico, sem numeros no texto. Dentro do escopo (LLM + Kubernetes/microsservicos)."
+  },
+  {
+    "id": "E0300",
+    "modelos": [
+      {"nome": "GPT-4o-mini", "tamanho_ou_versao": "4o-mini", "acesso": "api_proprietaria"},
+      {"nome": "text-embedding-3-small", "tamanho_ou_versao": "1536 dimensoes", "acesso": "api_proprietaria"},
+      {"nome": "YOLOv11 (deteccao de medicamentos)", "tamanho_ou_versao": "ajuste fino (fine-tuning) em dataset proprio", "acesso": "aberto_local"},
+      {"nome": "Google Cloud Vision (OCR)", "tamanho_ou_versao": "text_detection", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Flask (REST API)", "Docker", "Pinecone", "DrugBank", "AWS (us-east-1)", "API Gateway (orquestrador)", "RAG (top-k = 3)", "Google Cloud Vision"],
+    "avaliacao": "2.000 textos sinteticos de farmacia gerados por templates (1.399 farmacos, 6.640 pares de interacao positivos); metricas: IoU medio, precisao/revocacao/F1 por servico. Resultados: IoU medio de 97% na deteccao (p. 6); F1 da extracao de farmacos 0,9968 (p. 7); F1 da deteccao de interacoes 0,9913, com 1.980 de 2.000 amostras (99,0%) sem erro (p. 7).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O extrator errou ou omitiu nomes de compostos experimentais ou com codigo, pouco representados nos dados de treino de modelos de linguagem gerais.", "pagina": 7, "ancora": "corpora and are underrepresented in general"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A maioria dos falsos positivos de interacao decorreu de ambiguidade entre variantes ou estereoisomeros de farmacos proximos, gerando classificacao conservadora incorreta.", "pagina": 7, "ancora": "of false positives arose from ambiguity between closely"},
+      {"categoria": "outro", "descricao": "O pipeline pressupoe cobertura do DrugBank em ingles, imagens de embalagem utilizaveis e verificacao das saidas por um farmaceutico (humano no circuito).", "pagina": 5, "ancora": "pharmacist-in-the-loop verification of system outputs."}
+    ],
+    "trabalhos_futuros": [
+      "Camada de verificacao explicita para impor consistencia entre farmacos extraidos e descricoes de interacao recuperadas",
+      "Estender a outras dimensoes de seguranca medicamentosa (interacoes alimento-farmaco, horario de administracao)"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0303",
+    "modelos": [
+      {"nome": "GPT-4", "tamanho_ou_versao": "nao_informado", "acesso": "api_proprietaria"},
+      {"nome": "text-embedding-3-large", "tamanho_ou_versao": "3.072 dimensoes", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Apache Kafka", "Rust (microsservicos de embeddings)", "PostgreSQL 16", "pgvector 0.7.0 (HNSW)", "Laravel", "Hetzner Cloud", "Apache JMeter"],
+    "avaliacao": "62 apolices de seguro de 20 usuarios simulados e 102 consultas anotadas por especialistas (kappa de Cohen 0,82); metricas: Precision@5, MRR, NDCG@10, latencia de propagacao e de consulta, teste de carga de 10 a 500 usuarios simulados. Resultados: latencia media de propagacao documento-consulta de 3,1 s, 75 a 150 vezes menor que lote de 5-10 min (p. 3); MRR 0,938, NDCG@10 0,942, Precision@5 0,398 (p. 3); latencia media ponta a ponta de 6,53 s, P95 10,33 s (p. 3).",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "O conjunto de dados serve apenas como prova de conceito; avaliacoes em maior escala sao necessarias para avaliar o desempenho em implantacoes corporativas.", "pagina": 2, "ancora": "While the dataset is suitable for proof-of-concept"},
+      {"categoria": "desempenho_latencia", "descricao": "A geracao da resposta pelo LLM domina o tempo da consulta (4,8 a 5,5 s), enquanto a busca vetorial usa apenas 12 a 15 por cento do total.", "pagina": 3, "ancora": "assigned to the development of LLM responses"},
+      {"categoria": "outro", "descricao": "A estabilidade sob carga foi mostrada apenas em simulacao; validacao em producao e em escala maior seria desejavel.", "pagina": 4, "ancora": "simulated load, though larger-scale production validation"},
+      {"categoria": "privacidade_seguranca", "descricao": "Falta analise ampliada de governanca de dados, controles de privacidade e mecanismos de auditoria exigidos em implantacoes corporativas em producao.", "pagina": 4, "ancora": "expanded analysis of data governance, privacy controls, and"}
+    ],
+    "trabalhos_futuros": [
+      "Avaliacao comparativa com baselines de RAG em lote para quantificar o compromisso desempenho-atualizacao",
+      "Estudos de ablacao dos componentes (modelos de embedding, busca vetorial, cache)",
+      "Governanca de dados, privacidade e auditoria para producao"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0308",
+    "modelos": [
+      {"nome": "Llama 3.3", "tamanho_ou_versao": "3.3 (tamanho nao informado)", "acesso": "aberto_local"},
+      {"nome": "Llama 3.0 (comparacao de latencia)", "tamanho_ou_versao": "3.0", "acesso": "aberto_local"},
+      {"nome": "e5-base-v2 (embeddings)", "tamanho_ou_versao": "768 dimensoes", "acesso": "aberto_local"},
+      {"nome": "all-MiniLM-L6-v2 (embeddings)", "tamanho_ou_versao": "nao_informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Kubernetes (cluster com GPU)", "Docker", "API Gateway", "FAISS", "Prometheus", "Grafana", "ELK stack", "GitHub Actions"],
+    "avaliacao": "Comparacao dos modelos de embedding MiniLM e e5-base-v2 por similaridade de cosseno entre consultas, trechos recuperados e respostas humanas; benchmark de tempo de resposta (com e sem streaming) entre Llama 3.0 e 3.3. Resultados: similaridade da melhor correspondencia 0,8874 (e5) contra 0,6782 (MiniLM) e da pior 0,8057 contra 0,4258 (p. 3); Llama 3.3 reduz a latencia sem streaming em cerca de 0,4 s e com streaming em 30 a 40% frente a 3.0 (p. 1).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A plataforma enfrenta dificuldades de acuracia do OCR para conteudos complexos.", "pagina": 4, "ancora": "OCR accuracy for complex content, backend scalability, and"},
+      {"categoria": "desempenho_latencia", "descricao": "A escalabilidade do backend e citada como desafio remanescente da plataforma.", "pagina": 4, "ancora": "Despite its strengths, the platform faces challenges in"},
+      {"categoria": "custo_recursos", "descricao": "Restricoes de tokens de APIs externas limitam a plataforma e serao tratadas em trabalhos futuros.", "pagina": 4, "ancora": "external API token constraints. Future work will address"}
+    ],
+    "trabalhos_futuros": [
+      "Resolver as limitacoes de OCR, escalabilidade do backend e restricoes de tokens de API",
+      "Aprimorar recomendacoes de tutoria",
+      "Agentes de aprendizagem proativos e ferramentas colaborativas de IA"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0312",
+    "modelos": [],
+    "ferramentas": ["Kubernetes", "LangGraph", "Docker", "Jaeger", "OpenTelemetry", "Horizontal Pod Autoscaler", "AutoGen", "CrewAI"],
+    "avaliacao": "Estudo de caso ilustrativo (agendamento medico) e comparacao conceitual com 'baseline monolitico', na qual a propria tabela rotula os valores como 'Anticipated' (antecipados); o texto afirma que a arquitetura e um modelo conceitual (p. 5). Valores: tempo de implantacao 5,0 h para 1,5 h; taxa de erro 15% para 5%; tempo medio de resposta 10,0 s para 2,8 s (p. 4); o texto relata reducao de 74% na implantacao, 61% nos erros e 62% na latencia (p. 5), diferentes dos 64%, 52% e 71% do resumo.",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Persiste o problema de ambiguidade de intencao do usuario, exigindo revisao com humano no circuito para determinar a intencao com mais precisao.", "pagina": 3, "ancora": "problem of intent ambiguity is still here, especially when"},
+      {"categoria": "custo_recursos", "descricao": "A natureza nao ergodica dos caminhos conversacionais torna o sistema dependente de historico, dificultando previsao e provisionamento de recursos.", "pagina": 3, "ancora": "non-ergodic feature of the conversational paths of agents"},
+      {"categoria": "privacidade_seguranca", "descricao": "A comunicacao segura entre agentes autonomos e microsservicos, com propagacao de identidade e autorizacao entre ambientes distribuidos, e um dos desafios mais dificeis.", "pagina": 5, "ancora": "Secure communication between autonomous agents and"},
+      {"categoria": "custo_recursos", "descricao": "Cargas imprevisiveis tornam inadequadas as metricas de CPU e RAM para autoescalonamento, e a operacao desses sistemas exige muitos recursos e otimizacao continua.", "pagina": 5, "ancora": "other serious challenge is the question of scalability and"},
+      {"categoria": "outro", "descricao": "Os paradigmas de IA explicavel nao esclarecem como os agentes decidem, e a supervisao humana aumenta a complexidade de execucao.", "pagina": 5, "ancora": "explainable AI (XAI) paradigms do not typically clarify how"},
+      {"categoria": "outro", "descricao": "Implementacao empirica em larga escala ainda esta planejada para estudos futuros; os resultados sao preliminares.", "pagina": 5, "ancora": "baselines. Though massive empirical implementation is still"}
+    ],
+    "trabalhos_futuros": [
+      "Benchmarks em clusters grandes (vazao, resposta do autoescalonamento, rastreabilidade)",
+      "Padronizacao de interfaces de agentes e otimizacao de aprendizado federado",
+      "CI/CD generativo"
+    ],
+    "correcao_da_classificacao": "A avaliacao e conceitual/ilustrativa: a tabela marca os resultados como 'Anticipated' e o texto diz tratar-se de modelo conceitual (p. 4-5), embora o resumo fale em resultados empiricos de simulacao de e-commerce; os percentuais do resumo (64%, 52%, 71%) divergem dos do corpo (74%, 61%, 62%). Nenhum modelo de linguagem especifico e nomeado (LLM so aparece no roteamento dinamico entre agentes, p. 3). Se a classificacao pelo resumo indicou fase de avaliacao empirica ou modelo concreto, deve ser rebaixada para proposta conceitual."
+  },
+  {
+    "id": "E0315",
+    "modelos": [
+      {"nome": "BERT (quantizado)", "tamanho_ou_versao": "nao_informado", "acesso": "aberto_local"},
+      {"nome": "FLAN-T5 (quantizado)", "tamanho_ou_versao": "nao_informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Kubernetes 1.27 (AWS EKS)", "Apache Airflow", "dbt", "Great Expectations", "Hugging Face Transformers", "DeepSpeed-MII", "MLflow", "Argo CD / GitHub Actions"],
+    "avaliacao": "3.000 documentos de quatro dominios (financas, saude, seguros, educacao) em tarefa de sumarizacao e extracao de entidades, comparando pipeline MLOps+DataOps tradicional com o framework unificado; avaliacoes de qualidade usaram escores heuristicos para simular avaliacoes de usuarios. Resultados: latencia de inferencia 4,5 s para 2,7 s (reducao de 40%) (p. 5); vazao 18 para 34 documentos/min (p. 5); escore de qualidade do feedback 3,2 para 4,1 de 5 (p. 6).",
+    "desafios_declarados": [
+      {"categoria": "desempenho_latencia", "descricao": "A primeira chamada ao modelo teve latencia elevada (partida a frio), atenuada com cache de aquecimento.", "pagina": 4, "ancora": "Cold Start Latency: First model call had large"},
+      {"categoria": "outro", "descricao": "Documentos de tamanho variavel excediam o limite de tokens do prompt, exigindo logica de truncamento.", "pagina": 4, "ancora": "which lead to token limits being exceeded; this is"},
+      {"categoria": "custo_recursos", "descricao": "Gerenciar LLMs em escala exige alocacao cuidadosa de GPU, estrategias de quantizacao e gestao de cache.", "pagina": 7, "ancora": "managing LLMs at scale needs to be careful in terms of GPU"},
+      {"categoria": "privacidade_seguranca", "descricao": "A adaptacao dinamica de prompts pode introduzir vulnerabilidade de injecao de prompt se nao houver sanitizacao.", "pagina": 7, "ancora": "injection vulnerability unless sanitized. Secure and"},
+      {"categoria": "outro", "descricao": "Pipelines seguros e explicaveis seguem como problema em aberto, sobretudo em contextos regulados como saude e financas.", "pagina": 7, "ancora": "explainable pipelines are an open problem, especially when"},
+      {"categoria": "outro", "descricao": "A generalizacao a outros dominios pode exigir retreinamento, bibliotecas de prompts e padroes de dados especificos do dominio.", "pagina": 7, "ancora": "however necessitate model retraining, domain-specific"}
+    ],
+    "trabalhos_futuros": [
+      "Aprendizado federado para implantacoes de LLM que preservem a privacidade",
+      "Roteamento de LLMs e pipelines autorreparaveis",
+      "Frameworks de seguranca zero-trust e conformidade regulatoria"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0331",
+    "modelos": [
+      {"nome": "mistral-7b-instruct", "tamanho_ou_versao": "7B", "acesso": "aberto_local"},
+      {"nome": "qwen3-30b-a3b-instruct-2507", "tamanho_ou_versao": "30B (MoE)", "acesso": "aberto_local"},
+      {"nome": "gpt-oss-120b", "tamanho_ou_versao": "120B (pesos abertos)", "acesso": "aberto_local"},
+      {"nome": "Whisper Large V3 Turbo (ASR)", "tamanho_ou_versao": "Large V3 Turbo", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Docker (containers independentes)", "Flask (API REST)", "microsservicos de analise e previsao (minuto, hora, dia)", "SQL predefinido", "selecao de ferramentas por LLM (tool selection)", "prompts one-shot e few-shot"],
+    "avaliacao": "Base real do aeroporto Izmir Adnan Menderes (cerca de 4 milhoes de registros); duas consultas de teste (curta, com 1 parametro, e longa, com 5); metricas: tempo de processamento, contagem de tokens de saida, selecao correta de ferramenta e extracao de parametros. Resultados: qwen3-30b com 3,32 s (curta) e 3,74 s (longa) e 100% de redirecionamento correto; gpt-oss-120b com 100% de acerto mas 9,62 s e 10,76 s; mistral-7b com 0% na consulta curta e 100% na longa, 7,23 s e 7,45 s (p. 4). Todos os modelos extraíram corretamente todos os parametros (p. 4).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O LLM nao gera SQL nem acessa o banco, para evitar erros ate em multiplicacoes simples e consultas incorretas.", "pagina": 3, "ancora": "prevent LLMs from making mistakes even in simple"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O mistral-7b falhou totalmente em redirecionar consultas curtas ao servico correto (0%).", "pagina": 4, "ancora": "While it completely fails to redirect short"},
+      {"categoria": "desempenho_latencia", "descricao": "A alta acuracia do gpt-oss-120b vem com latencia muito maior, o que pode limitar seu uso em roteamento em tempo real.", "pagina": 4, "ancora": "Such latency may limit its"},
+      {"categoria": "outro", "descricao": "Limitacao reconhecida: faltam testes com consultas mais complexas e testes de estresse quanto a acessibilidade do servico.", "pagina": 5, "ancora": "Despite these results, there are also limitations that need to"},
+      {"categoria": "outro", "descricao": "A voz foi avaliada com um unico modelo de ASR, sem comparacao entre modelos nem teste em ambientes operacionais ruidosos.", "pagina": 5, "ancora": "ASR model, preventing a comparative analysis across"}
+    ],
+    "trabalhos_futuros": [
+      "Avaliacoes multilingues",
+      "Benchmark sistematico de componentes de reconhecimento de fala",
+      "Integracao do Model Context Protocol e de texto para fala"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0335",
+    "modelos": [
+      {"nome": "GPT-3", "tamanho_ou_versao": "nao_informado", "acesso": "api_proprietaria"},
+      {"nome": "GPT-4", "tamanho_ou_versao": "nao_informado", "acesso": "api_proprietaria"},
+      {"nome": "GPT-4o", "tamanho_ou_versao": "nao_informado", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Java (projetos de referencia)", "Extended Microservice Dataset", "scanners automaticos de vulnerabilidade", "principios OWASP (em prompts)", "frameworks de teste unitario"],
+    "avaliacao": "21 projetos Java e 89 microsservicos do Extended Microservice Dataset (mais um conjunto nunca publicado), com o GPT gerando cada microsservico a partir da documentacao; metricas: corretude, validade, tempo de correcao, qualidade de codigo, eficiencia, escalabilidade, robustez e independencia, contra a referencia humana. Resultados: nota media de qualidade do codigo 7,47 (GPT-4o), 6,61 (GPT-3) e 6,54 (GPT-4) (p. 4); validade do GPT-4o concentrada em 60 a 90% contra 40 a 60% do GPT-4 (p. 4); correcao do GPT-4o em geral abaixo de 2 h contra 1,5 a 5 h do GPT-3 (p. 4).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Mesmo o GPT-4 tem dificuldade de produzir saidas com alta validade funcional, poucas acima de 70 por cento.", "pagina": 4, "ancora": "However, GPT-4 still struggles to produce"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Nenhum modelo atingiu tolerancia a falhas nos niveis mais altos, evidenciando limitacao em cenarios muito complexos.", "pagina": 5, "ancora": "the models exhibit fault tolerance at the extreme upper levels,"},
+      {"categoria": "privacidade_seguranca", "descricao": "Modelos como o GPT-3 reproduziram com frequencia padroes inseguros, como credenciais fixas no codigo, validacao fraca de entrada e mensagens de erro reveladoras.", "pagina": 5, "ancora": "Earlier models like GPT-3 frequently reproduced insecure"},
+      {"categoria": "privacidade_seguranca", "descricao": "Mesmo modelos avancados falharam em cenarios de seguranca complexos com varios servicos, com falhas de autenticacao, autorizacao e criptografia.", "pagina": 5, "ancora": "models struggled with complex security scenarios involving"},
+      {"categoria": "privacidade_seguranca", "descricao": "Risco de divulgacao involuntaria de informacoes sensiveis (dados pessoais, dados de negocio, credenciais) no codigo gerado por LLMs.", "pagina": 5, "ancora": "concern is the inadvertent disclosure of sensitive information"},
+      {"categoria": "outro", "descricao": "Os modelos atuais frequentemente nao mantem a integridade arquitetural entre componentes, gerando inconsistencias na comunicacao entre servicos.", "pagina": 6, "ancora": "Current models often lack the capability to"},
+      {"categoria": "outro", "descricao": "A falta de benchmarks padronizados para avaliar geracao de codigo (integridade arquitetural, escalabilidade, seguranca) impede progresso consistente.", "pagina": 7, "ancora": "dardized benchmarks for evaluating code generation"},
+      {"categoria": "outro", "descricao": "A natureza opaca das saidas dos LLMs dificulta a depuracao e a validacao do codigo gerado.", "pagina": 7, "ancora": "Enhancing Explainability. The opaque nature of LLMs"}
+    ],
+    "trabalhos_futuros": [
+      "Ampliar a experimentacao a mais microsservicos e modelos",
+      "Treinamento consciente de seguranca para reduzir vulnerabilidades no codigo gerado",
+      "Benchmarks padronizados de escalabilidade, seguranca e tolerancia a falhas"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0343",
+    "modelos": [
+      {"nome": "GPT-4-Turbo", "tamanho_ou_versao": "1,76T (estimado), contexto 128K", "acesso": "api_proprietaria"},
+      {"nome": "Claude-3-Opus", "tamanho_ou_versao": "nao informado, contexto 200K", "acesso": "api_proprietaria"},
+      {"nome": "Claude-3-Sonnet", "tamanho_ou_versao": "nao informado, contexto 200K", "acesso": "api_proprietaria"},
+      {"nome": "Llama-3-70B", "tamanho_ou_versao": "70B, contexto 8K (tambem ajustado com RLHF)", "acesso": "aberto_local"},
+      {"nome": "Mixtral-8x7B", "tamanho_ou_versao": "46,7B, contexto 32K", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Kubernetes", "Prometheus", "Grafana", "Jaeger", "OpenTelemetry", "Istio", "Fluentd/Elasticsearch/Kibana", "FAISS (RAG)"],
+    "avaliacao": "Testbed de e-commerce com 8 microsservicos poliglotas em AWS EC2, 12 tipos de falha com 10 repeticoes (120 experimentos, injecao de caos), contra DeepLog, LogRobust, MicroRCA e Datadog APM; validacao com 45 incidentes reais anonimizados de tres organizacoes. Resultados: acuracia de 89,3% (IC 95%: 87,9 a 90,7%) com GPT-4 e MTTR de 18,6 para 2,8 min (p. 5); 84,4% nos incidentes reais (p. 6); chain-of-thought contribui +10,1% na ablacao (p. 6).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Alucinacoes: 5,7% dos diagnosticos contem afirmacoes sem suporte (reduzidas a 2,3% com RLHF).", "pagina": 7, "ancora": "Hallucinations: 5.7% of diagnoses contain unsupported"},
+      {"categoria": "desempenho_latencia", "descricao": "A latencia media de 8,7 s pode ser lenta demais para incidentes criticos no tempo.", "pagina": 7, "ancora": "Latency: 8.7s average may be too slow for time-critical"},
+      {"categoria": "custo_recursos", "descricao": "O custo de 0,14 dolar por consulta pode ser proibitivo em escala muito grande.", "pagina": 7, "ancora": "Cost: $0.14/query may be prohibitive at massive scale"},
+      {"categoria": "outro", "descricao": "Saidas nao deterministas dificultam a validacao e a reprodutibilidade.", "pagina": 7, "ancora": "Reproducibility: Non-deterministic outputs complicate"},
+      {"categoria": "privacidade_seguranca", "descricao": "LLMs podem nao servir quando ha requisitos de privacidade de dados estritos, latencia ultrabaixa, determinismo total ou garantias causais formais.", "pagina": 7, "ancora": "requirements, strict data privacy, or scenarios requiring formal"},
+      {"categoria": "outro", "descricao": "Ameacas a validade externa: uma unica arquitetura de aplicacao e desempenho de LLM em rapida evolucao.", "pagina": 7, "ancora": "clude single application architecture and rapidly evolving"},
+      {"categoria": "outro", "descricao": "Testbeds controlados podem superestimar levemente o desempenho no mundo real (84,4% real contra 89,3% no testbed).", "pagina": 6, "ancora": "highlighting that controlled testbeds may"}
+    ],
+    "trabalhos_futuros": [
+      "Remediacao automatizada e sistemas autorreparaveis",
+      "Analise multimodal com repositorios de codigo, topologia de rede e configuracao",
+      "Aprendizado continuo e prevencao proativa de falhas"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0344",
+    "modelos": [
+      {"nome": "Llama-3-8B (codificador semantico e motor de geracao de relatorios)", "tamanho_ou_versao": "8B, ajuste fino com LoRA (rank 16) em 4 GPUs A100", "acesso": "aberto_local"},
+      {"nome": "BERT (apenas na variante de ablacao w/o LLM)", "tamanho_ou_versao": "nao_informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Kubernetes 1.28", "Train-Ticket (41 microsservicos)", "ChaosBlade", "Zipkin", "Fluentd", "Prometheus", "PyTorch 2.0", "algoritmo Drain"],
+    "avaliacao": "Benchmark Train-Ticket com 41 servicos e 847 experimentos de injecao de falhas (691 simples e 156 concorrentes, 2,3 TB de dados); metricas: F1, Acc@k, MAR, tempo de diagnostico e FAE-Score por especialistas; baselines MicroRCA, DiagFusion, RCD e OpenRCA-Agent. Resultados: F1 de 0,94 e Acc@1 de 0,92 (p. 8); diagnostico de 58 s contra 428 s do RCD (p. 9); FAE-Score medio 4,4 de 5 em 50 relatorios (p. 10).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Abordagens apenas com LLM, sem restricoes estruturais, sao suscetiveis a alucinacoes e a cadeias de falha arquiteturalmente impossiveis.", "pagina": 1, "ancora": "ble to hallucinations, where it generates plausible-sounding but"},
+      {"categoria": "desempenho_latencia", "descricao": "O tempo de diagnostico fica um pouco acima do DiagFusion por causa do overhead de chamadas a API de LLM.", "pagina": 9, "ancora": "slightly higher than DiagFusion"},
+      {"categoria": "desempenho_latencia", "descricao": "Os componentes de LLM dominam o tempo de diagnostico por causa de chamadas sequenciais de API.", "pagina": 9, "ancora": "The LLM components dominate due to sequential API calls;"},
+      {"categoria": "custo_recursos", "descricao": "O consumo de memoria cresce quadraticamente com o numero de servicos (28,4 GB para 100), exigindo otimizacao em sistemas muito grandes.", "pagina": 9, "ancora": "Memory consumption scales quadratically due to the N"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Em falhas concorrentes, falhas interativas e sintomas sobrepostos geram ambiguidade e reduzem a precisao do ranqueamento.", "pagina": 9, "ancora": "Analysis of failure cases reveals two primary"}
+    ],
+    "trabalhos_futuros": [
+      "Estender do diagnostico para autorreparo automatizado com sistemas de remediacao",
+      "Abordagens robustas para falhas concorrentes complexas",
+      "Representacoes esparsas de grafos para grande escala e aprendizado continuo"
+    ],
+    "correcao_da_classificacao": ""
+  }
+]

@@ -1,0 +1,72 @@
+{
+ "E0392": {
+  "criterio": "CE-5",
+  "evidencia": "Nos microsserviços descritos, o sistema serve de infraestrutura para avaliar agentes de IA, e nenhum LLM projeta, implanta ou opera microsserviços. O texto completo menciona microsserviços 7 vezes, e a relação entre LLM e microsserviços é inversa à do escopo."
+ },
+ "E0360": {
+  "criterio": "CI-2",
+  "evidencia": "O texto completo é um preprint, sem revisão por pares, e por isso não cumpre o CI-2 (artigo publicado em veículo científico revisado por pares)."
+ },
+ "E0314": {
+  "criterio": "CE-4",
+  "evidencia": "Os modelos do sistema final são codificadores (BERT, BETO, BERTIN e ALBERT), ajustados e implantados localmente. Os modelos generativos (GPT-4o-mini e Llama-3.1-70B) só resumem textos e servem de linha de base. Não há LLM ou IA generativa como componente central."
+ },
+ "E0070": {
+  "criterio": "CE-5",
+  "evidencia": "O termo microservice aparece uma única vez no texto completo, no resumo. O corpo do artigo trata da compressão de um LLM para celulares (destilação, poda e quantização) e não descreve arquitetura de microsserviços."
+ },
+ "E0447": {
+  "criterio": "CE-5",
+  "evidencia": "A arquitetura chamada de microsserviços é, na prática, cliente-servidor desacoplado (interface em React e API em Node, em Docker), sem vários serviços. O texto completo menciona microsserviços 5 vezes, e o LLM apoia o desenvolvimento do sistema de saúde, não a arquitetura de microsserviços."
+ },
+ "E0465": {
+  "criterio": "CE-5",
+  "evidencia": "O estudo avalia 21 LLMs em um tutor de gramática em inglês. O texto completo menciona microsserviços 10 vezes, mas a arquitetura é só o substrato da aplicação, com LLMs trocáveis por meio do Kafka. Nenhum LLM projeta, implanta ou opera microsserviços, e o foco é a avaliação dinâmica da escrita, de domínio educacional."
+ },
+ "E0200": {
+  "criterio": "CE-5",
+  "evidencia": "A arquitetura multiagente para ensino adaptativo menciona microsserviços 12 vezes, mas é só conceitual. A IA generativa aparece como componente genérico, sem nenhum LLM nomeado ou implementado, e a validação usa cenários ilustrativos, sem protótipo. A interseção entre LLMs e microsserviços não é o foco do estudo."
+ },
+ "E0150": {
+  "criterio": "CE-5",
+  "evidencia": "O sistema usa o GPT-4o em um pipeline de prompts que gera modelos matemáticos a partir de problemas descritos pelo usuário. O texto completo menciona microsserviços só 3 vezes, e a arquitetura do sistema AIMM aparece como contexto. O LLM não projeta, implanta nem opera microsserviços, e a interseção não é o foco do estudo."
+ },
+ "E0883": {
+  "criterio": "CE-5",
+  "evidencia": "O texto é um resumo estendido de duas páginas. O termo microsserviços aparece uma vez e LLM não aparece, só IA generativa, sem modelo nomeado. A plataforma clínica usa um módulo de IA generativa, e a interseção não é o foco do estudo."
+ },
+ "E0241": {
+  "criterio": "CE-4",
+  "evidencia": "Os modelos do sistema são codificadores de pequeno porte (DistilRoBERTa e TinyBERT), ajustados com perda contrastiva, e embeddings da OpenAI para recomendar microsserviços. Não há LLM generativo, e o caso é parecido com o do E0314."
+ },
+ "E0010": {
+  "criterio": "CE-5",
+  "evidencia": "Os microsserviços aparecem só como motivação na introdução (p.1). O método é genérico para logs, e a avaliação usa os conjuntos BGL e Spirit do LogHub (p.3), sem sistema de microsserviços.",
+  "data": "05/11/2026",
+  "decisao_do_autor": true
+ },
+ "E0165": {
+  "criterio": "CE-5",
+  "evidencia": "O texto trata de um gateway de segurança que protege aplicações de IA generativa; o modelo de linguagem é o ativo protegido, e não um componente que apoie o projeto, o desenvolvimento ou a operação de microsserviços. A única menção a microsserviços está no resumo (p.1), sem discussão no corpo.",
+  "data": "05/11/2026",
+  "decisao_do_autor": true
+ },
+ "E0248": {
+  "criterio": "CE-5",
+  "evidencia": "Os microsserviços aparecem só no resumo. O corpo descreve um backend FastAPI em pilha unificada de Python e uma estrutura modular orientada a serviços (p.3), sem projeto, decomposição ou avaliação de microsserviços.",
+  "data": "05/11/2026",
+  "decisao_do_autor": true
+ },
+ "E0532": {
+  "criterio": "CE-5",
+  "evidencia": "O estudo gera arquivos YAML de Deployment do Kubernetes, de implantação única, a partir de intenções (p.5). A palavra microsserviços só aparece como contexto de fundamentação (p.2), e o texto não trata de arquitetura de microsserviços.",
+  "data": "05/11/2026",
+  "decisao_do_autor": true
+ },
+ "E0709": {
+  "criterio": "CE-5",
+  "evidencia": "O estudo trata do autoescalonamento de pods de uma única aplicação de exemplo no EKS (p.4). Microsserviços só aparecem em trabalhos relacionados (p.2) e nas referências, sem tratar de arquitetura de microsserviços ou de serviços.",
+  "data": "05/11/2026",
+  "decisao_do_autor": true
+ }
+}

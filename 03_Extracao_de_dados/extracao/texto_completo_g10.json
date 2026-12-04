@@ -1,0 +1,177 @@
+[
+  {
+    "id": "E0371",
+    "modelos": [
+      {"nome": "GPT-4o (OpenAI)", "tamanho_ou_versao": "GPT-4o, versao nao detalhada", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Spring Boot", "Spring Cloud OpenFeign", "Spring Cloud Eureka", "Spring Pet Clinic (aplicacao alvo)", "prompt template (System/User Prompt)", "teste de contrato orientado ao consumidor", "Horseshoe Model"],
+    "avaliacao": "Estudo de caso unico com o Spring Pet Clinic migrado de monolito para microsservicos; 4 testes de integracao convertidos em 15 testes de contrato; metricas: testes gerados sem ajuste e cobertura das invocacoes entre servicos. Resultados: 15 testes de contrato gerados, 12 sem ajuste e 3 com ajuste manual ou refino do prompt (p.5-6); cobertura das invocacoes entre servicos de 80% (p.6). Nao ha baseline nem repeticoes.",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Sem dados sobre dependencias e interfaces entre microsservicos nos testes originais, a conversao direta pelo LLM pode falhar; por isso a abordagem extrai antes as dependencias.", "pagina": 3, "ancora": "direct conversion through LLM may fail due to the lack"},
+      {"categoria": "outro", "descricao": "Testes que dependem de dados externos simulados, desconhecidos pelo LLM, falham como testes de contrato e exigem ajuste manual e nova verificacao.", "pagina": 5, "ancora": "dependencies can pose a challenge. It is because contract"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Em testes com varios IDs de nomes parecidos o modelo interpretou errado as relacoes e criou casos de teste incorretos; exige entradas mais estruturadas.", "pagina": 5, "ancora": "language model failed to accurately parse the multiple"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Alucinacao do LLM: sem capturar o contexto entre servicos, o modelo pode inventar casos de teste ficticios ou informacoes incorretas.", "pagina": 5, "ancora": "it may fabricate fictitious test cases or incorrect"}
+    ],
+    "trabalhos_futuros": ["Estender o LTM3 para migrar testes de contrato de microsservicos RESTful para arquitetura de microsservicos orientada a eventos"],
+    "correcao_da_classificacao": "Modelo: o texto informa GPT-4o da OpenAI (p.4), logo modelo_categoria deveria ser api_proprietaria e nao nao_informado. A avaliacao e um estudo de caso unico (Spring Pet Clinic), nao um experimento quantitativo controlado."
+  },
+  {
+    "id": "E0374",
+    "modelos": [
+      {"nome": "GPT-4o-mini", "tamanho_ou_versao": "gpt-4o-mini (modelo principal da avaliacao)", "acesso": "api_proprietaria"},
+      {"nome": "text-embedding-3-large", "tamanho_ou_versao": "modelo de embeddings para o RAG", "acesso": "api_proprietaria"},
+      {"nome": "GPT-3.5-Turbo", "tamanho_ou_versao": "gpt-3.5-turbo-0125 (comparacao)", "acesso": "api_proprietaria"},
+      {"nome": "GPT-4", "tamanho_ou_versao": "gpt-4-0125-preview (comparacao)", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["RAG", "banco de dados vetorial", "Neo4j", "sistema multiagente (agente de identificacao de servicos)", "AutoArmor (baseline)", "Python 3.11", "Docker/Kubernetes (arquivos de implantacao analisados)"],
+    "avaliacao": "Conjunto de 47 aplicacoes open source de microsservicos coletadas; 11 projetos de referencia anotados manualmente por especialistas (Acme Air, Spring PetClinic, Train Ticket, Online Boutique etc.); metricas: acuracia na identificacao de instancias de servico e de dependencias de dados (FP/FN); cada analise repetida 5 vezes, usando o melhor resultado. Resultados: acuracia de instancias acima de 90% na maioria dos projetos (p.7-8); mais de 70% das dependencias resolvidas e taxa de FP de 2,5% (p.8); Train Ticket com 88,3% de acuracia total de dependencias (p.9); GPT-3.5-Turbo 70,6% contra 94,1% do GPT-4o-mini no Spring Cloud Demo (p.9).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Contexto insuficiente do GPT-3.5-Turbo aumenta problemas de alucinacao, gerando mais falsos positivos e granularidade grossa das dependencias, e inviabiliza projetos complexos.", "pagina": 8, "ancora": "increased occurrence of illusion issues, resulting in more FPs"},
+      {"categoria": "outro", "descricao": "O LLM tem dificuldade de compreender o contexto global de bases de codigo grandes, com perda de informacao durante o refinamento.", "pagina": 9, "ancora": "struggles to comprehend the overall context of large codebases,"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Comportamentos implicitos de invocacao, como o roteamento automatico entre Zuul e Eureka, nao aparecem no codigo e sao dificeis de detectar pelos LLMs.", "pagina": 9, "ancora": "them difficult to detect by LLMs."},
+      {"categoria": "outro", "descricao": "Codigo de frameworks sem relacao com a logica do servico insere ruido relevante no contexto do LLM e prejudica a compreensao e o julgamento.", "pagina": 10, "ancora": "significant noise into the LLM context, thereby impairing the"},
+      {"categoria": "outro", "descricao": "Em aplicacoes de grande escala ainda ha deficiencia de compreensao e perda de semantica do codigo, segundo a conclusao dos autores.", "pagina": 10, "ancora": "comprehension and a loss of code semantics"}
+    ],
+    "trabalhos_futuros": ["Refinar o RAG e os prompts dos agentes para extrair dependencias em aplicacoes extensas", "Ampliar o conjunto de dados e comparar com outras ferramentas em todos os projetos", "Avaliar o LLM4MDG em aplicacoes empresariais"],
+    "correcao_da_classificacao": "Modelo: o texto nomeia GPT-4o-mini (principal), GPT-3.5-Turbo e GPT-4, todos via API proprietaria (p.7); modelo_categoria nao deveria ser nao_informado. Abordagens: alem de multiagente e prompts, o metodo usa RAG com banco vetorial (p.5, p.8)."
+  },
+  {
+    "id": "E0377",
+    "modelos": [
+      {"nome": "GPT-4.1-mini (OpenAI)", "tamanho_ou_versao": "GPT-4.1-mini", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Argo Workflows", "Kubernetes", "Discord (interface de ChatOps)", "GitHub", "Trello", "Docker/Dockerfile", "YAML", "linguagem de consulta propria (low-code)"],
+    "avaliacao": "Estudo com 15 participantes (12 estudantes de pos-graduacao e 3 engenheiros) em 2 projetos (so backend e frontend mais backend) que pediram pipelines CI/CD; escala Likert de 1 a 5 em cinco criterios (maximo de 25). Resultados: media geral 22,9/25 (p.6); correcao sintatica 4,4 e estabilidade 4,3, os menores, por saidas do LLM fora das restricoes do prompt (p.6); legibilidade e acuracia 4,8 (p.6).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "As menores notas (sintaxe e estabilidade) vieram de casos em que o LLM gerou saidas fora das restricoes do prompt, causando erros de formato e inconsistencias na execucao.", "pagina": 6, "ancora": "LLM produced outputs beyond the prompt constraints,"},
+      {"categoria": "privacidade_seguranca", "descricao": "Controle de acesso, auditabilidade e governanca ainda nao foram tratados e ficam como trabalho a investigar para garantir seguranca e conformidade em ChatOps.", "pagina": 7, "ancora": "Security & governance: Investigate access control,"},
+      {"categoria": "outro", "descricao": "A avaliacao com apenas 15 participantes e limitada; os autores indicam a necessidade de estudos maiores e mais diversos sobre usabilidade e robustez.", "pagina": 7, "ancora": "Broader evaluation: Conduct larger-scale user"}
+    ],
+    "trabalhos_futuros": ["Mecanismo de aprendizado de casos e modelos de referencia para reduzir erros de sintaxe", "Notificacoes de eventos e alertas de erro em tempo real", "Estudos de usuarios em maior escala e governanca/controle de acesso"],
+    "correcao_da_classificacao": "Avaliacao: o texto relata estudo com 15 participantes e escala Likert (p.6), portanto avaliacao nao deveria ser nao_informado (e um estudo com usuarios). Modelo: GPT-4.1-mini via API (p.5), nao nao_informado."
+  },
+  {
+    "id": "E0378",
+    "modelos": [
+      {"nome": "LLM de dominio nao nomeado (agentes e camada de RAG)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Retrieval-Augmented Generation (RAG)", "banco de dados vetorial com armazenamento criptografado", "Docker", "infraestrutura baseada em Kubernetes", "microsservicos conteinerizados", "controle de acesso RBAC/ABAC", "orquestracao de agentes", "registro de auditoria com identificadores criptograficos"],
+    "avaliacao": "Detecao de fraude e avaliacao de risco em seguros; comparacao com sistema baseado em regras, classificador de ML classico e modelo de deep learning (conjunto de dados nao descrito no texto). Resultados: acuracia de 94,8% contra 82,4% (regras), 88,6% (ML) e 91,3% (deep learning), F1 de 93,0 (p.4); tempo medio por sinistro de 48 para 31 minutos, reducao de 35% (p.4); falsos positivos de 14,2 para 8,1 (p.4).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Os autores afirmam que implantar LLMs em seguros nao e pratico por textos alucinados, ancoragem fraca em dados corporativos e baixa explicabilidade.", "pagina": 1, "ancora": "concept due to hallucinated texts, ungrounded on"},
+      {"categoria": "privacidade_seguranca", "descricao": "Risco de privacidade e baixa explicabilidade e citado como motivo para exigir uma implantacao segura, gerenciavel e auditavel de LLMs.", "pagina": 1, "ancora": "authoritative enterprise data, risk of privacy, and a low degree"},
+      {"categoria": "privacidade_seguranca", "descricao": "A implantacao direta de LLMs traz alucinacao, resultados inconsistentes e possivel vazamento de dados, e nao deve ser usada em seguros de alto risco sem mitigacao.", "pagina": 2, "ancora": "as possible data leakage and should not be implemented in"}
+    ],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0380",
+    "modelos": [
+      {"nome": "GPT-4 (API) e modelos baseados em GPT", "tamanho_ou_versao": "GPT-4 API; geradores ajustados nao especificados", "acesso": "api_proprietaria"},
+      {"nome": "BERT (HuggingFace Transformers) no filtro de entrada", "tamanho_ou_versao": "nao informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Model Context Protocol (MCP) Gateway", "Docker", "Kubernetes", "RabbitMQ", "Redis", "Istio Service Mesh", "Kong API Gateway", "FastAPI/NestJS"],
+    "avaliacao": "Sem resultados numericos: os dados dos participantes nao puderam ser divulgados por restricao do comite de etica (IRB). O artigo descreve apenas o plano de avaliacao (qualidade do cenario, desempenho da equipe, aprendizado e usabilidade por Likert de 1 a 5, mais metricas tecnicas como latencia no MCP Gateway, taxa de erro e CPU/memoria) (p.4, p.6).",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "As diretrizes de etica em pesquisa com humanos impedem a divulgacao dos resultados numericos; a avaliacao foi implementada mas ainda nao reportada.", "pagina": 4, "ancora": "subject research currently prevent us from reporting"},
+      {"categoria": "privacidade_seguranca", "descricao": "Ha risco de uso indevido da plataforma de simulacao de ataques; um filtro de entrada de varias camadas foi adotado como salvaguarda etica e operacional.", "pagina": 4, "ancora": "interactions remain realistic while preventing misuse"}
+    ],
+    "trabalhos_futuros": ["Ampliar a escala de implantacao", "Incorporar medicoes empiricas aprovadas pelo comite de etica", "Refinar modelos de ataque, logica de cenarios e estruturas de avaliacao"],
+    "correcao_da_classificacao": "Modelo: o texto cita GPT-4 API e modelos baseados em GPT para geracao de conteudo (p.4-5), logo modelo_categoria seria api_proprietaria e nao nao_informado. A maioria dos agentes usa RL, transformers e BERT, e o LLM aparece so na geracao de conteudo; a intersecao com microsservicos existe (arquitetura em microsservicos com MCP Gateway), mas o foco e treinamento em ciberseguranca."
+  },
+  {
+    "id": "E0385",
+    "modelos": [
+      {"nome": "GPT-4", "tamanho_ou_versao": "gpt-4-0125-preview", "acesso": "api_proprietaria"},
+      {"nome": "GPT-3.5", "tamanho_ou_versao": "gpt-3.5-turbo-0125", "acesso": "api_proprietaria"},
+      {"nome": "Llama 2", "tamanho_ou_versao": "llama-2-70b-chat-hf", "acesso": "aberto_local"},
+      {"nome": "CodeLlama", "tamanho_ou_versao": "CodeLlama-70b-Instruct-hf", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["AutoGen", "LangGraph (LangChain)", "Selenium", "agentes comunicativos (Testing Engineer, HTML Interpreter, Code Executor)"],
+    "avaliacao": "Quatro tarefas de teste de caixa-preta em sites web (demo de e-commerce, contador de palavras, pastebin e lista de tarefas), 10 execucoes por tarefa e por LLM; metricas: taxa de sucesso, subtarefas concluidas, regeneracoes de codigo, invocacoes do LLM, falsos positivos, contexto excedido. Resultados com GPT-4: sucesso de 70%, 100%, 0% e 80% nas tarefas 1 a 4 (p.5); GPT-3.5: 0%, 80%, 0% e 0% (p.5); Llama 2 e CodeLlama nao produziram resultados uteis (p.5).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Com todas as instrucoes em um unico prompt o LLM nao conseguia ter sucesso e deixava de seguir as instrucoes, o que motivou a divisao em agentes.", "pagina": 3, "ancora": "LLM was unable to succeed and would fail to follow the"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O agente interpretador de HTML se recusou a analisar o HTML em execucoes de tarefas, causando falhas de causa nao identificada.", "pagina": 4, "ancora": "some of the failed runs are due to the HI"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Os LLMs podem errar em tarefas simples, como contar palavras, levando a conclusoes de falha incorretas no teste; sugere-se instruir o uso de ferramentas.", "pagina": 4, "ancora": "about how LLMs can struggle with certain"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Com GPT-3.5 o agente de teste gera Selenium incorreto e nao corrige os erros apesar de varias tentativas, descartando o HTML fornecido.", "pagina": 5, "ancora": "In all tasks, the TE seems to struggle with generating"},
+      {"categoria": "outro", "descricao": "O contexto do Llama 2 era pequeno demais para o HTML das paginas, excedido ja na primeira pagina inicial das tarefas 1, 2 e 4.", "pagina": 5, "ancora": "context length of Llama2 was too small to handle lengthy"},
+      {"categoria": "outro", "descricao": "O CodeLlama recusou-se a cumprir os prompts por preocupacoes eticas, tornando inviavel obter resultados de teste significativos.", "pagina": 5, "ancora": "we faced a problem where it refused to comply with the system"},
+      {"categoria": "outro", "descricao": "A ferramenta e limitada por testar so pelo frontend como caixa-preta e por nao gerar nem executar testes em paralelo para representar carga de producao.", "pagina": 5, "ancora": "Kashef is currently limited for two reasons."},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A saida do Kashef nao escala de forma confiavel com o aumento da complexidade da tarefa, em grande parte por problemas de versionamento de codigo.", "pagina": 6, "ancora": "scale reliably as the task complexity increases"},
+      {"categoria": "outro", "descricao": "Elaborar prompts eficazes para os agentes e trabalhoso devido ao esforco manual de revisao e melhoria.", "pagina": 6, "ancora": "for the LLM agents is challenging due to the manual effort"}
+    ],
+    "trabalhos_futuros": ["Agente adicional para preservar o codigo funcional de versoes anteriores (versionamento)", "Prompt engineering com chain-of-thought e few-shot", "Otimizacao automatica de prompts com DSPy e teste de caixa-cinza"],
+    "correcao_da_classificacao": "Modelo: o texto testa GPT-4 e GPT-3.5 (API proprietaria) e Llama 2 e CodeLlama de 70B (abertos) (p.3), logo modelo_categoria seria misto e nao nao_informado. Avaliacao: ha experimento com 4 tarefas e 10 execucoes por LLM (p.3-5), nao nao_informado; o artigo se declara trabalho preliminar. Desafios: o texto declara varios, enquanto a classificacao do resumo estava vazia."
+  },
+  {
+    "id": "E0398",
+    "modelos": [
+      {"nome": "Claude 3.5 Sonnet (Anthropic)", "tamanho_ou_versao": "Claude 3.5 Sonnet, temperatura 0, via API Anthropic", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Kubernetes v1.33", "Minikube v1.36", "Skaffold v2.16.1", "Kubescape v3.0.8", "Docker/Docker Compose", "Python 3.12", "representacao intermediaria (IR) de metadados", "LLM-as-a-judge"],
+    "avaliacao": "40 repositorios publicos de microsservicos Docker (106 microsservicos, de 2 a 12 servicos); tres configuracoes (sem IR, com IR, com overrides); metricas: implantabilidade, esforco humano (numero de correcoes) e alinhamento semantico/comportamento em execucao. Resultados: sucesso de implantacao de 15% (sem IR) para 47,5% (com IR) e 62,5% (com overrides) (p.5); aplicacoes funcionando corretamente 12%, 25% e 52,5% (p.5); mediana de edicoes 3,5 com IR e 0 com overrides (p.5); Kappa de Cohen -0,103 entre juiz LLM e avaliacao manual (p.6).",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Alimentar o LLM com toda a base de codigo excede a janela de contexto, e instrucoes simples em linguagem natural geram manifestos incorretos ou incompletos.", "pagina": 1, "ancora": "Attempting to address this by feeding the entire codebase quickly"},
+      {"categoria": "custo_recursos", "descricao": "Depender de modelos maiores nao e sustentavel por custos, retornos decrescentes e impacto ambiental, o que justifica estruturar a informacao fornecida ao modelo.", "pagina": 2, "ancora": "to costs, diminishing returns, and environmental impact"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Mesmo com a IR, certa semantica das aplicacoes e dificil de inferir por analise estatica e geracao por LLM, e a implantacao depende de correcao manual.", "pagina": 5, "ancora": "certain application semantics remain challenging to infer"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O LLM atuando como juiz avaliou os proprios manifestos com mais leniencia do que testadores humanos, apontando alta aderencia mesmo com falhas em execucao.", "pagina": 6, "ancora": "erated manifests more leniently than manual testers."},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O principal limite e a incapacidade do modelo de prever o sucesso em execucao so por analise sintatica, por exemplo ao omitir proxies ou sidecars.", "pagina": 6, "ancora": "believe the main limitation lies in the model"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O juiz LLM obteve Kappa de Cohen negativo, indicando que adivinhacao aleatoria teria desempenho melhor que o julgamento do modelo.", "pagina": 6, "ancora": "dom guessing would have performed better than the model"},
+      {"categoria": "outro", "descricao": "Requisitos semanticos e comportamentos de execucao seguem dificeis de inferir so de analise estatica, e a intervencao manual continua necessaria quando a complexidade e alta.", "pagina": 6, "ancora": "requirements and runtime behaviors remain difficult to infer"}
+    ],
+    "trabalhos_futuros": ["Ciclos de feedback iterativos com LLMs", "Testar outras arquiteturas de LLM e outros conjuntos de dados", "Integrar analise dinamica para capturar comportamentos em execucao"],
+    "correcao_da_classificacao": "Modelo: o texto informa Claude 3.5 Sonnet via API da Anthropic (p.4), logo modelo_categoria seria api_proprietaria e nao nao_informado. Desafios: alem de confiabilidade, os autores citam janela de contexto e custo/impacto ambiental de modelos maiores."
+  },
+  {
+    "id": "E0400",
+    "modelos": [
+      {"nome": "BERT-base", "tamanho_ou_versao": "0,11B", "acesso": "aberto_local"},
+      {"nome": "Qwen2-7B", "tamanho_ou_versao": "7B", "acesso": "aberto_local"},
+      {"nome": "DeepSeek-7B", "tamanho_ou_versao": "7B", "acesso": "aberto_local"},
+      {"nome": "Qwen2-14B", "tamanho_ou_versao": "14B", "acesso": "aberto_local"},
+      {"nome": "Qwen-72B", "tamanho_ou_versao": "72B", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["RCAEval (benchmark)", "PyTorch", "AdamW", "aprendizado curricular", "fusao dinamica com mistura de especialistas (K=8)", "StandardScaler", "ReduceLROnPlateau"],
+    "avaliacao": "Benchmark RCAEval (RE1-RE3; Online Boutique, Sock Shop e Train Ticket) com metricas, logs e traces; divisao 70/15/15, semente 42 e execucao unica; comparacao com 15 metodos de base; metricas PR@K, MAP@K, MRR. Resultados: PR@1 de 34,67% (p.9); ganho de +9,77 em PR@1 e +15,54 em MRR sobre o melhor baseline, MicroRank (p.8); remover o alinhamento semantico causa a maior degradacao (p.8).",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Resultados da tabela principal vem de execucao unica com divisao e semente fixas, o que pode subestimar a incerteza entre execucoes.", "pagina": 9, "ancora": "the main table reports single-run results under a fixed"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Se os metadados do incidente estiverem ausentes ou ruidosos, o ancoramento semantico recorre a falha desconhecida e o beneficio do alinhamento pode ser menor.", "pagina": 9, "ancora": "if such metadata is missing or noisy, SCALER falls"},
+      {"categoria": "desempenho_latencia", "descricao": "A latencia dos codificadores de texto em implantacoes sensiveis a atraso nao foi medida; o perfilamento detalhado fica para trabalho futuro.", "pagina": 9, "ancora": "latency profiling is left for future work."},
+      {"categoria": "outro", "descricao": "As comparacoes se limitam ao ranking offline do RCAEval e nao devem ser lidas como superioridade sobre sistemas agenticos interativos como Flow-of-Action ou TAMO.", "pagina": 9, "ancora": "should not be interpreted as direct superiority over interactive"}
+    ],
+    "trabalhos_futuros": ["Validacao com multiplas sementes", "Ancoras semanticas leves e perfilamento de latencia", "Extensao a cenarios mais interativos"],
+    "correcao_da_classificacao": "Modelo: o texto usa pesos de LLMs de codigo aberto baixados localmente (BERT-base a Qwen-72B) em modo apenas de leitura, sem API (p.8-9), logo modelo_categoria seria aberto_local e nao nao_informado. Abordagem: o LLM atua como codificador de texto congelado (ancora semantica), sem geracao de texto, e nao como agente nem por prompts; abordagens nao deveria ser nao_informado."
+  },
+  {
+    "id": "E0401",
+    "modelos": [
+      {"nome": "i-LLAMA (LLaMA 3 ajustado por fine-tuning)", "tamanho_ou_versao": "LLaMA 3, tamanho nao informado; ajuste com 3.557 avaliacoes", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Docker", "Ollama (ModelFile)", "API Gateway", "microsservicos com padrao MVC", "Sentence-BERT (embeddings)", "API RESTful", "deteccao de anomalias por desvio-padrao"],
+    "avaliacao": "Artigo de ferramenta: sem experimento nem metricas. O ajuste fino usou 3.557 avaliacoes de apps rotuladas por severidade e probabilidade (p.2-3); a qualidade dos resultados foi apenas percebida por observacao empirica (p.5). Nao ha resultados numericos de desempenho.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A maioria dos modelos proprietarios via API nao fornece acesso aos pesos pre-treinados, dificultando estudo detalhado e reproducao; por isso os autores escolheram um modelo aberto.", "pagina": 2, "ancora": "available through APIs do not provide full access to pre-"},
+      {"categoria": "custo_recursos", "descricao": "As altas demandas de processamento dos LLMs levam ao uso de arquitetura escalavel de microsservicos para obter respostas mais rapidas.", "pagina": 3, "ancora": "heavy processing demands of LLMs, we employ a scalable"},
+      {"categoria": "custo_recursos", "descricao": "O grande volume de dados processados e as demandas computacionais exigem sincronizacao e deteccao de problemas em segundo plano, com barramento de comunicacao.", "pagina": 4, "ancora": "considering the substantial amount of data being processed"},
+      {"categoria": "outro", "descricao": "Os autores admitem que a qualidade dos resultados foi apenas percebida por observacao empirica, sem avaliacao formal.", "pagina": 5, "ancora": "The quality of the results was perceived"}
+    ],
+    "trabalhos_futuros": ["Integrar fontes externas como redes sociais e foruns de usuarios", "Modelos preditivos para a dinamica temporal da matriz de risco"],
+    "correcao_da_classificacao": "Avaliacao: o texto nao traz avaliacao formal, so observacao empirica (p.5); avaliacao deveria ser sem_avaliacao e nao nao_informado."
+  },
+  {
+    "id": "E0404",
+    "modelos": [
+      {"nome": "GPT-2 (primeiras 6 camadas, ajuste parcial)", "tamanho_ou_versao": "6 camadas, dimensao oculta 768; maioria dos parametros congelada", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Gated Graph Neural Networks (GGNN)", "PyTorch 2.2.2", "PyTorch Geometric 2.5.1", "Transformers 4.38.2", "Kubernetes (testbed)", "Apache SkyWalking", "Prometheus", "EFK (Elasticsearch, Fluentd, Kibana)"],
+    "avaliacao": "Dois conjuntos multifonte: Dataset #1 publico e Dataset #2 do TrainTicket (41 microsservicos em Kubernetes, falhas injetadas com ChaosMesh); baselines SCWarn, Hades, MSTGAD, DiagFusion, Eadro e GAMMA; metricas precisao, recall e F1 na deteccao e A@K e Avg@3 na localizacao. Resultados: F1 de 0,977 e 0,958 nos dois conjuntos (p.6); A@1 e Avg@3 ate 41,08% e 82,08% acima dos baselines (p.7); com 30% dos dados o desempenho ja e comparavel ao treino completo (p.7).",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Primeiro desafio: representar de modo unificado dados multifonte heterogeneos (series temporais, logs semiestruturados e rastros) para que o LLM aproveite a informacao.", "pagina": 2, "ancora": "How to represent multi-source heterogeneous data in"},
+      {"categoria": "outro", "descricao": "Segundo desafio: alinhar caracteristicas multimodais as entradas do LLM, projetado para texto, para que aprenda o estado de execucao do sistema.", "pagina": 2, "ancora": "How to enable LLMs to learn the runtime state of"},
+      {"categoria": "custo_recursos", "descricao": "A integracao de LLMs na resolucao de problemas de microsservicos aumenta inevitavelmente o custo computacional e reduz a eficiencia, embora o ajuste parcial limite o custo de treino.", "pagina": 7, "ancora": "result in a considerable escalation in computational cost and"}
+    ],
+    "trabalhos_futuros": ["Validar a transferencia de conhecimento com outros transformers pre-treinados", "Usar LLMs abertos como a familia LLaMA", "Explorar LLMs para projetar modelos mais adequados a deteccao de anomalias e localizacao de causa raiz"],
+    "correcao_da_classificacao": "Modelo: o texto usa as 6 primeiras camadas do GPT-2 como LLM base, com ajuste parcial e treino local em GPUs V100 (p.6), logo modelo_categoria nao deveria ser nao_informado (aberto_local, inferido do treino local)."
+  }
+]

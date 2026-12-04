@@ -1,0 +1,744 @@
+[
+ {
+  "id": "E0479",
+  "modelos": [
+   {
+    "nome": "Qwen3 Instruct (modelo central do LocaleXpert)",
+    "tamanho_ou_versao": "8B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Qwen3 (comparação de tamanho/latência)",
+    "tamanho_ou_versao": "4B e 14B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "GPT-4 (avaliador de similaridade G-sim)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "AIOpsLab (Microsoft)",
+   "PyTorch 2",
+   "CUDA",
+   "regra 3-sigma (detecção de anomalias em métricas)",
+   "Eadro (baseline)",
+   "DiagFusion (baseline)",
+   "PDiagnose (baseline)",
+   "ReAct (baseline LLM)"
+  ],
+  "avaliacao": "Conjuntos GAIA (sistema MicroSS, 10 instâncias) e CCB Cloud (e-commerce bancário, 40 instâncias, confidencial). Métricas: A@1/3/5, BLEU-4, ROUGE-L, G-sim (GPT-4) e taxa de vitória por 3 engenheiros (10% dos casos). Resultados: A@3 de 0,9377 contra 0,3345 do ReAct no GAIA e 0,8750 contra 0,1667 no CCB (p.10); sem o módulo externo de localização, Top-5 no CCB cai de 0,9375 para 0,5000 (p.12); diagnóstico em geral abaixo de 30 s com Qwen3 8B (p.12).",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Usar só LLMs para localizar falhas dá acurácia baixa (A@5 de 0,4507 no ReAct); métodos tradicionais externos são necessários para resultados confiáveis.",
+    "pagina": 11,
+    "ancora": "relying solely on LLMs for failure localization yields relatively low accuracy"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Prompts mal otimizados geram respostas vagas ou inconsistentes, limitando a capacidade dos agentes de raciocinar sobre dados complexos.",
+    "pagina": 11,
+    "ancora": "lead to vague or inconsistent responses"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Modelos maiores ou fechados dão ganho marginal, mas trazem latência significativa que pode atrapalhar o diagnóstico em tempo real; o 14B tem 100% mais latência que o 4B.",
+    "pagina": 12,
+    "ancora": "significant latency that could impact real-time diagnosis"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "A configuração experimental (GPU A6000 de 48 GB) pode exigir mais recursos do que ambientes com poucos recursos oferecem; quantização ou modelo menor são alternativas.",
+    "pagina": 9,
+    "ancora": "this configuration may impose higher demands on low-resource environments"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Ajuste fino com dados sensíveis traz riscos de memorização e vazamento; por isso o sistema evita fine-tuning e opera on-premise com modelos abertos.",
+    "pagina": 13,
+    "ancora": "risks, such as memorization and unintended leakage"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A escalabilidade para milhares de microsserviços (escala Azure) não foi validada empiricamente; as avaliações usaram aplicações com 20 a 28 componentes.",
+    "pagina": 12,
+    "ancora": "definitive scalability claims for environments with"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A regra 3-sigma usada na detecção de anomalias em métricas tem limitações para distribuições não gaussianas, como taxas de erro de cauda longa.",
+    "pagina": 4,
+    "ancora": "its limitations for metrics that follow non-Gaussian patterns"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A utilidade prática do diagnóstico não foi validada por estudos de MTTR em produção, inviáveis pelo risco operacional e pelas restrições de recursos.",
+    "pagina": 13,
+    "ancora": "require comprehensive Mean Time To Resolution"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Validação empírica da escalabilidade em ambientes com milhares de microsserviços (p.12)",
+   "Estudos rigorosos de MTTR em produção, com e sem o sistema (p.13)"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0481",
+  "modelos": [
+   {
+    "nome": "GPT-4o (agentes planejador, executor, avaliador etc.)",
+    "tamanho_ou_versao": "contexto de 120k tokens, saída de 4k",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "LangGraph (LangChain)",
+   "FastAPI",
+   "Angular",
+   "Langfuse (LLMOps)",
+   "OpenAPI",
+   "Bootstrap",
+   "SenML",
+   "padrões Plan-and-solve e ReAct"
+  ],
+  "avaliacao": "Apenas estudo de caso qualitativo (p.6): válvula e dois sensores de temperatura REST (Arrowhead Offices) registrados como plugins; a intenção vaga do usuário foi resolvida e o motor respondeu que a válvula já estava fechada. Sem métricas quantitativas nem comparação com baselines; os autores citam testes automatizados com LLM-as-a-judge no Langfuse, mas não reportam resultados.",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Agente único com todo o contexto no prompt leva a alucinação e confusão, pois o modelo precisa gerar chamadas de API, raciocinar e interagir com o usuário ao mesmo tempo.",
+    "pagina": 2,
+    "ancora": "leads to hallucination and confusion, as the LLM would need"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Todos os LLMs atuais sofrem de informação desatualizada, falta de conhecimento específico de domínio e natureza probabilística (alucinações), mitigáveis com grounding e exemplos.",
+    "pagina": 2,
+    "ancora": "all current LLMs suffer from (i) outdated information"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Uma especificação OpenAPI pode chegar a 15 mil tokens; por isso é gerado um resumo de cerca de 2k tokens para economizar entrada na seleção de plugins.",
+    "pagina": 4,
+    "ancora": "A usual OpenAPI specification can reach up to 15k tokens"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Suportar eficientemente um número maior de plugins (microsserviços) ainda não foi resolvido e permanece como trabalho futuro.",
+    "pagina": 4,
+    "ancora": "number of plugins remains future work"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Não há metodologia de avaliação estabelecida para sistemas multiagentes que alteram o ambiente, ao contrário de pipelines RAG.",
+    "pagina": 6,
+    "ancora": "multi-agentic systems that change their environment do not"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Outros protocolos de plugin e mecanismos de segurança ainda precisam ser implementados, embora previstos nos requisitos (autenticação por plugin, aprovação de chamadas).",
+    "pagina": 6,
+    "ancora": "to extend the support to other protocols in plugins, and security"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Avaliar o GPT-4o contra outros LLMaaS e criar um framework de avaliação para sistemas multiagentes",
+   "Estender suporte a outros protocolos e mecanismos de segurança nos plugins",
+   "Explorar entrada multimodal do usuário e respostas multimodais de ferramentas"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0490",
+  "modelos": [
+   {
+    "nome": "LLM não especificado (8 instâncias de inferência simuladas como réplicas de serviço)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes (HPA)",
+   "Istio ou Linkerd (service mesh)",
+   "API Gateway",
+   "Prometheus",
+   "Grafana",
+   "sidecar proxy",
+   "vLLM/PagedAttention (citados)",
+   "algoritmo MP-RAS (proposto)"
+  ],
+  "avaliacao": "Simulação com 8 instâncias GPU, concorrência de 100 a 1000 requisições, mistura 5:3:2 de prompts curtos/médios/longos (128/512/2048 tokens); comparação com round-robin, least-connections e Kubernetes HPA; métricas de tempo médio, P95/P99, vazão e utilização de GPU. Com 1000 concorrentes: tempo médio de 1,82 s contra 2,66 s do round-robin (p.5), P95 de 2,94 s, 428 req/s e GPU a 82,4% (p.1 e Tabela I, p.5). Não há experimento com LLM real; o estudo trata de microsserviços/service mesh como infraestrutura para servir LLMs.",
+  "desafios_declarados": [
+   {
+    "categoria": "custo_recursos",
+    "descricao": "O KV Cache consome muita memória de GPU conforme cresce o contexto e a concorrência; sem gestão, causa fragmentação de memória ou sobrecarga das instâncias.",
+    "pagina": 1,
+    "ancora": "consume a lot of GPU memory as the context length and the"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Balanceadores tradicionais sem noção do estado das instâncias sobrecarregam algumas réplicas enquanto outras ficam ociosas, elevando latência média e de cauda.",
+    "pagina": 1,
+    "ancora": "model instances being overloaded while some instances"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O escalonamento do Kubernetes HPA melhora o resultado, mas continua com atraso (lag) para reagir a picos de carga.",
+    "pagina": 5,
+    "ancora": "HPA scheduling shows some improvement after scaling, but scaling still"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O service mesh isolado não resolve gerenciamento de réplicas de modelo, percepção de recursos de GPU e escalonamento de requisições longas e curtas em inferência de LLM.",
+    "pagina": 2,
+    "ancora": "directly solve the problems of model replica management"
+   }
+  ],
+  "trabalhos_futuros": [],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0513",
+  "modelos": [
+   {
+    "nome": "ModernBERT-base (três SLMs por camada, ajustados com LoRA)",
+    "tamanho_ou_versao": "base; LoRA altera cerca de 0,1% dos parâmetros",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "sentence-transformer (embeddings do RAG, ChromaDB)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Docker",
+   "Kubernetes (citado no resumo)",
+   "Apache Kafka",
+   "Nginx (ingress)",
+   "ChromaDB",
+   "Ansible",
+   "MITRE ATT&CK",
+   "LoRA"
+  ],
+  "avaliacao": "Testbed com 3 microsserviços JavaScript (Authentication, Payment, Notification) em contêineres Docker; ataques de SQLi/XSS, escalonamento de privilégios, container breakout, reverse shell, port scan e DDoS; datasets incluem CICIDS. Resultados: F1 macro de cerca de 98% com FPR de aproximadamente 1,2% (p.7); latência de 2,4 a 3,2 s e cerca de 850 eventos/s (p.7); mitigação automática com 97% de sucesso para ameaças de risco baixo a médio (p.7).",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Automação com LLM traz risco de ações de mitigação alucinadas e respostas incorretas; a justificativa vem da literatura e motiva a orquestração com pontuação de risco.",
+    "pagina": 3,
+    "ancora": "introduces risks such as hallucinated mitigation"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Em microsserviços, uma mitigação incorreta (isolar contêiner, bloquear tráfego indevidamente) pode causar indisponibilidade ou falhas em cascata.",
+    "pagina": 3,
+    "ancora": "service disruption or cascading failures"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Modelos de linguagem em resposta automática sofrem manipulação adversarial de prompt e baixa explicabilidade, riscos citados da literatura.",
+    "pagina": 3,
+    "ancora": "incorrect response generation, adversarial prompt"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A inferência semântica e a extração de atributos por PLN são os principais gargalos computacionais, com a etapa de recuperação do RAG somando latência.",
+    "pagina": 7,
+    "ancora": "Performance profiling identified semantic inference and"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "As poucas falhas de mitigação automática foram atribuídas a estados transitórios do ambiente ou condições de corrida no runtime dos contêineres.",
+    "pagina": 8,
+    "ancora": "attributable to transient environmental states or race conditions"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Aprendizado online adaptativo a partir de telemetria ao vivo",
+   "Extensão para implantações multi-cluster e federadas",
+   "Estratégias de mitigação dinâmicas e sensíveis ao contexto via geração"
+  ],
+  "correcao_da_classificacao": "Modelo: o método usa SLMs do tipo codificador (ModernBERT-base com LoRA) para classificação e RAG apenas como recuperação por embeddings (top-3 no ChromaDB), sem LLM generativo descrito (p.5). Intersecção com IA generativa é fraca, mas mantida no escopo por tratar de modelos de linguagem com RAG em microsserviços; sem 'ESCOPO'."
+ },
+ {
+  "id": "E0521",
+  "modelos": [
+   {
+    "nome": "GPT-4.1-mini via Azure OpenAI (extração de comportamento, rótulos de cluster; o texto cita também GPT-4o-mini)",
+    "tamanho_ou_versao": "mini",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Qwen2.5 com adaptadores LoRA (classificação de PHI)",
+    "tamanho_ou_versao": "0,5B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "BART-large zero-shot (classificador do CBIE)",
+    "tamanho_ou_versao": "large (~1,5 GB)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "GLiNER (NER) e all-MiniLM-L6-v2 (embeddings)",
+    "tamanho_ou_versao": "384 dimensões (MiniLM)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "ChatGPT, Claude e Gemini (clientes via MCP na avaliação com usuários)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Model Context Protocol (MCP)",
+   "FastAPI",
+   "Redis Streams",
+   "Celery",
+   "MongoDB",
+   "PostgreSQL com pgvector",
+   "Docker Compose",
+   "Azure OpenAI"
+  ],
+  "avaliacao": "Avaliação preliminar com 11 participantes (survey de 26 itens, escala Likert) usando ChatGPT, Claude e Gemini via MCP, e ablação qualitativa em dataset sintético (60 personas, 1.800 sessões) contra truncamento cronológico; a ablação reporta só observações, sem valores (p.4). Resultados: ATCE reduz 40% da latência de montagem de contexto (p.1); precisão de 94% para PHI crítico (p.1); latência ponta a ponta de cerca de 10 s e satisfação média de 4,18/5 (p.3 e p.4).",
+  "desafios_declarados": [
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O pipeline de recuperação HMBR leva cerca de 8 s por requisição (10 s ponta a ponta), acima do ideal para conversa em tempo real.",
+    "pagina": 4,
+    "ancora": "currently averages approximately 8 seconds per request"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O classificador BART-large do CBIE roda em CPU e vira gargalo de latência para históricos grandes; a inferência de PHI processa entidades sequencialmente.",
+    "pagina": 4,
+    "ancora": "latency bottleneck for large behavior histories"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A extração de comportamento com cinco intenções às vezes erra a classificação entre intenções próximas e não captura toda a nuance comportamental.",
+    "pagina": 4,
+    "ancora": "misclassification between closely related intent types"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Benchmark formal de vazão sob carga concorrente multiusuário não foi feito; o escopo foi viabilidade arquitetural, não implantação em escala de produção.",
+    "pagina": 4,
+    "ancora": "concurrent multi-user load has not yet been conducted"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "O uso de LLMs em tarefas pessoais e profissionais sensíveis exige sanitização de entrada para evitar armazenamento inadvertido de PII e PHI.",
+    "pagina": 1,
+    "ancora": "preserving input sanitization to prevent inadvertent PII and"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A avaliação com usuários é limitada pelo tamanho da amostra (11 participantes), fornecendo apenas evidência preliminar.",
+    "pagina": 4,
+    "ancora": "limited by sample size, these results provide preliminary"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Os tamanhos dos níveis de memória do ATCE são estáticos e exigem reconfiguração manual para modelos com janelas de contexto diferentes.",
+    "pagina": 4,
+    "ancora": "ATCE memory tier sizes are currently static and"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Ajuste fino de modelo dedicado à extração de comportamento, taxonomia ampliada e entradas multimodais",
+   "Dimensionamento dinâmico dos níveis do ATCE conforme o contexto do modelo, com política por aprendizado por reforço",
+   "Reduzir a latência do HMBR (HNSW, PageRank pré-computado) para menos de 3 s, criptografia por sessão e perfilamento federado"
+  ],
+  "correcao_da_classificacao": "Abordagem: 'nao_informado' é impreciso; o texto mostra prompts (extração de comportamento com GPT-4.1-mini), recuperação híbrida de memória semelhante a RAG (HMBR) e ajuste fino LoRA de SLM para PHI (p.2 e p.3)."
+ },
+ {
+  "id": "E0523",
+  "modelos": [
+   {
+    "nome": "MedGemma (medgemma:4b, geração via Ollama)",
+    "tamanho_ou_versao": "4B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "nomic-embed-text (embeddings) e ms-marco-MiniLM-L-6-v2 (reranker cross-encoder)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "GPT-4o (juiz LLM-as-a-judge)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Docker (11 serviços)",
+   "SurrealDB (HNSW e BM25)",
+   "PostgreSQL",
+   "n8n",
+   "FastAPI",
+   "Ollama",
+   "MCP Server (orquestrador RAG)",
+   "Metabase"
+  ],
+  "avaliacao": "Dados simulados por SIMRS Simulator (13 domínios, calibrado para um hospital de médio porte), servidor único com GPU Quadro RTX 6000; avaliação funcional dos 11 serviços, tempos de resposta e qualidade de 5 consultas por GPT-4o (nota 1 a 5). Resultados: todos os 11 serviços passaram no critério funcional (p.5); dashboard em 1,23 s e 1,20 s, recuperação RAG em 1,75 s e geração local em 2,67 s (p.1 e p.5); qualidade geral de 4,73/5 (p.6).",
+  "desafios_declarados": [
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Implantações de IA generativa em nuvem exigem enviar dados operacionais sensíveis para fora da rede institucional, gerando preocupações de residência de dados e conformidade.",
+    "pagina": 1,
+    "ancora": "generative AI deployments rely on cloud-hosted services"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Consultar modelos maiores por APIs públicas expõe informação de saúde (PHI) pela rede externa; por isso toda a inferência é local.",
+    "pagina": 4,
+    "ancora": "Querying larger models via public APIs would introduce severe PHI exposure risks"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Modelos de fundação clínicos são computacionalmente inviáveis para implantação local, o que levou ao uso de um modelo leve de 4B parâmetros.",
+    "pagina": 2,
+    "ancora": "foundational models are computationally infeasible for local deployment"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O ciclo do pipeline de dados levou 69,03 s, excedendo o gatilho de 1 minuto do n8n em CPU virtual restrita; esperado melhorar em hardware físico.",
+    "pagina": 5,
+    "ancora": "The data pipeline cycle averaged 69.03 seconds, slightly exceeding the one-minute"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A geração do MedGemma 4B é a maior parcela da latência a frio, com média de 2,67 s.",
+    "pagina": 5,
+    "ancora": "medgemma:4b generation represented the largest cold-latency share"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Geração em passagem única é insuficiente com dados esparsos; foi preciso um laço Self-RAG que refaz a consulta quando o texto indica falta de dados.",
+    "pagina": 4,
+    "ancora": "Standard single-pass generation is insufficient when operational data is sparse"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A qualidade foi menor em domínios que agregam várias fontes de dados (consumo de utilidades, acurácia factual 3,9).",
+    "pagina": 6,
+    "ancora": "comparatively lower for domains requiring aggregation across multiple data sources"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Avaliador proprietário em nuvem e conjunto pequeno de consultas (5) são reconhecidos como limitações metodológicas da avaliação preliminar.",
+    "pagina": 6,
+    "ancora": "acknowledged as methodological limitations of this"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O sistema foi validado só com dados simulados; falta validação com dados operacionais reais ou públicos de hospitais.",
+    "pagina": 6,
+    "ancora": "validation against real or publicly available hospital operational data"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Validar com dados reais ou públicos de hospitais e avaliação por especialistas",
+   "Protocolo expandido de 34 consultas com juiz self-hosted e ablação sem RAG",
+   "Avaliar escalabilidade com maiores volumes de dados e carga concorrente"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0525",
+  "modelos": [
+   {
+    "nome": "Mistral-7B-Instruct-v0.2 (agente Reasoner, 4-bit AWQ, vLLM)",
+    "tamanho_ou_versao": "7B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Gemma-2B-Instruct (agente Router, 4-bit)",
+    "tamanho_ou_versao": "2B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Phi-3-mini-4k-instruct (agente Synthesizer, 4-bit)",
+    "tamanho_ou_versao": "mini 4k",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes 1.28",
+   "Istio 1.19",
+   "Prometheus 2.45",
+   "Chaos Mesh 2.6",
+   "vLLM",
+   "Locust 2.15",
+   "filtro de Kalman e MPC (SLSQP)",
+   "Paperspace (GPUs A4000)"
+  ],
+  "avaliacao": "Pipeline de 3 estágios (Router, Reasoner, Synthesizer) em 4 instâncias GPU A4000 e 3 de CPU, carga sintética com ShareGPT, 8 cenários de estresse, 7 baselines (HPA, circuit breaker, PID, LSTM, RL-PPO etc.), 10 execuções cada. Resultados: P99 de 0,68 s contra 2,04 s do HPA (-67%) (p.8); sucesso de 94,6% contra 81,7% do HPA e recuperação em 14 s contra 52 s (p.8); 22% menos GPU-horas (p.7). O resumo reporta 96,8% de sucesso e 68%, divergindo do corpo do texto.",
+  "desafios_declarados": [
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Subir uma nova réplica de LLM leva de 30 a 60 s por carga do modelo, período em que requisições acumuladas podem expirar, limitando a escala reativa.",
+    "pagina": 1,
+    "ancora": "may require 30-60 seconds for model loading"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A latência de inferência de LLM varia muito (200 ms a 5 s, 25 vezes), o que atrapalha o planejamento de capacidade tradicional.",
+    "pagina": 1,
+    "ancora": "that confounds traditional capacity planning"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "A intensidade computacional da inferência, que exige muitos recursos de GPU, restringe respostas rápidas de escalonamento.",
+    "pagina": 1,
+    "ancora": "inference—requiring substantial GPU resources—constrains"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Em pipelines multiagente, um agente lento ou com falha pode propagar falhas em cascata; agentes LLM mantêm contexto conversacional, dificultando a recuperação.",
+    "pagina": 1,
+    "ancora": "where a single slow or failing agent can cascade failures"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O modelo linear de estados supõe dinâmica aproximadamente linear; com filas 10 vezes acima do normal o erro de predição sobe de 8% para 23%.",
+    "pagina": 7,
+    "ancora": "the linear state-space model assumes approximately linear dynamics"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A identificação do sistema exige 1 a 2 horas de dados operacionais, inviável para sistemas recém-implantados ou com carga muito variável.",
+    "pagina": 7,
+    "ancora": "system identification requires initial operational"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A avaliação cobre apenas pipeline de três estágios com agentes homogêneos; arquiteturas heterogêneas e com ramificações exigem pesquisa adicional.",
+    "pagina": 7,
+    "ancora": "our evaluation focuses on a three-stage pipeline with homogeneous agents"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Identificação não linear (redes neurais) para dinâmicas de fila extremas",
+   "MPC consciente de energia, com consumo de GPU no objetivo",
+   "MPC distribuído e hierárquico para implantações geodistribuídas"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0530",
+  "modelos": [
+   {
+    "nome": "Anthropic Claude (família Claude 3, contexto de 200k tokens, via MCP)",
+    "tamanho_ou_versao": "Claude 3",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "sentence transformers (embeddings da recuperação de runbooks)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Model Context Protocol (MCP)",
+   "Kubernetes",
+   "PagerDuty",
+   "Grafana (PromQL)",
+   "Notion",
+   "Slack",
+   "FastAPI",
+   "Redis"
+  ],
+  "avaliacao": "Laboratório com cluster Kubernetes de 5 nós e 40 microsserviços de e-commerce, 340 cenários de 12 classes de falha; produção por 6 meses com 847 incidentes do PagerDuty em AWS EKS (cerca de 200 engenheiros). Baselines: resposta humana, automação por regras e LLM consultivo. Resultados: MTTR de 4,3 min contra 47,2 min humano (-80,9%) (p.5); correção de 95,8% e 87,6% de resolução autônoma no modo YOLO (p.5); escalações fora do expediente de 4,7 para 0,5 por turno (-90%) (p.5).",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O modelo de confiança e risco não é infalível: a taxa de falsos positivos de 4,2% indica que a execução autônoma produzirá ações incorretas ocasionais.",
+    "pagina": 5,
+    "ancora": "autonomous execution will occasionally produce"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Executar uma remediação incorreta em produção pode agravar o incidente, prolongar a indisponibilidade ou causar perda de dados, o que exige níveis de risco e aprovação humana.",
+    "pagina": 4,
+    "ancora": "remediation action on a production system"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Raciocínio puramente paramétrico do LLM sobre configurações específicas da organização traz risco de alucinação, mitigado por recuperação de runbooks (RAG).",
+    "pagina": 4,
+    "ancora": "the hallucination risks associated with purely parametric LLM"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O desempenho é limitado pela cobertura das ferramentas MCP; incidentes em sistemas não integrados exigem intervenção humana.",
+    "pagina": 5,
+    "ancora": "performance is bounded by its MCP tool coverage"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O modelo de confiança foi calibrado para um perfil de carga específico e pode exigir recalibração em organizações com infraestrutura bem diferente.",
+    "pagina": 5,
+    "ancora": "calibrated on a specific workload profile and may require"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Não há suporte a federação multi-cluster, o que limita a aplicação em implantações Kubernetes geograficamente distribuídas.",
+    "pagina": 5,
+    "ancora": "support multi-cluster federation, limiting applicability for"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A avaliação se restringe à infraestrutura Kubernetes; incidentes específicos de provedores de nuvem (AWS, GCP) não são tratados.",
+    "pagina": 6,
+    "ancora": "the current evaluation is limited to"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Prevenção preditiva de incidentes por sinais precursores",
+   "Suporte multi-cloud (APIs de AWS, GCP e Azure)",
+   "Ajuste fino do Claude e aprendizado federado de bases de incidentes"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0532",
+  "modelos": [
+   {
+    "nome": "Mistral-7B-Instruct-v0.3 (geração de YAML, GPU V100 32 GB no Chameleon Cloud)",
+    "tamanho_ou_versao": "7B v0.3",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "ChatGPT API (geração das descrições de intenção do dataset)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes",
+   "kubectl (dry-run)",
+   "Kubeval",
+   "Chameleon Cloud",
+   "ChatGPT API",
+   "repositórios públicos do GitHub (dataset)",
+   "prompts zero-shot e few-shot"
+  ],
+  "avaliacao": "100 configurações Kubernetes de repositórios públicos do GitHub, filtradas para 71 arquivos de deployment único; intenções geradas pela API do ChatGPT; validação por sintaxe, Kubeval, pares chave-valor e kubectl dry-run. Resultados: validação de esquema por kubectl de 100% com few-shot, 97,18% com zero-shot e 95,77% nas configurações humanas (p.1); Kubeval de 91,55% (ambos os métodos) contra 87,32% humano (p.1); zero-shot gerou arquivos maiores em 60,56% dos casos e few-shot em 67,61% (p.5).",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "LLMs podem produzir resultados diferentes para entradas parecidas, risco relevante em ambientes cloud-native, o que exige validação robusta.",
+    "pagina": 4,
+    "ancora": "can sometimes produce varying results for similar inputs"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A variação de expertise dos usuários gera intenções de especificidade muito diferente, que o framework precisa interpretar, de vagas a muito detalhadas.",
+    "pagina": 4,
+    "ancora": "and the specificity of their intents"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O zero-shot, sem contexto, gerou com frequência configurações que não passaram na validação de esquema (Kubeval).",
+    "pagina": 5,
+    "ancora": "of context often led to configurations that failed to meet validation"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Intenções vagas ou pouco específicas prejudicam a capacidade do modelo de produzir saídas confiáveis; a qualidade depende da expertise do usuário.",
+    "pagina": 6,
+    "ancora": "vague or less specific user intents can hinder the"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O zero-shot teve taxa de sucesso menor na validação do Kubeval, indicando dificuldade com a conformidade ao esquema.",
+    "pagina": 5,
+    "ancora": "Zero-Shot prompting showed a lower success rate in"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Estender o framework a implantações cloud-native mais complexas",
+   "Mecanismos de verificação como ensemble ou verificação cruzada de prompts (p.4)",
+   "Interfaces que guiem usuários novatos a refinar suas intenções (p.4)"
+  ],
+  "correcao_da_classificacao": "ESCOPO: o estudo gera YAML de Deployment do Kubernetes a partir de intenções, com arquivos de implantação única (p.5, ex.: um servidor web ou de banco de dados) e sem Helm; 'microservices' só aparece como contexto de fundamentação (p.2); não trata de arquitetura de microsserviços nem de decomposição, comunicação ou design de serviços."
+ },
+ {
+  "id": "E0543",
+  "modelos": [
+   {
+    "nome": "OpenAI GPT-4 (ChatGPT; a Tabela II também cita GPT-4o), via LangChain",
+    "tamanho_ou_versao": "GPT-4 / GPT-4o",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Google Gemini Pro (melhor desempenho, usado na análise conversacional)",
+    "tamanho_ou_versao": "Pro",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Anthropic Claude 3 Opus",
+    "tamanho_ou_versao": "Claude 3 Opus",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Jaeger",
+   "OpenTelemetry (instrumentação e Collector)",
+   "LangChain (load_qa_chain, tipo stuff)",
+   "TraceMesh (baseline de amostragem)",
+   "LSTM Autoencoder (baseline)",
+   "Zipkin e SkyWalking (comparados)",
+   "Go e Python (serviços instrumentados)"
+  ],
+  "avaliacao": "Dataset rotulado com 1.000 traces normais e 51 traces anômalos sintéticos (latência, dependências ausentes, caminhos inesperados, erros, spans duplicados) de um sistema de microsserviços com OpenTelemetry e Jaeger; métricas de cobertura/acurácia, falsos positivos e taxa de amostragem. Resultados: GPT-4 e Gemini detectaram 48 de 51 anomalias (94,12%) e Claude 46 de 51 (90,20%, com só 19 falsos positivos) (p.6); TraceMesh detectou 30 de 51 (58,82%) e o LSTM Autoencoder 37 de 51 (72,54%) (p.7); falsos positivos do Gemini 23 contra 11 do TraceMesh (p.7).",
+  "desafios_declarados": [
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Traces contêm nomes de serviços, endpoints e identificadores internos; enviá-los brutos a APIs comerciais de LLM gera riscos de conformidade e segurança, e recomenda-se LLM aberto on-premise.",
+    "pagina": 5,
+    "ancora": "sending raw traces poses"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "O ajuste fino completo é caro e tecnicamente difícil, pois os traces são grandes e variáveis; por isso só se usa zero-shot.",
+    "pagina": 5,
+    "ancora": "making token-efficient fine-tuning both costly and technically"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A inferência do LLM introduz latência (tipicamente segundos por trace), contra milissegundos do TraceMesh, desvantagem em relação a métodos de amostragem.",
+    "pagina": 7,
+    "ancora": "dependent on the LLM model used, introduces latency (typically seconds per trace)"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A melhor cobertura do LLM veio com mais falsos positivos (23 contra 11 do TraceMesh), elevando a taxa de amostragem; GPT-4 chegou a 96 falsos positivos.",
+    "pagina": 7,
+    "ancora": "the cost of a higher false positive rate"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O ajuste fino não foi aplicado por restrições de API e pelas mudanças frequentes de topologia dos microsserviços.",
+    "pagina": 5,
+    "ancora": "due to API restrictions, frequent changes in microservice"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A análise conversacional de traces foi testada apenas com o Gemini, o modelo de melhor resultado, sem comparação com os demais.",
+    "pagina": 8,
+    "ancora": "The current results are tested on Gemini since it gave"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Agrupar vários traces por inferência (batching) para reduzir latência",
+   "Few-shot e ajuste fino leve com LoRA em modelos abertos (Mistral, LLaMA) para uso on-premise",
+   "Prompts mais eficientes para menor consumo de tokens"
+  ],
+  "correcao_da_classificacao": "Abordagem: 'nao_informado' é impreciso; o método usa prompts zero-shot estruturados (papel de especialista em traces do Jaeger, campos de contexto e pergunta) via LangChain com cadeia stuff (p.5)."
+ }
+]

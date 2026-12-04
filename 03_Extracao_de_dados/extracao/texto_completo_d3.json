@@ -1,0 +1,759 @@
+[
+ {
+  "id": "E0154",
+  "modelos": [
+   {
+    "nome": "Google Gemini 1.5",
+    "tamanho_ou_versao": "temperatura 0,6; 5 repetições por experimento; escolhido pela janela de contexto e estabilidade de inferência",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Benchmark TrainTicket (41 microsserviços)",
+   "TraceRCA (baseline não-LLM de referência)",
+   "Rastreamento distribuído (traces/spans)",
+   "Métricas de profiling (CPU, memória, disco, rede)",
+   "Modelo de prompt fixo (assistente de diagnóstico de falhas)",
+   "Exemplos em contexto (few-shot, normais e com falha)"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "TrainTicket: 41 microsserviços, mais de 200.000 traces, cerca de 22.000 (9,3%) afetados por falhas injetadas; janela de 5 min por anomalia (p.4)",
+   "metricas": "Acurácia Top-k (k=1, 3, 5) e média de tokens de entrada por inferência",
+   "resultados": [
+    {
+     "texto": "Resumo + indicadores implícitos em nível de invocação: Top-1/3/5 = 46,1/68,5/78,2 (Tabela 1); o texto da p.6 cita Top-5 de até 81,2%, valor divergente da tabela no original",
+     "pagina": 5
+    },
+    {
+     "texto": "Tokens médios apenas com traces: 163.793 (nível de trace) contra 5.185 (nível de invocação); com resumo: 92.538 contra 2.552 (Tabela 2)",
+     "pagina": 5
+    },
+    {
+     "texto": "Métricas brutas no nível de trace reduzem o Top-5 de 45,6% para 42,2%; com rótulos implícitos e métricas em nível de invocação o Top-5 sobe a 72,7%",
+     "pagina": 5
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Volume de traces e granularidade dos atributos geram contagem de tokens e custo proibitivos, forçando truncamento que pode remover a evidência necessária.",
+    "pagina": 3,
+    "ancora": "can lead to prohibitive token counts and cost"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Incluir métricas de profiling em formato bruto aumentou o prompt e piorou levemente a acurácia no nível de trace, diluindo a evidência diagnóstica.",
+    "pagina": 5,
+    "ancora": "adding raw profiling metrics slightly degrades"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Exemplos em contexto melhoram a acurácia, mas o benefício estabiliza rapidamente enquanto o volume de tokens e o custo continuam crescendo.",
+    "pagina": 6,
+    "ancora": "benefits quickly plateau as token volume grows, making"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A evidência empírica vem de um único benchmark e de poucos cenários de falha injetada; as tendências podem variar com outras cargas e arquiteturas.",
+    "pagina": 7,
+    "ancora": "derived from a single benchmark (TrainTicket)"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Padrões implícitos (rótulos, suporte, confiança) podem se especializar em desvios conhecidos e ser menos robustos a modos de falha inéditos.",
+    "pagina": 7,
+    "ancora": "may over-specialize to known deviation types and could"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Os resultados dependem de uma única configuração de LLM e janela de contexto; outros modelos podem apresentar outros compromissos entre custo e acurácia.",
+    "pagina": 7,
+    "ancora": "results depend on a single LLM configuration and context window,"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Métodos para aprender ou adaptar dinamicamente a granularidade e a abstração das representações de observabilidade (p.7)",
+   "Incorporar logs e raciocínio multimodal; raciocínio consciente de custo que limite o crescimento de tokens (p.7)",
+   "Arquiteturas agênticas com humano no ciclo e avaliação além do Top-k, medindo utilidade diagnóstica e interpretabilidade (p.7)"
+  ],
+  "correcao_da_classificacao": "A abordagem 'nao_informado' está incompleta: o texto usa engenharia de prompt (modelo de prompt fixo, p.4) e exemplos em contexto few-shot (Tabela 3, p.6); sugere-se 'prompts'. Fase (monitoramento_autoadaptacao) confere. Modelo: Gemini 1.5 (API proprietária)."
+ },
+ {
+  "id": "E0175",
+  "modelos": [
+   {
+    "nome": "Llama-3",
+    "tamanho_ou_versao": "8B, ajustado (fine-tuning) com logs de execução normal; gera a próxima mensagem de log a partir de 10 logs anteriores",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Modelo de similaridade de sentenças (citado como [23], MPNet)",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes (Amazon EKS) e Istio",
+   "Chaos Mesh (injeção de falhas)",
+   "Locust (geração de carga)",
+   "Grafana Loki (logs) e Grafana Tempo (traces)",
+   "pgmpy (rede bayesiana dinâmica)",
+   "Aplicação Sock-Shop (12 microsserviços)",
+   "CircleCI (pipeline de testes)",
+   "Amazon S3 e SQS"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "Sock-Shop com falhas do Chaos Mesh (testes de 30 min: 10 de base, 10 com falha, 10 de recuperação); amostra de cerca de 10% dos logs classificada manualmente como verdade de referência (p.9-10)",
+   "metricas": "Acurácia, precisão, recall e F1 por cenário de falha; probabilidade de indisponibilidade da rede bayesiana",
+   "resultados": [
+    {
+     "texto": "Precisão frequentemente 1,00; pior cenário Mongo IO Failure: recall 0,71, acurácia 0,78, F1 0,83; Cache Disconnected com 1,00 em todas as métricas (possível sobreajuste)",
+     "pagina": 12
+    },
+    {
+     "texto": "Rede bayesiana: nó front-end com 90,0% de probabilidade de ser a causa raiz no teste de falha do front-end",
+     "pagina": 13
+    },
+    {
+     "texto": "Teste no serviço shipping: 78% de probabilidade de falha, e orders com 12,16% por dependência",
+     "pagina": 14
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Limitações inerentes dos LLMs (custo computacional, interpretabilidade e vieses) devem ser consideradas; afirmação geral, feita na revisão de literatura.",
+    "pagina": 3,
+    "ancora": "computational cost, interpretability issues, and potential"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A abordagem não supervisionada exige refinamento adicional para reduzir falsos positivos e a fadiga de alertas.",
+    "pagina": 5,
+    "ancora": "approaches, it requires further refinement to reduce false-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Incluir metadados estáticos no treinamento pode degradar o desempenho ao introduzir ruído, o que exigiu uma etapa de pré-processamento.",
+    "pagina": 7,
+    "ancora": "However, we observed that incorporating this metadata"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O modelo tem dificuldade para detectar falhas de E/S do MongoDB (recall 0,71) e desconexões de fila, com mais falsos negativos.",
+    "pagina": 12,
+    "ancora": "This indicates the model struggles to"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Desempenho perfeito em um único teste pode indicar sobreajuste e precisa ser validado com mais dados.",
+    "pagina": 12,
+    "ancora": "could indicate overfitting and should be examined"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A abordagem com LLM frequentemente ignora valores numéricos relevantes nos logs (IPs, tempos de resposta, códigos de status).",
+    "pagina": 14,
+    "ancora": "While the LLM approach often neglects these"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Mapear sistematicamente como cada tipo de erro afeta os microsserviços e aplicar cada erro a todos os serviços do Sock-Shop (p.14)",
+   "Treinar o detector com mais cenários de erro e avaliar iterativamente (p.14)",
+   "Usar redes LSTM para preservar o significado das métricas numéricas e adaptar o modelo a classificador (p.14)"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0201",
+  "modelos": [
+   {
+    "nome": "Família GPT-x (GPT-3, Codex, Code-davinci-002)",
+    "tamanho_ou_versao": "proposta de adaptação ao domínio (DAPT) e ajuste fino com pares prompt/completion; não implementado",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "ChatGPT (base GPT-3.5)",
+    "tamanho_ou_versao": "citado apenas como exemplo de erro (relação entre parâmetros do MongoDB)",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Adaptação de domínio por pré-treino (DAPT)",
+   "Gerador de prompts e engenharia de prompts",
+   "Ajuste fino periódico com logs experimentais",
+   "DeathStarBench (avaliação planejada)",
+   "TrainTicket (avaliação planejada)",
+   "Manuais de produto e código-fonte (MongoDB, Redis, Memcached e Nginx como exemplos)"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "Artigo de ideia, sem experimentos: avaliação planejada em DeathStarBench e TrainTicket, em implantações locais e em nuvem (p.5)",
+   "metricas": "Planejadas: qualidade dos metadados contra síntese de programas, horas de desenvolvedor economizadas, parâmetros impactantes, número de tentativas até a configuração ótima; perplexidade, BLEU e ROUGE na adaptação (p.4-5)",
+   "resultados": [
+    {
+     "texto": "Nenhum resultado numérico: o trabalho é um artigo de ideia e descreve apenas o plano de avaliação",
+     "pagina": 5
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "LLMs gerais podem ter desempenho ruim em tarefas de domínio específico (manuais, código) por mudança de distribuição (domain shift).",
+    "pagina": 3,
+    "ancora": "they may exhibit poor task performance on smaller target domain"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Exemplo de falha: o ChatGPT não identifica a relação entre parâmetros do MongoDB que consta na documentação do produto.",
+    "pagina": 4,
+    "ancora": "incorrectly finds no relationship between the MongoDB"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Manuais podem estar incompletos ou desatualizados, exigindo recorrer ao código-fonte para extrair os metadados dos parâmetros.",
+    "pagina": 3,
+    "ancora": "source code when manuals are incomplete or outdated"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Executar a avaliação planejada em DeathStarBench e TrainTicket (p.5)",
+   "Demonstrar a generalização do modelo ajustado entre aplicações, como sistema de conhecimento interno (p.2, p.5)",
+   "Levar o sistema proposto à produção para reduzir tempo e iterações de ajuste (p.1)"
+  ],
+  "correcao_da_classificacao": "A abordagem 'nao_informado' está incompleta: o texto propõe adaptação de domínio e ajuste fino do LLM (p.4-5) e engenharia de prompts (p.4-5); sugere-se 'ajuste_fino' e 'prompts'. A fase 'orquestracao_implantacao' é discutível: o foco é o ajuste online de parâmetros de desempenho de aplicações em execução, que caberia melhor em 'monitoramento_autoadaptacao' (baixa confiança). O estudo é uma proposta sem validação empírica."
+ },
+ {
+  "id": "E0225",
+  "modelos": [
+   {
+    "nome": "Claude-3.5 Sonnet",
+    "tamanho_ou_versao": "LLM padrão do RCLAgent",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Qwen-3.6-Plus",
+    "tamanho_ou_versao": "segundo backbone na Tabela I",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "Qwen-2.5-Max e Qwen-2.5-Plus",
+    "tamanho_ou_versao": "descritos como modelos fechados acessados por API",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "DeepSeek-R1-Qwen",
+    "tamanho_ou_versao": "32B (Qwen2.5 ajustado em dados de raciocínio destilados)",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "Llama-3.1-70B",
+    "tamanho_ou_versao": "70B",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "GPT-4",
+    "tamanho_ou_versao": "usado como backbone na análise de sensibilidade",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Python 3.10",
+   "Grafo de traces com um agente dedicado por span",
+   "Agents Pool (K=100) para paralelismo controlado",
+   "Metric Tool (teste n-sigma, n=3, intervalo de 60 s)",
+   "Log Tool (templates de log)",
+   "Servidor Linux x86-64, 24 núcleos, 400 GB de RAM",
+   "Baselines: ReAct, RCAgent, mABC, GALA, Nezha, BARO, TraceRCA e outros",
+   "Datasets AIOPS 2022, Augmented-TrainTicket e RCAEval (RE2-OB)"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "AIOPS 2022 (7 microsserviços, 44 pods), Augmented-TrainTicket (41 microsserviços) e RCAEval RE2-OB (p.11)",
+   "metricas": "Recall@1/5/10, MRR e tempo de inferência por consulta; teste de Wilcoxon pareado (p.11-12)",
+   "resultados": [
+    {
+     "texto": "MRR de 69,73% (AIOPS 2022), 74,08% (TrainTicket) e 62,97% (RCAEval); p-valor do MRR = 0,012",
+     "pagina": 12
+    },
+    {
+     "texto": "Tempo médio por consulta cai de 87,63 s (ReAct) para 41,43 s no AIOPS 2022 e de 89,73 s para 59,55 s no TrainTicket (aceleração de 1,49x a 2,11x)",
+     "pagina": 13
+    },
+    {
+     "texto": "Ablação: remover o Global Evidence Graph reduz o MRR médio de 69,73% para 56,90%",
+     "pagina": 14
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Em abordagens LLM existentes, o contexto acumulado excede o orçamento de tokens e dilui a evidência causal, degradando a acurácia.",
+    "pagina": 2,
+    "ancora": "context explosion, often exceeding the token budget of"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Em fluxos seriais (ReAct), cada passo adicional aumenta a latência e a latência total cresce quase linearmente com a complexidade.",
+    "pagina": 2,
+    "ancora": "serial execution also causes end-to-end latency to grow"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O agente único tende a parar cedo em explicações plausíveis, produzindo diagnósticos superficiais (57 dos 100 casos analisados).",
+    "pagina": 6,
+    "ancora": "inherent tendency of single-agent LLMs to favor early"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O RCLAgent tem latência de execução maior que os métodos não-LLM, devido à inferência do LLM e ao raciocínio com ferramentas.",
+    "pagina": 13,
+    "ancora": "introduces higher runtime latency due to LLM inference"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "O RCLAgent tem custo de inferência maior que os métodos não-LLM, em troca de generalização e explicabilidade.",
+    "pagina": 13,
+    "ancora": "RCLAgent incurs higher inference cost but provides"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O desempenho do RCLAgent depende fortemente da capacidade do LLM de base e de seu alinhamento ao fluxo multiagente.",
+    "pagina": 13,
+    "ancora": "exhibits a strong dependence on the capability"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O GPT-4, com alto escore no HumanEval, teve MRR abaixo de 15 no AIOPS: capacidade geral de raciocínio não garante bom resultado.",
+    "pagina": 13,
+    "ancora": "high HumanEval score (87.1) but performs poorly across"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "A eficácia prática continua influenciada pela capacidade do modelo e pelo custo de implantação.",
+    "pagina": 16,
+    "ancora": "by model capability and deployment cost."
+   }
+  ],
+  "trabalhos_futuros": [
+   "Obter localização de causa raiz mais precisa e eficiente com modelos de menor escala (p.16)",
+   "Estender a abordagem a todo o processo de gestão de falhas (p.16)"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0228",
+  "modelos": [
+   {
+    "nome": "GPT-4o",
+    "tamanho_ou_versao": "janela de 128k tokens e 8k de saída; modelo de nuvem de uso geral",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "DeepSeek-V3",
+    "tamanho_ou_versao": "janela de 64k tokens e 4k de saída; ajustado com dados proprietários da IBM; on-premise via IBM watsonx.ai",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "LLaMA-3-70B",
+    "tamanho_ou_versao": "70B; ajustado com dados proprietários da IBM; on-premise via IBM watsonx.ai",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Sentence Transformer (codificador de embeddings)",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Parser Drain (templates de log)",
+   "Ansible (playbooks de remediação)",
+   "Kubernetes e testbed Robot Shop",
+   "IBM watsonx.ai",
+   "Sentence Transformer e busca por similaridade de cosseno",
+   "Paradigma MAPE-K (fases Plan e Act)",
+   "QAGS e LLM como juiz (avaliação)",
+   "Datasets MicroSS (GAIA) e MSDS"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "MicroSS e MSDS, 50 amostras cada (13 incidentes de treino e 37 de teste); remediação executada no testbed Robot Shop; 5 SREs na avaliação humana (p.5, p.8)",
+   "metricas": "ROUGE-1/L, similaridade de cosseno, Precision/Token Alignment (PA/TA), Task Completion Rate (TCR), LLM como juiz e correção/legibilidade humanas",
+   "resultados": [
+    {
+     "texto": "Prompt adaptativo melhora a qualidade em 7-10% (ROUGE e cosseno); com k=5 atinge acurácia comparável usando 50% menos tokens que k=10",
+     "pagina": 7
+    },
+    {
+     "texto": "Inferência de causa raiz: DeepSeek-V3 com PA 77,42% e TA 95,16% no MSDS; GPT-4o com 48,39% e 81,18%",
+     "pagina": 8
+    },
+    {
+     "texto": "Playbooks Ansible: TCR de 71,9% no MicroSS, 18% no MSDS e 36,4% no geral; sucesso de remediação de 25%",
+     "pagina": 8
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Ajustar modelos grandes como o GPT-4o consome muitos recursos e o modelo ajustado fica desatualizado rapidamente.",
+    "pagina": 1,
+    "ancora": "is resource-intensive and prone to staleness"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Tratar sumarização, RCA e mitigação como tarefas separadas fragmenta o pipeline e adiciona latência.",
+    "pagina": 1,
+    "ancora": "tasks, leading to fragmented pipelines and additional latency."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Entradas com timestamps ausentes são filtradas, o que pode limitar a aplicabilidade em cenários de observabilidade incompleta.",
+    "pagina": 3,
+    "ancora": "are filtered to maintain timeline coherence, which may limit appli-"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Datasets públicos com alertas, resumos e mitigações anotados são escassos por restrições de privacidade.",
+    "pagina": 5,
+    "ancora": "to privacy constraints [2, 20]. To address this gap, we collaborated"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Gerar resumos e planos em larga escala é demorado e computacionalmente caro, o que limitou a avaliação inicial a 100 amostras.",
+    "pagina": 5,
+    "ancora": "makes large-scale evaluation computationally and operationally"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Temperaturas altas (0,6 ou mais) reduzem a coerência e aumentam a probabilidade de alucinação, sobretudo em planos de mitigação longos.",
+    "pagina": 6,
+    "ancora": "hallucination likelihood, particularly for longer mitigation plans."
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Pequenas alucinações do DeepSeek-V3 reduzem ocasionalmente a correção dos planos, sem contradições factuais observadas.",
+    "pagina": 8,
+    "ancora": "occasionally reduce correctness, though no"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Scripts de remediação gerados em zero-shot têm execução pouco confiável (sucesso de 25%), com erros de formatação, de ambiente e chamadas de API alucinadas.",
+    "pagina": 9,
+    "ancora": "but execution reliability remains limited due to formatting,"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Modelos diferentes podem produzir resultados distintos, e o método de ICL pode não capturar todas as nuances da entrada.",
+    "pagina": 9,
+    "ancora": "models may produce varying results, and while our ICL method"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Os datasets são limitados em tamanho e podem não representar padrões de alerta em escala de produção.",
+    "pagina": 9,
+    "ancora": "datasets, while diverse, are limited in size"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Falhas simuladas em microsserviços de e-commerce podem não capturar toda a complexidade real nem a adoção pelos operadores.",
+    "pagina": 9,
+    "ancora": "commerce microservice applications may not capture all real-world"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Datasets maiores e mais diversos, com feedback de implantação real (p.9)",
+   "Ajuste fino meta-adaptativo e implantação em ambientes de produção diversos (p.10)",
+   "Autotreinamento ou supervisão fraca para expandir os rótulos de referência (p.5)"
+  ],
+  "correcao_da_classificacao": "A abordagem 'prompts' está incompleta: o texto usa também modelos ajustados (DeepSeek-V3 e LLaMA-3-70B ajustados com dados da IBM, p.5) como baseline on-premise e recuperação de exemplos por similaridade de embeddings (semelhante a RAG, p.5 e p.7); sugere-se acrescentar 'ajuste_fino' e, com ressalva, 'rag'. Fase confere."
+ },
+ {
+  "id": "E0233",
+  "modelos": [
+   {
+    "nome": "GPT-4",
+    "tamanho_ou_versao": "descrito no texto com cerca de 1,8 trilhão de parâmetros; arquitetura-base da plataforma",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "CodeT5+",
+    "tamanho_ou_versao": "16B; motor de geração de código (35,0% de pass@1 no HumanEval, valor citado)",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "Codificadores de modalidade: BERT-Large, Whisper-large-v3, CLIP-ViT-L/14 e PaddleOCR",
+    "tamanho_ou_versao": "12 codificadores em espaço semântico de 768 dimensões",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "Wenxin Yiyan",
+    "tamanho_ou_versao": "citado como alternativa para troca dinâmica de modelo",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Spring Boot (exemplos em Java)",
+   "API gateway (REST, GraphQL, gRPC) com Swagger",
+   "RPA para encapsular sistemas legados",
+   "Hyperledger Fabric (proveniência)",
+   "LIME e SHAP (explicabilidade)",
+   "Privacidade diferencial e aprendizado federado",
+   "JMeter, JMX e monitoramento Kubernetes (avaliação planejada)",
+   "Arquitetura em seis camadas fracamente acopladas"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "Protótipo conceitual: Cenário 1 (guia de acervo para calouros) gerado em plataforma omni-modal geral; demais cenários apenas modelados (p.4-6)",
+   "metricas": "Métricas planejadas e não medidas: tempo de resposta P95 abaixo de 30 s, acurácia de geração de código acima de 90%, taxa de erro abaixo de 0,5%, SUS acima de 75, NPS acima de 30 (p.6-7)",
+   "resultados": [
+    {
+     "texto": "Aplicação do Cenário 1 gerada em cerca de 30 segundos (relato, sem medição formal)",
+     "pagina": 4
+    },
+    {
+     "texto": "Resultados citados dos modelos-base: GPT-4 acima de 80% no GSM8K e CodeT5+ com 35,0% de pass@1 no HumanEval",
+     "pagina": 2
+    },
+    {
+     "texto": "Nenhuma avaliação empírica com usuários: o estudo valida apenas a viabilidade técnica em um protótipo",
+     "pagina": 5
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Riscos técnicos incluem erros de geração por IA, tratados com revisão em camadas e varredura de código.",
+    "pagina": 7,
+    "ancora": "technical level, potential AI generation errors, security"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "A geração por IA exige governança em quatro pilares (privacidade por projeto, proveniência, explicabilidade e verificador de segurança) para mitigar riscos como injeção de SQL e XSS.",
+    "pagina": 3,
+    "ancora": "A four-pillar governance framework mitigates AI-generation"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Os autores reconhecem forte dependência tecnológica (risco de fornecedor), amostra pouco representativa e necessidade de acompanhamento de longo prazo.",
+    "pagina": 7,
+    "ancora": "Certainly, this study still has limitations such as strong techni-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A dependência de um único modelo gera risco de ponto único de falha, mitigado por camada de abstração com troca entre modelos.",
+    "pagina": 7,
+    "ancora": "reducing single-point failure risks"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Treinar um modelo de domínio exige custo computacional que os autores propõem compartilhar entre instituições.",
+    "pagina": 8,
+    "ancora": "sharing computational costs to create a sustainable ecosystem."
+   }
+  ],
+  "trabalhos_futuros": [
+   "Rede colaborativa entre instituições para ampliar a representatividade da amostra (p.7-8)",
+   "Banco de dados nacional com a CALIS para treinar um modelo de domínio com computação de privacidade (p.8)",
+   "Integração com humanidades digitais e governança de integridade acadêmica (p.8)"
+  ],
+  "correcao_da_classificacao": "A abordagem 'nao_informado' está incompleta: o texto descreve injeção dinâmica de conhecimento do domínio (semelhante a RAG), exemplos few-shot, engenharia de prompts e pré-treino de domínio com 30 bilhões de tokens (p.2 e p.4); sugere-se 'rag', 'prompts' e 'ajuste_fino'. Além disso, é uma proposta conceitual com apenas um protótipo testado, e o LLM gera micro-aplicações, sem projetar a decomposição da arquitetura de microsserviços."
+ },
+ {
+  "id": "E0245",
+  "modelos": [
+   {
+    "nome": "GPT-4",
+    "tamanho_ou_versao": "temperatura 0,3; análise de código, interpretação de intenção e autocura",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "GPT-4o",
+    "tamanho_ou_versao": "usado no arnês estilo Data Interpreter (baseline)",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "Sentence-Transformers all-MiniLM-L6-v2",
+    "tamanho_ou_versao": "embeddings de 384 dimensões",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "ChromaDB (busca vetorial)",
+   "Sentence-Transformers all-MiniLM-L6-v2",
+   "RAG fundamentado em código",
+   "Microsserviços executados em contêineres isolados",
+   "AutoGluon-Tabular e FLAML (baselines AutoML)",
+   "Arnês estilo Data Interpreter (baseline LLM)",
+   "Datasets OpenML",
+   "Catálogo de 127 microsserviços Python (scikit-learn, XGBoost, LightGBM)"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "150 tarefas de ML (72 supervisionadas, 48 não supervisionadas, 30 de análise exploratória) sobre catálogo de 127 microsserviços (p.13-14)",
+   "metricas": "Taxa de sucesso do pipeline, tempo até o resultado, acurácia de seleção de componente, AUC e RMSE; teste t pareado",
+   "resultados": [
+    {
+     "texto": "Sucesso de 84,7% (127/150) contra 98,0% da construção manual; tempo mediano de 143 s contra 3.240 s (aceleração de 22,7x)",
+     "pagina": 15
+    },
+    {
+     "texto": "Descoberta guiada pelo código: acurácia de seleção de 87,3% contra 70,7% baseada em documentação (+16,6 p.p.)",
+     "pagina": 16
+    },
+    {
+     "texto": "Autocura com LLM recupera 73,3% das falhas injetadas contra 23,3% do retry simples (p<0,001)",
+     "pagina": 16
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "O protocolo usa objetivos escritos pelos autores, um por tarefa, o que pode favorecer formulações que o sistema trata bem e não mede a robustez à variação de fraseado.",
+    "pagina": 13,
+    "ancora": "limitations of this protocol are acknowledged: (1) author-written goals"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Em 15,3% dos casos o pipeline não foi construído, por objetivos ambíguos, lacunas no catálogo e incompatibilidades não detectáveis por análise estática.",
+    "pagina": 16,
+    "ancora": "The remaining failures (15.3%) are primarily due to ambiguous"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O catálogo de 127 componentes foi escrito pela equipe para simular um catálogo enviado por usuários, o que limita o realismo.",
+    "pagina": 14,
+    "ancora": "authored by the research team"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Um baseline (FLAML) substitui o Auto-sklearn 2.0 e o Data Interpreter foi reimplementado internamente, por incompatibilidade com a plataforma Windows.",
+    "pagina": 14,
+    "ancora": "FLAML serves as a substitute for Auto-sklearn 2.0"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A geração de variantes de documentação por LLM não é reproduzível de forma idêntica entre execuções, apenas aproximadamente.",
+    "pagina": 14,
+    "ancora": "does not produce bit-identical variants"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A autocura com LLM adiciona latência mediana de 38 s (26,6% de sobrecarga) em relação à execução típica.",
+    "pagina": 16,
+    "ancora": "with a median added latency of 38 seconds (26.6%"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A substituição de componentes na autocura tem custo de qualidade (dispersão de R2 de 0,047 a 0,310 entre microsserviços substitutos).",
+    "pagina": 18,
+    "ancora": "quality cost is the cross-microservice spread, measured at 0.047"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Auditoria por anotadores externos, com várias variantes de objetivo por tarefa, para medir a robustez ao fraseado (p.13)"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0246",
+  "modelos": [
+   {
+    "nome": "Llama 3.3 70B",
+    "tamanho_ou_versao": "70B; implantado internamente; sem ajuste fino e com parâmetros de geração padrão",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "CrewAI 0.86 (orquestração multiagente)",
+   "Python 3.11",
+   "Aplicação HPC (Holistic Product Check, microsserviço web de ETL)",
+   "Programação Orientada a Ações (AcOP): escalonador, guardas e participantes",
+   "Camada de validação de esquema das configurações geradas",
+   "Multithreading (variante OOP)",
+   "Implantação em nuvem híbrida com contêineres (4 GB e 400 millicores)"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "Aplicação HPC simplificada com 700 registros reais da manufatura (parte substituída por valores sintéticos); três implementações: OOP, AcOP e AcOP + AAG (p.8, p.12)",
+   "metricas": "Tempo de execução (12 execuções), complexidade assintótica e critérios qualitativos (concorrência, falhas, modularidade, escalabilidade, complexidade de implementação, explicabilidade)",
+   "resultados": [
+    {
+     "texto": "Tempo médio de 3,93 s (OOP), 8,17 s (AcOP) e 40,2 min com desvio de 4,8 min (AcOP + AAG), n=12",
+     "pagina": 14
+    },
+    {
+     "texto": "Escalabilidade testada de 3 a 18 tarefas concorrentes; AcOP + AAG reduz a complexidade de implementação por configuração automática",
+     "pagina": 15
+    },
+    {
+     "texto": "Explicabilidade menor com o AAG, devido a operações de LLM caixa-preta (avaliação qualitativa)",
+     "pagina": 16
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Partes sensíveis dos dados de manufatura foram substituídas por valores sintéticos, e os dados não podem ser publicados por confidencialidade.",
+    "pagina": 8,
+    "ancora": "To satisfy confidentiality requirements, critical sensitive portions"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "O tamanho das amostras (12 execuções) foi definido por restrições de recursos computacionais.",
+    "pagina": 14,
+    "ancora": "Sample sizes were determined based on computational"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O AcOP + AAG tem tempo médio de 40,2 min contra 3,93 s do OOP, com maior variabilidade por dependências da infraestrutura de LLM.",
+    "pagina": 14,
+    "ancora": "due to LLM infrastructure dependencies with a mean runtime of 40.2 min"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Os componentes do AAG são não deterministas: a análise Big-O não se aplica e entradas idênticas podem gerar caminhos de execução diferentes.",
+    "pagina": 15,
+    "ancora": "inputs can produce different execution paths."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O AAG introduz opacidade por depender de LLM caixa-preta na geração de guardas e no casamento ação-participante, o que dificulta a validação.",
+    "pagina": 16,
+    "ancora": "AAG introduces opacity"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Não se fixou semente aleatória nem outro controle de reprodutibilidade na geração do LLM.",
+    "pagina": 12,
+    "ancora": "fixed random seed or other explicit reproducibility control was enforced."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Estudo em ambiente simulado controlado, com dados históricos e cargas predefinidas, sem incertezas de dados reais, streaming ou integração.",
+    "pagina": 18,
+    "ancora": "This study was conducted in a controlled simulation environment with historical"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A dependência de infraestrutura de LLM traz risco de deriva do modelo (model drift).",
+    "pagina": 18,
+    "ancora": "LLM infrastructure dependencies introduce potential model drift concerns,"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O treinamento de agentes exige longos prazos de preparo, o que pode limitar a resposta em tempo real.",
+    "pagina": 18,
+    "ancora": "agent training requires significant lead times that may limit real-time"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Otimizar a eficiência do AAG com cache, aprendizado contínuo de agentes, pré-computação periódica e modelos leves para subtarefas simples (p.18)",
+   "Melhorar a transparência e a explicabilidade das decisões geradas por agentes (p.18)",
+   "Estender a avaliação a outros domínios, como saúde, IoT e logística (p.18)"
+  ],
+  "correcao_da_classificacao": "A fase 'design_decomposicao' é discutível: o LLM atua no AAG Coordinator (casamento ação-participante e geração de guardas em tempo de execução, coordenando o escalonador) e no AAG Analyzer (análise preliminar de dados para RCA/RA), sem decompor ou projetar serviços; sugere-se 'orquestracao_implantacao' (confiança média). O estudo compara paradigmas de programação (OOP, AcOP, AcOP + AAG) em uma aplicação de ETL, e o microsserviço é apenas o contexto. A abordagem 'multiagente' confere."
+ }
+]

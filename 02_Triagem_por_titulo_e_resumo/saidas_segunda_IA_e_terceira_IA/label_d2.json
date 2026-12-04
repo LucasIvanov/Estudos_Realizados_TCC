@@ -1,0 +1,560 @@
+[
+  {
+    "id": "E0342",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM para test cases; microservices-based SaaS"
+  },
+  {
+    "id": "E0346",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM agents drilling reports; microservice arch"
+  },
+  {
+    "id": "E0351",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Deployment patterns edge-AI; microsserviço detalhe"
+  },
+  {
+    "id": "E0357",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Multi-agent test selection; RAG microservices"
+  },
+  {
+    "id": "E0362",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM para policy-to-code; microservice arch"
+  },
+  {
+    "id": "E0363",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Agent-based intrusion response microservices"
+  },
+  {
+    "id": "E0372",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Qwen LLM + API-driven microservice architecture"
+  },
+  {
+    "id": "E0375",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Small language models microservices MLOps"
+  },
+  {
+    "id": "E0378",
+    "d": "I",
+    "r": "CI-1",
+    "n": "RAG + LLM agents containerized microservices"
+  },
+  {
+    "id": "E0379",
+    "d": "E",
+    "r": "CE-5",
+    "n": "AI agents microservices menção tangencial"
+  },
+  {
+    "id": "E0380",
+    "d": "I",
+    "r": "CI-1",
+    "n": "AI agents emulation; microservice MCP"
+  },
+  {
+    "id": "E0388",
+    "d": "E",
+    "r": "CE-4",
+    "n": "Transformer séries temporais não GenAI"
+  },
+  {
+    "id": "E0389",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM + RL fault recovery microservices"
+  },
+  {
+    "id": "E0392",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Microservice-based benchmarking AI agents"
+  },
+  {
+    "id": "E0393",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM + TCN performance decay microservices"
+  },
+  {
+    "id": "E0394",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Agentic AI MAPE-K microservice management"
+  },
+  {
+    "id": "E0402",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM componente estocástico microsserviços"
+  },
+  {
+    "id": "E0404",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM anomaly detection microservices"
+  },
+  {
+    "id": "E0417",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM + ML workflows distribuídos microservices"
+  },
+  {
+    "id": "E0419",
+    "d": "E",
+    "r": "CE-5",
+    "n": "MCP IoT greenhouse; LLM periférico"
+  },
+  {
+    "id": "E0426",
+    "d": "I",
+    "r": "CI-1",
+    "n": "GPT-4 auto-remediation Kubernetes"
+  },
+  {
+    "id": "E0429",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Gemini test generation GitHub CI/CD microservices"
+  },
+  {
+    "id": "E0430",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Gen AI modernização microservices"
+  },
+  {
+    "id": "E0433",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Gen AI AIOps microservices"
+  },
+  {
+    "id": "E0434",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM agents recomendação microservices"
+  },
+  {
+    "id": "E0439",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM sustaining engineering microservices"
+  },
+  {
+    "id": "E0444",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Gen AI testing microservice assurance"
+  },
+  {
+    "id": "E0453",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM edge-cloud architecture microservices"
+  },
+  {
+    "id": "E0455",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Assistente recomendação padrões não aplicação"
+  },
+  {
+    "id": "E0456",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Gen AI modernização application microservices"
+  },
+  {
+    "id": "E0461",
+    "d": "I",
+    "r": "CI-1",
+    "n": "RAG local enterprise; microservices arch"
+  },
+  {
+    "id": "E0465",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM tutoria gramatical; microsserviço detalhe"
+  },
+  {
+    "id": "E0468",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM detecção scalability constraints microservices"
+  },
+  {
+    "id": "E0469",
+    "d": "E",
+    "r": "CE-5",
+    "n": "ChatGPT estimativa esforço; microservices breakdown"
+  },
+  {
+    "id": "E0470",
+    "d": "E",
+    "r": "CE-5",
+    "n": "AR task guidance; não microsserviços arquitetura"
+  },
+  {
+    "id": "E0474",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Transformer LLM hybrid microservices CAx"
+  },
+  {
+    "id": "E0476",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Gen AI diagnostics cloud microservices"
+  },
+  {
+    "id": "E0496",
+    "d": "I",
+    "r": "CI-1",
+    "n": "CAKE benchmark LLM cloud-native architecture"
+  },
+  {
+    "id": "E0498",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM multi-agent AIOps telemetry analysis"
+  },
+  {
+    "id": "E0500",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM stress test API gateway genérico"
+  },
+  {
+    "id": "E0504",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM legacy modernization; microservices implícito"
+  },
+  {
+    "id": "E0508",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM security policy CI/CD microservices"
+  },
+  {
+    "id": "E0510",
+    "d": "I",
+    "r": "CI-1",
+    "n": "ArchBench benchmark Gen AI architectural tasks"
+  },
+  {
+    "id": "E0514",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM agents ARM Kubernetes auto-remediation"
+  },
+  {
+    "id": "E0519",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM incident reasoning distributed systems"
+  },
+  {
+    "id": "E0527",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM cloud infrastructure generation containers"
+  },
+  {
+    "id": "E0529",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM edge-IoT APIs; não microservices arch"
+  },
+  {
+    "id": "E0536",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM intent-aware orchestration edge-cloud"
+  },
+  {
+    "id": "E0540",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM DDD enforcement assistente design"
+  },
+  {
+    "id": "E0548",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Padrões arquiteturais multi-agent LLM microservices"
+  },
+  {
+    "id": "E0556",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Microservice para categorização AI assistant"
+  },
+  {
+    "id": "E0562",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLaMA BDD test generation; não microservices"
+  },
+  {
+    "id": "E0564",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM autonomous cloud automation Kubernetes"
+  },
+  {
+    "id": "E0566",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM middleware schema matching distributed"
+  },
+  {
+    "id": "E0575",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM chaos engineering Kubernetes automation"
+  },
+  {
+    "id": "E0583",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM agents OperAID Kubernetes fault remediation"
+  },
+  {
+    "id": "E0589",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM ArchCrafter flaws detection assistente"
+  },
+  {
+    "id": "E0595",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM + RL test healing GraphQL architectures"
+  },
+  {
+    "id": "E0596",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Multi-agent cloud resilience AI-driven"
+  },
+  {
+    "id": "E0607",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM load balancing concurrent services edge"
+  },
+  {
+    "id": "E0609",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Agentic Service-Oriented Computing manifesto"
+  },
+  {
+    "id": "E0611",
+    "d": "I",
+    "r": "CI-1",
+    "n": "OpsAgent agentic AI operational reliability"
+  },
+  {
+    "id": "E0624",
+    "d": "E",
+    "r": "CE-5",
+    "n": "ReplenishGPT retail supply; microservices genérico"
+  },
+  {
+    "id": "E0628",
+    "d": "I",
+    "r": "CI-1",
+    "n": "AAPD artifact-driven microservice systems"
+  },
+  {
+    "id": "E0629",
+    "d": "I",
+    "r": "CI-1",
+    "n": "FM-assisted observability cloud-native"
+  },
+  {
+    "id": "E0631",
+    "d": "I",
+    "r": "CI-1",
+    "n": "AICOM LLM agents 5GC configuration"
+  },
+  {
+    "id": "E0636",
+    "d": "I",
+    "r": "CI-1",
+    "n": "BudgetSRE multi-agent incident response"
+  },
+  {
+    "id": "E0638",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM log retrieval AIOps cloud"
+  },
+  {
+    "id": "E0662",
+    "d": "E",
+    "r": "CE-5",
+    "n": "SPIFFE zero-trust autenticação agents"
+  },
+  {
+    "id": "E0669",
+    "d": "I",
+    "r": "CI-1",
+    "n": "ReAct Ops cluster diagnosis distributed"
+  },
+  {
+    "id": "E0683",
+    "d": "I",
+    "r": "CI-1",
+    "n": "WVA control plane LLM inference Kubernetes"
+  },
+  {
+    "id": "E0684",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM functional decomposition assistente systems"
+  },
+  {
+    "id": "E0689",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Service-Oriented Evolution AI agents architecture"
+  },
+  {
+    "id": "E0691",
+    "d": "I",
+    "r": "CI-1",
+    "n": "A-ADCT multi-agent decision tower enterprise"
+  },
+  {
+    "id": "E0701",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Multi-agent orchestration financial systems"
+  },
+  {
+    "id": "E0704",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM architecture exploration assistente ReArch"
+  },
+  {
+    "id": "E0705",
+    "d": "E",
+    "r": "CE-4",
+    "n": "BERT-TextCNN intent recognition microservice"
+  },
+  {
+    "id": "E0710",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM conversational API reuse não microservices"
+  },
+  {
+    "id": "E0716",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microservice anamnesis; não LLM foco"
+  },
+  {
+    "id": "E0717",
+    "d": "I",
+    "r": "CI-1",
+    "n": "State management multi-modal AI agents cloud"
+  },
+  {
+    "id": "E0722",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM lifecycle orchestration Kubernetes"
+  },
+  {
+    "id": "E0731",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Spring Boot performance; agentic AI superficial"
+  },
+  {
+    "id": "E0737",
+    "d": "I",
+    "r": "CI-1",
+    "n": "AGILE-6G agentic AI 6G networks"
+  },
+  {
+    "id": "E0749",
+    "d": "E",
+    "r": "CE-4",
+    "n": "OCRCL contrastive learning microservices"
+  },
+  {
+    "id": "E0750",
+    "d": "I",
+    "r": "CI-1",
+    "n": "GNN + Gen AI anomaly detection distributed"
+  },
+  {
+    "id": "E0754",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM cloud formation Terraform generation"
+  },
+  {
+    "id": "E0776",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Agentic FinOps cost governance cloud"
+  },
+  {
+    "id": "E0800",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM semantic soft affinity Kubernetes"
+  },
+  {
+    "id": "E0804",
+    "d": "T",
+    "r": "TEXTO-COMPLETO",
+    "n": "Resumo confuso mistura múltiplos tópicos"
+  },
+  {
+    "id": "E0807",
+    "d": "I",
+    "r": "CI-1",
+    "n": "CausalOpsBench incident response microservices"
+  },
+  {
+    "id": "E0863",
+    "d": "I",
+    "r": "CI-1",
+    "n": "AI-Integrated DevSecOps cloud-native"
+  },
+  {
+    "id": "E0881",
+    "d": "E",
+    "r": "CE-5",
+    "n": "AutoEDA LLM EDA design não microservices"
+  },
+  {
+    "id": "E0883",
+    "d": "I",
+    "r": "CI-1",
+    "n": "SupportAI RAG clinical microservices FHIR"
+  }
+]

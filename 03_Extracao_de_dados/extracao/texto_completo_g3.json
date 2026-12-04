@@ -1,0 +1,175 @@
+[
+  {
+    "id": "E0076",
+    "modelos": [
+      {"nome": "GPT-3.5-turbo", "tamanho_ou_versao": "modelo base servido com vLLM, quantização de 8 bits, batching dinâmico de 1 a 8 requisições (p.3); o texto não esclarece como o modelo foi obtido", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["vLLM", "AWS p3.2xlarge (GPU NVIDIA A100 40 GB)", "Locust 2.15.1", "Prometheus 2.42.0", "Grafana 9.5.2", "ELK Stack 8.7.0 (Elasticsearch, Logstash, Kibana)", "API gateway (REST e WebSocket)", "filas de eventos / cache em camadas"],
+    "avaliacao": "Cenário: chatbot com LLM em cinco arquiteturas (monolítica, microsserviços, edge, orientada a eventos e híbrida edge-microsserviços), teste de carga com 100 usuários simultâneos por 3600 s, três iterações, consultas simples/moderadas/complexas (p.3). Métricas: latência P50/P90/P99, TTFT, TPOT, vazão (RPS), taxa de erro, uso de CPU/memória/GPU e custo por hora. Resultados: a arquitetura híbrida teve latência P99 46% menor e vazão 67% maior que a monolítica (p.1 e p.8); a arquitetura de borda teve 37% menos uso de CPU (p.9); as arquiteturas distribuídas tiveram 25% melhor custo-eficiência em escala (p.9).",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Incerteza crescente das extrapolações para escalas acima das efetivamente testadas, onde condições reais podem introduzir variáveis imprevistas.", "pagina": 8, "ancora": "The primary constraint lies in the increasing uncertainty of"},
+      {"categoria": "outro", "descricao": "O ambiente de teste usou condições de rede idealizadas, que podem não representar as características variadas das redes em produção.", "pagina": 8, "ancora": "which may not fully represent the varied network characteris-"},
+      {"categoria": "outro", "descricao": "O foco em GPT-3.5-turbo e em uma única infraestrutura (AWS) pode não se generalizar a outras implementações de LLM.", "pagina": 9, "ancora": "focus on GPT-3.5-turbo may not generalize to all LLM imple-"},
+      {"categoria": "outro", "descricao": "O teste-base foi limitado a 100 usuários simultâneos, e as projeções de escala exigem validação em volumes maiores.", "pagina": 9, "ancora": "predictions require validation at larger scales. Testing was"},
+      {"categoria": "custo_recursos", "descricao": "Arquiteturas distribuídas exigem investimento inicial maior, embora ofereçam melhor custo-eficiência em escala.", "pagina": 9, "ancora": "distributed architectures require higher initial investments, they"},
+      {"categoria": "outro", "descricao": "A arquitetura híbrida borda-microsserviços exige orquestração e monitoramento sofisticados (complexidade operacional).", "pagina": 3, "ancora": "and flexibility but requires sophisticated orchestration and"},
+      {"categoria": "outro", "descricao": "A arquitetura orientada a eventos requer gestão cuidadosa da ordem dos eventos e da consistência de estado.", "pagina": 3, "ancora": "management of event ordering and state consistency. The API"}
+    ],
+    "trabalhos_futuros": ["Validar os fatores de escala com mais de 1000 usuários simultâneos", "Investigar arquiteturas de inferência com múltiplos modelos", "Analisar implantações híbridas nuvem-borda com vários provedores de LLM"],
+    "correcao_da_classificacao": "modelo_categoria 'proprietario_api' não se confirma no texto: o GPT-3.5-turbo é descrito como modelo base servido com vLLM e quantização de 8 bits em GPU A100 própria (p.3), sem uso de API do provedor; o acesso fica 'nao_informado'. Fase, tipo de pesquisa e escopo (LLM e microsserviços como um dos cinco padrões) confirmados."
+  },
+  {
+    "id": "E0081",
+    "modelos": [
+      {"nome": "Modelo gerativo multimodal baseado em transformer (HNSG, Hierarchical Neural Story Generation), treinado nos dados históricos do varejista", "tamanho_ou_versao": "não informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Python (microsserviços)", "Apache Kafka (barramento de eventos)", "Kubernetes (cluster de alta disponibilidade em nuvem privada)", "Node.js (serviço POS-Updater)", "REST API / JSON", "arquitetura orientada a eventos"],
+    "avaliacao": "Cenário: estudo de caso do varejista OmniRetail com dados de 484 terminais de checkout em seis meses, grupo com IA versus controle, para sugestão de upsell e pontuação de risco de fraude (p.3 a p.5). Métricas: taxa de conversão de upsell, valor médio do upsell, latência ponta a ponta, taxa de falsos positivos de fraude. Resultados: conversão de upsell de 18,2% contra 14,9% no controle, ganho relativo de 22,1% (p.5); latência ponta a ponta de 650,6 ms contra meta de 800 ms, subindo para 730 ms (+12%) no pico (p.3); 18 eventos de fraude de alto impacto detectados, com falsos positivos de 3,1% contra 2,5% do sistema legado (p.5).",
+    "desafios_declarados": [
+      {"categoria": "desempenho_latencia", "descricao": "Modelos gerativos são pesados e não podem ser chamados de forma síncrona no fluxo de checkout, que não tolera latência adicional; isso é uma limitação arquitetural.", "pagina": 1, "ancora": "models are heavyweight and cannot be called synchronously"},
+      {"categoria": "outro", "descricao": "A integração com os sistemas legados de ponto de venda (POS) consumiu tempo significativo do projeto.", "pagina": 1, "ancora": "legacy Point-of-Sale (POS) systems added significant time to this"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A detecção de fraude elevou levemente a taxa de falsos positivos, aceita pelos autores como compromisso.", "pagina": 4, "ancora": "amount of 0.6%, which was deemed an acceptable trade-off."},
+      {"categoria": "outro", "descricao": "Estudo de caso único em varejista de porte médio; os resultados podem não se transferir a ambientes muito diferentes.", "pagina": 6, "ancora": "insights might not directly translate to very different (types"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O acompanhamento de apenas seis meses não permite medir fadiga de recomendação nem deriva do modelo ao longo do tempo.", "pagina": 6, "ancora": "to measure effects like “recommendation fatigue” or “model"},
+      {"categoria": "outro", "descricao": "Não foi avaliada a percepção de clientes e caixas sobre a utilidade das sugestões da IA; só métricas técnicas e de negócio.", "pagina": 6, "ancora": "explore how well the customers or cashiers liked the A.I."}
+    ],
+    "trabalhos_futuros": ["Replicar o estudo em outros setores (mercearias, eletrônicos, restaurantes de serviço rápido)", "Codificar o ajuste contínuo do modelo em pipelines automatizados de MLOps para evitar deriva", "Incluir entradas de vídeo e áudio e pesquisar a dimensão humana com questionários e entrevistas"],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0084",
+    "modelos": [
+      {"nome": "Qwen2-VL-7B (base do PV-MLLM, com ajuste fino LoRA)", "tamanho_ou_versao": "7B", "acesso": "aberto_local"},
+      {"nome": "DeepSeek-R1", "tamanho_ou_versao": "671B (geração de dados de cadeia de pensamento)", "acesso": "aberto_local"},
+      {"nome": "LLaMA 4 Scout", "tamanho_ou_versao": "128B (geração de dados de cadeia de pensamento)", "acesso": "aberto_local"},
+      {"nome": "Qwen2.5-VL", "tamanho_ou_versao": "72B (geração de dados de cadeia de pensamento)", "acesso": "aberto_local"},
+      {"nome": "LLaVA, MiniGPT-4 e Kimi-VL (linhas de base comparadas)", "tamanho_ou_versao": "não informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["MQTT", "Kubernetes", "Redis", "NVIDIA Jetson NX (borda)", "servidor de nuvem com GPU de 32 GB", "Prometheus", "LoRA", "KAN (Kolmogorov-Arnold Network) e ViT"],
+    "avaliacao": "Cenário: diagnóstico de falhas em arranjos fotovoltaicos sem exemplos de falha (zero-shot), com curvas I-V simuladas (Simulink, até 2201 curvas) e 400 amostras reais de falha; comparação com CNN, GAN, LSTM-FFNN, Siamese e MAE e com MLLMs abertos. Métricas: acurácia, macroprecisão, macrorrecall, macro-F1, memória de GPU e consumo de CPU/GPU por inferência. Resultados: acurácia média de 99,66% (simulado) e 97,48% (real) (p.8); na implantação em microsserviços a memória de GPU caiu 41,9%, 45,1% e 13,7% nos módulos frente à linha de base monolítica (p.9); a filtragem reduziu CPU e GPU em 12,8% e 36,0% por inferência (p.9).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Sem adaptação ao domínio, o modelo pode não seguir as instruções e não gerar o diagnóstico esperado (desafio do uso direto de LLM pré-treinado).", "pagina": 2, "ancora": "result, the model may fail to follow instructions and generate the"},
+      {"categoria": "custo_recursos", "descricao": "Como a maioria das amostras é normal, usar modelos grandes em inferência contínua é demorado e caro; recursos computacionais limitados exigem implantação eficiente.", "pagina": 2, "ancora": "employing large models for continuous inference is"},
+      {"categoria": "desempenho_latencia", "descricao": "Variações na frequência de falhas e atrasos de comunicação borda-nuvem ficaram fora do escopo do estudo, por a amostragem I-V ser muito mais lenta que a inferência.", "pagina": 10, "ancora": "frequencies or edge-cloud communication delays are beyond the"}
+    ],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0087",
+    "modelos": [],
+    "ferramentas": ["Docker", "Kubernetes", "API gateway", "contêineres", "elastic computing cloud / beanstalk / serverless (ambientes citados)", "CI/CD"],
+    "avaliacao": "Cenário: comparação entre implantação centralizada e descentralizada de modelos de IA generativa em microsserviços, sem descrição de conjunto de dados, modelo ou procedimento experimental (a tabela de métricas aparece sem método, p.3). Métricas: latência, banda, tolerância a falhas, escalabilidade, tempo de resposta, custo, energia, uso de borda, redundância e acurácia. Resultados: latência de 250 ms para 50 ms (80%) e tempo de resposta de 500 ms para 100 ms (p.3); banda de 100 GB para 30 GB (70%) (p.3); custo de US$ 5000 para US$ 1500 (70%) (p.4).",
+    "desafios_declarados": [
+      {"categoria": "privacidade_seguranca", "descricao": "Modelos gerativos dependentes de nuvem centralizada ficam expostos a ataques aos dados.", "pagina": 2, "ancora": "system which can cause an attack in data. These central"},
+      {"categoria": "custo_recursos", "descricao": "Implantar vários modelos ao mesmo tempo no modelo centralizado eleva o custo de implantação.", "pagina": 2, "ancora": "multiple models deploys at a same time then deployment cost"},
+      {"categoria": "custo_recursos", "descricao": "Escalar sistemas centralizados para IA generativa exige muitos recursos (data centers e zonas de alta disponibilidade).", "pagina": 2, "ancora": "Scaling centralized systems for generative AI models is"},
+      {"categoria": "desempenho_latencia", "descricao": "Arquiteturas monolíticas causam gargalos de desempenho e falta de flexibilidade à medida que os modelos gerativos crescem.", "pagina": 1, "ancora": "often lead to performance bottlenecks, lack of flexibility, and"},
+      {"categoria": "outro", "descricao": "O principal problema da implantação de microsserviços é o gerenciamento eficiente entre ambientes diversos (nuvem, local e híbrido).", "pagina": 2, "ancora": "deployment revolves around the efficient management of"}
+    ],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": "Avaliação 'nao_informado' mantida, mas há tabela comparativa sem método descrito; a seção de conclusão trata de GAN, VAE, GPT e DALL-E de forma genérica. Os desafios listados são os do modelo centralizado, apresentados como motivação; os autores não declaram limitações do próprio estudo nem trabalhos futuros, apesar da seção 'Future Scope'."
+  },
+  {
+    "id": "E0092",
+    "modelos": [
+      {"nome": "LLM não especificado para serviços acompanhantes e geração de testes (cita Qiskit Code Assistant [28])", "tamanho_ou_versao": "não informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes (K8s)", "Docker", "IBM Qiskit SDK", "IBM Quantum", "API gateway", "registro central de artefatos quânticos", "pipelines CI/CD", "serviços web de provedores quânticos"],
+    "avaliacao": "Sem avaliação empírica: o artigo propõe um arcabouço conceitual de DevOps quântico (CI/CD, testes, implantação em K8s, serviços acompanhantes baseados em LLM) sem conjunto de dados, métricas ou resultados numéricos.",
+    "desafios_declarados": [
+      {"categoria": "custo_recursos", "descricao": "A simulação de circuitos quânticos em hardware clássico gera sobrecarga computacional que reduz a eficiência de integração contínua e testes.", "pagina": 7, "ancora": "limitations is the computational overhead associated"},
+      {"categoria": "outro", "descricao": "O acesso a hardware quântico é limitado a poucos provedores em nuvem, criando gargalos de desenvolvimento e teste.", "pagina": 7, "ancora": "and accessibility of quantum hardware remain"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Mesmo com testes e garantia de qualidade, é difícil mitigar totalmente o ruído e a decoerência quânticos, que comprometem a confiabilidade.", "pagina": 7, "ancora": "it is challenging to fully mitigate the effects of"},
+      {"categoria": "outro", "descricao": "Integrar processos de DevOps quânticos e clássicos é tecnicamente complexo e exige ferramentas e fluxos especializados.", "pagina": 7, "ancora": "classical DevOps processes poses several"},
+      {"categoria": "outro", "descricao": "A curva de aprendizado íngreme da computação quântica pode retardar a adoção do arcabouço e exigir investimento em treinamento.", "pagina": 7, "ancora": "The steep learning curve"}
+    ],
+    "trabalhos_futuros": ["Correção avançada de erros e mitigação de ruído", "Fluxos de trabalho híbridos quântico-clássicos", "Arcabouços escaláveis de teste quântico com geração automática de testes"],
+    "correcao_da_classificacao": "OBS (sem ESCOPO:): o papel de LLM é periférico e apenas conceitual (p.1, p.5 e p.7: geração de microsserviços acompanhantes e de casos de teste, sem modelo, método ou avaliação); o núcleo do estudo é DevOps para software quântico. Os desafios declarados são do domínio quântico, não de LLM."
+  },
+  {
+    "id": "E0094",
+    "modelos": [
+      {"nome": "Modelo de IA generativa de diagnóstico (G) para causa raiz e remediação, treinado em histórico de falhas; não nomeado", "tamanho_ou_versao": "não informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes (controladores, CRDs e Operators)", "Apache Kafka", "contêineres sidecar de telemetria", "microsserviços em nuvem agnóstica", "autoencoder e monitor por limiar (linhas de base)", "modelo autorregressivo de ordem dois para previsão de carga"],
+    "avaliacao": "Cenário: framework implantado em cluster Kubernetes com três fluxos de IA de referência (classificação de imagens, PLN e recomendação) com falhas injetadas (sobrecarga de CPU, vazamento de memória, partição de rede); comparação com monitor por limiar e autoencoder profundo. Métricas: precisão, revocação, F1, MTTD, MTTR, eficiência de uso de recursos e vazão. Resultados: precisão 0,90 e revocação 0,88 contra 0,75/0,70 (limiar) e 0,82/0,80 (autoencoder) (p.5); MTTD de 5,2 s contra 8,7 s (p.5); MTTR de 12,3 s contra 25,4 s (p.5, Tabela II).",
+    "desafios_declarados": [
+      {"categoria": "desempenho_latencia", "descricao": "O uso de grandes modelos generativos adiciona latência de inferência, o que pode afetar a resposta em aplicações de latência ultrabaixa.", "pagina": 6, "ancora": "inference latency due to the use of large generative"},
+      {"categoria": "outro", "descricao": "Treinar o motor de diagnóstico exige muitos dados históricos de falhas, que podem faltar em ambientes novos ou em rápida mudança.", "pagina": 6, "ancora": "historical failure data, which may not always be"},
+      {"categoria": "outro", "descricao": "A avaliação ocorreu só em clusters controlados; a robustez em ambientes heterogêneos, multi-inquilino ou de borda não foi validada.", "pagina": 6, "ancora": "controlled cluster settings, and its robustness under"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Remediação totalmente automática sem explicabilidade pode reduzir a confiança dos operadores em implantações de alto risco.", "pagina": 6, "ancora": "automated remediation without explainability may"}
+    ],
+    "trabalhos_futuros": ["Destilação de modelos e arquiteturas generativas otimizadas para borda para reduzir custo de inferência", "Aprendizado por reforço para políticas de escalonamento adaptativo", "Módulos de explicabilidade e extensão a nuvens federadas e multi-inquilino"],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0102",
+    "modelos": [
+      {"nome": "GPT-4 (motor generativo de raciocínio)", "tamanho_ou_versao": "GPT-4", "acesso": "api_proprietaria"},
+      {"nome": "OpenAI text-embedding-3-small (embeddings)", "tamanho_ou_versao": "text-embedding-3-small", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["ChromaDB", "Docker", "Kubernetes", "WebSocket", "OpenAI API", "GPU NVIDIA RTX 4070 (16 GB de RAM)", "chunking adaptativo", "RAG"],
+    "avaliacao": "Cenário: corpus de mais de 5.800 páginas de material instrucional com formatos variados, comparado a busca tradicional por palavras-chave (p.4). Métricas: vazão (páginas por minuto), latência de consulta, Precision@k e eficácia educacional (tempo de tarefa, acurácia, atribuição de fonte). Resultados: latência mediana (P50) de 1,2 s, com 95% das consultas em 1,9 s e 99% em 2,3 s (p.4); Precision@5 de 0,85, contra 0,80 (@1) e 0,82 (@10) (p.6); geração de embeddings responde por 45% do tempo de processamento (p.6).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A integração de LLMs traz desafios de interpretabilidade e risco de saídas alucinadas, mitigados pelas referências ancoradas na origem.", "pagina": 7, "ancora": "The integration of LLMs introduces interpretability"},
+      {"categoria": "desempenho_latencia", "descricao": "A geração de embeddings e o chunking dominam o tempo de processamento (45% e 25%), sendo os gargalos a otimizar.", "pagina": 6, "ancora": "of embedding computation and text chunking could further"}
+    ],
+    "trabalhos_futuros": ["Otimizar a computação de embeddings e o chunking para melhorar a eficiência do sistema"],
+    "correcao_da_classificacao": "modelo_categoria 'nao_informado' deve ser 'proprietario_api': o texto usa GPT-4 e OpenAI text-embedding-3-small (p.4). O estudo não tem seção de limitações; os desafios acima são os poucos declarados."
+  },
+  {
+    "id": "E0104",
+    "modelos": [
+      {"nome": "GPT-OSS 120B", "tamanho_ou_versao": "120B (raciocínio médico)", "acesso": "aberto_local"},
+      {"nome": "GPT-OSS 20B", "tamanho_ou_versao": "20B (recomendações de tratamento)", "acesso": "aberto_local"},
+      {"nome": "DeepSeek R1 Distill Llama 70B", "tamanho_ou_versao": "70B (extração de conhecimento médico)", "acesso": "aberto_local"},
+      {"nome": "Qwen 3 32B", "tamanho_ou_versao": "32B (avaliação equilibrada)", "acesso": "aberto_local"},
+      {"nome": "Kimi K2", "tamanho_ou_versao": "motor de síntese do conjunto", "acesso": "aberto_local"},
+      {"nome": "Gemini 2.5 Pro", "tamanho_ou_versao": "modo rápido (200 a 300 ms)", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Model Context Protocol (MCP)", "Google Genkit", "Groq API", "Next.js 15 e React 18", "Supabase", "Firebase", "Redis (cache)", "PostgreSQL", "Google Custom Search e base de medicamentos da FDA"],
+    "avaliacao": "Cenário: 1.000 consultas médicas em 15 especialidades, 500 cenários de emergência, 300 consultas multimodais e 200 casos de interação medicamentosa, com validação por painel de especialistas (p.6). Métricas: acurácia diagnóstica, escore de confiança, F1, tempo de resposta, satisfação do usuário e confiabilidade. Resultados: acurácia diagnóstica de 96% contra 78% do modelo único (ganho de 18%) (p.6); F1 de 0,94 (p.6); resposta abaixo de 500 ms no modo rápido e abaixo de 1,05 s no modo detalhado, com 95% das consultas em até 450 ms (p.6).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O risco de alucinação de um modelo único é tratado como problema, mitigado pelo conjunto multi-modelo com síntese.", "pagina": 3, "ancora": "and minimizes any chances of model hallucination as opposed"},
+      {"categoria": "outro", "descricao": "O sistema tem limites de taxa de API e depende de provedores externos de dados, além de limitações de processamento visual no navegador e de armazenamento.", "pagina": 8, "ancora": "The existing system faces certain constraints, such as API"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Usa LLMs abertos de uso geral em vez de modelos especializados em medicina, o que limita a confiabilidade clínica.", "pagina": 8, "ancora": "ity issues, and the utilization of general-purpose open-source"}
+    ],
+    "trabalhos_futuros": ["Adicionar modelos médicos especializados e avaliar os melhores LLMs médicos abertos", "Ampliar a cobertura de APIs médicas e a diversidade de modelos", "Incorporar pipelines de aprendizado contínuo"],
+    "correcao_da_classificacao": "modelo_categoria 'aberto_local' é incompleto: o modo rápido usa Gemini 2.5 Pro, modelo proprietário (p.6), e os modelos abertos são servidos pela API Groq (p.2 e p.4), não localmente; trata-se de categoria mista. O conjunto é de quatro modelos especializados mais o Kimi K2 como síntese."
+  },
+  {
+    "id": "E0105",
+    "modelos": [
+      {"nome": "GAN (Generative Adversarial Network)", "tamanho_ou_versao": "versão podada com 40% menos parâmetros e 97% de acurácia (p.3)", "acesso": "nao_informado"},
+      {"nome": "VAE (Variational Autoencoder)", "tamanho_ou_versao": "versão podada; refinamento de 140 milhões para 18 milhões de parâmetros mantendo 95% do desempenho (p.3)", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes (cluster de 18 nós, mais de 200 serviços)", "Istio", "Apache Kafka", "GraphQL e gRPC", "Spark e Flink", "Redis, MongoDB e PostgreSQL", "TinyML (borda)", "MQTT", "Prometheus"],
+    "avaliacao": "Cenário: três conjuntos de dados urbanos (tráfego, energia e ambiente) em cidades de teste, com dados sintéticos gerados por GAN/VAE para preencher lacunas, em implantação de borda e microsserviços (p.3). Métricas: precisão de previsão, MAPE, latência, disponibilidade, redução de congestionamento, de pico de demanda e de CO2. Resultados: redução de 22% no congestionamento e 12% no uso de energia (p.1); precisão de previsão de tráfego de 92% contra 77% de modelos tradicionais, MAPE de energia de 2,5% contra 5,8% (p.3); disponibilidade de 99,99% com latência média de 50 ms (p.4).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O sistema mostrou sensibilidade a variações na qualidade dos dados em clima extremo e precisou de tempo de adaptação a mudanças bruscas nos padrões urbanos.", "pagina": 4, "ancora": "exhibited sensitivity to data quality variations during extreme"},
+      {"categoria": "custo_recursos", "descricao": "Os requisitos de recursos computacionais continuaram substanciais, em especial no processamento em tempo real de grandes volumes de dados.", "pagina": 4, "ancora": "remained substantial, particularly for real-time processing of"},
+      {"categoria": "outro", "descricao": "A integração com sistemas legados seguiu desafiadora e a frequência de retreinamento do modelo exigiu equilíbrio cuidadoso.", "pagina": 4, "ancora": "Integration with legacy systems posed"}
+    ],
+    "trabalhos_futuros": ["Maior resiliência a fatores ambientais", "Estratégias mais eficientes de uso de recursos"],
+    "correcao_da_classificacao": "OBS (sem ESCOPO:): a IA generativa aqui é GAN/VAE, sem LLM (p.1 e p.3); a camada de microsserviços é descrita em detalhe (p.1 e p.2). 'Agentes de IA' aparecem só como componente conceitual do arcabouço, sem descrição de comportamento multiagente."
+  },
+  {
+    "id": "E0108",
+    "modelos": [
+      {"nome": "Llama 3.1-8B (resumos de domínio por prompt zero-shot)", "tamanho_ou_versao": "8B", "acesso": "aberto_local"},
+      {"nome": "all-mpnet-base-v2 (embeddings de sentenças)", "tamanho_ou_versao": "não informado", "acesso": "aberto_local"},
+      {"nome": "GPT-4o (apenas para elaborar manualmente os modelos de domínio dos benchmarks)", "tamanho_ou_versao": "GPT-4o", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["WALA v1.6.0 (recuperação de arquitetura)", "Service Cutter (criação do grafo ponderado)", "GNN com DMoN (agrupamento)", "Python", "prompting zero-shot"],
+    "avaliacao": "Cenário: quatro aplicações Java de referência (JForum 3, Daytrader 7, FXML-POS e PetClinic) comparadas com CARGO e MAGNET (p.3). Métricas: CHM, CHD, SMQ, CMQ, MojoFM, tamanho de partições e cobertura. Resultados: cobertura do GEMS de 82% a 87% contra 18% a 39% do CARGO e 63% a 79% do MAGNET (Tabela III, p.3); CMQ superior ao das demais técnicas, indicando alinhamento ao domínio (p.4); MojoFM melhor que os dois, exceto em JForum (p.4).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A revisão manual mostrou que os candidatos por vezes se desviam dos serviços de domínio pretendidos.", "pagina": 4, "ancora": "revealed that candidates occasionally deviate from the intended"},
+      {"categoria": "outro", "descricao": "O número de microsserviços candidatos identificados ainda é alto, exigindo pós-processamento.", "pagina": 4, "ancora": "microservices is still high. This shows that there is a need for"},
+      {"categoria": "outro", "descricao": "Avaliar candidatos com métricas isoladas pode levar a conclusões incorretas.", "pagina": 4, "ancora": "the candidates with isolated metrics may lead to incorrect"},
+      {"categoria": "outro", "descricao": "Os métodos de avaliação atuais não conseguem medir o alinhamento ao domínio.", "pagina": 4, "ancora": "methods fall short of measuring the domain alignment."}
+    ],
+    "trabalhos_futuros": ["Enriquecer as relações da arquitetura com elementos de modelo de domínio de processos e casos de uso", "Agrupar nomes dos serviços candidatos para identificar serviços de nível mais alto", "Criar um arcabouço de aprendizado que capture ações de fusão e divisão feitas por especialistas"],
+    "correcao_da_classificacao": "modelo_categoria 'nao_informado' deve ser misto: Llama 3.1-8B (aberto) e all-mpnet-base-v2 no método, e GPT-4o (proprietário) só na criação manual dos modelos de domínio dos benchmarks (p.3). A abordagem é prompting zero-shot (p.2), não 'nao_informado'."
+  }
+]

@@ -1,0 +1,497 @@
+[
+ {
+  "id": "E0025",
+  "modelos": [
+   {
+    "nome": "Llama-2",
+    "tamanho_ou_versao": "7B (base do TraceLLM, ajuste com LoRA)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Llama-3.1",
+    "tamanho_ou_versao": "405B (baseline com aprendizado em contexto)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Llama-2",
+    "tamanho_ou_versao": "13B (ablação de tamanho)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Llama-3.2",
+    "tamanho_ou_versao": "1B e 3B (ablação; 3B nos traços de batch job)",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "LoRA",
+   "GPUs NVIDIA A100 80GB (4x)",
+   "Alibaba cluster trace v2022 (call graphs)",
+   "GReaT (baseline tabular)",
+   "TVAE (baseline)",
+   "TraceVAE (tarefa de detecção de anomalias)",
+   "FIRM (extração de componentes críticos)",
+   "SVM (tarefas de classificação)"
+  ],
+  "avaliacao": "Treino em 1,36 milhão de call graphs do Alibaba v2022 (1,1 bi de tokens). Métricas: acurácia de validade estrutural, divergência KL, ROC AUC, acurácia de seguimento de instruções e de tarefas posteriores. (1) Acurácia do baseline cai abaixo de 25% (arestas>15) e perto de zero (profundidade>4); a geração recursiva mantém acurácia cerca de 30% e 35% maior (p.5). (2) Modelos treinados com traços sintéticos ficam a menos de 1,5 pontos percentuais dos treinados com traços reais, enquanto os baselines ficam 6 a 81 pontos abaixo (p.7). (3) No preenchimento de aresta ausente: TraceLLM 66% contra 24% do Llama-2 7B e 34% do Llama-3.1 405B (p.8).",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O modelo costuma gerar condições da camada seguinte inconsistentes, violando restrições físicas dos traços; por isso foram acrescentadas instruções intermediárias de raciocínio.",
+    "pagina": 5,
+    "ancora": "The model often struggles to generate consistent"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A geração recursiva descarta as arestas já geradas, perdendo dependências de longo alcance e padrões temporais; comprimir o histórico preservando detalhes é problema em aberto.",
+    "pagina": 9,
+    "ancora": "previously generated edges are dis-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Os modelos de instrução são construídos manualmente, o que pode resultar em qualidade de geração subótima e subutiliza o potencial do modelo pré-treinado.",
+    "pagina": 9,
+    "ancora": "Furthermore, our method uses manually con-"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Se o conjunto de treino contiver dados sensíveis, modelos treinados com o método podem expor informações relacionadas à privacidade; o conjunto usado é anonimizado.",
+    "pagina": 13,
+    "ancora": "with our method may still risk exposing privacy-"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Comprimir traços de longo alcance e gerar traços condicionados ao histórico comprimido",
+   "Diversificar instruções com LLMs e integrar conhecimento de domínio dos traços",
+   "Estender o método a outros traços de sistema (ex.: chamadas de SO)"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0032",
+  "modelos": [
+   {
+    "nome": "ORACL (LLM base com ajuste por instruções, SFT e GRPO)",
+    "tamanho_ou_versao": "base e tamanho não informados no texto",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "ChatGPT-4o",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "DeepSeek-V3",
+    "tamanho_ou_versao": "cerca de 671 bilhões de parâmetros (segundo relatos citados)",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Claude 3.5 Haiku",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes (cluster de 5 nós)",
+   "Prometheus",
+   "cAdvisor",
+   "Jaeger",
+   "Locust",
+   "PyTorch",
+   "DeepSpeed ZeRO-3",
+   "Unsloth (quantização)"
+  ],
+  "avaliacao": "RCA com o conjunto de dados do Murphy no Hotel Reservation; autoscaling em Sock-Shop e Train-Ticket com carga Locust derivada do trace da Alibaba; baselines ExplainIT, NetMedic, Sage, Murphy, KuScal, CoScale, FIRM e três LLMs comerciais. Métricas: precisão, recall, acurácia, RPS e latência. (1) ORACL: recall 0,83, precisão 0,89, acurácia 0,92, superando as LLMs comerciais em 3 a 28% (precisão) (p.10). (2) Sock-Shop com pouco treino: redução de latência de cerca de 31%, 21% e 40% frente aos baselines (p.11). (3) Resumo: +15% de acurácia em RCA, treino até 24x mais rápido, +6% de QoS (resumo).",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Mesmo com ajuste fino e reforço, podem ocorrer alucinações e saídas confiantes porém incorretas ou conflitantes; por isso as ações passam por uma API de execução externa que as verifica.",
+    "pagina": 5,
+    "ancora": "hallucinations and other high-"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O alto custo computacional e energético dos LLMs e a latência de inferência variável tornam a responsividade sensível a rajadas; a inferência por vezes excedeu a janela de tempo.",
+    "pagina": 13,
+    "ancora": "In several experiments, inference occasionally exceeded"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O conjunto de treino cobre poucas arquiteturas e ambientes de implantação, o que restringe a generalização para outros padrões de falha e cargas.",
+    "pagina": 13,
+    "ancora": "Training data coverage. The current dataset spans a lim-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Os picos de atenção observados provavelmente indicam alinhamento de saída com a causa raiz correta, e não análise causal explícita, limitando a interpretabilidade.",
+    "pagina": 13,
+    "ancora": "to reflect causal reasoning, they more likely indicate output"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O raciocínio é feito principalmente em nível de serviço e recurso, sem granularidade fina de nó, contêiner ou código.",
+    "pagina": 13,
+    "ancora": "Reasoning is primarily per-"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Modelos mais eficientes e adaptados ao domínio e infraestrutura de serviço otimizada para reduzir custo e latência",
+   "Conjuntos de dados mais diversos e com foco em eficiência energética",
+   "RAG com representações de telemetria temporais para diagnóstico mais fino"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0043",
+  "modelos": [
+   {
+    "nome": "GPT-5",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Qwen3-Max",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Gemini-2.5-Pro",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "GPT-5.2 (avaliador LLM-as-a-Judge da localização de estágio)",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "LangGraph",
+   "mABC (agente RCA base)",
+   "RCAgent (agente RCA base)",
+   "Kubernetes (HipsterShop2)",
+   "GPU NVIDIA A100 80GB"
+  ],
+  "avaliacao": "Dataset A: benchmark público do AIOps Challenge (HipsterShop2, 15 tipos de falha, injeção controlada); Dataset B: incidentes reais de uma plataforma de produção (12 microsserviços). Métricas: Acc@1/3/5, F1 micro e macro de tipo de falha, acurácia de localização do estágio decisivo, nº médio de iterações de reparo. (1) mABC com GPT-5 no Dataset A: Acc@1/3/5 sobe de 37,2/45,1/47,8% para 56,2/66,1/70,8% com STAR (p.7). (2) Localização do estágio decisivo: 88,4%, 84,7%, 79,6% e 82,9% por tipo de falha (p.8). (3) Roteamento rápido/lento reduz iterações de reparo de 1,78 para 1,41 (p.10).",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Agentes RCA baseados em LLM têm raciocínio frágil: um erro em coleta de evidências, hipótese ou análise causal se propaga e corrompe o diagnóstico final.",
+    "pagina": 1,
+    "ancora": "However, their reliability remains fragile:"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Mesmo um pequeno erro de escopo de evidência, hipótese ou interpretação causal propaga-se por etapas posteriores e leva a diagnóstico incorreto.",
+    "pagina": 1,
+    "ancora": "propagate through later reasoning steps and ultimately lead to"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Inspecionar e regenerar repetidamente longos traços de raciocínio gera grande sobrecarga de chamadas ao LLM e a ferramentas; regenerar trajetórias longas é custoso.",
+    "pagina": 2,
+    "ancora": "also introduces substantial LLM and tool-call overhead."
+   }
+  ],
+  "trabalhos_futuros": [
+   "Atribuição de falhas em subestágios ou nível de ferramenta, mais fina que os quatro estágios",
+   "Políticas de reexecução adaptativas, otimizando qualidade, latência e custo em tokens",
+   "Generalizar o STAR a outros fluxos de agentes estruturados além de RCA"
+  ],
+  "correcao_da_classificacao": "Sem seção de limitações; os desafios vêm da motivação do artigo. Classificação coerente. Modelos estavam como nao_informado no resumo e o texto traz GPT-5, Qwen3-Max e Gemini-2.5-Pro (via API). Observação: o STAR é uma camada de reparo sobre fluxos RCA já existentes (mABC, RCAgent) em LangGraph, não um novo agente multiagente em si."
+ },
+ {
+  "id": "E0093",
+  "modelos": [
+   {
+    "nome": "Claude 3.5 Sonnet (modelo principal)",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "DeepSeek-R1-Qwen",
+    "tamanho_ou_versao": "32B (Qwen2.5-32B ajustado com dados destilados do DeepSeek)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Qwen-2.5-Max",
+    "tamanho_ou_versao": "não informado (código fechado, via API)",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Qwen-2.5-Plus",
+    "tamanho_ou_versao": "não informado (código fechado, via API)",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Llama-3.1",
+    "tamanho_ou_versao": "70B",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes (cluster de 6 VMs, TrainTicket)",
+   "ChaosMesh (injeção de falhas)",
+   "TrainTicket",
+   "AIOPS 2022",
+   "FAMOS-Mall (Alibaba ARMS)",
+   "Traços distribuídos (spans), métricas e logs",
+   "Agentes de métrica e de traço (n-sigma, n=3)"
+  ],
+  "avaliacao": "Três conjuntos: AIOPS 2022, TrainTicket (90 instâncias, 10 tipos de falha) e FAMOS-Mall. Baselines LLM (CoT, RCAgent, mABC) e não-LLM (CRISP, MicroRank, RUN, TraceRCA etc.). Métricas: Recall@k e MRR, tempo de inferência por consulta. (1) MRR de 76,30% no AIOPS 2022, 18,25% acima do mABC; média 15,75% acima do segundo melhor (p.8). (2) Tempo médio por consulta de 111,45 s contra 2731,89 s do mABC e 322,16 s do RCAgent no AIOPS 2022; 3,53x mais rápido que o RCAgent (p.9). (3) Ablação: revisão crítica +13,21% de MRR, revisão final +2,96%, memória +2,61% (p.10).",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Métodos LLM existentes têm raciocínio superficial, centrado em sintomas, confundindo sintomas com causas verdadeiras e perdendo acurácia em cenários complexos ou em cascata.",
+    "pagina": 2,
+    "ancora": "often remain shallow and symptom-centric, failing to systemat-"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A análise independente de cada alerta, sem reutilizar raciocínio anterior, causa computação redundante, alto consumo de recursos e maior latência de inferência.",
+    "pagina": 2,
+    "ancora": "This leads to substantial redundant computation, high resource"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Quando muitos alertas heterogêneos são enviados juntos, a entrada em lote pode exceder limites de contexto e atenção, levando a encerrar a investigação prematuramente.",
+    "pagina": 8,
+    "ancora": "batch input can exceed pragmatic context and attention"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O desempenho do método depende da capacidade de raciocínio do LLM base; modelos menores ou abertos tiveram MRR muito inferior ao do Claude 3.5 Sonnet.",
+    "pagina": 9,
+    "ancora": "the performance of AMER-RCL is closely"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaça à validade: baselines sem código público foram reimplementados a partir das descrições dos artigos e depois ajustados.",
+    "pagina": 10,
+    "ancora": "For other state-of-the-art methods, we implemented them"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaça à validade: o estudo empírico com SREs profissionais tem subjetividade inerente nos processos de diagnóstico, que pode introduzir viés.",
+    "pagina": 10,
+    "ancora": "the inherent subjectivity in their diagnostic processes"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Localização de causa raiz mais precisa e eficiente com modelos de menor escala",
+   "Estender a abordagem a todo o processo de gerenciamento de falhas"
+  ],
+  "correcao_da_classificacao": "Modelos estavam nao_informado e o texto traz Claude 3.5 Sonnet (principal) e quatro backbones alternativos. Abordagem mais precisa: raciocínio recursivo com memória agêntica reutilizável (agentes de métrica e traço, revisão crítica e final), com prompts sem ajuste fino; 'multiagente' é aceitável."
+ },
+ {
+  "id": "E0112",
+  "modelos": [
+   {
+    "nome": "GPT (gpt-3.5-turbo-0613, via GPT API/ChatGPT)",
+    "tamanho_ou_versao": "gpt-3.5-turbo-0613",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Node.js",
+   "Python/FastAPI",
+   "MongoDB (consultas geoespaciais)",
+   "RabbitMQ",
+   "IPFS",
+   "OneSignal/Firebase Cloud Messaging (notificações push)",
+   "LlamaIndex",
+   "Docker e Kubernetes"
+  ],
+  "avaliacao": "Estudo de caso em museu etnográfico ao ar livre, com 24 visitantes e questionário Likert (Q1 a Q10); testes de estresse com requisições simultâneas antes dos testes reais. (1) 92% consideraram que o conteúdo atendeu às expectativas (Q1) (p.22). (2) 55% satisfeitos e 45% muito satisfeitos com o serviço (p.23). (3) A segmentação implícita identificou corretamente o perfil de 16 de 24 visitantes (p.24).",
+  "desafios_declarados": [
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O tempo de resposta da GPT API é de no mínimo 5 a 10 s, por isso o conteúdo personalizado é gerado antecipadamente, quando o visitante se aproxima do exibido.",
+    "pagina": 13,
+    "ancora": "pattern set at the request but is no shorter than"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "No modo sem indexação de todos os exibidos, a funcionalidade é menor porque o ChatGPT não consegue responder usando informação de vários exibidos.",
+    "pagina": 18,
+    "ancora": "ChatGPT cannot return responses that use information for multiple exhibits."
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "A coleta de dados dos visitantes exige privacidade e segurança; a identificação anônima por UUID e ID de push perde o vínculo ao reinstalar o app ou trocar de dispositivo.",
+    "pagina": 24,
+    "ancora": "ensuring visitor privacy and data security is of utmost"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A segmentação atual é grossa (pesquisadores, estudantes, casuais), sem personalização mais fina que poderia usar dados de redes sociais.",
+    "pagina": 25,
+    "ancora": "focuses on broad visitor segments, such as researchers, students,"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "A integração futura do GPT-4 para análise de fotos exige considerar implicações éticas, preocupações de privacidade e consentimento do visitante.",
+    "pagina": 26,
+    "ancora": "requires careful consideration of ethical implications, privacy concerns,"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Integrar a API GPT-4 para analisar exibidos a partir de fotos e gerar descrições acessíveis",
+   "Vincular dados a e-mails com proteção forte (anonimização e criptografia)",
+   "Segmentação mais fina, integração com outros serviços do museu e feedback contínuo"
+  ],
+  "correcao_da_classificacao": "Modelo: GPT (gpt-3.5-turbo-0613) via API, coerente com proprietario_api. Abordagens marcadas como nao_informado: o texto mostra engenharia de prompts e geração aumentada por recuperação com LlamaIndex sobre material fornecido pelos curadores. O estudo é uma aplicação de domínio (museus) em que o LLM é componente (microsserviço de chatbot), não apoio a arquitetura ou projeto de microsserviços; avaliar escopo no mapeamento."
+ },
+ {
+  "id": "E0181",
+  "modelos": [
+   {
+    "nome": "GPT-5 (OpenAI API)",
+    "tamanho_ou_versao": "GPT-5; temperatura 0,2 a 0,3",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "OpenAI API",
+   "JavaParser",
+   "Roslyn (.NET)",
+   "Architectural Reasoning Context (ARC) em JSON",
+   "WSDL/OpenAPI (interfaces SOA)",
+   "Pipeline de dois agentes de IA com validação humana"
+  ],
+  "avaliacao": "Simulação com duas aplicações SOA sintéticas (e-commerce e gestão de eventos de infraestrutura), cada uma com 10 a 15 interfaces de serviço e 80 a 120 classes, três execuções por configuração; revisão por especialistas. Métricas: Net Accuracy (alinhamento com agrupamento de especialistas) e Rule Compliance. (1) Net Accuracy média de 66,66% (e-commerce) e 70,37% (eventos) (p.14). (2) Rule Compliance de 76,66% e 73,80% (p.14). Os autores dizem que não é benchmark preditivo em larga escala (p.13).",
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "Os sistemas sintéticos dão controle e repetibilidade, mas não representam a variabilidade do SOA real, com dependências não documentadas e inconsistências arquiteturais; falta validação em sistemas reais.",
+    "pagina": 16,
+    "ancora": "they do not represent the variability and"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A abordagem depende de artefatos de entrada completos e de especialistas de domínio; em sistemas legados incompletos a qualidade do ARC e a aplicação das regras podem ser comprometidas.",
+    "pagina": 16,
+    "ancora": "The approach is dependent upon accurate and complete code architectures,"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Os LLMs variam os resultados conforme mudanças de prompt, temperatura ou versão do modelo, afetando unidades de fronteira ambíguas; por isso usam prompts versionados.",
+    "pagina": 16,
+    "ancora": "The LLMs tend to produce varying results following changes to prompt configuration"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Os artefatos ARC foram construídos manualmente e a implementação completa está fora do escopo; o uso atual depende só de engenharia de prompt de um LLM geral.",
+    "pagina": 17,
+    "ancora": "The current study relies on prompt-engineered use of a general-purpose LLM."
+   }
+  ],
+  "trabalhos_futuros": [
+   "Ajuste fino de LLM com conhecimento de domínio e conjuntos reais de migração SOA para MSA",
+   "Arquitetura agêntica com agentes especializados e memória de longo prazo",
+   "Implementação completa em cadeia de ferramentas e uso de artefatos adicionais (logs, esquemas, configuração)"
+  ],
+  "correcao_da_classificacao": "Modelo: GPT-5 via OpenAI API (resumo não informava). Abordagens: além de prompts, há pipeline de dois agentes com humano no laço. Avaliação: simulação com sistemas sintéticos e ARC construído manualmente, não benchmark; 'experimento_quantitativo' é aceitável apenas com ressalva."
+ },
+ {
+  "id": "E0186",
+  "modelos": [
+   {
+    "nome": "GPT-4o",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "GPT-4o-mini",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "GPT-4",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "OpenAI Python library",
+   "Flask",
+   "JSON (descrição de infraestrutura e SLOs extraídos)",
+   "Algoritmo de correspondência de nós orientado a SLO",
+   "Camada de continuum computacional nuvem/borda (6 a 8 nós simulados)"
+  ],
+  "avaliacao": "Protótipo mínimo viável (MVP) avaliado em dois cenários: mudança de intenção do usuário (Cenário 1) e mudança na descrição da infraestrutura (Cenário 2), com duas intenções e dois microsserviços; sem métricas quantitativas. (1) Cenário 1: S1 alocado no nó de borda n6 (64 GB) e S2 no nó de nuvem n3 (256 GB), atendendo às intenções (p.7). (2) Cenário 2: com dois nós novos (n7, n8), o MVP passou a alocar S1 em n8 e S2 em n7 com as mesmas intenções (p.8).",
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "Intenções imprevistas dos usuários podem levar o LLM a gerar métricas como faixa em vez de valor específico; o prompt precisa impor formato JSON de SLO com mínimo e máximo.",
+    "pagina": 3,
+    "ancora": "put structure provided. This is needed because unanticipated"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Incorporar gerenciamento de conflitos entre intenções",
+   "Mecanismo de feedback para aumentar a satisfação do usuário",
+   "Usar LLMs treinados em conjuntos focados em extrair SLOs de linguagem natural"
+  ],
+  "correcao_da_classificacao": "Modelos: GPT-4o, GPT-4o-mini e GPT-4 via API da OpenAI (resumo não informava). Abordagem: engenharia de prompts (formulação de prompt com restrições e saída JSON estruturada), não nao_informado. O artigo não possui seção de limitações; só há o desafio de intenções imprevistas. Avaliação como prova de conceito está correta."
+ },
+ {
+  "id": "E0200",
+  "modelos": [
+   {
+    "nome": "IA generativa (sem modelo específico)",
+    "tamanho_ou_versao": "nenhum LLM é nomeado ou implementado",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Moodle (LMS)",
+   "LTI 1.3",
+   "xAPI",
+   "SCORM",
+   "Learning Record Store (LRS)",
+   "Barramento XMPP/JSON com SPADE",
+   "Infraestrutura em contêineres",
+   "Agentes tutor, avaliação, recomendação, monitoramento, colaboração e perfil"
+  ],
+  "avaliacao": "Validação baseada em quatro cenários ilustrativos (risco de evasão, remediação, painel docente com devolução de nota, feedback colaborativo), sem protótipo implementado. Os autores afirmam que o objetivo não é medir desempenho estatístico, latência ou escalabilidade (p.4). Não há resultados numéricos; achados são qualitativos (desacoplamento do LMS e interoperabilidade) (p.11).",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A IA generativa pode produzir alucinações ou saídas factualmente inconsistentes; a arquitetura assume salvaguardas (restrição de prompt, ancoragem de contexto, validação) antes da entrega em situações sensíveis.",
+    "pagina": 6,
+    "ancora": "because generative AI may produce hallucinations or"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A validação é teórica e baseada em cenários, sem evidência empírica de desempenho, latência, escalabilidade, usabilidade ou eficácia educacional.",
+    "pagina": 11,
+    "ancora": "First, the validation remains theoretical and"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Implantar uma arquitetura distribuída com analítica, agentes e IA generativa pode trazer desafios computacionais e de governança em instituições reais.",
+    "pagina": 11,
+    "ancora": "computational and governance challenges in real institutional"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "As salvaguardas de uso responsável da IA são apenas conceituais e ainda precisam ser implementadas e avaliadas em contextos autênticos.",
+    "pagina": 11,
+    "ancora": "mechanisms still need to be implemented and evaluated in"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "A implementação de agentes e IA generativa em ambientes reais pode levantar desafios técnicos, éticos e de governança que exigem mais investigação.",
+    "pagina": 12,
+    "ancora": "technical, ethical, and governance-related challenges that"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Prototipagem e experimentação em plataformas LMS reais, medindo desempenho e eficácia educacional",
+   "Comportamento de agentes explicável e sensível à confiança",
+   "Mecanismos mais fortes de governança para privacidade, ética e IA responsável"
+  ],
+  "correcao_da_classificacao": "Avaliação: não há protótipo nem prova de conceito executada; é validação conceitual por cenários ilustrativos, portanto 'prova_de_conceito' é generoso. Papel do LLM: IA generativa é componente conceitual genérico, sem modelo ou implementação; o artigo é arquitetura de sistema educacional com microsserviços, pouco aderente a LLM na arquitetura de microsserviços. Fase 'design_decomposicao' é discutível."
+ }
+]

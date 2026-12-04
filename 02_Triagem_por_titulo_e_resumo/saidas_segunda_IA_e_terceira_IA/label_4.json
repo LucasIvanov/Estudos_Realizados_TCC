@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "E0532",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0533",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0534",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0535",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0536",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0537",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0538",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0539",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0540",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0541",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0542",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0543",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0544",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0545",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0546",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0547",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentic AI sem LLM claro."
+  },
+  {
+    "id": "E0548",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0549",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentic AI sem LLM claro."
+  },
+  {
+    "id": "E0550",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0551",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem LLM."
+  },
+  {
+    "id": "E0552",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0553",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0554",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0555",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0556",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsserviços sem LLM/GenAI."
+  },
+  {
+    "id": "E0557",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0558",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0559",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0560",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0561",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0562",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0563",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0564",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0565",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0566",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0567",
+    "d": "D",
+    "r": "CE-5",
+    "n": "LLM e microsserviços tangenciais."
+  },
+  {
+    "id": "E0568",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0569",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0570",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0571",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0572",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0573",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0574",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0575",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0576",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0577",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0578",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0579",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0580",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0581",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0582",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0583",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0584",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0585",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0586",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0587",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0588",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentic AI sem LLM claro."
+  },
+  {
+    "id": "E0589",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0590",
+    "d": "D",
+    "r": "CE-5",
+    "n": "LLM e microsserviços tangenciais."
+  },
+  {
+    "id": "E0591",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0592",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0593",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0594",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0595",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0596",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0597",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0598",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsserviços sem LLM/GenAI."
+  },
+  {
+    "id": "E0599",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsserviços sem LLM/GenAI."
+  },
+  {
+    "id": "E0600",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0601",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0602",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0603",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0604",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsserviços sem LLM/GenAI."
+  },
+  {
+    "id": "E0605",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0606",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0607",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0608",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0609",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0610",
+    "d": "D",
+    "r": "CE-5",
+    "n": "LLM e microsserviços tangenciais."
+  },
+  {
+    "id": "E0611",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0612",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0613",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0614",
+    "d": "D",
+    "r": "CE-5",
+    "n": "LLM e microsserviços tangenciais."
+  },
+  {
+    "id": "E0615",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0616",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0617",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem LLM."
+  },
+  {
+    "id": "E0618",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0619",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0620",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0621",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0622",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0623",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentic AI sem LLM claro."
+  },
+  {
+    "id": "E0624",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0625",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentic AI sem LLM claro."
+  },
+  {
+    "id": "E0626",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0627",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0628",
+    "d": "D",
+    "r": "CE-5",
+    "n": "LLM e microsserviços tangenciais."
+  },
+  {
+    "id": "E0629",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsserviços sem LLM/GenAI."
+  },
+  {
+    "id": "E0630",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0631",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0632",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0633",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0634",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0635",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0636",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0637",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0638",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0639",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsserviços sem LLM/GenAI."
+  },
+  {
+    "id": "E0640",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0641",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0642",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0643",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0644",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0645",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0646",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0647",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0648",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0649",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0650",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0651",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsserviços sem LLM/GenAI."
+  },
+  {
+    "id": "E0652",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0653",
+    "d": "D",
+    "r": "CE-5",
+    "n": "LLM e microsserviços tangenciais."
+  },
+  {
+    "id": "E0654",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0655",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0656",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0657",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentic AI sem LLM claro."
+  },
+  {
+    "id": "E0658",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0659",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0660",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0661",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0662",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0663",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0664",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0665",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0666",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentic AI sem LLM claro."
+  },
+  {
+    "id": "E0667",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentic AI sem LLM claro."
+  },
+  {
+    "id": "E0668",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0669",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0670",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0671",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0672",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0673",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentic AI sem LLM claro."
+  },
+  {
+    "id": "E0674",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0675",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0676",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0677",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0678",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0679",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0680",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsserviços sem LLM/GenAI."
+  },
+  {
+    "id": "E0681",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0682",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0683",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0684",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0685",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0686",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsserviços sem LLM/GenAI."
+  },
+  {
+    "id": "E0687",
+    "d": "D",
+    "r": "AGENTIC",
+    "n": "Agentic AI sem LLM claro."
+  },
+  {
+    "id": "E0688",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0689",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0690",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundário/terciário."
+  },
+  {
+    "id": "E0691",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsserviços sem LLM/GenAI."
+  },
+  {
+    "id": "E0692",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0693",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0694",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0695",
+    "d": "D",
+    "r": "CE-5",
+    "n": "LLM e microsserviços tangenciais."
+  },
+  {
+    "id": "E0696",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0697",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem LLM."
+  },
+  {
+    "id": "E0698",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem LLM."
+  },
+  {
+    "id": "E0699",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0700",
+    "d": "D",
+    "r": "CE-5",
+    "n": "Caso limítrofe."
+  },
+  {
+    "id": "E0701",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0702",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0703",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsserviços sem LLM/GenAI."
+  },
+  {
+    "id": "E0704",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsserviços."
+  },
+  {
+    "id": "E0705",
+    "d": "E",
+    "r": "CE-4",
+    "n": "IA tradicional sem LLM."
+  },
+  {
+    "id": "E0706",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  },
+  {
+    "id": "E0707",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsserviços sem LLM/GenAI."
+  },
+  {
+    "id": "E0708",
+    "d": "I",
+    "r": "CI-1",
+    "n": "Integração LLM em microsserviços."
+  }
+]

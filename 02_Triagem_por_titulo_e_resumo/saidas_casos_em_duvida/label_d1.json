@@ -1,0 +1,380 @@
+[
+ {
+  "id": "E0004",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Keywords 'Microservice'; LLM+RAG com function calling para monitorar e diagnosticar serviços em Kubernetes"
+ },
+ {
+  "id": "E0006",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM com prompts estruturados para sumarização; implementado em arquitetura de microsserviços explícita"
+ },
+ {
+  "id": "E0008",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Transformers/XAI de deep learning para fraude; sem LLM explícito, apesar do rótulo GenAI"
+ },
+ {
+  "id": "E0010",
+  "d": "I",
+  "r": "CI-1",
+  "n": "RAG com LLM reavalia logs anômalos; detecção de anomalias em sistemas de microsserviços"
+ },
+ {
+  "id": "E0027",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Orquestração agentic determinística por políticas; sem LLM no resumo"
+ },
+ {
+  "id": "E0028",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Cinco microsserviços; Delfos é LLM com fine-tuning e prompts para extração"
+ },
+ {
+  "id": "E0029",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Conceitual; microsserviços apenas um dos padrões de arquitetura corporativa para adoção de GenAI"
+ },
+ {
+  "id": "E0036",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Estudo educacional sobre ferramentas de busca (incl. ChatGPT) em curso de MSA; LLM tangencial"
+ },
+ {
+  "id": "E0037",
+  "d": "E",
+  "r": "CE-5",
+  "n": "CI/CD com ML e LLMs; microsserviços só como ambiente de avaliação"
+ },
+ {
+  "id": "E0041",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Modelos de linguagem pré-treinados como extratores de políticas; sem uso generativo"
+ },
+ {
+  "id": "E0054",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Arquitetura híbrida de microsserviços com serviço LLM em nuvem, explícita no título e resumo"
+ },
+ {
+  "id": "E0060",
+  "d": "E",
+  "r": "CE-4",
+  "n": "MARL/PPO orquestra cadeias de microsserviços; técnica é RL clássico, não LLM"
+ },
+ {
+  "id": "E0061",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Modelo GPT treinado sobre séries de métricas/logs/traces; Transformer sobre dados numéricos"
+ },
+ {
+  "id": "E0062",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Agentes de IA com ML/CV/NLP em microsserviços FastAPI; LLM não indicado"
+ },
+ {
+  "id": "E0066",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Gateway de governança de agentes LLM; microsserviços de assinatura periféricos"
+ },
+ {
+  "id": "E0069",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agente com LLM guard-railed gera diffs de remediação em 320 microsserviços fintech"
+ },
+ {
+  "id": "E0070",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Compressão de LLM implantada via arquitetura de microsserviços explícita no resumo"
+ },
+ {
+  "id": "E0079",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Modelo de linguagem de logs como encoder de representação para RCA; PLM sem uso generativo"
+ },
+ {
+  "id": "E0080",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Gateway agentic para IoT; microsserviço só como invocação do proxy, LLM periférico"
+ },
+ {
+  "id": "E0084",
+  "d": "I",
+  "r": "CI-1",
+  "n": "MLLM com fine-tuning LoRA; contribuição inclui arquitetura de microsserviços para implantação"
+ },
+ {
+  "id": "E0085",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Cálculo de risco neuro-simbólico; LLM só para contexto de negócio, um de quatro sinais"
+ },
+ {
+  "id": "E0090",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Bi-Mamba/GCN para diagnóstico; LLM só gera explicações de apoio, método não-LLM"
+ },
+ {
+  "id": "E0094",
+  "d": "I",
+  "r": "CI-1",
+  "n": "GenAI em todo estágio de autocura; arquitetura de microsserviços; diagnóstico generativo de causa raiz"
+ },
+ {
+  "id": "E0095",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Mistral 7B ajustado gera testes de segurança de API; keyword 'Testing microservice'"
+ },
+ {
+  "id": "E0101",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes LLM em CI/CD; microsserviço React apenas estudo de caso de migração"
+ },
+ {
+  "id": "E0102",
+  "d": "I",
+  "r": "CI-1",
+  "n": "RAG com LLM em framework de microsserviços containerizados; arquitetura explícita"
+ },
+ {
+  "id": "E0104",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Cinco LLMs orquestrados via MCP em configuração distribuída de microsserviços"
+ },
+ {
+  "id": "E0105",
+  "d": "I",
+  "r": "CI-1",
+  "n": "IA generativa (GAN/VAE) com agentes e mais de 200 microsserviços; GenAI substantivo, borda de LLM"
+ },
+ {
+  "id": "E0106",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Título AIGC mas resumo só mostra fusão multimodal em microsserviços; componente generativo indeterminado"
+ },
+ {
+  "id": "E0110",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs para alt-text, resumo e tradução em plataforma de arquitetura baseada em microsserviços"
+ },
+ {
+  "id": "E0112",
+  "d": "I",
+  "r": "CI-1",
+  "n": "API GPT gera conteúdo personalizado; arquitetura distribuída de microsserviços explícita"
+ },
+ {
+  "id": "E0115",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Modelo de linguagem pré-treinado como pontuador semântico; GenAI só no título"
+ },
+ {
+  "id": "E0130",
+  "d": "I",
+  "r": "CI-1",
+  "n": "RCA conversacional com raciocínio assistido por LLM em microsserviços Kubernetes"
+ },
+ {
+  "id": "E0133",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Framework multiagente de auditoria; LLM só em trabalhos relacionados; microsserviços motivação"
+ },
+ {
+  "id": "E0142",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Gemini e agentes LangGraph em backend de arquitetura de microsserviços explícita"
+ },
+ {
+  "id": "E0144",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM central para geração de propostas; sistema implementado em arquitetura de microsserviços"
+ },
+ {
+  "id": "E0149",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fine-tuning de SLM para JSON; microsserviços apenas exemplo de tarefa"
+ },
+ {
+  "id": "E0150",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Sistema AIMM com LLMs e arquitetura modular de microsserviços; pipeline baseado em prompts"
+ },
+ {
+  "id": "E0153",
+  "d": "I",
+  "r": "CI-1",
+  "n": "RAG para user stories em arquitetura de microsserviços explícita"
+ },
+ {
+  "id": "E0160",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Orquestração agentic movida por LLM de microsserviços de IA para fraude"
+ },
+ {
+  "id": "E0165",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Gateway de segurança para GenAI com arquitetura de microsserviços detalhada"
+ },
+ {
+  "id": "E0167",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Visão com LLM para engenharia reversa; microsserviços só como exemplo de antipadrão"
+ },
+ {
+  "id": "E0172",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLMs preveem nomes de métodos; microsserviços só como contexto de aplicação"
+ },
+ {
+  "id": "E0173",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Classificador GNN e tradutor restrito; sem LLM no resumo"
+ },
+ {
+  "id": "E0179",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM embutido orquestra agentes em microsserviços containerizados; 'Microservice Wrapping'"
+ },
+ {
+  "id": "E0190",
+  "d": "E",
+  "r": "CE-4",
+  "n": "RAG para ML em microsserviços; sem LLM mencionado, aprendizado de máquina tradicional"
+ },
+ {
+  "id": "E0195",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Agente Opsani de right-sizing em microsserviços; sem LLM"
+ },
+ {
+  "id": "E0196",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Framework multiagente com LLM gera estratégias de implantação de microsserviços"
+ },
+ {
+  "id": "E0197",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM para políticas de segurança; microsserviços só ambiente-alvo genérico"
+ },
+ {
+  "id": "E0199",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLMs em segurança de clusters Kubernetes; infraestrutura, não arquitetura de microsserviços"
+ },
+ {
+  "id": "E0200",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentes e IA generativa coordenados por design baseado em microsserviços"
+ },
+ {
+  "id": "E0203",
+  "d": "E",
+  "r": "CE-5",
+  "n": "MLOps conversacional com LLM e MCP; microsserviços só entre recursos tratados como dados"
+ },
+ {
+  "id": "E0205",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM-GSL para alertas; microsserviços apenas entidades do grafo e um dataset"
+ },
+ {
+  "id": "E0210",
+  "d": "I",
+  "r": "CI-1",
+  "n": "ChatGPT e NLP para gerar nomes de microsserviços; keywords ChatGPT e Microservices"
+ },
+ {
+  "id": "E0212",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs geram arquitetura de software; keyword 'Microservice architecture'"
+ },
+ {
+  "id": "E0216",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentes conversacionais com MCP e microsserviços; uso de LLM não explícito no resumo"
+ },
+ {
+  "id": "E0220",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLMOps; microsserviços containerizados apenas detalhe de implantação genérico"
+ },
+ {
+  "id": "E0223",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Proposta de tese LLM autorremediação em microsserviços; verificar se é trabalho completo (CE-3)"
+ },
+ {
+  "id": "E0226",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Agentic AI para governança de releases; sem LLM indicado"
+ },
+ {
+  "id": "E0227",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM só motivação; método é pré-busca de camadas com reforço para implantação"
+ },
+ {
+  "id": "E0231",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM em humanos virtuais periférico; foco em posicionamento de rede"
+ },
+ {
+  "id": "E0233",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM trilionário para intenção e geração de código em arquitetura de microsserviços"
+ },
+ {
+  "id": "E0248",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Multiagente LLM com RAG; orquestração em microsserviços Java explícita"
+ }
+]

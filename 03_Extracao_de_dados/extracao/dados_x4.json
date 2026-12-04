@@ -1,0 +1,1103 @@
+[
+ {
+  "id": "E0421",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao",
+   "outro"
+  ],
+  "obs": "Framework with SOP-enhanced ReAct agent; experimental evaluation on real microservice failures plus 3-month production deployment for RCA."
+ },
+ {
+  "id": "E0424",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "decomposicao_migracao",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "Systematic refactoring methodology migrating microservices to LLM-based MAS; evaluated on supply chain benchmark of 9 microservices."
+ },
+ {
+  "id": "E0426",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "autorremediacao_incidentes",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "GPT-4"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "KubePlaybook dataset of 130 prompts for remediation scripts; manual testing yielded 98.86% accuracy."
+ },
+ {
+  "id": "E0429",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "orquestracao_implantacao",
+  "tarefa": "geracao_de_testes",
+  "abordagens": [
+   "ajuste_fino"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "Gemini"
+  ],
+  "avaliacao": "prova_de_conceito",
+  "desafios": [],
+  "obs": "CodeSourcerer tool automates test generation in GitHub CI pipeline via microservices proxy and fine-tuned Gemini; no metrics."
+ },
+ {
+  "id": "E0430",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "desenvolvimento_testes",
+  "tarefa": "decomposicao_migracao",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "estudo_de_caso",
+  "desafios": [],
+  "obs": "Explores GenAI for application modernization (refactoring, microservices); case studies show 40-70% gains; structured framework proposed."
+ },
+ {
+  "id": "E0431",
+  "tipo_pesquisa": "validacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "seguranca",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "LLM-SID framework with multi-agent system discovers business logic vulnerabilities; 88.0% recall and 84.6% precision on benchmarks."
+ },
+ {
+  "id": "E0432",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "RCAFlow multi-agent framework for RCA evaluated on three OpenRCA benchmark datasets with ablation studies."
+ },
+ {
+  "id": "E0434",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "MMC-Rec orchestrates recommender and LLM-based microservices as service composition; experiments on three datasets show HIT@1 gains."
+ },
+ {
+  "id": "E0435",
+  "tipo_pesquisa": "validacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "Hierarchical NL summaries for bug localization; evaluated on industrial system with 46 repositories, Pass@10 0.82."
+ },
+ {
+  "id": "E0436",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "rag"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "Llama 3.1"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "privacidade_seguranca"
+  ],
+  "obs": "DocQA-MS privacy-preserving microservices architecture with local RAG; PHI detection F1 94.7%, AUC 0.978."
+ },
+ {
+  "id": "E0437",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "desenvolvimento_testes",
+  "tarefa": "decomposicao_migracao",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "LRAATF framework with LLMs and agents converts monolith to microservices; experimental analysis versus HARMLESS and ServiceMiner."
+ },
+ {
+  "id": "E0438",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "autorremediacao_incidentes",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "custo_recursos"
+  ],
+  "obs": "Prototype with low-parameter on-premise LLMs and prompt chaining for self-healing; 96.67% accuracy on 15 faults."
+ },
+ {
+  "id": "E0441",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "desempenho_latencia",
+   "privacidade_seguranca"
+  ],
+  "obs": "On-device microservice orchestration architecture for generative AI; quantized LLMs reach latency under 90ms, 72% anomaly accuracy."
+ },
+ {
+  "id": "E0442",
+  "tipo_pesquisa": "visao_ou_opiniao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "desenvolvimento_testes",
+  "tarefa": "decomposicao_migracao",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "estudo_de_caso",
+  "desafios": [],
+  "obs": "Position challenging manual MSA migration; systematic prompt-generation approach with insights from applying it to a real-world system."
+ },
+ {
+  "id": "E0443",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "design_decomposicao",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "multiagente",
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "prova_de_conceito",
+  "desafios": [
+   "desempenho_latencia",
+   "outro"
+  ],
+  "obs": "ORCHESTRA microservice architecture embedding LLM agents in deterministic flow, illustrated by a museum guide deployment."
+ },
+ {
+  "id": "E0445",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Multimodal LLM change assessment framework; experiments on two datasets and 11 months in real operation."
+ },
+ {
+  "id": "E0447",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "geracao_de_codigo",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "estudo_de_caso",
+  "desafios": [],
+  "obs": "Comparative analysis of low-code, monolithic and microservices architectures developed with LLM assistance."
+ },
+ {
+  "id": "E0450",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "projeto_de_arquitetura",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "GARMA LLM-based workflow generates behavioral models and resource demand estimates; evaluated on TeaStore against baseline."
+ },
+ {
+  "id": "E0451",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "autorremediacao_incidentes",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "desempenho_latencia",
+   "custo_recursos"
+  ],
+  "obs": "AIDR-Cloud multi-agent LLM incident response evaluated by fault injection against human operators and real production incidents."
+ },
+ {
+  "id": "E0453",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "desempenho_latencia",
+   "privacidade_seguranca"
+  ],
+  "obs": "ARGUS event-driven architecture to orchestrate AI incl. LLMs; validated via reference implementation and performance evaluation."
+ },
+ {
+  "id": "E0457",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "multiagente",
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Multi-agent conversational system with RAG and Text-to-SQL orchestrated in microservices; evaluated with accuracy, MAP, FLEX and faithfulness metrics."
+ },
+ {
+  "id": "E0458",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "design_decomposicao",
+  "tarefa": "autoscaling_recursos",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "custo_recursos"
+  ],
+  "obs": "Framework leveraging LLMs to optimize microservice placement in LEO satellite networks; experimental results surpass traditional strategies."
+ },
+ {
+  "id": "E0459",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Distributed reactive event-driven microservice architecture with localized LLM inference; experimental analysis shows better throughput and latency."
+ },
+ {
+  "id": "E0461",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "rag"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao",
+   "privacidade_seguranca"
+  ],
+  "obs": "Fully local RAG system with microservices architecture; experiments show sub-second retrieval and comparison against RAG frameworks."
+ },
+ {
+  "id": "E0465",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "ambos",
+  "modelos": [
+   "GPT-4o",
+   "neural-chat"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "DynaWrite microservices application; testing of 21 LLMs, comparison of GPT-4o and neural-chat plus performance testing."
+ },
+ {
+  "id": "E0466",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "seguranca",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "privacidade_seguranca"
+  ],
+  "obs": "Framework integrating LLM-assisted semantic path discovery with dependency modeling; experimental results on microservice response time."
+ },
+ {
+  "id": "E0467",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "KubeAIOps framework automates anomaly detection and LLM-based RCA agent (LangChain) for Kubernetes; no evaluation reported."
+ },
+ {
+  "id": "E0468",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "desenvolvimento_testes",
+  "tarefa": "projeto_de_arquitetura",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "ScalePulse LLM framework identifies scalability risks; evaluated on banking microservices platform with 92% precision and 89% recall."
+ },
+ {
+  "id": "E0469",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "ChatGPT"
+  ],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "Solution using BPMN semantic triples to identify conceptual microservices and prompt engineering with ChatGPT for effort estimation."
+ },
+ {
+  "id": "E0471",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "autoscaling_recursos",
+  "abordagens": [
+   "rag",
+   "prompts",
+   "ajuste_fino"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "desempenho_latencia"
+  ],
+  "obs": "LLM with RAG and chain of thought generates deployment code; simulations show latency reductions versus traditional algorithms."
+ },
+ {
+  "id": "E0472",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [
+   "desempenho_latencia",
+   "custo_recursos"
+  ],
+  "obs": "Theoretical study of distributed LLM inference with layers partitioned across containerized microservices on edge cluster."
+ },
+ {
+  "id": "E0473",
+  "tipo_pesquisa": "avaliacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "operacao_conversacional",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "estudo_de_caso",
+  "desafios": [],
+  "obs": "Evaluation of a multi-agent LLM copilot deployed in Arrowhead SoS environment through structured interaction scenarios."
+ },
+ {
+  "id": "E0474",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "orquestracao_implantacao",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [
+   "privacidade_seguranca",
+   "outro"
+  ],
+  "obs": "Proposes hybrid microservices architecture integrating cloud-based LLM and containerized services; addresses orchestration and security challenges."
+ },
+ {
+  "id": "E0475",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "multiagente",
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "Work in progress modular containerised conversational AI architecture with LangGraph agent and Kafka-decoupled microservices."
+ },
+ {
+  "id": "E0478",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "ajuste_fino"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "LLaMA"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Time series forecasting method with specialized embeddings and fine-tuned LLaMA; experimental results show higher accuracy than baselines."
+ },
+ {
+  "id": "E0479",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "LocaleXpert combines LLM-based expert agents with AIOps methods for failure localization; evaluation shows better accuracy than baselines."
+ },
+ {
+  "id": "E0481",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "operacao_conversacional",
+  "abordagens": [
+   "multiagente",
+   "prompts"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "prova_de_conceito",
+  "desafios": [],
+  "obs": "Multi-agent architecture and reference implementation for NL system management, showcased through a practical use case."
+ },
+ {
+  "id": "E0490",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "desempenho_latencia",
+   "custo_recursos"
+  ],
+  "obs": "LLM inference service framework with service mesh and model pooling; simulation experiments compare scheduling baselines."
+ },
+ {
+  "id": "E0513",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "seguranca",
+  "abordagens": [
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "D2IDOM framework with SLMs and RAG for intrusion detection; Kubernetes testbed shows 98% F1-score."
+ },
+ {
+  "id": "E0521",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "Microservices-based context management framework; empirical evaluation shows 40% latency reduction and 94% PHI precision."
+ },
+ {
+  "id": "E0523",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "rag"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "privacidade_seguranca"
+  ],
+  "obs": "DARSI-Management platform with eleven microservices and local RAG; preliminary evaluation of correctness, response time and quality."
+ },
+ {
+  "id": "E0525",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "orquestracao_implantacao",
+  "tarefa": "autoscaling_recursos",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "MPC-based predictive self-healing for multi-agent LLM pipelines; experiments show 96.8% success and 68% lower P99 latency."
+ },
+ {
+  "id": "E0530",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "autorremediacao_incidentes",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "Claude"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "DreamOps platform uses Claude via MCP for incident management; tests showed incidents fixed 80% faster."
+ },
+ {
+  "id": "E0532",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "desenvolvimento_testes",
+  "tarefa": "iac_configuracao_implantacao",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Intent-based framework generating Kubernetes configurations; few-shot prompting reached 100% schema validation success."
+ },
+ {
+  "id": "E0537",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "",
+  "tarefa": "decomposicao_migracao",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "ChatGPT"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Approach groups microservices via LLMs and clustering over OpenAPI specs; validated on real datasets with ChatGPT descriptions."
+ },
+ {
+  "id": "E0543",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "TraceAI integrates LLMs with tracing tools; anticipated results are a prototype chatbot, no evaluation reported."
+ },
+ {
+  "id": "E0545",
+  "tipo_pesquisa": "validacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "geracao_de_apis_contratos",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "Multi-expert LLM framework for API description generation; pilot evaluation on 10 aviation specifications against single-LLM baseline."
+ },
+ {
+  "id": "E0548",
+  "tipo_pesquisa": "validacao",
+  "fase": "design_decomposicao",
+  "fase_secundaria": "orquestracao_implantacao",
+  "tarefa": "projeto_de_arquitetura",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Four architectural patterns for multi-agent LLM systems analyzed on throughput, fault tolerance and latency with synthetic workload."
+ },
+ {
+  "id": "E0554",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao"
+  ],
+  "obs": "Evidence-grounded LLM agent framework for microservice RCA; public benchmark datasets show 0.852 top-1 accuracy."
+ },
+ {
+  "id": "E0563",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "desenvolvimento_testes",
+  "tarefa": "iac_configuracao_implantacao",
+  "abordagens": [
+   "prompts",
+   "ajuste_fino"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "Granite-3B"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "custo_recursos"
+  ],
+  "obs": "Pipeline generating K8s manifests from intents with fine-tuned Granite-3B; average improvement of 110% over baseline."
+ },
+ {
+  "id": "E0614",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "monitoramento_autoadaptacao",
+  "tarefa": "autoscaling_recursos",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "LLM-driven autoscaling framework evaluated on Kubernetes testbed against HPA over five runs with statistical test."
+ },
+ {
+  "id": "E0621",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "multiagente",
+   "prompts"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "Tool-assisted LLM agent for fine-grained RCA; experiments on two benchmark datasets outperform state-of-the-art."
+ },
+ {
+  "id": "E0624",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "multiagente",
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Agentic framework with event-driven microservices for replenishment; replicable assessment on public M5 dataset against baselines."
+ },
+ {
+  "id": "E0628",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "desenvolvimento_testes",
+  "tarefa": "outra",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "estudo_de_caso",
+  "desafios": [],
+  "obs": "AAPD framework aligns planning and DevSecOps pipelines; evaluated on e-wallet microservice case study against baselines."
+ },
+ {
+  "id": "E0648",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "iac_configuracao_implantacao",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "llama3.2:3b",
+   "Ollama"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "KubeNetLLM framework generates network configurations with local LLM; experiments on real Kubernetes clusters reduce configuration time."
+ },
+ {
+  "id": "E0675",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "rag",
+   "multiagente"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "AstraRCA-FB feedback-driven RCA framework with similarity search and LLM reasoning agent; architecture described, no reported evaluation."
+ },
+ {
+  "id": "E0709",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "autoscaling_recursos",
+  "abordagens": [
+   "prompts"
+  ],
+  "modelo_categoria": "proprietario_api",
+  "modelos": [
+   "Claude 3.7 Sonnet"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "outro"
+  ],
+  "obs": "Prediction-based autoscaling using Claude 3.7 Sonnet via Bedrock; test results compared to conventional HPA."
+ },
+ {
+  "id": "E0719",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "ajuste_fino"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "Qwen"
+  ],
+  "avaliacao": "sem_avaliacao",
+  "desafios": [],
+  "obs": "QwenRCA hierarchical framework with LoRA adaptation for fault localization and repair generation; no evaluation reported."
+ },
+ {
+  "id": "E0744",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "seguranca",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "KubeScribe automates runtime security policies with LLMs; evaluations on KubeArmor, Tetragon, Cilium show compile success above 66%."
+ },
+ {
+  "id": "E0746",
+  "tipo_pesquisa": "proposta_de_solucao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "outra",
+  "abordagens": [
+   "ajuste_fino"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "Llama-3-8B"
+  ],
+  "avaliacao": "prova_de_conceito",
+  "desafios": [],
+  "obs": "SRE-Llama platform with fine-tuned Llama-3 for SLI/SLO generation; prototype implemented with Open5GS use case."
+ },
+ {
+  "id": "E0748",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "seguranca",
+  "abordagens": [
+   "ajuste_fino"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "KUBETEUS intent-driven network policy generation with fine-tuned LLMs; evaluation shows 360% BLEU increase over baseline."
+ },
+ {
+  "id": "E0793",
+  "tipo_pesquisa": "validacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "orquestracao_implantacao",
+  "tarefa": "outra",
+  "abordagens": [
+   "multiagente"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [
+   "Qwen2.5-Coder"
+  ],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "Closed-loop agentic DevOps framework with QA and Chaos agents; evaluation on 14-microservice benchmark over 60 pull requests."
+ },
+ {
+  "id": "E0879",
+  "tipo_pesquisa": "validacao",
+  "fase": "monitoramento_autoadaptacao",
+  "fase_secundaria": "",
+  "tarefa": "analise_causa_raiz",
+  "abordagens": [
+   "ajuste_fino"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "custo_recursos",
+   "outro"
+  ],
+  "obs": "ThinkFL reinforcement fine-tuning of lightweight LLMs for failure localization; outperforms baselines in accuracy and latency."
+ },
+ {
+  "id": "E0881",
+  "tipo_pesquisa": "validacao",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "geracao_de_codigo",
+  "abordagens": [
+   "multiagente",
+   "ajuste_fino"
+  ],
+  "modelo_categoria": "aberto_local",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "privacidade_seguranca"
+  ],
+  "obs": "AutoEDA framework with locally fine-tuned client and MCP tools generates Tcl flows; empirical results show CodeBLEU gains over baseline."
+ },
+ {
+  "id": "E0882",
+  "tipo_pesquisa": "relato_de_experiencia",
+  "fase": "desenvolvimento_testes",
+  "fase_secundaria": "",
+  "tarefa": "geracao_de_testes",
+  "abordagens": [
+   "nao_informado"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [
+   "confiabilidade_alucinacao"
+  ],
+  "obs": "Experience paper: NL2Test generates API regression tests; evaluated on 51 industrial scenarios and 9-month production deployment."
+ },
+ {
+  "id": "E0883",
+  "tipo_pesquisa": "validacao",
+  "fase": "orquestracao_implantacao",
+  "fase_secundaria": "",
+  "tarefa": "arquitetura_para_servir_llm",
+  "abordagens": [
+   "rag"
+  ],
+  "modelo_categoria": "nao_informado",
+  "modelos": [],
+  "avaliacao": "experimento_quantitativo",
+  "desafios": [],
+  "obs": "SupportAI platform of seven microservices with RAG over live FHIR; technical validation with JMeter load tests and user acceptance testing."
+ }
+]

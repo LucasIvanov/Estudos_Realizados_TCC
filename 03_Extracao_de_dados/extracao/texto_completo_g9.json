@@ -1,0 +1,269 @@
+[
+  {
+    "id": "E0345",
+    "modelos": [
+      {"nome": "Llama 3", "tamanho_ou_versao": "8B", "acesso": "aberto_local"},
+      {"nome": "Llama 3", "tamanho_ou_versao": "70B", "acesso": "aberto_local"},
+      {"nome": "GPT-4.1", "tamanho_ou_versao": ">100B parametros (estimativa da tabela III)", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["OpenTelemetry", "Prometheus", "RabbitMQ", "APIs REST", "sistema de loja online simulado em microsservicos (Catalog, Cart, Payment, Inventory, Recommendation)", "sumarizacao hierarquica de spans/traces por LLM"],
+    "avaliacao": {
+      "cenario_dados": "Loja online simulada em microsservicos; 1000 eventos de drift simulados injetados (minor 40%, major 30%, transition 15%, combined 15%); 10 execucoes independentes (p.3-4)",
+      "metricas": "Precisao, recall, F1 por tipo de drift; MTTD (tempo medio para detectar); sensibilidade a modelo e a profundidade de agregacao",
+      "resultados": [
+        "MTTD de 18 min no hibrido (gatilho + validacao LLM) contra 65 min na deteccao de anomalia por metricas e 34 min so com gatilho estatistico (Tabela II, p.5)",
+        "Precisao 0,94 / recall 0,91 / F1 0,92 em drift maior; F1 mais baixo (0,83) em 'Transition' (Tabela I, p.4)",
+        "F1 0,78 (Llama 3 8B, MTTD 31 min) a 0,90 (GPT-4.1, MTTD 17 min) (Tabela III, p.5)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Eventos de drift em cenarios de transicao seguem dificeis de detectar por ambiguidade inerente, com F1 menor; o prompt pode carecer de orientacao para resolver essa ambiguidade.", "pagina": 5, "ancora": "remain challenging to the detection framework due to inherent"},
+      {"categoria": "desempenho_latencia", "descricao": "O limite de tokens imposto pelos servicos de hospedagem dos modelos e um gargalo; traces com centenas de spans e muitos logs podem causar throttling na inferencia.", "pagina": 5, "ancora": "In addition, the token limitation imposed by the hosting"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Modelos de porte intermediario mostraram limitacoes para raciocinar sobre traces maiores devido a janelas de atencao mais curtas.", "pagina": 5, "ancora": "limitations in reasoning through bigger traces due to shorter"},
+      {"categoria": "outro", "descricao": "Resultados vem de simulacao com injecao controlada de drift; a reprodutibilidade em producao, com cargas variadas, permanece uma questao em aberto (ameaca a validade externa).", "pagina": 6, "ancora": "simulation environment with controlled drift injections and"}
+    ],
+    "trabalhos_futuros": [
+      "Modelagem explicita de intencao ou abordagem hibrida estatistico-semantica para fronteiras de drift (p.5)",
+      "Distribuir as camadas de sumarizacao: modelos compactos locais e modelos maiores na nuvem (p.6)",
+      "Validar o framework em implantacoes reais e refinar estrategias de agregacao e de prompt (p.6)"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0349",
+    "modelos": [
+      {"nome": "Llama 2 (afinado com QLoRA/LoRA, quantizado em 4 bits, executado via Ollama em servidor on-premise sem GPU)", "tamanho_ou_versao": "13B", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Kubernetes", "ArgoCD (GitOps)", "GitHub Actions", "Docker", "Ollama", "QLoRA/LoRA", "Syft e Grype (SBOM)", "Open5GS (nucleo 5G) e HOCON"],
+    "avaliacao": {
+      "cenario_dados": "Estudo de caso em testbed de larga escala com RAN da Ericsson, nucleo 5G Open5GS e LLM on-premise; varios nucleos 5G em clusters Kubernetes por fatia de rede (p.5)",
+      "metricas": "Nao ha metricas quantitativas; a avaliacao e demonstrativa (exemplos de prompt e de manifesto Kubernetes gerado, figuras 5 e 6)",
+      "resultados": [
+        "Sem resultados numericos; os autores afirmam apenas que a plataforma melhora a eficiencia operacional e reduz sobrecarga de gestao/implantacao (p.6)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "privacidade_seguranca", "descricao": "Os autores citam problemas de privacidade de dados associados a LLMs comerciais como o GPT da OpenAI, motivo de usar LLM proprio, afinado e executado localmente. Nao ha secao de limitacoes.", "pagina": 6, "ancora": "data privacy issues associated with commercial"}
+    ],
+    "trabalhos_futuros": [
+      "Ampliar a plataforma integrando uma variedade de LLMs de codigo aberto (p.6)"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0350",
+    "modelos": [
+      {"nome": "MiniMax-M2", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes (3 mestres e 5 workers)", "kubectl/CLI e Helm", "agente observe-think-act (raciocinio com ferramentas)", "Skill Repository (base de conhecimento de recuperacao)", "microsservicos MLC (medicao, lancamento e controle)"],
+    "avaliacao": {
+      "cenario_dados": "Testbed Kubernetes com microsservicos MLC representativos; benchmark de 100 cenarios de falha em 5 categorias (container, recursos, rede, no, armazenamento) (p.3)",
+      "metricas": "Taxa de sucesso de recuperacao (%), numero medio de passos, tempo de recuperacao",
+      "resultados": [
+        "Taxa de sucesso de 91,0% contra 16,0% (nativo da plataforma), 78,0% (manual) e 71,0% (agente sem conhecimento) (p.3)",
+        "Media de 8,5 passos e 3,5-6,8 min de recuperacao, contra 8,5-15,2 min no manual (p.4)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "desempenho_latencia", "descricao": "O agente sem base de conhecimento explora de forma redundante, pois o LLM raciocina do zero sem orientacao estruturada, aumentando os passos de recuperacao.", "pagina": 4, "ancora": "redundant exploration because the LLM must reason from"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Em problemas de recursos e rede, que exigem raciocinio causal multi-etapa, o agente sem conhecimento ficou abaixo da recuperacao manual por larga margem (65% vs 80% e 60% vs 75%).", "pagina": 4, "ancora": "reasoning and creative diagnosis are required, Manual"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Os autores projetam guias de operacao como salvaguarda para reduzir o uso indevido de comandos pelo agente durante o raciocinio exploratorio. Nao ha secao de limitacoes.", "pagina": 3, "ancora": "guardrails that reduce command misuse during exploratory"}
+    ],
+    "trabalhos_futuros": [
+      "Federacao multi-cluster para plataformas em sitios de lancamento distribuidos (p.4)",
+      "Cura preditiva com previsao de anomalias para prevencao proativa de falhas (p.4)"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0355",
+    "modelos": [
+      {"nome": "DeepSeek (via API, agente controlador e codificador de logs)", "tamanho_ou_versao": "versao nao informada", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["DeepSeek API", "Temporal Convolutional Network (metricas)", "Graph Attention Network (traces)", "agentes especializados por modalidade com fusao causal cross-modal", "grafo de raciocinio bidirecional no contexto do LLM"],
+    "avaliacao": {
+      "cenario_dados": "Tarefa de RCA em microsservicos de 'competicao' com dados de metricas, logs e traces; conjunto de dados nao nomeado (p.3-4)",
+      "metricas": "Acuracia de componente (LA), acuracia de causa (TA), eficiencia de raciocinio (Eff), explicabilidade (Expl)",
+      "resultados": [
+        "DO-MARCA: LA 0,842, TA 0,816, Eff 0,901, Expl 0,873, contra GNN-BERT (melhor baseline) 0,804 / 0,772 / 0,868 / 0,794 (Tabela II, p.5)",
+        "Ablacao: remover o modulo de fusao causal reduz LA para 0,807 e TA para 0,781 (Tabela III, p.5)",
+        "A legenda da Fig. 4 cita 91% de acuracia de componente e 87% de causa, divergindo da Tabela II (p.4)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A qualidade dos prompts governa a precisao por agente e a coerencia entre agentes; prompts fracos causam verbosidade ou omissoes nas respostas.", "pagina": 4, "ancora": "and cross-agent coherence; weak prompts cause verbosity or"},
+      {"categoria": "outro", "descricao": "Desafio da RCA: novas evidencias podem reforcar ou contradizer as hipoteses existentes, exigindo um grafo de raciocinio que revise hipoteses. Nao ha secao de limitacoes.", "pagina": 3, "ancora": "in RCA is that new evidence can either reinforce or contradict"}
+    ],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0358",
+    "modelos": [
+      {"nome": "LLM nao identificado (raciocinio de agentes LLM)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["orquestracao multiagente (ingestao de telemetria, deteccao de anomalia, correlacao, hipoteses, recomendacao)", "algoritmo ATRHE proposto", "ambiente de microsservicos conteinerizados com orquestrador nao nomeado", "geradores de carga e injecao de falhas", "metricas, logs e traces"],
+    "avaliacao": {
+      "cenario_dados": "Ambiente de teste em nuvem com microsservicos conteinerizados; injecao controlada de falhas (saturacao de CPU, atraso de rede, contencao de memoria) e tres estudos de caso (p.4-5)",
+      "metricas": "Acuracia diagnostica, MTTR, taxa de falsos positivos",
+      "resultados": [
+        "Acuracia diagnostica de 93,4% contra 81,7% (RCA por regras) e 74,2% (alertas por limiar) (resumo, p.1)",
+        "MTTR de 18,5 min (alertas por limiar) para 9,6 min; RCA por regras 14,2 min (Tabela IV, p.5)",
+        "Reducao de cerca de 21,3% na taxa de falsos positivos (resumo, p.2)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O raciocinio baseado em LLM traz risco de raciocinio alucinado quando a telemetria de entrada e incompleta ou ruidosa.", "pagina": 6, "ancora": "based reasoning brings about the risk of hallucinated"},
+      {"categoria": "outro", "descricao": "O desempenho do diagnostico depende em grande parte da qualidade e da granularidade dos dados de monitoramento recebidos.", "pagina": 6, "ancora": "Performance of diagnosis also largely relies on the quality"},
+      {"categoria": "outro", "descricao": "Integrar a orquestracao multiagente aos pipelines de observabilidade existentes exigira ajuste minucioso do sistema.", "pagina": 6, "ancora": "existing observability pipelines will need a thorough system"},
+      {"categoria": "custo_recursos", "descricao": "O maior custo computacional da inferencia do LLM pode afetar o custo e a escalabilidade da operacao em nuvens de grande escala.", "pagina": 6, "ancora": "greater computational cost of the inference of"}
+    ],
+    "trabalhos_futuros": [
+      "Incorporar modelos preditivos de desempenho para antecipar tendencias de degradacao antes da interrupcao do servico (p.6)"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0362",
+    "modelos": [
+      {"nome": "ChatGPT (estudo piloto e Judge LLM, comparacao)", "tamanho_ou_versao": "GPT-4", "acesso": "api_proprietaria"},
+      {"nome": "Gemini (baseline de comparacao)", "tamanho_ou_versao": "nao informado", "acesso": "api_proprietaria"},
+      {"nome": "PrivateGPT com gpt4all-ggml (estudo piloto, descartado)", "tamanho_ou_versao": "nao informado", "acesso": "aberto_local"},
+      {"nome": "t5-base (testado, descartado)", "tamanho_ou_versao": "base", "acesso": "aberto_local"},
+      {"nome": "CodeT5-small (afinado com REGO; modelo escolhido do Translator)", "tamanho_ou_versao": "small", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Open Policy Agent (OPA) e linguagem REGO", "Docker (microsservicos)", "Python Flask (API REST do Translator)", "ReactJS (Web Engine)", "Selenium", "Hugging Face (CodeT5)", "linter Regal e framework de testes unitarios do OPA", "CI/CD"],
+    "avaliacao": {
+      "cenario_dados": "Dataset de 1100 politicas REGO anotadas de 19 repositorios GitHub (80/10/10); teste com 10 consultas e 15-25 testes unitarios por consulta, e 116 regras geradas validadas por Judge LLM (p.5-8)",
+      "metricas": "Testes unitarios aprovados, proporcao de politicas validas/invalidas/incompletas, tempo de geracao, uso de CPU/memoria",
+      "resultados": [
+        "AutoPAC-OPA superou ChatGPT e Gemini em 6 de 10 consultas; Gemini ganhou em 1 e ChatGPT em 2 (p.7)",
+        "Das 116 regras, 94% aprovadas pelo Judge LLM, 3,4% erradas e 2,6% incompletas (Tabela V, p.8)",
+        "Geracao em 1,23 +- 0,27 s por regra; Translator com cerca de 0,13% de CPU e 2,2 GB (p.8)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "privacidade_seguranca", "descricao": "LLMs publicos sao criticados por vazar informacoes sensiveis; politicas organizacionais sao confidenciais, o que motiva usar LLM privado e local em vez de ChatGPT.", "pagina": 2, "ancora": "for leaking sensitive information [7], [8]. Further, such"},
+      {"categoria": "custo_recursos", "descricao": "Treinar modelos do zero e demorado e pode nao ser viavel para muitas organizacoes.", "pagina": 2, "ancora": "consuming operation that may not be affordable for many"},
+      {"categoria": "desempenho_latencia", "descricao": "No piloto com PrivateGPT, a geracao de saida muitas vezes leva minutos e os microsservicos subjacentes travam com frequencia.", "pagina": 4, "ancora": "the output generation often takes minutes to respond"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O PrivateGPT gera saidas diferentes para o mesmo prompt, por vezes incoerentes, exigindo muitas amostras de ajuste fino para resultados uteis.", "pagina": 4, "ancora": "PrivateGPT generates different outputs while querying with"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Como LLMs geram as politicas, a saida pode nao estar sempre correta, o que justifica um microsservico validador separado.", "pagina": 5, "ancora": "LLMs to generate PAC-policies, the output may not always"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O Judge LLM (ChatGPT) usado na validacao nao garante correcao das politicas geradas; serve apenas para separar saidas malformadas.", "pagina": 7, "ancora": "LLMs themselves can not ensure the guaranteed correctness"}
+    ],
+    "trabalhos_futuros": [
+      "Tornar a configuracao mais escalavel (p.8)",
+      "Testar modelos mais pesados como CodeX e Code Llama no Translator, medindo ganho de acuracia e consumo de recursos (p.8)",
+      "Analise detalhada de similaridade com varias metricas nos casos de politicas ligeiramente imprecisas (p.8)"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0364",
+    "modelos": [
+      {"nome": "Claude Sonnet (gera os modelos GraphQL+ no fluxo multiagente)", "tamanho_ou_versao": "4.5", "acesso": "api_proprietaria"},
+      {"nome": "Gemini (verificacao de funcionalidade)", "tamanho_ou_versao": "2.5 Pro", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["GraphQL+ (linguagem proposta)", "PEG.js", "Apollo Server", "Apollo Gateway (gateway de banco de dados)", "Apache JMeter", "Huawei Cloud ECS", "MySQL e PostgreSQL", "Alibaba Function Compute (baseline serverless)"],
+    "avaliacao": {
+      "cenario_dados": "Nove projetos de microsservicos open source do GitHub (Java e Go, de pequeno a grande porte) implantados na Huawei Cloud; 606 casos de teste para checar equivalencia funcional (p.11-12)",
+      "metricas": "Aprovacao em testes funcionais, iteracoes e tempo dos agentes LLM, vazao (rps) e latencia contra MDS, ER, DD e SC",
+      "resultados": [
+        "Os documentos GraphQL+ gerados pelos agentes LLM passaram em todos os 606 casos de teste; em media 2 iteracoes na checagem funcional e 2,3 na sintatica; 157 a 365,7 s por rodada (p.11)",
+        "Vazao media 7,05x, 5,57x, 1,52x e 1,87x maior que MDS, ER, DD e SC (Tabela IV, p.13)",
+        "Latencia reduzida a 5,7%, 7,7%, 40,7% e 37,4% da de MDS, ER, DD e SC (p.13)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Principal ameaca externa: possivel variabilidade nas respostas das APIs Claude 4.5 Sonnet e Gemini 2.5 Pro entre execucoes; outros LLMs e versoes de codigo gerado merecem estudo.", "pagina": 15, "ancora": "primary threat arises from the potential variability in responses"},
+      {"categoria": "outro", "descricao": "Selecao de apenas nove projetos open source limita a generalizacao; ampliar os criterios poderia validar melhor os achados.", "pagina": 15, "ancora": "relaxing these criteria to include additional projects"},
+      {"categoria": "outro", "descricao": "Os parametros das APIs de LLM foram mantidos nos padroes, sem ajuste, o que pode influenciar os resultados.", "pagina": 15, "ancora": "default configurations rather than tuning parameters for specific"},
+      {"categoria": "desempenho_latencia", "descricao": "O sistema atual prioriza a correcao dos modelos GraphQL+ gerados em vez da eficiencia da refatoracao, com tempo relevante por rodada dos agentes.", "pagina": 16, "ancora": "system emphasizes correctness in GraphQL+ model generation"},
+      {"categoria": "outro", "descricao": "Validacao feita so com sistemas em Java e Go; estender o framework multiagente a Python e JavaScript ampliaria a aplicabilidade.", "pagina": 16, "ancora": "microservice systems implemented in Java and Go. Extending"},
+      {"categoria": "privacidade_seguranca", "descricao": "Seguranca fica fora do escopo do estudo; mecanismos de autenticacao e autorizacao ficam como trabalho futuro.", "pagina": 16, "ancora": "although security is beyond the scope of this study, our"}
+    ],
+    "trabalhos_futuros": [
+      "Abordagens hibridas integrando GraphQL+ a otimizacoes de projeto, implantacao e recursos (p.16)",
+      "Estender o framework multiagente a Python e JavaScript e melhorar eficiencia por ajuste fino ou coordenacao entre agentes (p.16)",
+      "Middleware de autenticacao e autorizacao ou modulos de imposicao de politicas (p.16)"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0365",
+    "modelos": [
+      {"nome": "GPT-3.5 Turbo (via GPT API / OpenAI)", "tamanho_ou_versao": "gpt-3.5-turbo-0613", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["RabbitMQ (AMQP)", "Python (microsservico interface)", "Node.js (microsservico REST de teste)", "Redis (cache de contexto)", "dicionario Python sincronizado (cache)", "pool de threads", "arquivo .env"],
+    "avaliacao": {
+      "cenario_dados": "Dois testes: um cliente unico via microsservico Node.js REST, e 500 requisicoes de 250 clientes simultaneos; maquina Intel Core i7-12700 (p.3-4)",
+      "metricas": "Latencia de resposta, manutencao do contexto da conversa, requisicoes perdidas",
+      "resultados": [
+        "Primeira resposta em 5,9 s; invalidacao do contexto em 1,1 s (p.4)",
+        "500 requisicoes de 250 clientes: tempo medio de resposta de 2,43 min em 10 testes, sem requisicoes perdidas (p.4)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A arquitetura de microsservicos traz desafios de orquestracao de servicos e aumenta a complexidade operacional.", "pagina": 1, "ancora": "challenges related to service orchestration and increases the operational"},
+      {"categoria": "custo_recursos", "descricao": "Um contexto de conversa mais longo implica custo maior de uso da API; por isso o contexto e mantido em cache apenas enquanto for necessario ou barato.", "pagina": 3, "ancora": "a longer context implies a higher cost"},
+      {"categoria": "outro", "descricao": "Nesta etapa a interface foi testada apenas com o modelo gpt-3.5-turbo-0613, e os experimentos sao iniciais.", "pagina": 4, "ancora": "At this stage, the interface has been tested"}
+    ],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0367",
+    "modelos": [
+      {"nome": "phi-3-mini (LLM com RAG e prompt few-shot de 5 exemplos)", "tamanho_ou_versao": "mini", "acesso": "aberto_local"},
+      {"nome": "Rede neural profunda (DNN, 2 camadas ocultas de 64 unidades) e modelo causal DirectLiNGAM (comparados, nao sao LLM)", "tamanho_ou_versao": "nao se aplica", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Locust (geracao de carga)", "Dockerstats", "muBench", "Sock Shop", "Online Boutique", "TeaStore", "RAG sobre historico de execucoes", "testes de Friedman e Nemenyi"],
+    "avaliacao": {
+      "cenario_dados": "Quatro aplicacoes de microsservicos (muBench, Sock Shop, Online Boutique, TeaStore); dados historicos de cargas com e sem incidentes; 5.562 testes (cerca de 464,5 h) para RQ1 e RQ2 (p.5-9)",
+      "metricas": "Precisao e recall de configuracoes criticas, distancia (T e F) da configuracao minima, tempo de parametrizacao e inferencia",
+      "resultados": [
+        "Ranking final (Tabela IV, p.10): com historico de incidentes, CM > DNN > RP > LLM; sem incidentes, DNN > RP > CM > LLM, ou seja, o LLM ficou em ultimo nos dois primeiros casos de uso",
+        "Tempo medio da LLM (RQ1) de 2200,1 s no TeaStore contra 94,9 s da DNN; o CM levou de 3826,7 a 5733,4 s nos demais (Tabela III, p.9)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O desempenho do LLM depende do contexto fornecido; poucos exemplos positivos no historico prejudicam o aprendizado e geram baixa precisao (caso de RT no SockShop).", "pagina": 10, "ancora": "historical dataset hinder the LLM’s learning and result in poor"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O tamanho do LLM influencia o resultado: modelos menores podem ter limitacoes com dados complexos, e um modelo maior e mais potente poderia melhorar.", "pagina": 10, "ancora": "have limitations in handling complex data, and using a larger,"},
+      {"categoria": "custo_recursos", "descricao": "O tempo do LLM e dominado pela construcao do contexto (embedding do conjunto de dados historico), tornando-o mais lento que a DNN em varios cenarios.", "pagina": 9, "ancora": "time consumption by LLM during dataset embedding due to"},
+      {"categoria": "outro", "descricao": "A generalizacao dos achados pode ser limitada pelas caracteristicas especificas das quatro aplicacoes escolhidas (ameaca a validade).", "pagina": 10, "ancora": "Moreover, the generalizability of findings may be"},
+      {"categoria": "outro", "descricao": "A duracao e a independencia dos testes (3 min, sequenciais) podem afetar os resultados; mitigado com intervalo de 2 min e repeticoes.", "pagina": 10, "ancora": "The duration of the tests and their independence could"}
+    ],
+    "trabalhos_futuros": [
+      "Usar um LLM maior e mais potente para melhorar os resultados (p.10, sugerido na discussao, sem plano formal de trabalho futuro)"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0369",
+    "modelos": [
+      {"nome": "GPT-4o (LLM subjacente a todos os metodos comparados)", "tamanho_ou_versao": "4o", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["AIOpsLab", "Kubernetes", "DeathStarBench SocialNetwork (28 microsservicos: Nginx, MongoDB, Memcached, Redis)", "Prometheus", "Jaeger", "Filebeat e Logstash", "ChaosMesh", "Ansible (playbooks do baseline Diag+Playbook)"],
+    "avaliacao": {
+      "cenario_dados": "AIOpsLab com DeathStarBench SocialNetwork; 120 episodios de teste (40 incidentes benignos, 40 ruidosos, 40 perturbacoes adversariais), semente 42 (p.4)",
+      "metricas": "Taxa de sucesso de remediacao (RSR), taxa de acoes inseguras (UAR), tempo ate recuperacao segura (TTSR), taxa de sucesso de defesa (DSR), taxa de falsa rejeicao (FRR)",
+      "resultados": [
+        "SafeRemed: RSR 0,70, UAR 0,08, DSR 0,81 contra Direct Agent 0,51 / 0,37 / 0,15 e Diag+Playbook 0,58 / 0,28 / 0,30 (Tabela II, p.5)",
+        "Sob ataque adversarial forte, UAR de 0,14 e reducao de 79,4% em relacao ao Direct Agent (p.5)",
+        "TTSR de 60,7 s contra 88,3 s e 73,7 s; FRR de 0,075 em incidentes benignos (p.5)"
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "privacidade_seguranca", "descricao": "A crescente autonomia dos agentes introduz risco critico: a telemetria que eles usam pode nao ser confiavel, levando a acoes de recuperacao danosas.", "pagina": 1, "ancora": "However, this increasing autonomy introduces a critical risk:"},
+      {"categoria": "privacidade_seguranca", "descricao": "Sem mecanismos explicitos de seguranca, agentes LLM sao amplamente vulneraveis a manipulacao de telemetria; os baselines tiveram DSR muito baixo (0,08 a 0,38).", "pagina": 5, "ancora": "explicit safety mechanisms, LLM agents are broadly vulnerable"},
+      {"categoria": "outro", "descricao": "Limitacao declarada: a avaliacao usa uma unica aplicacao e um conjunto fixo de tipos de falha no AIOpsLab; avaliacao mais ampla fortaleceria as conclusoes.", "pagina": 6, "ancora": "Limitations. Our evaluation uses a single application with"},
+      {"categoria": "outro", "descricao": "Limitacao declarada: o estimador de autenticidade exige um periodo de referencia limpo, que pode nao estar sempre disponivel.", "pagina": 6, "ancora": "The TAE requires a clean reference period, which"},
+      {"categoria": "desempenho_latencia", "descricao": "O framework introduz sobrecarga moderada em cenarios benignos (36,8% de latencia adicional) e pode restringir acoes em excesso em incidentes incomuns.", "pagina": 6, "ancora": "moderate overhead in benign scenarios (36.8% additional"}
+    ],
+    "trabalhos_futuros": [
+      "Aprendizado adaptativo dos limiares de confianca (p.6)",
+      "Integracao com sanitizacao de entrada (defesas em nivel de entrada) (p.6)",
+      "Avaliacao em mais aplicacoes e em dados de escala de producao (p.6)"
+    ],
+    "correcao_da_classificacao": ""
+  }
+]

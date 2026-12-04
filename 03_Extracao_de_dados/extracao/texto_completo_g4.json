@@ -1,0 +1,607 @@
+[
+ {
+  "id": "E0109",
+  "modelos": [
+   {
+    "nome": "GPT-5.1 Codex Mini (geração dos testes HTTP, few-shot, temperatura 0,4, janela de 4.000 tokens)",
+    "tamanho_ou_versao": "GPT-5.1 Codex Mini",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "JavaParser (análise estática)",
+   "Python (construção do EBG e das matrizes de autorização)",
+   "Java Spring Boot / Spring Cloud",
+   "Train-Ticket (benchmark)",
+   "EvoMaster v3.4.0 e Augmented EvoMaster v5.1.0 (linhas de base)",
+   "EvoSuite (linha de base)",
+   "curl (execução dos testes HTTP)",
+   "JWT"
+  ],
+  "avaliacao": "Train-Ticket com 20 serviços, em três estados de política de autorização (sem alteração, 60% e 80% de deriva injetada); 13 endpoints representativos de 259 caminhos; comparação com EvoSuite, EvoMaster, AEM e um método formal (FM). Métricas: cobertura de papéis e caminhos, resultados esperados corretos, execução sem erro, precisão, revocação e F1 na detecção de deriva, tempo por cenário. Resultados: F1 de 0,978 contra 0,631 do método formal na detecção de deriva, p. 8, Tabela VI; 97,4% dos testes executam sem erro, p. 8, Tabela V; 2,82 s de análise estática e 13,52 s de inferência remota do LLM por cenário, p. 8.",
+  "desafios_declarados": [
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A latência de inferência de consultar grandes modelos de fundação a cada build é apontada como barreira à adoção industrial em escala.",
+    "pagina": 9,
+    "ancora": "latency and financial cost of querying massive foundation"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "O custo financeiro de consultar grandes modelos a cada build é considerado proibitivo em escala; os autores propõem destilar para modelos menores e ajustados.",
+    "pagina": 9,
+    "ancora": "models for every build are prohibitive at scale. Overcoming"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O modelo às vezes falha na rigidez estrutural, gerando cargas úteis malformadas ou semântica HTTP incorreta, o que exige uma camada automática de saneamento das saídas.",
+    "pagina": 9,
+    "ancora": "producing malformed payloads or incorrect HTTP"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Sintetizar estado de aplicação complexo e válido para o domínio continua sendo obstáculo para a geração puramente por LLM, mesmo com validade sintática garantida.",
+    "pagina": 9,
+    "ancora": "remains a hurdle for pure LLM generation."
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Falta confiança organizacional em asserções probabilísticas; integrar IA generativa ao CI/CD exige testes determinísticos e sem instabilidade (flakiness).",
+    "pagina": 9,
+    "ancora": "a lack of organizational trust in probabilistic assertions"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Testar autorização encadeada gera explosão combinatória de estados entre papéis, endpoints e caminhos de chamada, exigindo testes incrementais guiados por impacto de mudança.",
+    "pagina": 9,
+    "ancora": "naturally introduces combinatorial state explosion"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Regras de autorização aplicadas na infraestrutura (gateways, malhas de serviço, middleware externo) podem escapar da extração estática, limitando a completude do oráculo de testes.",
+    "pagina": 9,
+    "ancora": "meshes, or external middleware, may elude static extraction,"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaça à validade externa: a abordagem depende de análise estática e de poucas chamadas resolvidas dinamicamente, e o foco é o ecossistema Java Spring Cloud.",
+    "pagina": 8,
+    "ancora": "our reliance on static analysis assumes a relatively low"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Estratégias incrementais de teste guiadas por impacto de mudança para conter a explosão combinatória (p. 9).",
+   "Destilar a capacidade em modelos menores, ajustados à tarefa, para reduzir latência e custo (p. 9).",
+   "Provisionamento controlado de dados ou validação do fluxo de execução para exercitar as verificações profundas de autorização (p. 9)."
+  ],
+  "correcao_da_classificacao": "Modelo: o texto usa GPT-5.1 Codex Mini em configuração few-shot (p. 7), e não apenas 'GPT-5'. Abordagem: 'nao_informado' deveria ser 'prompts' (modelos de prompt reutilizáveis com entrada estruturada de um IR estático, p. 6-7)."
+ },
+ {
+  "id": "E0125",
+  "modelos": [
+   {
+    "nome": "LLMs de código aberto quantizados, não nomeados (executados via LangChain4j, com opção de descarregar a inferência para GPU em nuvem)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "LangChain4j",
+   "Java / Spring Boot (malha de microsserviços com mTLS e RBAC)",
+   "Python 3 (scikit-learn, pandas, numpy)",
+   "Privacidade diferencial em fluxo (orçamento ε dinâmico)",
+   "Arcabouço de confiança zero Mazu",
+   "Descarga de inferência para GPU em nuvem",
+   "Aprendizado ativo",
+   "t-SNE / PCA / K-means / DBSCAN"
+  ],
+  "avaliacao": "Conjuntos LogHub e CIC-IoT-2023, pré-processados com scripts em Python; linha de base estatística (MAD e z-score). Métricas: precisão, revocação e F1 na detecção de anomalias, silhouette de agrupamento, similaridade de cosseno e de Jaccard das explicações. Resultados: acurácia de 98,1% contra 94,3% da linha de base, p. 6; silhouette de 0,6 em Zookeeper e cerca de 0,4 em HDFS, p. 6; Jaccard concentrado em 0,2 a 0,3, p. 7. Não há medição de latência nem de custo de GPU.",
+  "desafios_declarados": [
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Abordagens anteriores baseadas em transformadores pesados e autoencoders tornam difícil a implantação em tempo real em ambientes com poucos recursos.",
+    "pagina": 2,
+    "ancora": "primarily on computationally intensive transformer models"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Logs em fluxo contêm dados pessoais ou sensíveis ao negócio e exigem proteção formal de privacidade, que os métodos de privacidade diferencial em fluxo nem sempre cobrem.",
+    "pagina": 1,
+    "ancora": "business sensitive data, and hence they need formal privacy"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Demonstrações de pesquisa usam Python, GPUs e nuvem pública e por isso não reproduzem ambientes reais de produção, que rodam Java/Spring em CPU.",
+    "pagina": 1,
+    "ancora": "they do not mimic real production environments or setups."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Conjuntos como Benign e MITM obtiveram silhouette mais baixo, atribuído a maior variabilidade interna ou menos padrões distintos de agrupamento.",
+    "pagina": 6,
+    "ancora": "relatively lower silhouette scores which highlight challenges due"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Sobrecarga de execução e custo da descarga para GPU em nuvem ainda não foram avaliados em ambientes reais; ficam como trabalho futuro.",
+    "pagina": 7,
+    "ancora": "runtime overhead analysis and cloud GPU offloading cost"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Certificações de segurança: testes de intrusão, medição da latência de detecção de ameaças e auditorias (p. 7).",
+   "Testar o modelo de confiança zero com mTLS 1.3 com fixação de certificado e RBAC fino (p. 7).",
+   "Comparar com outros arcabouços de análise de logs baseados em ML e LLM e medir escalabilidade e custo da GPU (p. 7)."
+  ],
+  "correcao_da_classificacao": "Modelo: 'nao_informado' deveria ser 'aberto_local' (o texto afirma que usa LLMs de código aberto quantizados, p. 1, embora não os nomeie nem os avalie isoladamente)."
+ },
+ {
+  "id": "E0130",
+  "modelos": [
+   {
+    "nome": "LLMs não nomeados ('diferentes modelos LLM' integrados ao Core; backend de LLM com apoio de RAG)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes (kubeconfig, namespaces, execução de comandos a partir da intenção)",
+   "PostgreSQL (metadados operacionais)",
+   "OWASP Juice Shop (aplicação-alvo, Node.js)",
+   "Grafos de dependência (topologia de deployments, serviços e pods)",
+   "RAG",
+   "Provedor de identidade externo (autenticação)",
+   "Painel web (Dashboard) com APIs seguras"
+  ],
+  "avaliacao": "Demonstração em testbed Kubernetes com OWASP Juice Shop e PostgreSQL, com falha em cascata provocada por acesso a tabela ausente. Avaliação preliminar apenas qualitativa (p. 3): o LLM consegue fazer análise de causa raiz até dependências de segunda ordem e correlacionar erros dentro de um mesmo pod. Não há métricas nem resultados numéricos.",
+  "desafios_declarados": [
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Os autores listam como trabalho futuro melhorar a escalabilidade para implantações de microsserviços em larga escala, o que indica que isso não foi tratado na demonstração.",
+    "pagina": 3,
+    "ancora": "causal inference capabilities, and improving scalability for"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A avaliação preliminar só indica capacidade de análise de causa raiz até dependências de segunda ordem, o que sugere limite de profundidade do raciocínio do LLM.",
+    "pagina": 3,
+    "ancora": "RCA up to second-order application dependencies, while also"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Estender a ingestão multimodal a rastros distribuídos e métricas de desempenho (p. 3).",
+   "Aprimorar a inferência causal (p. 3).",
+   "Melhorar a escalabilidade para implantações de microsserviços em larga escala (p. 3)."
+  ],
+  "correcao_da_classificacao": "Abordagem: 'nao_informado' deveria incluir 'rag' (o texto cita 'LLM- and RAG-assisted analysis', p. 2) e execução autônoma de comandos Kubernetes a partir da intenção do usuário (p. 3). O trabalho é uma demonstração e não declara limitações explícitas; os dois itens acima são inferências diretas de trechos do próprio texto."
+ },
+ {
+  "id": "E0138",
+  "modelos": [
+   {
+    "nome": "Qwen3 0.6B quantizado Q4_K_M, servido via Ollama, usado em toda a inferência online e orquestração",
+    "tamanho_ou_versao": "qwen3:0.6b, 602 M parâmetros, 523 MB",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "GPT-5 (API comercial), usado apenas offline para aumentar o banco de trechos e reescrever descrições, fora do tempo de execução",
+    "tamanho_ou_versao": "GPT-5",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Sentence-T5 (codificação vetorial das descrições)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "Docker (contêineres OCI, HEALTHCHECK, atualização de serviço)",
+   "Model Context Protocol (MCP)",
+   "FAISS",
+   "Ollama",
+   "CARLA (simulação)",
+   "Python 3.10",
+   "CI/CD de imagens",
+   "OAuth"
+  ],
+  "avaliacao": "Servidor OTA com GPU V100S e unidade de bordo de laboratório; catálogo de 47 imagens de contêiner em 8 categorias de intenção; comparação com 11 métodos OTA (Uptane, TUF, Hawkbit, RAUC, MQTT etc.), ablação dos módulos e estudos de caso no CARLA. Métricas: taxa de sucesso, falhas, reversões, CPU, memória, tempo de operação, latência de início, largura de banda. Resultados: 100% de sucesso após filtragem (873/873) e 0,008 s de início da atualização, p. 10; latência ponta a ponta de 2,34 s, dominada por transcrição e inferência do LLM, p. 10; 94,6% de acurácia de seleção em 500 consultas, p. 10.",
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "A migração de serviços entre veículos não está implementada, pois exigiria serialização de estado e estabelecimento de confiança entre veículos; fica para trabalho futuro.",
+    "pagina": 9,
+    "ancora": "not implemented in AgenticOTA and is kept for future work, as"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A implementação atual é uma classificação em catálogo fixo de 47 imagens pré-validadas, e não geração livre; novos serviços exigem imagens e pares descrição-trecho validados.",
+    "pagina": 10,
+    "ancora": "current implementation operates as classification into a fixed"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Cada novo serviço exige criar imagem compatível com OCI e adicionar pares descrição-trecho ao banco, validando-os em consultas retidas.",
+    "pagina": 10,
+    "ancora": "services require adding the OCI-compliant image creation and"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A latência ponta a ponta é dominada pela transcrição de áudio e pela inferência do LLM; o início da orquestração, de 0,008 s, mede apenas a ação inicial.",
+    "pagina": 10,
+    "ancora": "and end-to-end latency is dominated by transcription and LLM"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Os autores admitem uma troca entre custo computacional e decisão inteligente: a vazão de eventos por segundo é muito inferior à do Uptane.",
+    "pagina": 10,
+    "ancora": "trade-off between computational cost"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A validação ponta a ponta usa simulação no CARLA, com a dinâmica do veículo simulada; apenas as implantações de contêiner são reais.",
+    "pagina": 10,
+    "ancora": "ments while vehicle dynamics are simulated."
+   }
+  ],
+  "trabalhos_futuros": [
+   "Migração de serviços entre veículos (CAVs) por restrições de rótulo de nós e transferência ponto a ponto (p. 9).",
+   "Mercado de imagens de contêiner para serviços personalizáveis e monetizáveis (p. 13)."
+  ],
+  "correcao_da_classificacao": "Modelo: 'nao_informado' deveria ser 'aberto_local' (Qwen3 0,6B via Ollama em toda a inferência online) com GPT-5 apenas offline para aumento de dados (p. 10). Abordagem: 'multiagente' é discutível, pois o agente executa uma única inferência com uma chamada de ferramenta MCP (p. 7); há também recuperação vetorial (FAISS, Sentence-T5) semelhante a RAG."
+ },
+ {
+  "id": "E0139",
+  "modelos": [
+   {
+    "nome": "LLM não nomeado no 'RCA Copilot' / agente de diagnóstico, que recebe logs correlacionados e métricas",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Drain3 (extração de templates de log, com roteamento por palavra-chave)",
+   "Dynamic Time Warping com banda de Sakoe-Chiba",
+   "Thanos (séries temporais)",
+   "Armazenamento NoSQL e cache",
+   "Model Context Protocol (MCP) e API REST",
+   "Grafo de conhecimento de topologia (Kubernetes)",
+   "NCCL e métricas DCGM de GPU"
+  ],
+  "avaliacao": "Estudo de caso em cluster de 8 GPUs executando pré-treinamento de BERT com falha de memória (OOM) induzida; comparação qualitativa com armazenamento de logs brutos. Resultados: redução de armazenamento de 100 a 200 vezes (cerca de 0,5 a 1 GB para 100 GB brutos), p. 4, Tabela I; contexto para o LLM cai de cerca de 15 milhões de tokens para cerca de 7.500 (templates) e cerca de 1.000 (Top-K), p. 3; o LLM identificou o OOM da GPU e propôs remediação, p. 4. Sem métricas de acurácia da causa raiz nem comparação com outros métodos.",
+  "desafios_declarados": [
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Ingerir logs brutos diretamente em sistemas de RCA com LLM é inviável por escala, latência e restrições de tokens.",
+    "pagina": 1,
+    "ancora": "infeasible due to scale, latency, and token constraints, exposing"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Uma janela de 5 minutos gera milhões de linhas (cerca de 15 milhões de tokens), excedendo o contexto do LLM e tornando a inferência proibitivamente cara.",
+    "pagina": 3,
+    "ancora": "far exceeding context limits and making inference"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O desalinhamento temporal entre métricas (subsegundo) e logs (segundos a minutos) dificulta a correlação entre camadas e inviabiliza métodos estritamente alinhados no tempo.",
+    "pagina": 2,
+    "ancora": "metrics and logs makes cross-layer correlation difficult."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A parte teórica é apresentada para nuvem híbrida, mas os resultados vêm de um ambiente local de cargas de IA em GPU, e não de microsserviços.",
+    "pagina": 1,
+    "ancora": "environment while the results section uses an on-prem AI"
+   }
+  ],
+  "trabalhos_futuros": [],
+  "correcao_da_classificacao": "Avaliação: 'sem_avaliacao' está incorreta, pois há estudo de caso com falha OOM induzida em cluster de 8 GPUs e comparação de armazenamento (p. 4); o tipo adequado é prova de conceito. O pôster não declara trabalhos futuros nem limitações próprias. A evidência experimental é de cargas de IA em GPU, com microsserviços apenas como contexto (escopo limítrofe, não excluído)."
+ },
+ {
+  "id": "E0141",
+  "modelos": [],
+  "ferramentas": [
+   "Grafos de fluxo de controle interprocedurais (ICFG)",
+   "JavaParser (análise estática, 'uma ferramenta como')",
+   "Camada de engenharia de prompt",
+   "Serialização de caminhos em pseudocódigo"
+  ],
+  "avaliacao": "Não há avaliação: é um artigo de visão (p. 1-2). O protótipo está em desenvolvimento e será liberado como código aberto; os autores dizem que a validação virá em trabalhos futuros (p. 2). Nenhum modelo de linguagem é nomeado.",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Prompts com o código-fonte completo estouram o limite de contexto e introduzem ruído, o que reduz a qualidade e a escalabilidade da geração de testes.",
+    "pagina": 1,
+    "ancora": "context limits and introduce noise, which reduces test quality"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Gerar ICFGs precisos em implementações diversas de microsserviços, com comportamento assíncrono, despacho dinâmico ou dependências externas, exige ferramentas maduras de análise estática.",
+    "pagina": 2,
+    "ancora": "ing accurate ICFGs across diverse microservice implementa-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Representar os grafos em forma compatível com LLMs não é trivial, pois os modelos operam sobre entradas sequenciais e não sobre grafos estruturados.",
+    "pagina": 2,
+    "ancora": "compatible with LLMs remains nontrivial, as models operate"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Avaliar a qualidade dos testes exigirá benchmarks que capturem cobertura, correção e diversidade comportamental, que ainda não existem.",
+    "pagina": 2,
+    "ancora": "test quality will also require benchmarks that capture coverage,"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Validar a viabilidade e a eficácia do protótipo em ambientes reais (p. 2).",
+   "Enriquecer os ICFGs com metadados como contratos de API (p. 2).",
+   "Estender o pipeline a testes de integração entre serviços (p. 2)."
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0142",
+  "modelos": [
+   {
+    "nome": "Google Gemini (chatbot, categorização de despesas e geração de insights; versão não informada)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Wav2Vec2-large ajustado para inglês com sotaque cingalês (reconhecimento de fala)",
+    "tamanho_ou_versao": "large",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "VITS ajustado com Coqui-TTS (síntese de voz)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "FastAPI (microsserviços em Python)",
+   "LangGraph (arquitetura multiagente)",
+   "MongoDB e MongoDB Vector (RAG)",
+   "AWS Textract (OCR)",
+   "Facebook Prophet (previsão)",
+   "Scikit-learn K-Means",
+   "Flutter (aplicativo móvel)",
+   "JWT"
+  ],
+  "avaliacao": "Aplicativo de orçamento pessoal avaliado com métricas dos componentes de ML, testes unitários dos módulos e simulação de concorrência com mais de 25 usuários; não há avaliação específica do LLM (Gemini). Resultados: WER de 29,29% e CER de 31,72% no reconhecimento de fala, p. 4; acurácia de caracteres de 91,6% no OCR, p. 4; tempo médio de resposta de cerca de 7,2 s em chatbot e processamento de despesas, p. 5.",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A previsão de gastos individuais perde acurácia quando os dados têm lacunas e exige pelo menos um ano de histórico por usuário.",
+    "pagina": 5,
+    "ancora": "limitations to consider. Main limitation lies in the accuracy of"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A síntese de voz foi ajustada com áudio comum e não de estúdio, o que gera ruído e instabilidade nas saídas e prejudica a experiência.",
+    "pagina": 5,
+    "ancora": "Another limitation is the voice stability of the text-to-speech"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O suporte de idioma é limitado ao inglês, embora o público seja cingalês e muitos usuários prefiram a língua nativa.",
+    "pagina": 5,
+    "ancora": "as the application currently only supports English, despite"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Manter dois modelos de IA hospedados localmente em GPU (T4) é essencial para inferência rápida, mas custa cerca de 200 dólares por mês, o que pesa no início.",
+    "pagina": 5,
+    "ancora": "is essential for fast inference, but it incurs a significant"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Os dados financeiros dos usuários são sensíveis; os autores adotam autenticação JWT e armazenamento criptografado como medidas de segurança e privacidade.",
+    "pagina": 4,
+    "ancora": "12) Security & Privacy: Given the sensitive nature of the"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Interface multilíngue, em especial em cingalês (p. 5).",
+   "Melhorar a síntese de voz com áudio gravado em estúdio (p. 5).",
+   "Previsão e sugestões de imposto e migração gradual de modelos por API para modelos próprios em GPU (p. 5)."
+  ],
+  "correcao_da_classificacao": "Abordagem: 'multiagente' está correta, mas falta 'rag' (MongoDB Vector para RAG, p. 2-3). Fase: 'design_decomposicao' é duvidosa, pois o LLM é componente de execução de um aplicativo (chatbot e categorização) e não apoia o projeto ou a decomposição de microsserviços; o texto só descreve a arquitetura de microsserviços do próprio aplicativo (escopo limítrofe, não excluído)."
+ },
+ {
+  "id": "E0144",
+  "modelos": [
+   {
+    "nome": "Modelos de linguagem grandes não nomeados (geração de propostas de projeto com injeção modular de conhecimento)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Arquitetura de microsserviços em três camadas (interface, lógica de negócio, dados)",
+   "API gateway com balanceamento de carga",
+   "Recuperação de literatura em vários níveis e grafo de conhecimento",
+   "Módulo de verificação de termos técnicos",
+   "GPUs NVIDIA A100"
+  ],
+  "avaliacao": "200 propostas de projeto de IA, biomedicina e novas energias (divisão 7:2:1); quatro esquemas (zero-shot, otimização de prompt, recuperação de literatura e o método proposto), avaliados por indicadores de profissionalismo, lógica, inovação e viabilidade. Resultados: ganhos de 27%, 18%, 25% e 19% nos quatro indicadores sobre a linha de base, p. 5; acurácia no uso de terminologia profissional sobe 43,5%, p. 4; erro de termos cai de 35% para 12% com o módulo de verificação, p. 4.",
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Garantir a precisão e o profissionalismo do conteúdo gerado continua difícil em documentos com exigência técnica rigorosa, como propostas de projeto.",
+    "pagina": 1,
+    "ancora": "accuracy and professionalism of generated content remains"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O uso impróprio de termos profissionais é o principal tipo de erro dos textos gerados, com 35% dos casos, seguido de conexão lógica insuficiente (25%).",
+    "pagina": 5,
+    "ancora": "cases, improper use of professional terminology accounts for"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A profundidade da injeção de conhecimento ainda é insuficiente, segundo os autores.",
+    "pagina": 5,
+    "ancora": "insufficient knowledge injection depth and adaptability to"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A adaptação a domínios com poucas amostras precisa melhorar; o desempenho foi melhor em IA, por haver mais dados de treinamento.",
+    "pagina": 5,
+    "ancora": "small-sample domains needing improvement. Future research"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Ampliar os mecanismos de enriquecimento de conhecimento (p. 5).",
+   "Introduzir modelos de linguagem de nova geração (p. 5).",
+   "Estruturas de transferência de conhecimento entre domínios e algoritmos de controle de qualidade mais inteligentes (p. 5)."
+  ],
+  "correcao_da_classificacao": "Fase: 'design_decomposicao' é duvidosa, pois o LLM gera propostas de projeto e os microsserviços são só a forma de implementação do sistema, descrita em um parágrafo sem avaliação própria (p. 4); escopo limítrofe, não excluído, pois o texto declara arquitetura de microsserviços. Modelo: confirmado como 'nao_informado'."
+ },
+ {
+  "id": "E0147",
+  "modelos": [
+   {
+    "nome": "GPT-4o-mini (usado em cada agente, o de extração de endpoints e o de geração do OpenAPI)",
+    "tamanho_ou_versao": "GPT-4o-mini",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Node.js / Express (microsserviços de teste)",
+   "Dependency Cruiser (grafo de dependências)",
+   "Python",
+   "Streamlit (interface)",
+   "NetworkX",
+   "OpenAPI (YAML)",
+   "Arquivos JSON (MongoDB ou Neo4j recomendados em produção)"
+  ],
+  "avaliacao": "Dez repositórios Node.js/Express selecionados e seis reportados na Tabela 1, em máquina local (Apple M1, 16 GB), com comparação entre endpoints encontrados manualmente e extraídos automaticamente. Métricas: tempo de grafo e de LLM por arquivo, endpoints extraídos, validade do arquivo OpenAPI. Resultados: arquivo OpenAPI válido nos 6 repositórios, p. 5, Tabela 1; endpoints extraídos de 5 a 21 por repositório, p. 5, Tabela 1; tempo do LLM por arquivo de 0,51 s a 39,38 s e latência total de 40 s ou mais, p. 5-6. A coluna de endpoints manuais não foi preservada na extração do texto.",
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "Os agentes processam apenas um instantâneo estático do código e não têm informação de execução; corpo de requisição esperado e respostas dinâmicas podem faltar.",
+    "pagina": 6,
+    "ancora": "statically process a snapshot of the source code. Therefore,"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Alguns endpoints não foram encontrados quando suas declarações estavam embutidas ou localizadas de forma diferente no código.",
+    "pagina": 6,
+    "ancora": "need to be added or improved. Also, some endpoints were"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A latência de rede e de processamento é relevante: os agentes precisam processar muitos arquivos, e o tempo varia de 40 segundos para mais.",
+    "pagina": 6,
+    "ancora": "Therefore, the network and processing latency are present. It"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Alucinações do LLM podem aparecer, produzindo informação plausível mas falsa quando faltam dados completos; podem ser mitigadas, mas não evitadas totalmente.",
+    "pagina": 6,
+    "ancora": "LLM hallucinations may appear, but the overall"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "O desempenho e o custo de inferência dependem da quantidade de texto (tokens), então o número de arquivos e linhas de código determina tempo e custo.",
+    "pagina": 6,
+    "ancora": "inference cost depend on the amount of text provided. LLMs"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A dependência de ferramentas externas e de acesso a execução de shell a partir do Python é um desafio, pois afeta o tempo de instalação.",
+    "pagina": 6,
+    "ancora": "A dependency on external tools is another small"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A validação humana ainda é necessária, embora corrigir o arquivo gerado seja mais fácil do que criar a documentação manualmente.",
+    "pagina": 6,
+    "ancora": "documentation generation. Human validation is still needed,"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Integrar a extração a pipelines de CI/CD para atualizar a documentação da API a cada implantação (p. 6).",
+   "Usar banco de dados (MongoDB ou Neo4j) e mais CPU e RAM para escalar em produção (p. 5).",
+   "Ajustar o LLM e estender a outras linguagens de programação (p. 1 e 6)."
+  ],
+  "correcao_da_classificacao": "Modelo: 'nao_informado' deveria ser 'proprietario_api' (GPT-4o-mini, p. 4)."
+ },
+ {
+  "id": "E0153",
+  "modelos": [
+   {
+    "nome": "T5-large ajustado em requisitos ágeis (geração da história de usuário no pipeline RAG)",
+    "tamanho_ou_versao": "T5-large",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "BERT com LoRA (rank 8, 0,6% dos parâmetros) para classificar requisitos funcionais e não funcionais; também comparado com DistilBERT, RoBERTa e GPT-2 (instável)",
+    "tamanho_ou_versao": "nao_informado (embeddings de 768 dimensões)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Azure Speech Service com modelo de linguagem personalizado (transcrição)",
+    "tamanho_ou_versao": "nao_informado",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Docker",
+   "Kubernetes",
+   "RabbitMQ (comunicação assíncrona)",
+   "Resilience4j (disjuntores)",
+   "Pinecone (banco vetorial do RAG)",
+   "Node.js e Flask",
+   "MongoDB, PostgreSQL e Redis",
+   "API Gateway"
+  ],
+  "avaliacao": "Conjunto PURE (7.745 requisitos rotulados) e 1.247 documentos SRS de 12 empresas do Sri Lanka, com 75 conversas reais de validação e validação cruzada de 5 partes; histórias avaliadas por 3 profissionais (Likert) e pesquisa com 47 profissionais. Resultados: transcrição de 88% em áudio sintético e 78% (IC 95%: 74 a 82%) em conversas reais, p. 5; classificação de subtarefas com Random Forest de 82%, p. 5, Tabela II; redução de esforço manual de 73% e de tempo de processamento de 87%, p. 5.",
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "O sistema foi desenvolvido sobretudo com fala sintética gerada a partir de SRS, que pode não capturar a complexidade acústica, linguística e interacional das conversas naturais.",
+    "pagina": 5,
+    "ancora": "not fully capture the acoustic, linguistic, and interactional"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O desempenho em fala real é menor que em fala sintética (78% contra 88% de acurácia de transcrição).",
+    "pagina": 5,
+    "ancora": "on real speech is lower than on synthetic speech. Future work"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A acurácia da transcrição é sensível à qualidade do áudio, e a especificidade de domínio limita a aplicação entre setores sem retreinamento.",
+    "pagina": 6,
+    "ancora": "racy remains sensitive to audio quality. Domain specificity"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O desempenho depende da semelhança entre contexto de treino e de implantação; organizações com práticas diferentes podem sofrer degradação e exigir adaptação.",
+    "pagina": 5,
+    "ancora": "similarity between training and deployment contexts. Orga-"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "A implantação depende de infraestrutura em nuvem, prontidão da equipe e práticas ágeis maduras; 28% dos profissionais apontaram necessidade de treinamento.",
+    "pagina": 6,
+    "ancora": "pends on cloud infrastructure, team readiness, and mature"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O GPT-2 testado como alternativa teve instabilidade de treinamento que impediu a medição, e por isso foi descartado na comparação de modelos.",
+    "pagina": 5,
+    "ancora": "aTraining instability prevented measurement"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Ampliar a validação para mais de 150 conversas em vários setores e regiões (p. 5-6).",
+   "Testar sotaques e condições acústicas mais diversos e métodos de conjunto (p. 6).",
+   "Integrações com Jira e Azure DevOps (p. 6)."
+  ],
+  "correcao_da_classificacao": "Modelo: 'nao_informado' deveria ser 'aberto_local' (BERT e T5-large ajustados, p. 4), com Azure Speech por API; não há LLM de grande porte, e o componente generativo é um T5-large em RAG. Fase: 'design_decomposicao' é duvidosa, pois a ferramenta atua em engenharia de requisitos e planejamento ágil, e os microsserviços são a base de implementação (escopo limítrofe, não excluído)."
+ }
+]

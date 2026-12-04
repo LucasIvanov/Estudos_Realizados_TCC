@@ -1,0 +1,15 @@
+[
+ {"id":"E0001","d":"I","r":"CI-1","n":"MLLM com fine-tuning; cada componente encapsulado como microsserviço para orquestração em cluster cloud-edge."},
+ {"id":"E0056","d":"I","r":"CI-1","n":"Plataforma com LLMs para análise semântica e escalonamento, implementada como microsserviços escaláveis integrados a MES/ERP."},
+ {"id":"E0077","d":"I","r":"CI-1","n":"Plataforma Personas baseada em microsserviços; recomendação com LLMs e fluxos RAG."},
+ {"id":"E0162","d":"I","r":"CI-1","n":"Sistema de exames com LLMs construído sobre arquitetura distribuída de microsserviços (palavra-chave Microservice architecture)."},
+ {"id":"E0220","d":"I","r":"CI-1","n":"LLMOps (fine-tuning, prompt engineering) orquestrado por microsserviços conteinerizados com Kubernetes e CI/CD."},
+ {"id":"E0279","d":"I","r":"CI-1","n":"Ferramenta educacional com RAG e LLMs para gerar questões, com arquitetura baseada em microsserviços."},
+ {"id":"E0313","d":"E","r":"CE-5","n":"Estudo de modernização cloud-native com foco em ML/MLOps; IA generativa apenas citada, sem componente LLM."},
+ {"id":"E0386","d":"E","r":"CE-5","n":"Agentes LLM via LangGraph num único 'AI microservice' de app Next.js; sem arquitetura de microsserviços."},
+ {"id":"E0456","d":"E","r":"CE-3","n":"Explora papel, benefícios, desafios e tendências da GenAI na modernização; discursivo, sem estudo primário; microsserviços tangenciais."},
+ {"id":"E0510","d":"E","r":"CE-5","n":"Benchmark de LLMs para tarefas de arquitetura de software; microsserviços não mencionados."},
+ {"id":"E0566","d":"E","r":"CE-5","n":"Middleware LLM para incompatibilidade de esquemas REST/GraphQL/IoT; fala em sistemas distribuídos, sem microsserviços explícitos."},
+ {"id":"E0638","d":"E","r":"CE-5","n":"Recuperação de logs para RCA com LLM em sistemas distribuídos/cloud-native; microsserviços não explícitos."},
+ {"id":"E0776","d":"E","r":"CE-5","n":"Governança de custos multiagente para cargas LLM em nuvem; sem arquitetura de microsserviços explícita."}
+]

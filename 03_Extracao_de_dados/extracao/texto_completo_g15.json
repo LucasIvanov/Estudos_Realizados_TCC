@@ -1,0 +1,77 @@
+[
+  {
+    "id": "E0537",
+    "modelos": [
+      {
+        "nome": "ChatGPT (via API)",
+        "tamanho_ou_versao": "versão não informada",
+        "acesso": "api_proprietaria"
+      }
+    ],
+    "ferramentas": [
+      "OpenAPI",
+      "spaCy (método similarity, remoção de stop words)",
+      "Python",
+      "k-means",
+      "Coeficiente de Silhouette",
+      "API da Twilio (estudo de caso)"
+    ],
+    "avaliacao": "Estudo de caso com a API da Twilio (45 microsserviços, especificações OpenAPI), comparado a um agrupamento manual de especialista (k=15). Métricas: grau de êxito, grau de falha, tempo (s) e coeficiente de Silhouette. Resultados (Tabela 1, p.5): cenário 1 (ChatGPT como agrupamento intermediário + k-means) com descrições geradas êxito 0,64, falha 0,40, 5585,24 s; sem descrições geradas êxito 0,47, falha 0,60, 1813,89 s. Cenário 2 (agrupamento semântico com spaCy): êxito 0,51/falha 0,55 (98,56 s) com descrições e êxito 0,59/falha 0,62 (60,66 s) sem. Silhouette máximo 0,55 com k=5 (Tabela 2, p.6).",
+    "desafios_declarados": [
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "O ChatGPT pode introduzir ruído ao gerar descrições irrelevantes ou imprecisas dos endpoints, o que prejudica o agrupamento.",
+        "pagina": 6,
+        "ancora": "pueden introducir ruido cuando producen textos irrelevantes"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "As descrições geradas nem sempre refletem a funcionalidade real do microsserviço, limitando a eficácia do agrupamento baseado apenas em texto.",
+        "pagina": 6,
+        "ancora": "reflejan fielmente la funcionalidad real del microservicio, lo"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Descrições de endpoints incompletas, inconsistentes ou ambíguas dificultam que os modelos de linguagem identifiquem com precisão similaridades semânticas.",
+        "pagina": 6,
+        "ancora": "suelen ser incompletas, inconsistentes o ambiguas"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Mesmo com consultas individuais ao ChatGPT, o problema de separar descrições que deveriam ficar juntas pode persistir, pois não há relação entre os grupos criados.",
+        "pagina": 4,
+        "ancora": "estar juntas, el problema puede seguir sucediendo al realizar"
+      },
+      {
+        "categoria": "desempenho_latencia",
+        "descricao": "O uso do ChatGPT foi o método mais custoso em tempo, devido às múltiplas consultas à API (5585 s contra 1814 s sem descrições geradas).",
+        "pagina": 6,
+        "ancora": "que el uso de ChatGPT resultó el más costoso en tiempo"
+      },
+      {
+        "categoria": "custo_recursos",
+        "descricao": "A escalabilidade é um obstáculo: com mais serviços e maior complexidade, a análise se torna computacionalmente mais cara.",
+        "pagina": 6,
+        "ancora": "número y la complejidad de los servicios, el análisis se"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "A API do ChatGPT limita o número de tokens por consulta, exigindo várias consultas e o reenvio dos grupos já criados para manter o contexto.",
+        "pagina": 3,
+        "ancora": "ciertas restricciones como es el límite de tokens en una"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "O valor do limiar de similaridade usado no agrupamento semântico pode influenciar a exatidão dos agrupamentos e não foi explorado.",
+        "pagina": 6,
+        "ancora": "podría influir en qué tan exactos son estos agrupamientos"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Fortalecer o processo de agrupamento intermediário e explorar configurações dinâmicas do limiar semântico",
+      "Desenvolver mecanismo automático para determinar o número ótimo de clusters",
+      "Complementar a análise semântica com enfoques estruturais/híbridos com padrões de uso e validação manual das descrições geradas"
+    ],
+    "correcao_da_classificacao": ""
+  }
+]

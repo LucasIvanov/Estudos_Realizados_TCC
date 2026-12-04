@@ -1,0 +1,470 @@
+[
+  {
+    "id": "E0273",
+    "modelos": [
+      {
+        "nome": "GPT-3.5-Turbo",
+        "tamanho_ou_versao": "não informado",
+        "acesso": "api_proprietaria"
+      },
+      {
+        "nome": "GPT-4-Turbo",
+        "tamanho_ou_versao": "não informado",
+        "acesso": "api_proprietaria"
+      },
+      {
+        "nome": "Llama-3-8B-Instruct",
+        "tamanho_ou_versao": "8B",
+        "acesso": "aberto_local"
+      }
+    ],
+    "ferramentas": [
+      "LangChain (implementação do baseline ReAct)",
+      "ReAct (baseline e variante sem Agent Workflow)",
+      "ChaosBlade (injeção de falhas)",
+      "Train-Ticket (41 microsserviços implantados em Kubernetes)",
+      "AIOps Challenge 2020 (conjunto de dados)",
+      "Votação inspirada em blockchain com pesos dinâmicos entre sete agentes",
+      "8 GPUs NVIDIA H800 (80 GB), CUDA 12.3, temperatura 0,6"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Análise de causa raiz e geração de resoluções em arquitetura de microsserviços. Conjunto Train-Ticket criado pelos autores (7 processos, 100 usuários virtuais, falhas injetadas com ChaosBlade) e conjunto público do AIOps Challenge 2020; baselines: Decision Tree, TraceAnomaly, MEPFL e ReAct; avaliação humana com 10 especialistas em AIOps sobre 200 casos.",
+      "metricas": "Acurácia de resultado (RA), acurácia de caminho (PA), taxa de aprovação (PR), comprimento médio do caminho (APL) e utilidade da resolução (R-Useful, escala 1 a 5).",
+      "resultados": [
+        {
+          "texto": "No Train-Ticket, MABC com GPT-4-Turbo obteve RA 54,4 e PA 48,2, contra 43,0 e 38,9 do ReAct com GPT-4-Turbo; no AIOps, RA 45,5 e PA 39,3 contra 37,5 e 34,4. Com Llama-3-8B, MABC obteve RA 46,1 e PA 40,9 no Train-Ticket.",
+          "pagina": 7
+        },
+        {
+          "texto": "Eficiência de decisão do MABC com GPT-4-Turbo: PR 73,0 e APL 10,4 no Train-Ticket (PR 68,8 e APL 11,7 no AIOps).",
+          "pagina": 8
+        },
+        {
+          "texto": "Ablação no Train-Ticket: sem multiagente a RA cai de 54,4 para 38,4; sem Agent Workflow, 46,2; sem votação, 44,8. Avaliação humana: R-Useful 4,2 no Train-Ticket e 3,6 no AIOps.",
+          "pagina": 8
+        }
+      ]
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Ferramentas anteriores de análise de causa raiz com LLM, como RCACopilot, RCAgent e D-Bot, sofrem com alucinação e com falhas que atravessam vários nós; o MABC usa votação para mitigá-la.",
+        "pagina": 2,
+        "ancora": "they struggle with the hallucination problem and"
+      },
+      {
+        "categoria": "custo_recursos",
+        "descricao": "Complexidade e escalabilidade pioram com mais agentes e eventos de alerta, elevando sobrecarga computacional e tempo de processamento.",
+        "pagina": 9,
+        "ancora": "leading to higher computational overhead"
+      },
+      {
+        "categoria": "desempenho_latencia",
+        "descricao": "A votação inspirada em blockchain pode ser pesada e lenta com muitos alertas e agentes, podendo atrasar a decisão.",
+        "pagina": 9,
+        "ancora": "be cumbersome and time-consuming, especially"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "A eficácia depende da acurácia e da confiabilidade dos dados e modelos, exigindo atualização e validação regulares para evitar análises erradas.",
+        "pagina": 9,
+        "ancora": "racy and reliability of the data and models used,"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Falta ao mecanismo de votação detectar e mitigar vieses entre agentes, apontado como aperfeiçoamento necessário.",
+        "pagina": 9,
+        "ancora": "biases among agents. Addressing these limitations"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Aprimorar componentes e incorporar mais fontes de dados",
+      "Melhorar a colaboração entre agentes",
+      "Refinar o processo de votação e detectar vieses entre agentes"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0323",
+    "modelos": [
+      {
+        "nome": "Claude Sonnet 4 (via Claude Code)",
+        "tamanho_ou_versao": "claude-sonnet-4-20250514; janela de contexto 1M",
+        "acesso": "api_proprietaria"
+      },
+      {
+        "nome": "GPT-5 (via Codex)",
+        "tamanho_ou_versao": "esforço de raciocínio alto; janela de contexto 400K",
+        "acesso": "api_proprietaria"
+      },
+      {
+        "nome": "Qwen3-Coder (via Qwen Code)",
+        "tamanho_ou_versao": "480B (35B ativos); pesos abertos; janela 1M; tabela indica acesso API ou local sem identificar qual foi usado",
+        "acesso": "nao_informado"
+      }
+    ],
+    "ferramentas": [
+      "Claude Code, Codex e Qwen Code (agentes de codificação em modo não interativo)",
+      "SonarQube (SLOC, complexidade ciclomática e cognitiva)",
+      "Spring Boot Test e testes unitários Python",
+      "Spring Boot (Java) e GitHub API (seleção de repositórios)",
+      "LMArena Coding Leaderboard (escolha dos agentes)",
+      "Projetos Train-Ticket, PiggyMetrics, TeamSync e Project-Management",
+      "Testes Anderson-Darling, Wilcoxon e Dunn-All Pair"
+    ],
+    "avaliacao": {
+      "dados_cenario": "144 microsserviços gerados (3 agentes x 2 estratégias de prompt x 2 cenários x 4 projetos x 3 serviços): geração incremental dentro de sistema existente (testes unitários) e geração em estado limpo a partir dos requisitos (testes de integração). Projetos: PiggyMetrics e Train-Ticket (código aberto) e dois projetos privados de alunos; código humano como baseline.",
+      "metricas": "Taxa de aprovação de testes, SLOC, complexidade ciclomática e cognitiva (SonarQube), tokens, custo em dólares e tempo de geração.",
+      "resultados": [
+        {
+          "texto": "Taxa média de aprovação na geração incremental com prompt mínimo: Codex 75,9%, Claude Code 73,7%, Qwen 50,5%; com resumo detalhado caiu para 50,3%, 63,2% e 47,2%. Em estado limpo: Codex 98,1%, Claude Code 97,8%, Qwen 89,5%.",
+          "pagina": 6
+        },
+        {
+          "texto": "Custo médio por microsserviço: Claude Code US$ 13,28, Codex US$ 5,92 e Qwen US$ 2,98; tempo médio de 7,8, 16,6 e 7,6 minutos, com máximo de 1,74 hora no Codex.",
+          "pagina": 8
+        },
+        {
+          "texto": "O código gerado teve complexidade ciclomática e cognitiva 20 a 30% menor que o baseline humano com Claude Code e Codex.",
+          "pagina": 6
+        }
+      ]
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "A correção varia com o contexto e exige supervisão humana para garantir a conformidade com contratos de API; a geração totalmente autônoma não é atingível.",
+        "pagina": 7,
+        "ancora": "remains necessary to ensure API contract compliance."
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Em prompts mínimos o Qwen não escreveu código em três casos: parou após ler arquivos ou ficou preso em laço.",
+        "pagina": 7,
+        "ancora": "Code Qwen failed to write any code in 3 instances with P1,"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Resumos de implementação detalhados degradaram a geração incremental, pois os agentes ficaram ancorados no resumo e omitiram detalhes de baixo nível.",
+        "pagina": 9,
+        "ancora": "Explicit implementation summaries degraded incremen-"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Contaminação de dados: os agentes tiveram desempenho melhor em repositórios abertos populares do que em projetos privados, sugerindo memorização do treinamento.",
+        "pagina": 10,
+        "ancora": "based microservices remains limited. Data contamination poses"
+      },
+      {
+        "categoria": "desempenho_latencia",
+        "descricao": "Houve casos extremos de tempo de geração, com um microsserviço levando até 1,74 hora, o que indica risco de estouro de tempo em produção.",
+        "pagina": 7,
+        "ancora": "potential timeout concerns for production use."
+      },
+      {
+        "categoria": "desempenho_latencia",
+        "descricao": "Variações de latência dos serviços em nuvem podem limitar a generalização das medidas de eficiência para ambientes de desenvolvimento locais.",
+        "pagina": 10,
+        "ancora": "variations in cloud service latency may limit generalizability"
+      },
+      {
+        "categoria": "custo_recursos",
+        "descricao": "O custo não considera cache de prompts, o que pode superestimar o custo real; os provedores não divulgaram preços de leitura e escrita do cache.",
+        "pagina": 10,
+        "ancora": "prompt caching mechanisms, which may overstate actual costs"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "A generalização para estilos arquiteturais além de microsserviços baseados em REST permanece limitada (ameaça à validade externa).",
+        "pagina": 10,
+        "ancora": "Generalizability to other architectural patterns beyond REST-"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Estratégias de teste distintas (unitários no incremental, integração no estado limpo) validam aspectos diferentes da correção, ameaçando a validade interna.",
+        "pagina": 10,
+        "ancora": "Internal Validity: The use of different test strategies for"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Os agentes atuais sabem implementar, mas carecem de raciocínio arquitetural sobre contexto organizacional e compromissos do sistema como um todo.",
+        "pagina": 10,
+        "ancora": "Current agents excel at implementation but lack architectural"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Criar benchmarks específicos para arquitetura de software com contratos de API explícitos",
+      "Definir modelos claros de colaboração humano-agente e pontos de intervenção",
+      "Desenvolver técnicas de detecção de contaminação de dados e agentes especializados em arquitetura"
+    ],
+    "correcao_da_classificacao": "Abordagem 'multiagente' está incorreta: os três agentes de codificação (Claude Code, Codex, Qwen Code) são avaliados separadamente como agentes autônomos e não colaboram entre si; a abordagem é agente de codificação autônomo com engenharia de prompts."
+  },
+  {
+    "id": "E0354",
+    "modelos": [
+      {
+        "nome": "DeepSeek V3 (0324)",
+        "tamanho_ou_versao": "não informado no texto",
+        "acesso": "nao_informado"
+      }
+    ],
+    "ferramentas": [
+      "Análise estática em Go (grafo de chamadas por Rapid Type Analysis, representação SSA)",
+      "Drain3 (extração de templates de log)",
+      "Arcabouço ReAct (agente LLM com busca em largura)",
+      "Ferramentas do agente: view_callee_closure, check_function_code, fuzzy_search_in_closure",
+      "Plataforma de observabilidade do ByteDance (dados de invocação)",
+      "Baselines: Internal Code Agent, CoReQA (RAG) e LLM puro"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Plataforma de nuvem em produção do ByteDance: 67 microsserviços em Go (988 mil linhas), mais de 3 milhões de logs de erro reduzidos a 257 templates e 102 eventos de erro com caminho de propagação verificado manualmente. Comparação com análise estática, agente interno, CoReQA e LLM puro, todos com DeepSeek V3.",
+      "metricas": "Acurácia (caminho exato), precisão (para análise estática) e tempo de inferência em segundos.",
+      "resultados": [
+        {
+          "texto": "ErrorPrism alcançou 97,0% de acurácia, contra 50,5% do LLM puro, 57,4% do CoReQA, 87,1% do agente interno e 90,7% de precisão da análise estática; em caminhos de 4 ou mais saltos, 85,7% contra 66,1% da análise estática.",
+          "pagina": 8
+        },
+        {
+          "texto": "Tempo médio de inferência de 5,93 s, cerca de 8,4 vezes mais rápido que o agente interno (49,75 s).",
+          "pagina": 9
+        }
+      ]
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Sem espaço de busca focado, o LLM não navega de forma confiável pela complexidade do código; o LLM puro, com todo o código no prompt, acertou apenas 50,5%.",
+        "pagina": 8,
+        "ancora": "focused search space, the LLM is unable to reliably navigate"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "O agrupamento incorreto de logs pelo Drain em um mesmo template impede a reconstrução do caminho e causa a maior parte dos 3% de falhas.",
+        "pagina": 9,
+        "ancora": "violated by the log parsing tool, Drain, when it misinterprets"
+      },
+      {
+        "categoria": "desempenho_latencia",
+        "descricao": "A distribuição do tempo de inferência tem cauda longa em erros com caminhos longos e complexos, em que a poda estática é menos eficaz e o agente itera mais.",
+        "pagina": 9,
+        "ancora": "box plot also reveals a long tail in"
+      },
+      {
+        "categoria": "custo_recursos",
+        "descricao": "A análise de ponteiros sensível a contexto poderia filtrar rotas inválidas, mas seu custo computacional proibitivo a torna impraticável nesse cenário.",
+        "pagina": 5,
+        "ancora": "computational overhead makes it impractical."
+      },
+      {
+        "categoria": "outro",
+        "descricao": "A escolha dos repositórios é um compromisso: escopo amplo demais sobrecarrega o fecho transitivo e prejudica a eficiência; escopo estreito demais pode perder código e reduzir a acurácia.",
+        "pagina": 10,
+        "ancora": "An overly broad scope can overwhelm the constant"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "A metodologia é voltada a linguagens como Go, com erros retornados explicitamente; linguagens com exceções, como Java, exigiriam outras técnicas de análise estática.",
+        "pagina": 10,
+        "ancora": "methodology is tailored for languages like Go"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Estender a abordagem a linguagens baseadas em exceções, como Java, com outras técnicas de análise estática"
+    ],
+    "correcao_da_classificacao": "Abordagem 'multiagente' está incorreta: o ErrorPrism usa um único agente LLM no arcabouço ReAct, com ferramentas, combinado com análise estática; não há colaboração entre agentes. Também, os desafios estavam vazios no resumo, mas o texto declara limitações."
+  },
+  {
+    "id": "E0475",
+    "modelos": [
+      {
+        "nome": "Qwen3 (listado no Data Lake da Figura 1; o serviço de LLM é implantado com vLLM)",
+        "tamanho_ou_versao": "não informado",
+        "acesso": "aberto_local"
+      },
+      {
+        "nome": "Whisper (ASR)",
+        "tamanho_ou_versao": "não informado",
+        "acesso": "aberto_local"
+      },
+      {
+        "nome": "Modelo de embeddings (recuperação semântica no grafo de conhecimento)",
+        "tamanho_ou_versao": "não informado",
+        "acesso": "nao_informado"
+      },
+      {
+        "nome": "Modelo de síntese de voz (TTS)",
+        "tamanho_ou_versao": "não informado",
+        "acesso": "nao_informado"
+      }
+    ],
+    "ferramentas": [
+      "Kubernetes (minikube, Persistent Volumes e Claims)",
+      "Apache Kafka e Kafka Connect",
+      "LangGraph (agente gerenciador de diálogo)",
+      "Neo4j (grafo de conhecimento)",
+      "vLLM",
+      "Model Context Protocol (MCP)",
+      "RAG (ferramenta de recuperação sobre o grafo)",
+      "Docker (runtime de contêineres)"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Sem avaliação: trabalho em andamento que descreve a arquitetura (serviços ASR, LLM, embeddings, TTS, Neo4j, Kafka e agente LangGraph em Kubernetes) para um humano virtual em patrimônio cultural.",
+      "metricas": "Nenhuma métrica experimental; discute atributos de qualidade da ISO/IEC 25010 (escalabilidade, comportamento temporal, utilização de recursos, modularidade).",
+      "resultados": []
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "outro",
+        "descricao": "Introduzir um broker de mensagens e vários serviços em contêineres aumenta a complexidade do sistema e dificulta a depuração de ponta a ponta.",
+        "pagina": 3,
+        "ancora": "complicates end-to-end debugging, and adds a"
+      },
+      {
+        "categoria": "desempenho_latencia",
+        "descricao": "A decomposição em microsserviços acrescenta latência não nula pela serialização entre serviços e pelo intermédio do Kafka.",
+        "pagina": 3,
+        "ancora": "non-zero latency contribution from inter-service serialization and Kafka brokering."
+      },
+      {
+        "categoria": "desempenho_latencia",
+        "descricao": "A interação co-localizada com o humano virtual impõe restrições de latência, que motivam a separação arquitetural em vez de implantações monolíticas centradas na nuvem.",
+        "pagina": 2,
+        "ancora": "co-located interaction with the Virtual Human imposes latency constraints"
+      },
+      {
+        "categoria": "desempenho_latencia",
+        "descricao": "A conexão entre o agente e o LLM ainda depende de uma camada de comunicação intermediária, o LoadBalancer do Kubernetes.",
+        "pagina": 3,
+        "ancora": "intermediate communication layer, represented by the Kubernetes LoadBalancer."
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Respostas alucinadas ou erradas do LLM são tratadas por ancoragem no grafo de conhecimento curado e no histórico, que permitem rastreá-las até sua evidência.",
+        "pagina": 3,
+        "ancora": "enables backtracking of erroneous or hallucinated outputs to their evidential"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "A orquestração centrada em LLM ainda sofre da tentativa implícita de introduzir raciocínio simbólico em uma arquitetura de aprendizado profundo.",
+        "pagina": 2,
+        "ancora": "this approach still suffers from an implicit attempt to introduce symbolic reasoning"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Comunicação síncrona via serviços do Kubernetes arrisca multiplicar interfaces heterogêneas (REST, proprietárias) e reduzir a flexibilidade; o Kafka é usado para evitá-lo.",
+        "pagina": 3,
+        "ancora": "this risks introducing a wide variety of interfaces"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Experimentar estratégias de posicionamento de serviços de IA em infraestruturas de rede inteligentes",
+      "Expandir o grafo de controle do agente para estender funcionalidades (sem seção explícita de trabalhos futuros)"
+    ],
+    "correcao_da_classificacao": "Abordagem 'multiagente' está imprecisa: há um único agente LangGraph (gerenciador de diálogo) com chamada de ferramentas e RAG, cercado por microsserviços de IA; o texto fala em orquestrador agêntico, não em vários agentes colaborando."
+  },
+  {
+    "id": "E0884",
+    "modelos": [
+      {
+        "nome": "GPT-4 (OpenAI), com chamada de funções",
+        "tamanho_ou_versao": "versão não especificada",
+        "acesso": "api_proprietaria"
+      }
+    ],
+    "ferramentas": [
+      "OpenAPI Specification (YAML)",
+      "Express.js (JavaScript)",
+      "Docker e docker-compose",
+      "curl (requisições aos contêineres)",
+      "Chamada de funções do GPT-4",
+      "Arquitetura multiagente: spec-generator, code-generator, json-cleaner, code-fixer e code-tester",
+      "Interface de chat em linguagem natural"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Pesquisa com seis desenvolvedores profissionais (amostragem por conveniência; quatro sem experiência com microsserviços) que usaram a ferramenta por conta própria e responderam a questionário de 13 questões fechadas (escala 1 a 10) e 6 abertas, durante dois meses.",
+      "metricas": "Média e moda das notas de 1 a 10 e análise temática das respostas abertas, ligadas a três questões de pesquisa.",
+      "resultados": [
+        {
+          "texto": "Velocidade em comparação com o método usual: média 7,8 de 10; tempo economizado: média 7,67; alinhamento entre código gerado e especificação: média 7,0 (moda 8).",
+          "pagina": 10
+        },
+        {
+          "texto": "Os seis participantes relataram conversão bem-sucedida da descrição em linguagem natural para OpenAPI.",
+          "pagina": 10
+        },
+        {
+          "texto": "Probabilidade de substituir ou reduzir o uso de outras ferramentas: média 7,0 de 10 (moda 8); os próprios autores afirmam que os resultados são indicativos, não definitivos.",
+          "pagina": 10
+        }
+      ]
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "A alucinação é descrita como um dos desafios técnicos mais comuns da IA generativa, produzindo conteúdo aparentemente correto mas falso; o ciclo com humano no laço é proposto para mitigá-la.",
+        "pagina": 3,
+        "ancora": "One of the most common ones is hallucina-"
+      },
+      {
+        "categoria": "privacidade_seguranca",
+        "descricao": "O código gerado por modelos generativos frequentemente contém bugs ou vulnerabilidades de segurança.",
+        "pagina": 3,
+        "ancora": "which often contains bugs or security vulnera-"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "LLMs atuais produzem apenas algumas centenas de linhas de código por vez; os autores argumentam que isso pesa pouco em microsserviços pequenos e independentes.",
+        "pagina": 2,
+        "ancora": "a few hundred lines of code at a time"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Por causa do pequeno tamanho da amostra, os resultados devem ser interpretados como indicativos e não definitivos.",
+        "pagina": 9,
+        "ancora": "sample size, these results should be interpreted as in-"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Participantes mais experientes manifestaram preocupação com a dependência excessiva da ferramenta; um deles disse que não se pode confiar totalmente nela.",
+        "pagina": 10,
+        "ancora": "expressed concerns about over-reliance"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Um participante apontou que a dependência do Docker pode ser uma limitação em certos ambientes de desenvolvimento.",
+        "pagina": 10,
+        "ancora": "be a limitation in certain development environments."
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Um desenvolvedor sênior apontou personalização e flexibilidade limitadas para sistemas de grande porte, em recursos complexos como autenticação, autorização, validação e regras de negócio.",
+        "pagina": 11,
+        "ancora": "development, the tool has limited customization and"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "A precisão da detecção de erros e das correções sugeridas depende da compreensão que o LLM tem dos logs e de problemas específicos de implantação.",
+        "pagina": 11,
+        "ancora": "racy of error detection and fix suggestions depends on"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Em algumas situações as correções sugeridas pelos agentes não resolvem o problema e exigem ajustes manuais e intervenção do usuário.",
+        "pagina": 12,
+        "ancora": "some situations, the fixes suggested by the agents are"
+      },
+      {
+        "categoria": "privacidade_seguranca",
+        "descricao": "Os autores propõem incorporar modelos de código aberto para ampliar a flexibilidade e a segurança, o que implica limitação por depender do modelo proprietário GPT-4.",
+        "pagina": 12,
+        "ancora": "cus is on incorporating open-source models to en-"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Incorporar modelos de código aberto e suportar outras linguagens e frameworks (Python, Java, C#)",
+      "Melhorar a capacidade de correção automática de código em casos complexos",
+      "Nova pesquisa com um número maior de desenvolvedores após as melhorias"
+    ],
+    "correcao_da_classificacao": "Abordagem 'prompts' está incompleta: o sistema usa arquitetura multiagente (spec-generator, code-generator, json-cleaner, code-fixer, code-tester) com chamada de funções do GPT-4; o modelo, não informado no resumo, é o GPT-4."
+  }
+]

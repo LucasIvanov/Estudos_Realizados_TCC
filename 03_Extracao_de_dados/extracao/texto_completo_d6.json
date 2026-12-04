@@ -1,0 +1,708 @@
+[
+ {
+  "id": "E0438",
+  "modelos": [
+   {
+    "nome": "Mistral-7B-instruct",
+    "tamanho_ou_versao": "7B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Llama2-7B-chat",
+    "tamanho_ou_versao": "7B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Codellama-7B-instruct",
+    "tamanho_ou_versao": "7B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Llama-3.2-3B-instruct",
+    "tamanho_ou_versao": "3B",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes",
+   "Minikube",
+   "Online Boutique",
+   "K8sGPT",
+   "AutoGen",
+   "Ollama",
+   "all-mpnet-base-v2 (RAG)",
+   "CloudEval-YAML"
+  ],
+  "avaliacao": {
+   "conjunto_ou_cenario": "Conjunto proprio de 15 falhas Kubernetes (10 de gestao de recursos, 5 de escalonamento) injetadas no Online Boutique em Minikube (8 CPUs, 10 GB RAM); modelos em servidor Ollama com GPU GTX 1080 Ti 12 GB; 4 repeticoes por experimento",
+   "metricas": "Causa raiz: ROUGE, METEOR, BERTScore, NUBIA; remediacao: BLEU, distancia de edicao, Exact Match, pass@1, metricas YAML/Kubernetes-aware; MTTR e acuracia geral (OA)",
+   "resultados": [
+    {
+     "texto": "OA de 70% para 96,67% com ate 5 tentativas de recuperacao, MTTR de 345,27 s (Tabela 6)",
+     "pagina": 10
+    },
+    {
+     "texto": "Prompt chaining (dois LLMs) elevou OA em 8,10% (66,67%) e o MTTR em 95,33% (112,28 s)",
+     "pagina": 9
+    },
+    {
+     "texto": "Refinamento iterativo de codigo: OA ate 73,33% (+9,98%); exemplos in-context/RAG deram ganho marginal",
+     "pagina": 9
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Mais tentativas de recuperacao elevam a acuracia (70% para 96,67%), mas aumentam o MTTR ate 345 s; o refinamento iterativo introduz latencia notavel.",
+    "pagina": 10,
+    "ancora": "This performance gain is at the cost of MTTR."
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Modelos pequenos alucinam e cometem erros de sintaxe com mais frequencia ao gerar YAML Kubernetes, linguagem especifica de dominio pouco vista no treinamento.",
+    "pagina": 5,
+    "ancora": "hallucinations and syntax errors are more common in comparison"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Exemplos in-context recuperados por RAG nao melhoraram o pass@1; arquivos YAML grandes e similaridade textual podem induzir o modelo a campos irrelevantes.",
+    "pagina": 10,
+    "ancora": "in-context code examples do not lead to an improvement in pass@1"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Amostra limitada a 15 falhas de nivel de pod impede conclusoes robustas; resultados podem nao valer para falhas de rede ou armazenamento.",
+    "pagina": 10,
+    "ancora": "it is not possible to draw robust con-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Somente dois modelos de 7B e um de 3B foram testados; resultados podem variar com outros modelos, tamanhos maiores e mais repeticoes.",
+    "pagina": 10,
+    "ancora": "only two 7B and one 3B parameter language mod-"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Trabalhos anteriores usam modelos grandes com alto custo por token (GPT-4) ou 64 GB de memoria de GPU (Llama-2-70B), motivando modelos pequenos on-premise.",
+    "pagina": 11,
+    "ancora": "which requires 64GB of GPU RAM to run"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Percepcao de falhas baseada em LLM com modelos de runtime YAML do Kubernetes",
+   "Conjuntos de falhas mais ricos cobrindo outros recursos Kubernetes",
+   "Sinais de feedback da API do Kubernetes aprimorados por LLM para guiar o refinamento"
+  ],
+  "correcao_da_classificacao": "abordagens incompleta: alem de 'prompts', o metodo usa RAG (exemplos in-context recuperados por embeddings) e arquitetura de dois agentes LLM via AutoGen com refinamento iterativo (multiagente). Desafios declarados incluem tambem desempenho_latencia (MTTR) alem de custo_recursos; modelos (Mistral-7B, Llama2-7B, Codellama-7B, Llama-3.2-3B) estavam vazios."
+ },
+ {
+  "id": "E0441",
+  "modelos": [
+   {
+    "nome": "LLaMA 2 (quantizado 4-bit llama.cpp q4_0 e 8-bit GPTQ; FP16 como referencia)",
+    "tamanho_ou_versao": "7B",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "WASMEdge",
+   "Open Horizon",
+   "llama.cpp",
+   "GPTQ",
+   "Aprendizado federado com privacidade diferencial (epsilon=1,0)",
+   "TEE (Trusted Execution Environment)",
+   "Random Forest / Gradient Boosting (deteccao de fraude)",
+   "Linux cgroups"
+  ],
+  "avaliacao": {
+   "conjunto_ou_cenario": "Dispositivos de borda Raspberry Pi 5 e Snapdragon 8 Gen 2; prompts financeiros de 20-30 tokens (50 repeticoes); conjunto sintetico de 120.000 transacoes (fraude:legitima ~1:12) baseado em padroes do IEEE-CIS",
+   "metricas": "Latencia de inferencia, tempo de cold start, precisao/recall/F1 da deteccao de fraude, taxa de sucesso biometrico, CPU e memoria",
+   "resultados": [
+    {
+     "texto": "Latencia media de inferencia de 78,4 ms (+-5,2) com LLM de 7B quantizado; cold start 112 ms contra 67 ms com cache (40,2%)",
+     "pagina": 4
+    },
+    {
+     "texto": "Detector hibrido regras+ML: precisao 72,6%, recall 69,4%, F1 71,0% (contexto do LLM melhorou a deteccao em 5-7%)",
+     "pagina": 7
+    },
+    {
+     "texto": "Orquestrador no Raspberry Pi 5: CPU ate 58% e memoria abaixo de 1,6 GB com cinco microsservicos",
+     "pagina": 7
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Resposta em tempo real foi obtida apenas com prompts curtos (menos de 30 tokens); prompts mais longos ou fluxos mais complexos podem ter desempenho pior nessa configuracao.",
+    "pagina": 6,
+    "ancora": "token prompts, longer prompts or more complicated"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "O desempenho pode cair em dispositivos de menor capacidade, com menos memoria ou CPUs antigas.",
+    "pagina": 9,
+    "ancora": "performance can be reduced in lower-end devices with less"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Tratamento inadequado de inferencia com varios modelos aumenta o consumo de bateria ao longo do tempo.",
+    "pagina": 9,
+    "ancora": "battery consumption with time. Due to the fact that not all"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Nem todos os dispositivos oferecem enclave seguro (ARM TrustZone/TEE), o que reduz a aplicabilidade universal das garantias biometricas e de isolamento.",
+    "pagina": 9,
+    "ancora": "devices support secure enclave requirements (e.g., ARM"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Testes restritos a dois dispositivos, embora o arcabouco se declare neutro em hardware, limitam a generalizacao dos resultados.",
+    "pagina": 9,
+    "ancora": "hardware-neutral, the present tests were restricted to"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Politicas de orquestracao dinamica (ex.: desligar o LLM com bateria baixa)",
+   "Otimizacao para mais classes de dispositivos e ambientes com energia limitada",
+   "Testes em producao em varias regioes, redes e tipos de dispositivo"
+  ],
+  "correcao_da_classificacao": "Desafios: alem de desempenho_latencia e privacidade_seguranca, os autores declaram limitacoes de hardware/bateria (custo_recursos). O LLM e apenas um dos servicos; a deteccao de fraude e feita por regras+ML classico e os 72% do resumo correspondem a precisao do detector hibrido em dados sinteticos, nao do LLM. Modelo: LLaMA 2 7B quantizado (aberto_local), nao 'nao_informado'; abordagens 'nao_informado' (ha quantizacao, cache e prompts estruturados, sem ajuste fino)."
+ },
+ {
+  "id": "E0447",
+  "modelos": [
+   {
+    "nome": "GPT-4 (ChatGPT Plus, tentativa de 2023)",
+    "tamanho_ou_versao": "GPT-4",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Gemini Pro",
+    "tamanho_ou_versao": "3.1 Pro",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Anvil (low-code)",
+   "Flask",
+   "SQLite",
+   "React.js",
+   "Node.js (Express)",
+   "Prisma ORM",
+   "Docker",
+   "Leaflet.js"
+  ],
+  "avaliacao": {
+   "conjunto_ou_cenario": "Estudo de caso: sistema de registro de incidentes medicos maritimos (T.M.A.S.) implementado em tres arquiteturas (Anvil low-code, Flask monolitico, React/Node desacoplado); prototipo low-code piloto com grupo focal de 10 pessoas",
+   "metricas": "Comparacao qualitativa e contagem de linhas de codigo/arquivos, dependencias, tempo de instalacao e complexidade; sem metricas formais de qualidade do LLM",
+   "resultados": [
+    {
+     "texto": "Flask monolitico: menos de 350 linhas de codigo, 4 dependencias, executa localmente em menos de 2 minutos",
+     "pagina": 4
+    },
+    {
+     "texto": "React/Node.js desacoplado com Docker: cerca de 700-850 linhas em 14 arquivos, complexidade alta (curva de aprendizado ingreme)",
+     "pagina": 4
+    },
+    {
+     "texto": "Gemini 3.1 Pro gerou as duas arquiteturas e resolveu conflito de dependencia Node v24/Prisma; GPT-4 em 2023 falhou em recriar o sistema em Django",
+     "pagina": 3
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Na tentativa de 2023 com GPT-4, o modelo perdeu a janela de contexto, alucinou codigo e nao resolveu erros de dependencia, exigindo intervencao humana extensa.",
+    "pagina": 2,
+    "ancora": "context window, presented code hallucinations, and was unable to provide"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A plataforma low-code Anvil limita a estrutura do banco e impede implantacao on-premises sem licencas, inviabilizando seu uso em producao.",
+    "pagina": 4,
+    "ancora": "limitations in the database structure and the inability to perform on-premises"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A arquitetura desacoplada React/Node e muito mais complexa, exigindo ambientes de desenvolvimento concorrentes e Docker, com curva de aprendizado ingreme.",
+    "pagina": 4,
+    "ancora": "the React architecture is highly complex (steep learning curve)."
+   }
+  ],
+  "trabalhos_futuros": [
+   "Conversao da arquitetura desacoplada para aplicacao Offline-First com Service Workers, apontada como futuro do T.M.A.S."
+  ],
+  "correcao_da_classificacao": "modelo_categoria 'nao_informado' esta errado: usa GPT-4 (ChatGPT Plus, 2023) e Gemini 3.1 Pro (api_proprietaria). desafios [] esta errado: os autores relatam alucinacao e perda de contexto do GPT-4 em 2023. A arquitetura 'microsservicos' e na pratica cliente-servidor desacoplado (frontend React + API Node em Docker), sem multiplos servicos; nao ha secao de ameacas a validade."
+ },
+ {
+  "id": "E0457",
+  "modelos": [
+   {
+    "nome": "GPT-4o",
+    "tamanho_ou_versao": "nao informada alem de GPT-4o",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "text-embedding-3-small (embeddings OpenAI)",
+    "tamanho_ou_versao": "text-embedding-3-small",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "LangGraph",
+   "Model Context Protocol (MCP)",
+   "Qdrant",
+   "PostgreSQL",
+   "Docker Compose",
+   "AWS EC2",
+   "Tesseract OCR",
+   "Selenium"
+  ],
+  "avaliacao": {
+   "conjunto_ou_cenario": "Benchmark de 300 consultas (100 presenca, 100 votacao, 100 compras publicas) sobre mais de 16.000 documentos legislativos e 12 milhoes de registros de compras do Peru; 120 consultas para o agente Text-to-SQL; linha de base GPT-4o de no unico",
+   "metricas": "RAGAS (Faithfulness, Answer Relevancy/Similarity/Correctness), BERTScore, BLEU, ROUGE; Precision@K, Recall@K, MAP, MRR; EX e FLEX; latencia e custo operacional; IC 95% por bootstrap",
+   "resultados": [
+    {
+     "texto": "Sistema conversacional: Faithfulness 0,942 e Answer Correctness 0,891 em 300 consultas",
+     "pagina": 17
+    },
+    {
+     "texto": "Agente Text-to-SQL: FLEX 0,909 e EX 0,801, contra 0,798 e 0,700 do agente simples com GPT-4o",
+     "pagina": 17
+    },
+    {
+     "texto": "Consultas completas com LLM levam 1,5-2,3 s; custo total ~US$ 1.062/mes (infraestrutura US$ 504 + API GPT-4o ~US$ 558) para 30.000 consultas",
+     "pagina": 20
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "custo_recursos",
+    "descricao": "A dependencia de modelos de linguagem comerciais gera custos operacionais que podem afetar a sustentabilidade de longo prazo do sistema.",
+    "pagina": 18,
+    "ancora": "cial language models introduces operational costs and data"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "O uso de modelos comerciais traz preocupacoes de soberania de dados que podem afetar a sustentabilidade de longo prazo.",
+    "pagina": 18,
+    "ancora": "sovereignty concerns that may affect long-term sustainability."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ausencia de pipelines automatizados para incorporar novos dados governamentais; atualizacoes alem da data de corte nao foram implementadas.",
+    "pagina": 18,
+    "ancora": "tion is the absence of automated pipelines for incorporating"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O sistema e monolingue (somente espanhol), restringindo o acesso de falantes de quechua e aimara.",
+    "pagina": 18,
+    "ancora": "The current monolingual design of the system represents"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Principal risco e o uso indevido ou a interpretacao incorreta das respostas geradas, sobretudo em contextos politicos ou judiciais; mitigado restringindo a geracao a fragmentos recuperados.",
+    "pagina": 19,
+    "ancora": "for responsible implementation. The main risk is the misuse"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Resultados de recuperacao sao especificos para os tipos de consulta do benchmark; consultas mais amplas ou menos estruturadas podem ter desempenho inferior.",
+    "pagina": 12,
+    "ancora": "broader or less structured queries may"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A inferencia do LLM domina o tempo total de resposta: consultas completas levam 1,5 a 2,3 s, enquanto operacoes de banco ficam abaixo de 100 ms.",
+    "pagina": 20,
+    "ancora": "LLM inference required 1.5–2.3 s, confirming that infer-"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Avaliar modelos de codigo aberto otimizados e usar LLMs como camada de refinamento/validacao de SQL",
+   "Pipeline de ingestao continua com retreinamento agendado e controle de versao",
+   "Suporte multilingue (embeddings multilingues e traducao automatica, incluindo quechua e aimara)"
+  ],
+  "correcao_da_classificacao": "modelo_categoria 'nao_informado' esta errado: o texto usa GPT-4o e text-embedding-3-small da OpenAI (api_proprietaria). desafios [] esta errado: os autores declaram custo operacional, soberania de dados, ausencia de ingestao automatica e monolinguismo. Alem de RAG e multiagente, ha um agente Text-to-SQL; o LLM e componente de uma aplicacao (microsservicos com Docker Compose), nao apoio a arquitetura."
+ },
+ {
+  "id": "E0471",
+  "modelos": [
+   {
+    "nome": "gpt-3.5-turbo-16k (via API da OpenAI, sem treinamento proprio)",
+    "tamanho_ou_versao": "16k tokens de contexto",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "LangChain",
+   "Weaviate (banco vetorial)",
+   "RAG com Maximum Marginal Relevance",
+   "Chain of Thought",
+   "DDPG (aprendizado por reforco profundo)",
+   "PyTorch 1.12.0 / Python 3.10",
+   "Alibaba cluster-trace-microservices-v2021",
+   "Alibaba cluster-trace-microarchitecture-v2022"
+  ],
+  "avaliacao": {
+   "conjunto_ou_cenario": "Simulacao de implantacao de microsservicos em computacao de borda (MEC) com tracos do Alibaba (2021/2022), 500 experimentos independentes, 4-10 nos de borda e 3-20 tipos de microsservicos; base RAG de 3.957 pares pergunta-resposta; avaliacao manual do codigo por 20 doutorandos e 30 desenvolvedores",
+   "metricas": "Atraso total e medio de acesso das requisicoes; consistencia do codigo (corretude, logica, completude, complexidade temporal e ciclomatica); comparacao com FFD, GMDA e RSDQL e com LLM sem RAG",
+   "resultados": [
+    {
+     "texto": "Fluxo de requisicoes: reducao de atraso de 5,6% (sem RAG), 7,2% (RSDQL), 22,8% (FFD) e 16,3% (GMDA)",
+     "pagina": 17
+    },
+    {
+     "texto": "Classes de microsservicos: 9,8% (sem RAG), 11,6% (RSDQL), 37,8% (FFD), 32,3% (GMDA)",
+     "pagina": 18
+    },
+    {
+     "texto": "Nos de borda: 12,2% (sem RAG), 8,3% (RSDQL), 39,5% (FFD), 28,5% (GMDA)",
+     "pagina": 19
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Ajuste fino completo de modelos grandes exige muitos recursos computacionais, inviavel na borda; compressao de parametros gera modelos menos capazes.",
+    "pagina": 3,
+    "ancora": "demands substantial computational resources, render-"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Os autores observaram que LLMs tem desempenho ruim ao gerar funcoes longas e unicas, exigindo decomposicao do codigo em subfuncoes.",
+    "pagina": 15,
+    "ancora": "large language models often perform poorly when tasked with generating"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O processo nao e simples: o modelo pode produzir codigo incorreto ou alucinacoes, sendo necessarias varias iteracoes de otimizacao e verificacao.",
+    "pagina": 16,
+    "ancora": "produce incorrect code or hallucinations. Through multiple iterations of"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Os modelos usados nos estudos originais dos tres algoritmos de comparacao diferem dos deste estudo; os autores reimplementaram apenas seus conceitos centrais.",
+    "pagina": 16,
+    "ancora": "models used in the original studies of these three com-"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Seguranca e privacidade do codigo gerado por LLMs em ambientes sensiveis de implantacao sao apontadas como area critica ainda por tratar.",
+    "pagina": 20,
+    "ancora": "improving the security and privacy of the code generated by LLMs,"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Tornar os LLMs mais robustos contra alucinacoes e saidas erroneas permanece um desafio central em aberto.",
+    "pagina": 20,
+    "ancora": "robustness of LLMs to mitigate issues like hallucinations and erroneous"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Seguranca e privacidade do codigo gerado (aprendizado federado, criptografia homomorfica, privacidade diferencial)",
+   "Robustez contra alucinacoes com validacao avancada ou combinacao com sistemas baseados em regras",
+   "Otimizacao em tempo real e gestao de recursos em ambientes de borda dinamicos"
+  ],
+  "correcao_da_classificacao": "abordagens 'ajuste_fino' esta errada: os autores afirmam que nao treinaram o modelo e usaram a API da OpenAI sem modificacao (o 'fine-tuning' do texto e instrucao/prompt com RAG e CoT). modelo_categoria 'nao_informado' esta errado: gpt-3.5-turbo-16k (api_proprietaria). tarefa 'autoscaling_recursos' e imprecisa: o LLM gera codigo de aprendizado por reforco (DDPG) para minimizar atraso de implantacao/posicionamento de microsservicos na borda."
+ },
+ {
+  "id": "E0563",
+  "modelos": [
+   {
+    "nome": "Granite",
+    "tamanho_ou_versao": "3B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Llama3",
+    "tamanho_ou_versao": "70B",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "Llama3",
+    "tamanho_ou_versao": "8B",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "Mixtral",
+    "tamanho_ou_versao": "8x7B",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes",
+   "Helm (templates com placeholders)",
+   "PEFT",
+   "SFT trainer",
+   "LoRA/QLoRA",
+   "kubectl",
+   "GNU Parallel",
+   "YAML safe_load"
+  ],
+  "avaliacao": {
+   "conjunto_ou_cenario": "Conjunto sintetico de 10.000 pares intencao-manifesto K8s (gerado a partir de 86.605 manifestos de pods de um cluster de producao de 37 nos) com Llama3-8B como descritor; divisao 90/10; comparacao do Granite-3B ajustado contra o baseline",
+   "metricas": "Validade YAML/K8s (safe_load e kubectl); similaridade Levenshtein, cosseno, BLEU e METEOR",
+   "resultados": [
+    {
+     "texto": "Granite-3B ajustado com 2 epocas supera o baseline com melhoria media de 103% a 131% nas metricas de similaridade (110% no resumo)",
+     "pagina": 7
+    },
+    {
+     "texto": "Llama3-8B e 70B tiveram melhor similaridade com 0 a 3 exemplos few-shot; Mixtral melhorou com mais exemplos",
+     "pagina": 6
+    },
+    {
+     "texto": "Prompting personalizado por modelo aumentou custos em ate 66%",
+     "pagina": 2
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "O ajuste fino exige grande base de pares intencao-manifesto, nem sempre disponivel; sem dados suficientes, o modelo carece de contexto para gerar configuracoes corretas.",
+    "pagina": 2,
+    "ancora": "an LLM effectively, a sufficiently large database of intent-"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Os recursos computacionais para ajustar modelos grandes pesam em hardware e custos, exigindo modelos que equilibrem eficiencia e escalabilidade.",
+    "pagina": 2,
+    "ancora": "required for fine-tuning large-scale models are relevant in both"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Modelos diferentes exigem prompts personalizados, o que aumenta os custos em ate 66% na criacao do conjunto de dados.",
+    "pagina": 2,
+    "ancora": "models require personalized prompting, increasing costs by up to"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Aumentar o numero de exemplos few-shot pode induzir o modelo ao erro e piorar a acuracia nos modelos Llama3, alem de elevar o uso de tokens.",
+    "pagina": 3,
+    "ancora": "amples can mislead the model and result in poorer accu-"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Os autores tratam a alucinacao como risco na geracao de intencoes e a mitigam variando estilo e detalhe dos exemplos few-shot.",
+    "pagina": 4,
+    "ancora": "few-shot database. To mitigate hallucination risks [24], the"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Na epoca do experimento nao havia conjunto de dados relevante de manifestos K8s, o que motivou a criacao do proprio conjunto sintetico.",
+    "pagina": 3,
+    "ancora": "At the time of the experiment, we were unable to find"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Avaliar LLMs e desafiador e nao ha forma comum de avaliar respostas; os autores recorrem a metricas de similaridade textual.",
+    "pagina": 6,
+    "ancora": "ating LLMs is still considered challenging, and there are no"
+   }
+  ],
+  "trabalhos_futuros": [],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0621",
+  "modelos": [
+   {
+    "nome": "GPT-4",
+    "tamanho_ou_versao": "nao informada alem de GPT-4",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Modelo de difusao de dois ramos (alinhamento multimodal)",
+   "Atencao no dominio da frequencia (FFT) e grafo causal",
+   "Rede convolucional de grafos",
+   "LightGBM (baseline)",
+   "HipsterShop / Online Boutique",
+   "Kubernetes",
+   "Chaosblade",
+   "PyTorch 2.4.0 e CUDA 12.1"
+  ],
+  "avaliacao": {
+   "conjunto_ou_cenario": "Dois conjuntos publicos: A (AIOps Challenge, HipsterShop, 10 servicos, 40 pods, 6 nos, 15 tipos de falha) e B (SocialNetwork, 21 microsservicos, falhas via Chaosblade); estudo de caso qualitativo com o agente LLM",
+   "metricas": "Acc@1/3/5 para localizacao de causa raiz; Micro Precision e Micro F1 para classificacao do tipo de falha; tempo de treino e inferencia",
+   "resultados": [
+    {
+     "texto": "Melhoria media de 4,8% em Acc@1 (localizacao) e 10,8% em MiPr (classificacao) sobre o estado da arte",
+     "pagina": 2
+    },
+    {
+     "texto": "No conjunto An: MiPr 0,8718 e MiF1 0,8831, 24,99% e 19,85% acima do segundo melhor (HolisticRCA)",
+     "pagina": 9
+    },
+    {
+     "texto": "Inferencia de 0,17 s por amostra e treino de 5,7 s por epoca no conjunto A",
+     "pagina": 10
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "LLMs ficam limitados por janelas de contexto de tamanho fixo e nao processam o grande volume de metricas em tempo real de microsservicos, nos e pods.",
+    "pagina": 2,
+    "ancora": "Context Window Limitation: Limited by fixed-length"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Alimentar o LLM diretamente com dados multimodais (metricas, logs, traces) prejudica a analise por desalinhamento entre modalidades, como o vazio semantico entre series temporais e texto.",
+    "pagina": 2,
+    "ancora": "directly feeding multimodal data into LLMs often hinders"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Metodos baseados em LLM tem dificuldade com grafos de dependencia dinamicos de chamadas de servico, dificultando capturar caminhos de propagacao de falhas.",
+    "pagina": 2,
+    "ancora": "based methods [40] struggle with fine-grained RCA over"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Sem as ferramentas, o LLM com dados brutos sofre limitacoes severas de contexto, causando omissoes e erros de julgamento na causa raiz, na classificacao e nas sugestoes.",
+    "pagina": 11,
+    "ancora": "context limitations, resulting in significant omissions and mis-"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A inferencia do TAMO e ligeiramente mais lenta que a do baseline Eadro, mas considerada ainda compativel com o requisito de tempo real.",
+    "pagina": 10,
+    "ancora": "which is slightly slower than Eadro but still meets the real-time"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O desempenho e muito sensivel ao hiperparametro beta: pequenas alteracoes causam quedas fortes de acuracia.",
+    "pagina": 10,
+    "ancora": "performance is highly sensitive to β, with minor changes"
+   }
+  ],
+  "trabalhos_futuros": [],
+  "correcao_da_classificacao": "abordagens ['multiagente','prompts'] e imprecisa: ha um unico agente LLM especialista (GPT-4) apoiado por tres ferramentas treinadas (difusao, atencao em frequencia, classificador), isto e, agente com ferramentas e prompt estruturado, sem multiplos agentes. modelo_categoria 'nao_informado' esta errado: GPT-4 (api_proprietaria). A avaliacao quantitativa mede as ferramentas nao-LLM; o LLM e avaliado so em estudo de caso qualitativo. Nao ha secao de limitacoes nem de trabalhos futuros."
+ },
+ {
+  "id": "E0885",
+  "modelos": [
+   {
+    "nome": "Gemini Flash-Lite",
+    "tamanho_ou_versao": "2.0",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Gemini Flash",
+    "tamanho_ou_versao": "2.0",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Gemini Flash-Lite",
+    "tamanho_ou_versao": "2.5",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Gemini Flash",
+    "tamanho_ou_versao": "2.5",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes (GKE)",
+   "Online Boutique",
+   "Model Context Protocol (grafana-mcp, mcp-server-k8s)",
+   "n8n",
+   "Prometheus, Grafana Loki e Tempo",
+   "Istio (injecao de falhas)",
+   "Terraform",
+   "Vertex AI"
+  ],
+  "avaliacao": {
+   "conjunto_ou_cenario": "Experimento controlado RCBD no Online Boutique em GKE com tres cenarios de falha (erro HTTP 500 via Istio, latencia por variavel de ambiente, controle negativo sem falha); 4 modelos x 2 temperaturas x 3 cenarios x 15 repeticoes = 360 execucoes",
+   "metricas": "Taxa de sucesso (local e tipo da falha), tokens e passos de ferramenta, coeficiente de variacao (CV), taxa de falsos positivos; comparacao com acaso (~0,91%)",
+   "resultados": [
+    {
+     "texto": "Gemini 2.5 Flash com T=0,1 atingiu 71,1% de sucesso (p<0,001 contra ~0,91% do acaso); Gemini 2.0 Flash com T=0,1 teve 2,2%",
+     "pagina": 7
+    },
+    {
+     "texto": "Controle negativo: taxa de falsos positivos de 93,3% (2.0 Flash) e 100% (2.5 Flash-Lite com T=0,9)",
+     "pagina": 9
+    },
+    {
+     "texto": "Modelo menor consumiu em media 629.967 tokens; CV de 2,17 em 2.5 Flash-Lite com T=0,1, contra CV <= 0,60 do 2.5 Flash",
+     "pagina": 9
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Aplicar LLMs a analise de causa raiz traz riscos de alucinacoes, extracao imprecisa de parametros e falhas na invocacao de ferramentas.",
+    "pagina": 2,
+    "ancora": "LLMs to RCA tasks presents risks due to hallucinations, imprecise parameter"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Modelos menores tiveram economia por token anulada pelo maior volume de chamadas em ciclos redundantes (custo oculto da incompetencia), gastando mais tokens no total.",
+    "pagina": 9,
+    "ancora": "smaller models are negated by increased call volume resulting from"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Alta volatilidade operacional (CV 2,17) por falha de convergencia diagnostica em cenarios complexos; modelos de menor capacidade repetem passos mesmo com baixa temperatura.",
+    "pagina": 9,
+    "ancora": "high volatility (CV = 2.17), due to diagnostic convergence failure"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "No controle negativo, modelos de alta eficacia diagnostica nao minimizam alucinacoes, com 93,3% e 100% de falsos positivos em sistema saudavel.",
+    "pagina": 9,
+    "ancora": "diagnostic efficacy do not necessarily minimize hallucination rates,"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaca interna: VMs Spot preemptiveis do GKE podem ter introduzido variacoes transitorias de latencia, embora sem despejos observados.",
+    "pagina": 9,
+    "ancora": "the use of preemptible Spot VMs on GKE may"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaca externa: o Online Boutique e menos complexo que sistemas industriais e a injecao de falhas via Istio simplifica o diagnostico.",
+    "pagina": 10,
+    "ancora": "The Online Boutique reference application exhibits lower ar-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaca de construto: a validacao do ground truth foi feita por um unico engenheiro SRE e o criterio binario de sucesso pode subestimar diagnosticos parciais.",
+    "pagina": 10,
+    "ancora": "Additionally, the Ground Truth validation was performed"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Ameaca de conclusao: restricoes orcamentarias limitaram cada configuracao a 15 execucoes por cenario, com baixo poder estatistico.",
+    "pagina": 10,
+    "ancora": "Conclusion validity: Budgetary constraints limited each configuration to 15 runs"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Limitacoes: cenarios sinteticos de falha, apenas tres tipos de incidente e somente a familia Gemini Flash, o que pode afetar a generalizacao a producao.",
+    "pagina": 11,
+    "ancora": "Limitations of this study include the use of synthetic failure"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Avaliacao em incidentes reais de grande escala com falhas compostas, telemetria ruidosa e observabilidade parcial",
+   "Comparacao com familias adicionais de LLMs"
+  ],
+  "correcao_da_classificacao": "abordagens ['multiagente'] e imprecisa: o texto descreve um unico agente cognitivo (ReAct com SOP hierarquico, n8n) orquestrado via MCP, nao varios agentes. modelos ['Gemini 2.5 Flash'] incompleto: foram quatro variantes Gemini Flash (2.0 e 2.5, Lite e Standard). Desafios declarados vao alem de custo e alucinacao (volatilidade, ameacas a validade)."
+ }
+]

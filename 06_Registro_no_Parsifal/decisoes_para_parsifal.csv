@@ -1,0 +1,886 @@
+﻿id;status_parsifal;criterio;origem;ano;doi;titulo
+E0001;Rejected;CE-5;busca;2025;10.1109/iecon58223.2025.11221375;A Collaborative Framework Based on MLLM for Generalization Photovoltaic Fault Diagnosis
+E0002;Rejected;CE-5;busca;2026;10.1145/3801438.3802734;Interaction Design and Implementation of Digital Humans Based on Generative AI
+E0003;Accepted;;busca;2026;10.1109/iwqos70441.2026.11661026;RCAgentBench: An Agent-Oriented Benchmark for Multimodal Root Cause Analysis in Microservices
+E0004;Accepted;;busca;2026;10.1109/iccci70321.2026.11666509;LLM-NSMA: An Intelligent Monitoring and Analysis Framework for Kubernetes-Based Edge Network Services
+E0005;Accepted;;busca;2025;10.1109/wimob66857.2025.11257559;A RAG-Assisted DRL Framework for Microservices Deployment in 6G Vehicular Networks
+E0006;Accepted;;busca;2025;10.1109/esai67033.2025.11438833;A Modular Framework for Transcription, Diarization, and Language-Adaptive Summarization of Multi-Party Conversations
+E0007;Rejected;CE-5;busca;2025;10.1109/apcit65661.2025.11410864;HealNet-Auto: A Generative AI-Driven Self-Healing Framework Using Adaptive AutoML Pipelines
+E0008;Rejected;CE-4;busca;2026;10.1109/icaic67076.2026.11395813;A GenAI-Powered Cybersecurity Mesh for Real-Time Risk Detection in Digital Payments
+E0009;Rejected;CE-3;busca;2026;10.1007/978-3-032-27702-2_11;AI-Powered Log Monitoring and Automated Remediation
+E0010;Rejected;CE-5;busca;2024;10.1109/icws62655.2024.00129;LogRAG: Semi-Supervised Log-based Anomaly Detection with Retrieval-Augmented Generation
+E0011;Accepted;;busca;2026;10.1109/access.2026.3712587;A Skill-Mediated LLM Workflow for Migrating a.NET Monolith to Cloud-Deployed Microservices: A Controlled Case Study
+E0012;Accepted;;busca;2024;10.1109/wf-iot62078.2024.10811300;AI-GeneSI: Exploiting generative AI for autonomous generation of the southbound interface in the IoT
+E0013;Accepted;;busca;2026;10.1016/j.sysarc.2026.103938;Intent Engine: Natural-language Intent Translation for Intent-Driven Orchestration in the Compute Continuum
+E0014;Rejected;CE-5;busca;2026;10.1007/s10462-025-11458-6;Agentic AI systems in the age of generative models: architectures, cloud scalability, and real-world applications
+E0015;Accepted;;busca;2025;10.1109/forge66646.2025.00022;Microservices Performance Testing with Causality-enhanced Large Language Models
+E0016;Accepted;;busca;2026;10.1109/eitce70137.2026.11634314;A Retrieval-Augmented Log-Metric-Trace Twin for Backend Failure Diagnosis
+E0017;Rejected;CE-5;busca;2026;10.1109/cscwd68734.2026.11582287;KG-First, LLM-Fallback: A Hybrid Microservice for Grounded Skill Search and Explanation
+E0018;Accepted;;busca;2026;10.1109/icsa66085.2026.00030;Let LLMs Autoscale Microservices: A Quantitative Evaluation of Architectures
+E0019;Rejected;CE-4;busca;2026;10.1109/mlise70044.2026.11607564;TopoRCA-Lite: Dynamic Topology-Aware Root Cause Localization Under Limited Observability
+E0020;Accepted;;busca;2026;10.1109/icws72778.2026.00077;A Retrieval-Augmented Generation-Driven Auto-Scaling Method for Microservices in Cloud-Native Environments
+E0021;Rejected;CE-5;busca;2026;10.6688/jise.202605_42(3).0014;Using Multi-Source Integration and Information Retrieval Technology to Program Question-and-Answering Chatbots
+E0022;Accepted;;busca;2026;10.1109/icetis70504.2026.11633469;VerifyRCA: LLM-Guided but Evidence-Verified Root Cause Analysis for Microservice Backends
+E0023;Accepted;;busca;2026;10.1145/3748522.3780005;Do LLMs Agree on Microservice Decompositions? A Multi-Model Study from Textual Requirements
+E0024;Rejected;CE-5;busca;2026;10.1145/3788112.3788147;A Method for Medical Image Interpretation and Health Recommendation Generation Based on Qwen-VL and DeepSeek-V3 Large Models
+E0025;Accepted;;busca;2025;10.18653/v1/2025.emnlp-main.4;Large Language Models as Realistic Microservice Trace Generators
+E0026;Rejected;CE-5;busca;2026;10.1007/978-981-92-0232-4_26;A Unified Framework for Intelligent Data Supervision and Lineage Analysis in Enterprise Systems Under AI-Driven Smart Operations
+E0027;Rejected;CE-4;busca;2026;10.1109/icaiset66439.2026.11541301;Agentic AI-Driven Workflow Orchestration in Loan Trading Platforms: A Microservices and Hybrid Cloud Architecture Perspective
+E0028;Accepted;;busca;2025;10.1145/3704268.3748679;The Di2Win Document Intelligence Platform
+E0029;Rejected;CE-5;busca;2025;10.1109/isci65687.2025.11166932;A Framework for Gen AI Adoption for Enterprises Leveraging Enterprise Architecture Patterns
+E0030;Rejected;CE-5;busca;2026;10.1007/978-3-032-24513-7_19;ValidoAI Tax Regulation Search Module for Legal-Tax Orientation by Using GPT-Based Natural Language Models for Financial Analysis
+E0031;Accepted;;busca;2026;10.1007/s40747-026-02249-9;AI-native cloud-edge orchestration for 6G metaverse networks: an LLM-guided multi-agent DRL approach
+E0032;Accepted;;busca;2026;10.1109/tsc.2026.3707982;ORACL: Optimized Reasoning for Autoscaling via Chain of Thought with LLMs for Microservices
+E0033;Rejected;CE-5;busca;2026;10.1109/icsft66733.2026.11506666;AI-Powered Finance Management Platform
+E0034;Accepted;;busca;2026;10.1109/icsa66085.2026.00033;LLMs for Architectural Refactoring: An Exploratory Study on Monoliths to Microservices
+E0035;Rejected;CE-2;busca;2026;10.1007/978-3-032-02049-9_10;SysResolve: Study on In-Context LLM Generation of Resolution Scripts
+E0036;Rejected;CE-5;busca;2025;10.5220/0013206000003932;Use of Search Tools in Software Development: A Study of Microservice-Based Team Projects
+E0037;Rejected;CE-5;busca;2026;10.1109/cits70307.2026.11637301;AI-Augmented Pipeline Architecture for Continuous Integration and Continuous Deployment
+E0038;Rejected;CE-5;busca;2026;10.3390/app16147197;Software Architecture for a Transparency Assessment Platform in E-Government Systems
+E0039;Rejected;CE-5;busca;2026;10.1109/gseact68539.2026.11620515;WanderSphere: A Human-Centric Generative AI Framework for Intelligent and Context-Aware Travel Planning
+E0040;Rejected;CE-3;busca;2026;10.1109/noms69089.2026.11668325;Learning to Orchestrate: AI and Digital Twin Approaches for the Compute Continuum
+E0041;Rejected;CE-4;busca;2025;10.1145/3755881.3755916;MicroGuard:Non-Intrusive Dynamic Analysis for Inter-Service Access Control of Microservices
+E0042;Accepted;;busca;2025;10.1109/ispds67367.2025.11391017;Explainable Anomaly Detection in Cloud-Native Systems via RAG-Enhanced Vector Retrieval
+E0043;Accepted;;busca;2026;10.1109/icws72778.2026.00057;STAR: A Stage-Attributed Triage and Repair Framework for RCA Agents in Microservices
+E0044;Accepted;;busca;2025;10.1109/trustcom66490.2025.00027;End-to-End Security Policy Automation with Multi-LLM Agents in Cloud-Native Systems
+E0045;Accepted;;busca;2026;10.1007/s10994-026-07038-6;LLM-Driven Compliance Checking for Natural-Language Policies over Data Product Descriptors
+E0046;Accepted;;busca;2026;10.1109/eibdct69742.2026.11566729;CausalRCA: Causal Graph-Augmented Retrieval for Root Cause Analysis in Microservice Systems
+E0047;Rejected;CE-5;busca;2025;10.18653/v1/2025.emnlp-industry.127;CLARITY: Clinical Assistant for Routing, Inference, and Triage
+E0048;Rejected;CE-5;busca;2024;;Development of an Intelligent Search Engine using GPT model for GrantsForScience platform
+E0049;Accepted;;busca;2026;10.1109/icc59461.2026.11587392;Harnessing LLMs with Graph Representation Learning for Anomaly Detection in Microservices
+E0050;Accepted;;busca;2025;10.1109/ase63991.2025.00267;TrioXpert: An Automated Incident Management Framework for Microservice System
+E0051;Rejected;CE-5;busca;2025;10.1109/cascon66301.2025.00103;A Hybrid XAI Pipeline for Multimodal Video Understanding: From Transformers to LLMS
+E0052;Rejected;CE-2;busca;2024;10.1016/j.future.2024.07.029;ChatOps for microservice systems: A low-code approach using service composition and large language models
+E0053;Rejected;CE-2;busca;2026;10.1007/978-3-032-28160-9_11;An Exploratory Study of Strategic Domain-Driven Design with Large Language Models
+E0054;Rejected;CE-2;busca;2025;10.1007/978-3-031-87778-0_42;A Hybrid Microservices Architecture for Smart Glasses: Integrating Cloud-Based LLMs, Containerized Services, and On-Device Functionalities
+E0055;Rejected;CE-4;busca;2021;10.1109/bigdataservice52369.2021.00015;HTIE: A Hierarchical Task Identification Framework for E-mails
+E0056;Rejected;CE-5;busca;2025;10.1109/iotaai66837.2025.11213031;AMR and AGV Robotics Integrated with AI for Enhanced Textile Manufacturing Efficiency
+E0057;Accepted;;busca;2025;10.1109/cloudcom67567.2025.11331438;SmartIntent: A Serverless LLM -Oriented Architecture for Intent-Driven Building Automation
+E0058;Accepted;;busca;2026;10.1109/eei70303.2026.11640489;Fuzzing Microservice Resilience under Uncertainty with LLM-Guided Scenario Generation
+E0059;Accepted;;busca;2025;10.1109/qmtisit67022.2025.11468797;Operational Testing and Error Budget Management in the Architecture for Large Language Models Integrated Systems
+E0060;Rejected;CE-5;busca;2026;10.1109/tccn.2026.3696248;Cognitive GenAI-as-a-Service Orchestration in Edge Networks: A Value-Adaptive Multi-Agent Learning Framework
+E0061;Rejected;CE-4;busca;2025;10.3390/info16110959;GSTGPT: A GPT-Based Framework for Multi-Source Data Anomaly Detection
+E0062;Rejected;CE-4;busca;2026;10.1109/icsft66733.2026.11507014;SANJEEVA.AI: An AI-Powered Multi-Platform Healthcare Management System for Clinical Decision Support and Patient Care
+E0063;Rejected;CE-6;busca;2025;10.1109/sbac-padw69789.2025.00021;Leveraging Large Language Models for Anomaly Detection in Microservices Architectures
+E0064;Rejected;CE-5;busca;2026;10.1145/3770855.3817515;TS-Arena - A Live Forecast Pre-Registration Platform
+E0065;Rejected;CE-5;busca;2025;10.1109/rcsm67767.2025.11507246;LangChain Orchestrated Ecosystem for Token-Aware LLM Routing, Hybrid Semantic Retrieval and Explainable Conversational Automation with Dynamic Data Handling
+E0066;Rejected;CE-5;busca;2025;10.1016/j.procs.2025.10.187;Governance-as-Code: Managing Agentic AI with a Distributed Dual Proxy Gateway
+E0067;Accepted;;busca;2026;10.1109/icccbda69573.2026.11676559;Supporting Root Cause Analysis Decision in Cloud Microservices Using Hybrid Ai Techniques
+E0068;Rejected;CE-5;busca;2025;10.1109/iceee67194.2025.11261908;A Modular LLM-Backed Framework for Adaptive Linux Proficiency Assessment
+E0069;Rejected;CE-2;busca;2026;10.1007/978-981-95-7289-2_14;Zero-Touch GenAI Coach: Self-healing SDLC Pipelines for FinTech Micro-services
+E0070;Rejected;CE-5;busca;2025;10.1145/3745238.3745267;Research on Lightweight Compression Algorithms and Deployment Optimization for Large Language Models on Mobile Terminals
+E0071;Rejected;CE-2;busca;2025;10.1007/978-3-031-72578-4_8;A Service-Based Pipeline for Complex Linguistic Tasks Adopting LLMs and Knowledge Graphs
+E0072;Rejected;CE-4;busca;2025;10.1007/978-3-031-84093-7_6;Microservice-Based Distributed Application for Unifying Social Networks
+E0073;Rejected;CE-5;busca;2026;10.1109/icccs69761.2026.11613416;Design of UMDAF: A Universal Multi-Source Data Acquisition and Feature Extraction Framework for Power Systems
+E0074;Accepted;;busca;2025;10.1109/i-smac65734.2025.11597822;Semantic-Structural Microservices Decomposition: Unifying Graph Neural Networks and Large Language Models for Multi-Objective Software Architecture Transformation
+E0075;Accepted;;busca;2026;10.1145/3797161.3797213;Integrating Large Language Models with Cloud-Native Observability for Automated Root Cause Analysis and Remediation
+E0076;Accepted;;busca;2025;10.1109/airc64931.2025.11077484;Scaling LLM Inference Architectures: A Performance Analysis for Chatbot Applications
+E0077;Rejected;CE-5;busca;2025;;Recommendation System of Client-Requested Projects in the Swedish Consultancy Market with LLMs
+E0078;Rejected;CE-5;busca;2021;10.1186/s13677-020-00218-2;Cloud-based intelligent self-diagnosis and department recommendation service using Chinese medical BERT
+E0079;Rejected;CE-4;busca;2024;10.1145/3589334.3645442;MULAN: Multi-modal Causal Structure Learning and Root Cause Analysis for Microservice Systems
+E0080;Rejected;CE-5;busca;2025;10.1109/smartiot66867.2025.00035;Securing Agentic AI in IoT Systems
+E0081;Accepted;;busca;2026;10.1109/isdfs69419.2026.11458944;Integrating Generative AI Into Retail Checkout Systems: A Case Study in Cloud and Application Integration
+E0082;Rejected;CE-3;busca;2026;10.1145/3788550.3794865;Dynamic Agent Generation for Self-Adaptive Root Cause Analysis
+E0083;Rejected;CE-2;busca;2026;10.18293/seke2026-081;SAMSARA: Architecture-aware LLM-Agentic Vulnerability Detection for Microservices
+E0084;Accepted;;busca;2026;10.1109/tii.2025.3637313;PV-MLLM: A Generalized Intelligent Framework for Zero-Shot Photovoltaic Fault Diagnosis
+E0085;Rejected;CE-5;busca;2026;10.1145/3803437.3806089;A Holistic Risk Calculus for Microservice Systems using Multi-Source Signal Fusion
+E0086;Rejected;CE-5;busca;2026;10.1109/icecet65726.2026.11632916;A Phase-Aware Reliability and Observability Framework for Enterprise Ingestion-To-Publish Data Pipelines
+E0087;Accepted;;busca;2024;10.1109/icaiqsa64000.2024.10882424;Decentralized Generative AI Model Deployment Using Microservices
+E0088;Accepted;;busca;2025;10.1109/icsa-c65153.2025.00030;Automated Microservice Pattern Instance Detection Using Infrastructure-as-Code Artifacts and Large Language Models
+E0089;Rejected;CE-3;busca;2026;10.1109/icmcsi67283.2026.11412536;Cloud-Native AI and Generative AI on AWS: A Systematic Review and a Proposed Unified Model
+E0090;Rejected;CE-4;busca;2026;10.1007/978-981-95-5012-8_13;Adaptive Modality Compensation via Bi-Mamba Dual-Stream Learning for Microservice Failure Diagnosis Under Incomplete Multimodal Data
+E0091;Accepted;;busca;2026;;Design of a Unified Microservice Architecture for AI-based Financial Systems Using XAI and RAG
+E0092;Accepted;;busca;2024;10.1109/ic3i61595.2024.10829232;Automated Testing and Deployment Strategies for Quantum Algorithms
+E0093;Accepted;;busca;2026;10.1145/3786583.3786853;Agentic Memory Enhanced Recursive Reasoning for Root Cause Localization in Microservices
+E0094;Accepted;;busca;2025;10.1109/icesc65114.2025.11212528;Autonomous Recovery and Monitoring in AI Workflows with Generative AI
+E0095;Rejected;CE-2;busca;2024;10.1007/978-3-031-75010-6_23;Enhancing API Security Testing Against BOLA and Authentication Vulnerabilities Through an LLM-Enhanced Framework
+E0096;Accepted;;busca;2025;10.1109/access.2025.3628665;Aligning DevOps and Microservice Architecture: Empirical Mapping, Taxonomy, and RAG-Based Decision Support
+E0097;Rejected;CE-4;busca;2022;;Design principles of an open-source language modeling microservice package for AAC text-entry applications
+E0098;Rejected;CE-4;busca;2027;10.1007/978-3-032-30699-9_2;Genetic Programming for Self-adaptive Auto-scaling of Microservices
+E0099;Rejected;CE-5;busca;2025;10.1109/wintechcon66724.2025.11429706;Financial Info AI Agent: Building a High-Accuracy Agentic Workflow for Investor Relations Analytics
+E0100;Rejected;CE-4;busca;2025;10.1109/aiia68273.2025.11383697;GeoAI-Platform: A Web-Based Microservice Architecture for Democratizing Geospatial Intelligence
+E0101;Rejected;CE-5;busca;2025;10.1109/fllm67465.2025.11391007;AI Augmented CI/CD Pipelines: From Code Commit to Production with Autonomous Decisions
+E0102;Accepted;;busca;2025;10.1109/fllm67465.2025.11391105;KAG: A Scalable Knowledge-Augmented Generation System for Educational Content Management
+E0103;Rejected;CE-3;busca;2026;10.1109/icirca69024.2026.11570324;A Survey on Multi-Agent LLM Frameworks with Semantic Memory Integration and Dynamic DAG Orchestration
+E0104;Accepted;;busca;2025;10.1109/icecmsn68058.2025.11382615;MedQuery: A Comprehensive AI-Powered Healthcare Platform with Multi-Model Medical Consultation and Integrated Patient Management
+E0105;Accepted;;busca;2025;10.1109/iccsie65832.2025.00113;Application of Generative AI in Predictive Analysis of Urban Energy Distribution and Traffic Congestion in Smart Cities
+E0106;Rejected;CE-2;busca;2025;10.1109/iceace67491.2025.11439516;Design of an Intelligent Interpretation System for Museum Artifacts Based on Aigc (Generative Ai)
+E0107;Rejected;CE-5;busca;2025;10.1109/metroxraine66377.2025.11340415;AI-Driven Multi-Agent Systems for Automated Regulatory Analysis of Crypto Projects
+E0108;Accepted;;busca;2025;10.1109/asew67777.2025.00013;Microservices Identification Using LLM
+E0109;Accepted;;busca;2026;10.1109/sose71128.2026.00014;Automated Generation of Microservice Authorization Tests Using Large Language Models
+E0110;Accepted;;busca;2025;10.3390/educsci15091125;AccessiLearnAI: An Accessibility-First, AI-Powered E-Learning Platform for Inclusive Education
+E0111;Rejected;CE-5;busca;2025;10.1145/3729265;DR.FIX: Automatically Fixing Data Races at Industry Scale
+E0112;Accepted;;busca;2023;10.3390/ijgi12100434;ExhibitXplorer: Enabling Personalized Content Delivery in Museums Using Contextual Geofencing and Artificial Intelligence
+E0113;Rejected;CE-4;busca;2025;10.1109/cloud-summit64795.2025.00033;Agentic AI for Microservices: Autonomous Optimization of High-Volume Financial Transactions in Cloud Native Environments
+E0114;Rejected;CE-5;busca;2025;;MYCAMPANIA.TRAVEL: Leveraging Generative AI to Enhance Digital Travel Experiences
+E0115;Rejected;CE-4;busca;2024;10.3390/ai5030055;ZTCloudGuard: Zero Trust Context-Aware Access Management Framework to Avoid Medical Errors in the Era of Generative AI and Cloud-Based Health Information Ecosystems
+E0116;Rejected;CE-5;busca;2026;10.1109/mpcon69668.2026.11508237;CAP: AI-Augmented Curriculum-Aware Platform for Code Evaluation
+E0117;Rejected;CE-5;busca;2025;10.1109/tirved67702.2025.11367200;Textual Road Sign Interpretation Using Large Language Models
+E0118;Rejected;CE-5;busca;2026;10.1145/3765611.3815066;A Modular Digital Twin Framework for Waste Heat Recovery and Workload Orchestration in Data Centres
+E0119;Rejected;CE-5;busca;2026;10.1145/3777911.3800637;Beyond Microservices: Testing Web-Scale RCA Methods on GPU-Driven LLM Workloads
+E0120;Accepted;;busca;2026;10.1109/tsc.2026.3679374;LEMON: LLM-Enabled Monitoring for Microservices Orchestration
+E0121;Rejected;CE-4;busca;2026;10.1109/dsn-s70715.2026.00023;Decentralized Root Cause Analysis for Cloud-Native Microservices - Experience with Distributed PageRank in Production
+E0122;Accepted;;busca;2026;10.1145/3803437.3805206;E2E-REME: Towards End-to-End Microservices Auto-Remediation via Experience-Simulation Reinforcement Fine-Tuning
+E0123;Accepted;;busca;2025;10.23919/cnsm67658.2025.11297544;Digital Twin and LLM Assisted Online Diagnosis in Microservices Based Enterprise Systems
+E0124;Accepted;;busca;2026;10.32604/cmc.2026.077908;Graph-Augmented Multi-Agent Robust Root Cause Analysis in AIOps
+E0125;Accepted;;busca;2025;10.1109/aixse64906.2025.00012;JAVELIN: Java-based Architecture using LangChain4j and Intelligent metadata for Automated Log Analysis and Cybersecurity
+E0126;Rejected;CE-2;busca;2026;10.1007/978-3-032-19865-5_17;MARCADE: A Framework for Architecting Resilient and Intelligent Cloud-Native Applications
+E0127;Accepted;;busca;2026;10.1016/j.rineng.2026.110491;Trustworthy root cause analysis for distributed systems via neurosymbolic fusion
+E0128;Rejected;CE-5;busca;2025;10.1109/ojcs.2025.3576725;VoiceTalk: A No-Code Approach for Creating Voice-Controlled Smart Home Applications
+E0129;Rejected;CE-5;busca;2026;10.1109/sist61674.2026.11595985;Aqyl Jol: An AI-Based System for Urban Traffic Management and Municipal Fleet Coordination
+E0130;Accepted;;busca;2026;10.1109/noms69089.2026.11668309;Demo: Intent-Driven Conversational Root Cause Analysis in Kubernetes Using LLMs and Dependency Graphs
+E0131;Accepted;;busca;2025;10.1109/access.2025.3531380;Addressing Technical Challenges in Large Language Model-Driven Educational Software System
+E0132;Rejected;CE-2;busca;2026;10.1016/j.jnca.2026.104567;A unified framework for cognition-driven security policy generation in cloud-native environments
+E0133;Rejected;CE-5;busca;2026;10.1145/3813822.3813855;SAGA: Detecting Business Logic Flaws by Aligning Documentation and Codebase
+E0134;Rejected;CE-2;busca;2024;10.5626/jcse.2024.18.2.125;Academic Query Assistant: Integrating LLM API into an Academic Assistant Using a Microservices Architecture
+E0135;Rejected;CE-3;busca;2025;10.1007/978-3-031-90174-4;Artificial Intelligence-Empowered Bio-medical Applications: Challenges, Solutions and Development Guidelines
+E0136;Rejected;CE-5;busca;2024;10.1117/12.3033025;Chinese complaint text classification method based on pre-trained language model
+E0137;Rejected;CE-5;busca;2024;10.1007/978-3-031-70242-6_35;A Multilingual NLP Framework for Offshore Installations
+E0138;Accepted;;busca;2026;10.1109/tsc.2026.3700604;AgenticOTA: An Agentic AI Pipeline for Context-Aware Over-the-Air Update Deployments in Connected Autonomous Vehicles
+E0139;Accepted;;busca;2026;10.1109/comsnets67989.2026.11418075;Real-Time Topology-Aware Log-Metric Correlation for LLM-based Root Cause Analysis in Distributed Systems
+E0140;Rejected;CE-5;busca;2025;10.1109/csitss67709.2025.11294866;Scaling Multi-MCP AI Agents Beyond Context Limits
+E0141;Accepted;;busca;2025;10.1109/sose67019.2025.00034;Graph-Based LLM Prompting for Scalable Microservice API Testing
+E0142;Accepted;;busca;2025;10.1109/slaai-icai68534.2025.11318459;GoalCoin: AI-Driven Personal Budget Manager
+E0143;Rejected;CE-5;busca;2026;10.3390/make8010011;A Multimodal Phishing Website Detection System Using Explainable Artificial Intelligence Technologies
+E0144;Accepted;;busca;2025;10.1109/iccai66501.2025.00020;Research on the Application of Large Language Models with Modular Knowledge Enhancement in Automated Project Proposal Generation
+E0145;Accepted;;busca;2026;10.1109/icc59461.2026.11587692;Modular Foundation Model Inference at the Edge: Network-Aware Microservice Optimization
+E0146;Rejected;CE-3;busca;2025;10.1109/cascon66301.2025.00107;Towards Scenario-Driven Reference Architecture for Integrating Microservices and LLM-Based Multi-Agent Systems
+E0147;Accepted;;busca;2024;10.1109/dessert65323.2024.11122242;Extracting REST API Endpoints from Microservices Using LLM Agents
+E0148;Accepted;;busca;2026;10.1109/icsa66085.2026.00010;Can an LLM Detect Instances of Microservice Infrastructure Patterns?
+E0149;Rejected;CE-5;busca;2026;10.1109/ccgrid68966.2026.00080;InverseTune: Inverse Synthetic Fine-Tuning for Reliable Structured Output in Small Language Models
+E0150;Rejected;CE-5;busca;2025;;AI-based Intelligent System for Applied problems: Model Generation Web Application Architecture
+E0151;Accepted;;busca;2026;10.1109/sp63933.2026.00121;Detecting Privilege Escalation in Polyglot Microservices via Agentic Program Analysis
+E0152;Rejected;CE-3;busca;2025;10.1109/icws67624.2025.00072;Generative AI-Based Adaptation in Microservices Architectures: A Systematic Mapping Study
+E0153;Accepted;;busca;2025;10.1109/icac69156.2025.11361440;Agile User Story Builder: Transform Real-Time User Requirement Conversations into Well-Structured Agile User Stories
+E0154;Accepted;;busca;2026;10.1145/3777911.3801108;Representation-Aware Root Cause Analysis with Large Language Models (Position Paper)
+E0155;Accepted;;busca;2026;10.1109/icsa-c68850.2026.00074;An Empirical Analysis of LLM-Driven Refactoring for Microservices
+E0156;Accepted;;busca;2026;10.1109/jcc72984.2026.00052;Context-RCA: A Context-Controlled Multi-Agent Framework for Root Cause Analysis in Microservice Systems
+E0157;Rejected;CE-5;busca;2025;10.1145/3701716.3715194;POTS - A Polyparadigmatic Ontology Term Search with Fine-Grained Context Steering using Hyper-Level Vector Spaces
+E0158;Rejected;CE-2;busca;2026;10.1016/j.asoc.2025.114028;LLM-centric collaborative computing framework: Leveraging industry specified knowledge for open-set visual recognition
+E0159;Rejected;CE-5;busca;2026;10.1109/icmlas67792.2026.11483773;Pakka Play: A Unified Hyper-Local Sports Ecosystem for Digital Identity, Real-Time Analytics, and Grassroots Talent Empowerment
+E0160;Rejected;CE-2;busca;2027;10.1007/978-3-032-32476-4_46;Orchestrating AI Microservices for Adaptive Fraud Detection and Compliance in Modern Financial Systems
+E0161;Rejected;CE-5;busca;2026;10.1109/icaic67076.2026.11395752;A Self-Adaptive Red Teaming Framework for Vulnerability Profiling with Dynamic Attack Graphs and Retrieval Augumented Generation
+E0162;Rejected;CE-5;busca;2025;10.1109/cste64638.2025.11091904;Intelligent Examination System Driven by Large Language Models
+E0163;Rejected;CE-4;busca;2025;10.1145/3717383.3717396;Domain Aligned Microservices Decomposition
+E0164;Rejected;CE-5;busca;2026;10.1109/haxd70072.2026.11621018;Integrating Large Language Models into Hypertension Care: Architecture and Prompt Tuning Evaluation
+E0165;Rejected;CE-5;busca;2026;10.1109/ecis69634.2026.11604365;A Lifecycle-Oriented Security Gateway for Generative AI Applications: Architecture, Evaluation, and Industrial Deployment
+E0166;Rejected;CE-5;busca;2023;10.18420/btw2023-60;Towards a User-Empowering Architecture for Trustability Analytics
+E0167;Rejected;CE-5;busca;2026;10.1145/3774748.3795873;Green Architectural Reconstruction: Bridging the Gap between Code Efficiency and Sustainable Design
+E0168;Rejected;CE-5;busca;2026;10.1007/s11280-026-01403-0;OntoSage: Intelligent Human-Building Smartbot for Semantic Smart Building Question Answering
+E0169;Rejected;CE-5;busca;2024;10.1163/24523666-bja10037;Low-code and ai-augmented Code for an Archaeological Database: Arkas 2.0
+E0170;Accepted;;busca;2026;10.1109/csecs69124.2026.11541580;Multi-Agent AI-Assisted Design and Validation of Complex Microservices Architectures: An Empirical Study
+E0171;Rejected;CE-5;busca;2026;10.1007/978-3-032-03740-4_31;Pronunciation Generation and Correction Using GAN and GPT-4o
+E0172;Rejected;CE-5;busca;2026;10.1016/j.infsof.2026.108179;On the effectiveness of large language models in predicting new method names after code modifications
+E0173;Rejected;CE-4;busca;2026;10.1109/iciice69672.2026.11565428;BridgeAgent: A Graph-Aware Mediation Framework for Connecting Agentic AI to Legacy Enterprise Systems via Adaptive API Translation
+E0174;Rejected;CE-5;busca;2025;10.1109/icca66035.2025.11431093;Model Context Protocol Business Analyst (MCP-BA): A Governed and Explainable Framework for Enterprise Analytics : erationalizing Identity-Aware Reasoning and Context-Driven Decision Intelligence in Enterprise AI
+E0175;Accepted;;busca;2025;10.1109/access.2025.3565220;Anomaly Detection and Root Cause Analysis in Cloud-Native Environments Using Large Language Models and Bayesian Networks
+E0176;Accepted;;busca;2026;10.1109/mlise70044.2026.11607508;Evidence-Verified Root Cause Localization for Microservice Incidents under Tool and Telemetry Noise
+E0177;Rejected;CE-3;busca;2025;10.55056/jec.1000;Edge intelligence unleashed: a survey on deploying large language models in resource-constrained environments
+E0178;Accepted;;busca;2025;10.1109/ijcnn64981.2025.11228064;SAMPLE: Spatiotemporal-Aware Microservice Pre-deployment with LLMs for Edge Computing
+E0179;Rejected;CE-2;busca;2026;10.1117/12.3110757;An industrial intelligent scheduling method and system based on agent clusters
+E0180;Rejected;CE-5;busca;2019;10.1109/sose.2019.00018;Viewpoint-specific model-driven microservice development with interlinked modeling languages
+E0181;Accepted;;busca;2026;10.51483/ijaiml.6.1.2026.150-167;An AI-Assisted Approach for Microservice Identification in Service-Oriented Architectures Using Large Language Models
+E0182;Accepted;;busca;2025;10.1145/3696630.3728545;TestGPT-Server: Automatically Testing Microservices with Large Language Models at ByteDance
+E0183;Rejected;CE-5;busca;2025;10.1109/icsa65012.2025.00013;LLMs for Generation of Architectural Components: An Exploratory Empirical Study in the Serverless World
+E0184;Rejected;CE-5;busca;2026;10.1007/978-981-95-1361-1_7;Development of a Virtual Travel Assistant Using the GPT Model
+E0185;Rejected;CE-5;busca;2025;10.1145/3773365.3773367;Research on Key Technologies of Intelligent Review Based on Large Language Model Business Scenarios
+E0186;Accepted;;busca;2025;10.1109/smartiot66867.2025.00026;MicroIntent: Intent-Based Placement Strategy for Microservice Application in the Compute Continuum Using LLMs
+E0187;Rejected;CE-5;busca;2025;10.1109/iceei68459.2025.11330764;Intelligent Clinical Dialogue Assistant: Enhancing Doctor-Patient Anamnesis Through LLM-Powered Real-Time Symptom Analysis
+E0188;Rejected;CE-5;busca;2026;10.1109/csnt69054.2026.11502365;CODEX: An AI-Augmented, Curriculum-Aware Platform for Code Evaluation and Academic Integrity in Programming Education
+E0189;Rejected;CE-5;busca;2024;10.1007/978-3-031-65392-6_32;FairHire: A Fair and Automated Candidate Screening System
+E0190;Rejected;CE-4;busca;2026;10.23940/ijpe.26.05.p6.288296;Strategic Management of Hybrid Retrieval-Augmented Microservices for Long-Horizon Cloud Machine Learning
+E0191;Rejected;CE-5;busca;2026;10.1109/southeastcon63549.2026.11476615;Accelerating the Cloud: A Taxonomy of SmartNIC and DPU Architectures for High-Performance Generative AI Workloads
+E0192;Rejected;CE-5;busca;2025;10.1109/iccds64403.2025.11209189;Real Time Stock Data Extraction, Sentiment Analysis, Summarization and Prediction
+E0193;Accepted;;busca;2024;10.1109/csit65290.2024.10982613;Cloud-Based System for Source Code Analysis of Microservices with LLM Agents
+E0194;Rejected;CE-5;busca;2026;;Beyond Checklists: Automated Legal Compliance Check in Regulatory Sandboxes
+E0195;Rejected;CE-4;busca;2024;10.1007/978-3-031-70797-1_2;Case Study: Applying Automated Optimization Tooling to Microservice Environments that Scale Safely at Ancestry.com and the Learnings
+E0196;Rejected;CE-2;busca;2026;10.1007/978-981-95-4088-4_26;Enhancing Edge Microservice Deployment Efficiency with an LLM-Empowered Multi-agent Framework
+E0197;Rejected;CE-5;busca;2024;10.1145/3626232.3658635;Security Policy Generation and Verification through Large Language Models: A proposal
+E0198;Rejected;CE-5;busca;2026;10.1007/s10586-026-05947-8;Bridging the paradigm debate: automating functional and procedural paradigm translation with lightweight open-source LLMs
+E0199;Rejected;CE-5;busca;2025;10.1109/csr64739.2025.11130174;C-Shield: A Holistic Solution for Secure End-to-End Kubernetes Multi-Cluster Management and Online Threat Mitigation using LLMs
+E0200;Rejected;CE-5;busca;2026;10.14569/ijacsa.2026.0170449;An Interoperable Multi-Agent Architecture for Personalized Smart Learning Using Generative AI and Learning Analytics
+E0201;Accepted;;busca;2023;10.1145/3578245.3585032;Enhancing the Configuration Tuning Pipeline of Large-Scale Distributed Applications Using Large Language Models (Idea Paper)
+E0202;Accepted;;busca;2025;10.1109/qrs65678.2025.00018;Beyond Decomposition: A LLM-Powered Automated Approach to Refactoring Monoliths Into Microservices
+E0203;Rejected;CE-5;busca;2025;10.1109/nfv-sdn66355.2025.11349419;Zero-Touch Coding for Conversational MLOPs
+E0204;Rejected;CE-5;busca;2026;10.1145/3803437.3805578;Rethinking Performance Debugging: From Optimization to Collaborative Reasoning
+E0205;Rejected;CE-5;busca;2026;10.3390/computers15070412;LLM-Guided Graph Structure Learning for Alert Convergence in AIOps
+E0206;Rejected;CE-5;busca;2025;10.1109/fie63693.2025.11328241;WIP: Context-Aware AI in Learning Management Systems for Computer Science Courses
+E0207;Accepted;;busca;2025;10.1109/ciccs66437.2025.11280266;Scalable Retrieval-Augmented Generation (RAG) with Kubernetes for Enhanced Document Intelligence
+E0208;Rejected;CE-5;busca;2026;;TRI-IVIS for Genome Knowledge Related to SNP Analyses
+E0209;Rejected;CE-3;busca;2026;10.1016/j.jss.2026.112786;Microservice logs analysis employing AI: A systematic literature review
+E0210;Rejected;CE-2;busca;2024;10.1007/978-3-031-50590-4_10;Generation of Microservice Names from Functional Requirements: An Automated Approach
+E0211;Rejected;CE-5;busca;2026;10.1109/icmisi69868.2026.11584228;Benchmarking Machine Learning and Generative AI Paradigms for Automated Test Case Design From Industrial Requirements
+E0212;Accepted;;busca;2025;10.1109/cascon66301.2025.00069;Can AI Build Systems? an Exploratory Study on Generating Software Architecture With LLMS
+E0213;Rejected;CE-5;busca;2026;10.12142/ztecom.202601009;Enhancing Code Quality with LLM in Software Static Analysis
+E0214;Rejected;CE-5;busca;2024;10.17770/etr2024vol2.8060;Rapid Development of Chatbot for Tourism Promotion in Latgale
+E0215;Rejected;CE-5;busca;2025;10.1109/compsac65507.2025.00238;Making Smart Contracts Easier To Understand
+E0216;Accepted;;busca;2025;10.1109/icnp65844.2025.11192362;Demo: Conversational AI Agent for ML Infrastructure Monitoring and Analysis
+E0217;Accepted;;busca;2025;10.1109/ic-nidc67200.2025.11390523;Log-Augmented Time-LLM for Resources Prediction in Microservices Architecture
+E0218;Accepted;;busca;2026;10.1109/cisce69494.2026.11504885;Root Cause Analysis Method Based on Large Language Models with Anchor-Guided Hierarchical Fusion
+E0219;Rejected;CE-5;busca;2026;10.14569/ijacsa.2026.0170685;Security from Design, Bridging Model-Driven Architecture and DevSecOps Using Zynerator
+E0220;Rejected;CE-5;busca;2025;10.1109/icdici66477.2025.11135202;DataOps Meets LLMOps: Automating Cloud-Based AI Workflows from Data Ingestion to Prompt Optimization
+E0221;Accepted;;busca;2025;10.1109/cain66642.2025.00010;Designing and Implementing LLM Guardrails Components in Production Environments
+E0222;Accepted;;busca;2026;10.1109/gaiis69281.2026.11519347;PRISM: Pipeline for Root-cause Investigation via Specialized Multi-agents
+E0223;Accepted;;busca;2023;10.1109/acsos-c58168.2023.00025;Leveraging Large Language Models for Auto-remediation in Microservices Architecture
+E0224;Accepted;;busca;2025;10.19153/cleiej.28.3.6;Exploring Alternative Microservice Decompositions using Data-driven Techniques and LLMs
+E0225;Accepted;;busca;2026;10.1109/tdsc.2026.3706572;Toward In-Depth Root Cause Localization for Microservices With Multi-Agent Recursion-of-Thought
+E0226;Rejected;CE-4;busca;2026;10.1109/aiei69164.2026.11497887;Intelligent Risk-Aware Release Governance Using Agentic AI in Cloud-Native P&C Insurance Ecosystems
+E0227;Rejected;CE-5;busca;2025;10.1109/iwqos65803.2025.11143291;MetaPipe: Incremental Deployment of Containerized AI Microservices for Edge Clouds
+E0228;Accepted;;busca;2026;10.1145/3803437.3805255;Leveraging LLMs for Alert Summarization and Mitigation Plan Generation
+E0229;Rejected;CE-5;busca;2025;10.23919/softcom66362.2025.11197343;Embodied Multimodal Chatbot for Mental Health Support in Web-Based 3D Environments
+E0230;Rejected;CE-5;busca;2026;10.1109/iatmsi68868.2026.11465274;Com-Analyzer: A Multi-Modal Artificial Intelligence Framework for Personalized Interview Skill Assessment
+E0231;Rejected;CE-5;busca;2025;;Automatic positioning of AI microservices on NextG networks to support interactive holograms
+E0232;Rejected;CE-5;busca;2025;10.1109/ubmk67458.2025.11207027;AI-Assisted Medical Image Analysis and Healthcare System Integration
+E0233;Accepted;;busca;2026;10.1145/3802607.3802630;System for Omni-modal AI No-code Generation Technology-Driven Library Personalized Services
+E0234;Accepted;;busca;2026;10.1109/icbase70763.2026.11619406;An LLM-Augmented Predictive Auto-Scaling Framework for Latency-Sensitive Microservice Backends
+E0235;Rejected;CE-5;busca;2026;10.17586/2226-1494-2026-26-4-851-859;"Real-time NLP moderation on XMPP with GPU-accelerated inference and adaptive batching; [Модерация NLP в реальном времени в XMPP с GPU-ускоренным инференсом и адаптивным батчингом]"
+E0236;Accepted;;busca;2026;10.1109/icdsbs69077.2026.11634895;LogNexus: Autonomous Log Analytics Engine for Cloud-Native Distributed Systems
+E0237;Rejected;CE-5;busca;2026;10.1109/iciet69664.2026.11561679;Design of a Scalable AI-powered Tutoring System with Adaptive, Error-aware Prompting Built on Automated Programming Assessment
+E0238;Rejected;CE-5;busca;2026;10.1109/icieam69213.2026.11549843;An Information Platform for English Language Acquisition in the IT Domain Utilizing Large Language Models
+E0239;Accepted;;busca;2025;10.1109/icoct64433.2025.11118674;Composable AI Workflows with LLMOps: Automating Data-Driven Decisions in Event-Heavy Applications
+E0240;Accepted;;busca;2026;10.1007/s10664-025-10732-z;MonoEmbed: Enhancing LLM representations for monolith to microservices decomposition through contrastive learning
+E0241;Rejected;CE-4;busca;2024;10.1145/3643991.3644916;MicroRec: Leveraging Large Language Models for Microservice Recommendation
+E0242;Rejected;CE-5;busca;2026;10.1109/rmkmate69073.2026.11518930;Care++: A Deep Learning-Driven Unified Patient Health Record and Intelligent Clinical Decision Support System
+E0243;Accepted;;busca;2024;10.1109/niles63360.2024.10753165;An Innovated Microservices Identification Approach Based on Database and Source Code Analysis
+E0244;Accepted;;busca;2026;10.1109/ms.2026.3668669;From User Stories to Architectures: Using LLM-powered Agents to Design and Improve Microservice-based Software
+E0245;Accepted;;busca;2026;10.1016/j.knosys.2026.116688;Think it, Run it: Autonomous machine learning pipeline generation via self-healing multi-agent artificial intelligence
+E0246;Accepted;;busca;2026;10.3390/pr14101669;Action-Oriented Programming and Automatic Agent Generation for Adaptive Data Collection in Decentralized Data Ecosystems
+E0247;Rejected;CE-2;busca;2027;10.1007/978-3-032-30699-9_6;MLStractor: LLM-Powered Search-Based Monolith-to-Microservice Decomposition
+E0248;Rejected;CE-5;busca;2026;10.1109/iciccs67901.2026.11502854;Intelligent Multi-Agent Architecture Leveraging Large Language Models for Transparent, Interactive Financial Analysis and Strategic Investment Recommendation
+E0249;Rejected;CE-4;busca;2026;10.1007/978-3-032-22834-5_21;Agent-Based Environment Monitoring System with Microservices and Edge Computing for Agriculture and Aquaculture
+E0250;Accepted;;busca;2025;10.1145/3772326.3774720;Building a Generative AI Comment Review System for Content Compliance
+E0251;Rejected;CE-2;busca;2025;10.1007/978-3-031-84617-5_2;Applying a Prompt Pattern Sequence for Decision-Making in Microservices Architectures
+E0252;Rejected;CE-5;busca;2025;10.1109/ginotech63460.2025.11077101;Scalable Cloud Architectures for Efficient Processing of Multi-Structured Big Data
+E0253;Rejected;CE-5;busca;2026;10.1273/cbij.26.11;ChEMBL-Derived Benchmark Dataset and Computational Results of Boltz-2-Based Binding Affinity Prediction
+E0254;Rejected;CE-5;busca;2023;10.1007/978-3-031-33080-3_14;Supporting the Implementation of Digital Twins for IoT-Enhanced BPs
+E0255;Rejected;CE-4;busca;2023;10.1007/978-981-99-6222-8_36;BertHTLG: Graph-Based Microservice Anomaly Detection Through Sentence-Bert Enhancement
+E0256;Rejected;CE-5;busca;2026;10.18653/v1/2026.eacl-industry.33;Adaptive Data Flywheel: Applying MAPE Control Loops to AI Agent Improvement
+E0257;Accepted;;busca;2023;10.1109/smartcloud58862.2023.00038;Formulating an Korean LLM-based Interactive Assistant for Enhanced IT Collaboration in Microservice Environments
+E0258;Rejected;CE-3;busca;2026;10.1145/3788550.3794938;Artifact of Dynamic Agent Generation for Self-Adaptive Root Cause Analysis
+E0259;Rejected;CE-3;busca;2026;10.1016/j.jss.2025.112607;Generative AI for software architecture. Applications, challenges, and future directions
+E0260;Rejected;CE-5;busca;2026;10.1007/978-3-032-04288-0_9;Benchmarking AI-Facilitated UI Test-Script Generation: A Reproducible Evaluation Framework
+E0261;Accepted;;busca;2025;10.23919/cnsm67658.2025.11297547;Investigating Neurosymbolic AI for Intent-based Service Management
+E0262;Rejected;CE-4;busca;2026;10.1109/ais69919.2026.11621268;Coordinating Specialized AI Agents for Compliance-Preserving Migration of Monolithic Java Systems to Cloud-Native Architectures
+E0263;Rejected;CE-5;busca;2026;10.1007/978-981-96-8687-2_38;A Systematic Review of Application Tracking Systems with Virtual Assistance: Current Trends and Future Directions
+E0264;Accepted;;busca;2026;10.1109/iccbi68589.2026.11619809;Generative AI-Driven Enterprise Content Management: A Microservices Framework Leveraging Reinforcement Learning for Scalable and Resilient Financial Systems
+E0265;Accepted;;busca;2026;10.1109/mlise70044.2026.11607533;VeriTrail-RCA: Evidence-Verified Root Cause Localization for Microservice Backends
+E0266;Accepted;;busca;2025;10.1109/apsec66846.2025.00077;A Comparative Study Towards Designing a Hybrid Architecture of Microservices and LLM-based Multi-Agent Systems
+E0267;Rejected;CE-5;busca;2026;10.1007/978-981-95-8318-8_27;Design and Implementation of Story Creation Software Based on Large Language Models
+E0268;Rejected;CE-2;busca;2025;10.1007/978-981-96-6400-9_13;Lift and Shift of Model Code Using Machine Learning Microservices with Generative AI Mapping Layer in Enterprise SaaS Applications
+E0269;Rejected;CE-5;busca;2026;10.13998/j.cnki.issn1002-1248.26-0120;"Library Transformation in the Age of AI Agents: Service Reconfiguration and Governance Framework Based on the OpenClaw Architecture; [智能体时代的图书馆转型：基于OpenClaw架构的服务重构与治理框架研究]"
+E0270;Rejected;CE-5;busca;2026;10.1109/saner-c67878.2026.00018;Facilitating Continuous Professional Development: A Machine Learning Approach to Personalized Learning Paths
+E0271;Accepted;;busca;2025;10.1109/icecet63943.2025.11472574;A Modular Microservice Architecture for Retrieval-Augmented Chatbot Systems
+E0272;Rejected;CE-5;busca;2026;10.1109/gast67799.2026.11523249;SafeOps-LogMiner: Real-Time CI/CD Security Vulnerability Detection Using Hierarchical Machine Learning
+E0273;Accepted;;busca;2024;10.18653/v1/2024.findings-emnlp.232;MABC: Multi-Agent Blockchain-inspired Collaboration for Root Cause Analysis in Micro-Services Architecture
+E0274;Accepted;;busca;2026;10.1145/3786582.3786803;Hypothesize-Then-Verify: Speculative Root Cause Analysis for Microservices with Pathwise Parallelism
+E0275;Accepted;;busca;2025;10.1109/mcom.002.2400276;On Combining XAI and LLMs for Trustworthy Zero-Touch Network and Service Management in 6G
+E0276;Rejected;CE-5;busca;2026;10.1007/978-3-032-11013-8_1;Revolutionizing Higher Education: An In-Depth Exploration of Advanced Recommendation Systems for Project Selection and Supervision
+E0277;Accepted;;busca;2026;10.1109/southeastcon63549.2026.11476133;A Cloud-Native Generative AI Agent Architecture for Predictive Cardiovascular Health Analytics
+E0278;Accepted;;busca;2026;10.1109/sse72781.2026.00016;Leveraging Architectural Context in LLM-based Access Control Policy Generation for Microservices
+E0279;Rejected;CE-5;busca;2026;10.1016/j.procs.2026.04.129;Design and Implementation of an AI Tool for Fostering Critical Thinking in Secondary Schools
+E0280;Accepted;;busca;2026;10.1109/tccn.2026.3715900;Hyperbolic Spatio-Temporal Graph Learning with Agent Reasoning for Root Cause Localization in Cloud-Edge Microservices
+E0281;Accepted;;busca;2025;10.1109/iconstem65670.2025.11374414;AI-Powered Cloud Architecture, Agile Analytics, and Enterprise DevOps -Enabled Framework for Healthcare and Insurance Ecosystem Optimisation
+E0282;Rejected;CE-5;busca;2026;;Intelligent system for automatic detection of web application vulnerabilities and threat classification
+E0283;Rejected;CE-5;busca;2026;10.1007/978-3-032-14518-5_28;Practical Adoption of Green Coding: A Comparative Study Across Organizations in Finland and Globally
+E0284;Rejected;CE-2;busca;2026;10.1002/spe.70035;Detecting Microservice's Architectural Anti-Pattern Indicators Using Graph Neural Networks
+E0285;Rejected;CE-5;busca;2026;10.1109/ichora69329.2026.11536976;NEXUS: A Microservice-Based Network Emulation Platform with Topology Isolation, Flow-Based Analytics, and AI-Driven Control
+E0286;Rejected;CE-5;busca;2025;10.4204/eptcs.438.7;AdaptiFlow: An Extensible Framework for Event-Driven Autonomy in Cloud Microservices
+E0287;Rejected;CE-5;busca;2025;10.1109/etfa65518.2025.11205762;Leveraging LLMs Towards Assistant-based Support for Industrial Threat Models
+E0288;Accepted;;busca;2025;10.22266/ijies2025.1231.28;Intelligent Site Reliability Engineering: A Multi-agent LLM Framework for Automated Incident Analysis and Root Cause Determination
+E0289;Rejected;CE-4;busca;2024;10.1007/s41870-024-01766-5;GTMicro—microservice identification approach based on deep NLP transformer model for greenfield developments
+E0290;Rejected;CE-3;busca;2025;10.1145/3719027.3760727;Poster: GLog: Self-Evolving Log Anomaly Type Prediction via Instruction-Tuned LLM and Clustering
+E0291;Accepted;;busca;2025;10.22364/bjmc.2025.13.3.09;Private Microservice with Retrieval-Augmented Generation and Embedded LLM
+E0292;Rejected;CE-5;busca;2026;10.1109/icaiset66439.2026.11542102;AgentQE-Bench: A Reproducible Evaluation Framework for Agentic AI Reliability, Safety, and ROI in CI/CD Pipelines
+E0293;Rejected;CE-5;busca;2026;10.1016/j.softx.2026.102897;MobileSec: A microservices-based intelligent platform for automated Android APK vulnerability analysis and remediation
+E0294;Rejected;CE-5;busca;2025;10.1109/eiecs67708.2025.11283611;Simulation Analysis of an Intelligent Operations and Monitoring Data Indicator Warning and Diagnosis System Based on a Large Language Model-Enhanced Transformer
+E0295;Rejected;CE-3;busca;2025;10.1109/scored68498.2025.11399064;Exploring the Role of RAG in Cloud-Based Monolithic Chatbots: A Systematic Review
+E0296;Rejected;CE-5;busca;2026;10.1145/3819990.3820033;From Brief to Scene: Agentic AI for Asset Production at Ubisoft
+E0297;Rejected;CE-5;busca;2026;10.1038/s41598-026-47145-x;A unified multimodal GenAI platform integrating GraphRAG multi-agent systems and custom language models for intelligent document processing and knowledge synthesis
+E0298;Rejected;CE-4;busca;2026;10.1007/978-3-032-06307-6_1;Beyond Traditional Networking: A New Paradigm for Edge Application and AI Connectivity
+E0299;Accepted;;busca;2025;10.1109/icaice68195.2025.11382395;An Intelligent Predictive Resource Management Framework for Cloud-Native Systems Based on Large Language Models
+E0300;Accepted;;busca;2026;10.1109/imcet69180.2026.11503766;PharmaBot: A Multimodal AI System for Drug Interaction Detection
+E0301;Rejected;CE-5;busca;2026;10.1016/j.jss.2026.112820;Emerging trends in software architecture from the practitioner's perspective: A five-year review
+E0302;Rejected;CE-5;busca;2026;10.1109/mlise70044.2026.11607515;Hydrascale: Trust-Coupled Elastic Scaling for Federated Ci/Cd Pipelines Using Bounded Autonomous Agents
+E0303;Accepted;;busca;2026;10.1109/it67293.2026.11435753;Design and Implementation of a Real-Time RAG-Based Customer Relationship Management System Using Event-Driven Knowledge Updates and Vector Embeddings
+E0304;Rejected;CE-4;busca;2026;10.1145/3770854.3780304;Few-shot Multimodal Anomaly Detection via Dynamic Intra-modal Sparsity Attention and Quality-aware Cross-modal Fusion in Microservice System
+E0305;Rejected;CE-5;busca;2026;10.1109/icicacs68679.2026.11578605;AI-Powered Streamlining of Internal Audit and Risk Compliance
+E0306;Rejected;CE-2;busca;2026;10.1016/j.infsof.2026.108280;Semanti-MOP: Bridging the semantic gap in automated architecture refactoring via instability-aware Large Language Models
+E0307;Rejected;CE-5;busca;2025;10.3233/atde250594;Design and Implementation of a Suspicious Activity Report Generation System Driven by Large Language Models
+E0308;Accepted;;busca;2025;10.1109/niles68063.2025.11231978;Aduvia: A Multi-Purpose AI-Powered Learning Management System (LMS)
+E0309;Rejected;CE-5;busca;2026;10.3390/smartcities9070109;Generative AI-Driven Digital Twin Architecture for Urban Mobility Simulation and Decision Support
+E0310;Rejected;CE-5;busca;2026;;Realizing Modular Digital Hermeneutics: A Microservice-based Approach
+E0311;Rejected;CE-4;busca;2025;10.3390/sym17040525;IM-GNN: Microservice Orchestration Recommendation via Interface-Matched Dependency Graphs and Graph Neural Networks
+E0312;Accepted;;busca;2025;10.1109/reacs67479.2025.11413456;AI Agentic Systems with Microservices Architecture: Bridging Software Engineering Lifecycle Gaps in Large-Scale Applications
+E0313;Rejected;CE-5;busca;2026;10.51483/ijaiml.6.5s.2026.314-324;Cloud-Native Modernization As AI Readiness Infrastructure: An Architectural Framework From Multi-Industry Case Studies
+E0314;Rejected;CE-4;busca;2025;10.1016/j.array.2025.100570;An integrated complaint management system based on large language models: Case study in the electric sector
+E0315;Accepted;;busca;2025;10.1109/icctdc64446.2025.11158069;Cloud-Native LLMOps Meets DataOps: A Unified Framework for High-Volume Analytical Systems
+E0316;Rejected;CE-2;busca;2026;10.1007/978-3-032-02215-8_24;MicroSuggest: Kernel-Aware Microservice Decomposition
+E0317;Accepted;;busca;2025;10.5220/0013427300003950;LLM-Based Adaptive Digital Twin Allocation for Microservice Workloads
+E0318;Rejected;CE-4;busca;2023;10.1109/transai60598.2023.00028;Real-Time Attention-Based Conversational Agent
+E0319;Rejected;CE-5;busca;2025;10.1109/ijcnn64981.2025.11229285;Incorporating Distributed Invariants in Autonomous Cybersecurity Knowledge Graphs: A Scalable Approach Using GNNs and LLMs
+E0320;Rejected;CE-5;busca;2026;10.1109/gseact68539.2026.11620223;Online Assignment Plagiarism Detection: A Multimodal Framework for Student-To-Student, Reference Comparison, and Ai-Generated Content Identification
+E0321;Rejected;CE-5;busca;2024;10.1109/dasa63652.2024.10836523;AI-Augmented Software Development: Boosting Efficiency and Quality
+E0322;Rejected;CE-5;busca;2026;10.1145/3777884.3796983;Evaluating Kubernetes Performance for GenAI Inference: From Automatic Speech Recognition to LLM Summarization
+E0323;Accepted;;busca;2026;10.1109/icsa66085.2026.00008;Can AI Agents Generate Microservices? How Far are We?
+E0324;Rejected;CE-2;busca;2025;10.1007/978-981-96-0348-0_7;Leveraging LLM in Genetic Programming Hyper-heuristics for Dynamic Microservice Deployment
+E0325;Rejected;CE-5;busca;2024;10.1109/icac64487.2024.10851031;Vision AI: Enhancing Ophthalmic Care with Advanced Detection Technologies
+E0326;Accepted;;busca;2026;;AI-Powered Log Monitoring and Automated Remediation using OpenTelemetry
+E0327;Rejected;CE-5;busca;2025;10.1109/ainit65432.2025.11035424;SSRFSeek: An LLM-based Static Analysis Framework for Detecting SSRF Vulnerabilities in PHP Applications
+E0328;Rejected;CE-5;busca;2026;10.1016/j.gexplo.2026.108205;Design and implementation of an intelligent mineral prospecting system integrating large language models: GoldMiner-AI
+E0329;Rejected;CE-5;busca;2025;10.1109/icmlcn64995.2025.11140090;Sec-Llama: A Compact Fine-Tuned LLM for Network Intrusion Detection in Kubernetes Clusters
+E0330;Rejected;CE-5;busca;2026;10.1109/icws72778.2026.00171;Query-Adaptive Graph Compression for LLM-Based Service Reasoning and Composition
+E0331;Accepted;;busca;2026;10.1109/iisec69317.2026.11418498;A Multimodal LLM-Based AI Assistant for Intelligent Exploration of Airport Baggage Records
+E0332;Rejected;CE-5;busca;2025;10.1109/eeice65049.2025.11033896;Integrating digital twin and large language models for advanced tower crane monitoring
+E0333;Rejected;CE-2;busca;2026;10.1007/978-981-95-5012-8_16;A Pattern-Driven and LLM-Assisted Approach for Decomposing Monolithic ML-Based Systems into Microservices
+E0334;Rejected;CE-4;busca;2026;10.1038/s41598-025-32079-7;A zero-shot LLM framework for multimodal grievance classification, urgency scoring, and abuse detection in civic feedback systems
+E0335;Accepted;;busca;2025;10.1109/iaict65714.2025.11100313;LLMs for Microservice Generation: Capabilities, Challenges, and Advancements
+E0336;Rejected;CE-2;busca;2024;10.1007/s42979-024-02664-0;Evaluating ChatGPT’s Proficiency in Understanding and Answering Microservice Architecture Queries Using Source Code Insights
+E0337;Accepted;;busca;2026;10.1145/3777911.3801107;An Agent-Based Approach to Automating Software Performance Testing (Work in Progress Paper)
+E0338;Accepted;;busca;2026;10.1145/3803437.3805257;FaultWeave: Bounded Resilience Testing with Failure Diagnosis Capability for Microservice Applications
+E0339;Rejected;CE-4;busca;2026;10.19139/soic-2310-5070-2523;AI-Driven Microservice Identification for Business Process Digital Transformation: A Multi-Dependency Collaborative Clustering Approach
+E0340;Rejected;CE-5;busca;2025;10.1109/bibm66473.2025.11356579;The Research on Intelligent Medical Triage System Based on Large Language Models
+E0341;Rejected;CE-5;busca;2026;10.1109/iccsc71566.2026.11650569;Intelligent Scoring Engine for Cyber Fraud Detection in Digitalized KYC Processes Based on OSINT
+E0342;Rejected;CE-5;busca;2026;10.3791/69316;PreventativeTestPro: A Scalable Hybrid Testing Framework Utilizing Observability and Generative AI for Proactive Software Quality Engineering
+E0343;Accepted;;busca;2026;10.1109/aaiml67890.2026.11498111;LLMDebug: Prompt-Engineered Large Language Models for Automated Root Cause Analysis in Microservices Architectures
+E0344;Accepted;;busca;2026;10.1109/compsac69091.2026.00453;CausaLLM-Graph: An Explainable LLM-based Fault Diagnosis Framework for Microservice Applications with Causal Graphs
+E0345;Accepted;;busca;2026;10.1109/bdai70753.2026.11655115;Semantic Trace Intelligence for Early Drift Detection in AIOps Platforms Using Large Language Models
+E0346;Rejected;CE-2;busca;2025;10.2118/228955-ms;Real-Time Drilling Performance Monitoring Using AI-Enhanced Microservices and LLM Integration
+E0347;Rejected;CE-5;busca;2026;10.1007/978-3-032-08557-3_9;A Microservice-Based Implementation of Chinese Conversational Digital Avatars Using NVIDIA ACE
+E0348;Rejected;CE-3;busca;2023;10.1109/fnwf58287.2023.10520517;Edge Services
+E0349;Accepted;;busca;2025;10.1109/ccnc54725.2025.10976116;Llama-Recipe - Fine-Tuned Meta's Llama LLM, PBOM and NFT Enabled 5G Network-Slice Orchestration and End-to-End Supply-Chain Verification Platform
+E0350;Accepted;;busca;2026;10.1109/cait70489.2026.11553922;CloudHeal: LLM-Driven Fault Self-Healing in Aerospace Cloud Platforms via Structured Recovery Knowledge
+E0351;Rejected;CE-5;busca;2026;10.1109/access.2026.3722822;Analysis of Deployment Patterns for Edge Hosted Multimodal AI in Cloud-Edge Robotic Systems Utilizing ROS 2
+E0352;Rejected;CE-4;busca;2026;10.1016/j.jss.2026.112890;LMAT: An adaptive tracing approach based on efficient system behavior analysis using language models
+E0353;Accepted;;busca;2026;10.1145/3774904.3792164;TraceLLM: Evaluating and Exploring Large Language Models on Trace Analysis in Microservice-based Web Applications
+E0354;Accepted;;busca;2025;10.1109/ase63991.2025.00292;ErrorPrism: Reconstructing Error Propagation Paths in Cloud Service Systems
+E0355;Accepted;;busca;2025;10.1109/icbaie66852.2025.11326640;Cross-Modal Causal Fusion and Bidirectional Reasoning for Microservice Root-Cause Analysis
+E0356;Accepted;;busca;2026;10.1145/3795154.3795362;A Multi-Agent Coding Assistant for Cloud-Native Development: From Requirements to Deployable Microservices
+E0357;Rejected;CE-5;busca;2026;10.1109/aitest70988.2026.00044;Multi-Agent Change Impact Analysis and Test Optimization for AI-Enabled Software Systems
+E0358;Accepted;;busca;2026;10.1109/aiei69164.2026.11497393;Autonomous Performance Diagnosis Using LLMBased Agents in Cloud-Scale Systems
+E0359;Rejected;CE-4;busca;2026;10.1007/s11634-026-00672-x;Imbalanced data learning in defect prediction: a weighted loss function approach for neural networks
+E0360;Rejected;CI-2;busca;2026;10.1109/emc68537.2026.11441735;GraphRCA-Chorus: Choreographed Multi-Agent Graph Transformers for Root Cause Analysis in Microservices
+E0361;Accepted;;busca;2024;10.1145/3663529.3663855;Leveraging Large Language Models for the Auto-remediation of Microservice Applications: An Experimental Study
+E0362;Accepted;;busca;2025;10.1109/comsnets63942.2025.10885751;AutoPAC: Exploring LLMs for Automating Policy to Code Conversion in Business Organizations
+E0363;Rejected;CE-5;busca;2025;10.1109/bigdata66926.2025.11402393;IRSDA: An Agent-Orchestrated Framework for Enterprise Intrusion Response
+E0364;Accepted;;busca;2026;10.1109/tse.2026.3656819;iRUC: Reducing Inter-Microservice Data Communication in Data-Intensive Systems via Unified Computation
+E0365;Accepted;;busca;2024;10.1109/aqtr61889.2024.10554146;Microservice-Based Interface to ChatGPT
+E0366;Rejected;CE-5;busca;2024;10.1109/ifuzzy63051.2024.10662884;Research on Financial Big Data Collection and Intelligent Decision-Making System Based on Multimodal Large Language Model
+E0367;Accepted;;busca;2025;10.1109/icws67624.2025.00099;Learning-based Automated Generation of Critical Workload Configurations for Microservices Performance Testing
+E0368;Accepted;;busca;2026;10.1109/tmc.2026.3656056;AutoRAN: Automated and Zero-Touch Open RAN Systems
+E0369;Accepted;;busca;2026;10.1109/icipai70034.2026.11605678;Can We Trust the Metrics? Safe Remediation under Adversarial and Noisy Observability
+E0370;Rejected;CE-5;busca;2025;;Method for deploying enterprise applications in a K8s cluster
+E0371;Accepted;;busca;2024;10.1109/icebe62490.2024.00014;Test Case Migration from Monolith to Microservices Using Large Language Models
+E0372;Accepted;;busca;2026;10.1145/3801438.3806974;Architecture and Implementation of Intelligent Document Workflow System Based on Large Language Model Technology
+E0373;Accepted;;busca;2026;10.1145/3793449.3793498;Extending AI Agent Capabilities with custom MCP Servers: A Novel Architecture for Dynamic Tool Integration and Orchestration
+E0374;Accepted;;busca;2024;10.1109/trustcom63139.2024.00128;LLM4MDG: Leveraging Large Language Model to Construct Microservices Dependency Graph
+E0375;Rejected;CE-2;busca;2026;10.1007/978-3-032-12830-0_11;A Goal-Oriented MLOps Approach for Developing Microservices-Based Small Language Models Systems
+E0376;Accepted;;busca;2026;10.1109/dsn69566.2026.00021;Praxis: Integrating Program Analysis with Observability for Root-Cause Analysis
+E0377;Accepted;;busca;2025;10.1109/icebe68123.2025.00012;LLM-Powered ChatOps Approach to Microservice Deployment Pipeline Automation and Monitoring
+E0378;Accepted;;busca;2026;10.1109/otcon69332.2026.11629799;Agentic Enterprise Intelligence: A Unified Architecture for Secure RAG-Enabled LLM Automation in Insurance Risk and Fraud Ecosystems
+E0379;Rejected;CE-4;busca;2025;10.1109/iccetm66557.2025.11557839;Next-Generation Cloud Ecosystems: Architecting Intelligent Platforms for Autonomous Enterprise Evolution
+E0380;Accepted;;busca;2026;10.1109/ccwc67433.2026.11393711;AI-Driven Immersive Emulation for Tabletop Scenarios
+E0381;Rejected;CE-5;busca;2025;10.1109/inspect67393.2025.11350774;AI Agent for Scientific Paper Analysis
+E0382;Rejected;CE-5;busca;2026;10.1145/3803437.3805230;RepoFuse: A Dual-Context Approach to Repository-Level Code Completion at Industrial Scale
+E0383;Accepted;;busca;2026;10.1109/compsac69091.2026.00248;Automating End-to-End Test Suite Design for Microservices with Large Language Models
+E0384;Rejected;CE-4;busca;2026;10.1109/cipher70417.2026.11523859;HyperRouteX: Next-Gen AI Traffic Control
+E0385;Accepted;;busca;2024;10.1109/icdcsw63686.2024.00011;Towards LLM-Assisted System Testing for Microservices
+E0386;Rejected;CE-5;busca;2026;;FinSight: A Hybrid Financial-Agent System with Market Insights
+E0387;Rejected;CE-4;busca;2026;10.1007/978-3-032-25631-7_22;Agentic AI and Multi-model for Real-Time Cyber Threat Hunting and Response in Cloud-Native Environments
+E0388;Rejected;CE-4;busca;2026;10.1109/iccnct68477.2026.11590625;Cloud-Native Autonomous Control Plane using LLM for Self-Optimizing Microservices in Multi-Cloud Environments
+E0389;Rejected;CE-2;busca;2026;10.1007/978-981-95-5012-8_12;GRACE: A Strategic LLM-Enhanced Graph Reinforcement Learning Framework for Adaptive Fault Recovery in Microservice Systems
+E0390;Rejected;CE-5;busca;2026;10.1109/icnwc68145.2026.11518494;An AI-Driven Cloud-Native Freelance Marketplace for the Gig Economy
+E0391;Rejected;CE-5;busca;2023;10.2478/jazcas-2023-0051;DISTRACTOR GENERATION FOR LEXICAL QUESTIONS USING LEARNER CORPUS DATA
+E0392;Rejected;CE-5;busca;2026;10.1145/3786335.3813231;Valkyrie: A Microservice-Based Framework for Scalable Evaluation of AI Agents
+E0393;Rejected;CE-5;busca;2025;10.1109/iemcon67450.2025.11381074;PerfSpark: Leveraging LLMs to Monitor and Diagnose Runtime Performance Decay
+E0394;Rejected;CE-2;busca;2026;10.1007/978-3-032-04403-7_11;Autonomic Microservice Management via Agentic AI and MAPE-K Integration
+E0395;Rejected;CE-5;busca;2024;10.1609/aaai.v38i21.30332;Symbol Description Reading
+E0396;Rejected;CE-5;busca;2025;10.1109/icca66035.2025.11430864;A Conceptual Framework for Authentication in Agentic AI Ecosystems: Protocol Analysis and Taxonomy
+E0397;Rejected;CE-5;busca;2026;10.1109/icicacs68679.2026.11578520;Converting a Monolithic E-Commerce Application to Microservices with OpenCV-Accelerated Virtual Try-On and LLM-Guided Interaction
+E0398;Accepted;;busca;2026;10.1109/noms69089.2026.11668116;From Source Code to Kubernetes Manifests: Guiding LLMs with Structured Metadata
+E0399;Accepted;;busca;2025;10.1145/3701716.3715225;Flow-of-Action: SOP Enhanced LLM-Based Multi-Agent System for Root Cause Analysis
+E0400;Accepted;;busca;2026;10.1109/icws72778.2026.00101;SCALER: LLM-Based Cross-Modal Alignment for Microservice Root Cause Analysis
+E0401;Accepted;;busca;2024;10.1109/icsme58944.2024.00091;iRisk: A Scalable Microservice for Classifying Issue Risks Based on Crowdsourced App Reviews
+E0402;Rejected;CE-2;busca;2027;10.1007/978-3-032-29561-3_31;A Reference Architecture for Hybrid Deterministic–Stochastic Microservices
+E0403;Accepted;;busca;2026;10.3390/electronics15010243;GALR: Graph-Based Root Cause Localization and LLM-Assisted Recovery for Microservice Systems
+E0404;Accepted;;busca;2024;10.1109/ispa63168.2024.00241;Power Microservices Troubleshooting by Pretrained Language Model with Multi-source Data
+E0405;Rejected;CE-2;busca;2026;10.1117/12.3110590;Research on agent process integration and visualization construction technology for production environments
+E0406;Rejected;CE-5;busca;2024;10.18653/v1/2024.naacl-demo.4;DIALIGHT: Lightweight Multilingual Development and Evaluation of Task-Oriented Dialogue Systems with Large Language Models
+E0407;Rejected;CE-3;busca;2026;10.1109/icsa-c68850.2026.00035;AI-Augmented Microservices Architecture: Rapid Design and Validation of an Authentication Service Using GitHub Copilot
+E0408;Rejected;CE-5;busca;2025;10.1109/acet67282.2025.11430393;From Idea to Impact: Leveraging Disruptive Technologies for Scalable Entrepreneurial Solutions
+E0409;Rejected;CE-5;busca;2024;10.1007/978-981-97-7244-5_26;A Progressive Question Answering Framework Adaptable to Multiple Knowledge Sources
+E0410;Rejected;CE-5;busca;2027;10.1007/978-3-032-32726-0_9;From Risk Score to Audit Explanation: Two-Stage Procurement Fraud Detection in ERP
+E0411;Rejected;CE-4;busca;2025;10.1109/dmc65958.2025.11475309;Agentic AI for Distributed Power Electronics: A Microservice-Based Framework for Scalable Monitoring and Optimization
+E0412;Accepted;;busca;2026;10.1109/icipai70034.2026.11605740;Evidence-Verified LLM Agents for Safe Backend Incident Remediation
+E0413;Rejected;CE-5;busca;2025;10.1109/sisy67000.2025.11205379;Multimodal Retrieval-Augmented Generation for Context-Aware Chatbots
+E0414;Accepted;;busca;2025;10.1145/3725783.3764388;Between Promise and Pain: The Reality of Automating Failure Analysis in Microservices with LLMs
+E0415;Rejected;CE-5;busca;2025;10.1109/sose67019.2025.00016;An Empirical Study of Industry Awareness and Adoption of Green Practices in Modern Software Architectures
+E0416;Accepted;;busca;2026;10.1109/icws72778.2026.00056;TopoEvo: A Topology-Aware Self-Evolving Multi-Agent Framework for Root Cause Analysis in Microservices
+E0417;Accepted;;busca;2025;10.1109/icctdc64446.2025.11158822;Real-Time ML and LLM Optimization: Orchestrating Scalable Workflows in Distributed Commerce Environments
+E0418;Accepted;;busca;2024;10.1145/3691620.3695475;The Potential of One-Shot Failure Root Cause Analysis: Collaboration of the Large Language Model and Small Classifier
+E0419;Accepted;;busca;2026;10.1109/icsmech69390.2026.11647116;Design of a Context-Aware Decision Support System for Smart Greenhouse Using IoT and MCP
+E0420;Rejected;CE-3;busca;2027;10.1007/978-3-032-36587-3_23;Large Language Models for Fuzz Testing in Microservices: A Systematic Literature Review
+E0421;Accepted;;busca;2026;10.1109/ccwc67433.2026.11393712;TAMO-FoA: Tool-Augmented AIOps for Reliable RCA in Cloud-Native Systems
+E0422;Rejected;CE-5;busca;2026;10.1145/3770761.3777153;Personalized Coding Problem Generation Using Open-source Small Language Models
+E0423;Rejected;CE-5;busca;2026;10.32604/cmc.2026.080737;Constrained LLM-Guided Refactoring of JavaScript: A Smell-Targeted Transformation Framework with Human-in-the-Loop Validation
+E0424;Accepted;;busca;2026;10.1145/3803437.3805531;Complexity-Ranked Iterative Refactoring from Microservices to LLM-based Multi-Agent Systems
+E0425;Rejected;CE-3;busca;2026;10.1109/aieta69357.2026.11508946;From Correlation to Intervention: A Survey on Log-based Causal Analysis for Security and AIOps
+E0426;Accepted;;busca;2024;10.1145/3629527.3653665;KubePlaybook: A Repository of Ansible Playbooks for Kubernetes Auto-Remediation with LLMs
+E0427;Rejected;CE-3;busca;2026;10.1109/aiita69518.2026.11567316;A Survey of Anomaly Detection and Root Cause Analysis Techniques for Artificial Intelligence for IT Operations (AIOps) in Large-Scale Software Systems
+E0428;Rejected;CE-5;busca;2026;10.1007/978-981-92-1839-4_11;Design of the Intelligent Agent System for Drilling Equivalent Density Analysis Based on the Kunlun Large Model
+E0429;Rejected;CE-2;busca;2026;10.1007/978-3-032-13544-5_28;Design and Implementation of CodeSourcerer: A Proxy-Based Test Generation System for GitHub CI/CD Pipelines
+E0430;Accepted;;busca;2025;10.1109/icecet63943.2025.11472176;A Framework for Generative AI-Driven Application Modernization: Strategies and Case Studies
+E0431;Accepted;;busca;2026;10.1186/s44147-026-01100-9;A large language model-driven semantic inference framework for business logic vulnerability discovery in power system microservice APIs
+E0432;Accepted;;busca;2026;10.1609/aaai.v40i1.36991;RCAFlow: A Workflow-Informed Hierarchical Planning Multi-Agent System for Root Cause Analysis
+E0433;Rejected;CE-5;busca;2025;10.1109/ai-si66213.2025.11340854;Hyper-Automated AIOps for Unified Operations Orchestration in Industry
+E0434;Accepted;;busca;2026;10.1109/icws72778.2026.00086;MMC-Rec: A Memory-Based Multi-Agent Coordination Framework for Recommendation
+E0435;Accepted;;busca;2026;10.1145/3786181.3788726;Natural Language Summarization Enables Multi-Repository Bug Localization by LLMs in Microservice Architectures
+E0436;Accepted;;busca;2026;10.1109/gast67799.2026.11523264;DocQA-MS: A Privacy-Preserving Microservices Architecture for Medical Document Question-Answering Using Local RAG
+E0437;Accepted;;busca;2026;10.1109/rmkmate69073.2026.11518954;Modernizing Legacy Enterprise Platforms Using LLM-Driven Refactoring and AI-Assisted Architecture Transformation
+E0438;Accepted;;busca;2026;10.1145/3788550.3794882;Leveraging Low-Parameter LLMs for Self-Healing in Kubernetes-Based Container Orchestration
+E0439;Rejected;CE-5;busca;2026;10.1109/icecet65726.2026.11633274;ATeam: Governance-Aware LLM-Assisted Software Sustaining Engineering for Enterprise Systems
+E0440;Rejected;CE-4;busca;2026;10.1145/3838457.3838550;Architecture Design and Implementation Exploration of a Neural Machine Translation System for China-Malaysia Cross-Cultural Communication
+E0441;Accepted;;busca;2026;10.55670/fpll.futech.5.2.2;Edge-AI microservice orchestration for private, real-time generative FinTech applications
+E0442;Rejected;CE-2;busca;2026;10.1007/978-981-96-7238-7_10;Exploring the Systematic Use of LLMs for Micro services Generation
+E0443;Rejected;CE-2;busca;2026;;ORCHESTRA: AI-Driven Microservices Architecture to Create Personalized Experiences
+E0444;Accepted;;busca;2026;10.1109/icsa-c68850.2026.00041;A No-Code Composable Pipeline for Holistic Microservice Assurance
+E0445;Accepted;;busca;2025;10.1145/3696630.3728561;A Multimodal Intelligent Change Assessment Framework for Microservice Systems Based on Large Language Models
+E0446;Rejected;CE-5;busca;2025;10.1109/bigdata66926.2025.11400804;The Hybrid Deployment Architecture for Explainable and Robust Video Understanding
+E0447;Rejected;CE-5;busca;2026;10.3233/shti260907;Evolution of Health Information Systems for Telemedical Maritime Assistance Services: A Comparative Analysis of Low-Code, Monolithic, and Decoupled Architectures Developed via LLMs Assistance
+E0448;Rejected;CE-5;busca;2021;10.1109/ecai52376.2021.9515055;Designing Intelligent Agents for the Management of Complex Data Communication Networks in Smart Cities
+E0449;Rejected;CE-5;busca;2025;10.1109/csitss67709.2025.11294975;Cost-Efficient Prompt Routing in Large Language Model Inference Using BERT-Based Difficulty Prediction
+E0450;Accepted;;busca;2026;10.1109/icsa-c68850.2026.00084;GARMA: Generative Architectural Resource Demand Estimation for Microservice Applications
+E0451;Accepted;;busca;2026;10.1109/southeastcon63549.2026.11476571;AIDR-Cloud: An Agentic AI - Driven Incident Response Framework for Cloud Failures
+E0452;Rejected;CE-3;busca;2024;10.3997/2214-4609.202439056;Scaling Generative AI for E&P
+E0453;Accepted;;busca;2026;10.1109/icsa66085.2026.00036;ARGUS: A Context-Aware Software Architecture for Smart Environments
+E0454;Rejected;CE-5;busca;2026;10.1109/conit69683.2026.11620782;Enhancing OCR Accuracy in Official Document Processing through Advanced Image Preprocessing and ML-Assisted Validation
+E0455;Rejected;CE-5;busca;2025;10.1109/asew67777.2025.00057;LLMs Choose the Right Stack: From Patterns to Tools
+E0456;Rejected;CE-5;busca;2025;10.1109/otcon65728.2025.11070936;Gen AI-Powered Applications Modernization
+E0457;Accepted;;busca;2025;10.1109/access.2025.3635530;Expert Multi-Agent Conversational System Using Retrieval-Augmented Generation and Dynamic Text-to-SQL for Government Transparency
+E0458;Accepted;;busca;2025;10.1109/gcwkshps68340.2025.11590982;Large Language Models for Microservice Deployment in Space Computing Power Networks
+E0459;Accepted;;busca;2026;10.1109/otcon69332.2026.11629993;Design of a Distributed Reactive Framework for Localized LLM-Driven Financial Sentiment Analysis
+E0460;Rejected;CE-5;busca;2026;10.1145/3788910.3789031;Construction of a Generative AI Interactive Teaching Platform for Art Education
+E0461;Accepted;;busca;2026;10.1109/icici68773.2026.11580969;Privacy-Preserving RAG: A Local System for Enterprise Document Retrieval
+E0462;Rejected;CE-3;busca;2024;10.23919/splitech61897.2024.10612496;A Survey on Advanced Security and Ensured User Privacy for Distributed Systems
+E0463;Rejected;CE-5;busca;2026;10.1007/978-3-032-31048-4_19;Energy AI Optimizer: Multi-agent LLM System for Building Energy Optimization
+E0464;Rejected;CE-3;busca;2026;10.1007/978-3-032-07313-6_6;Large Language Models for Service-Oriented Computing (LLM4SOC): Review and Research Directions
+E0465;Rejected;CE-5;busca;2025;10.1109/access.2025.3603191;Large Language Model-Driven Dynamic Assessment of Grammatical Accuracy in English Language Learner Writing
+E0466;Accepted;;busca;2025;10.1109/milcom64451.2025.11309999;PhantomRift: A Novel Framework for Stealthy Microservice Disruption via Inferred Gateway Semantics and Deep Dependency Mapping
+E0467;Accepted;;busca;2026;10.1109/conit69683.2026.11621638;KubeAIOps: An AIOps Framework for Proactive Anomaly and Incident Detection and Root Cause Analysis in Kubernetes
+E0468;Accepted;;busca;2026;10.1109/southeastcon63549.2026.11476075;ScalePulse: Combinatorial Llm Framework for Scalability Constraint
+E0469;Accepted;;busca;2023;10.1109/wetice57085.2023.10477777;An Approach for Software Development Effort Estimation Using ChatGPT
+E0470;Rejected;CE-5;busca;2026;10.1007/s42979-026-04905-w;A Microservice Architecture for AI-Enhanced Augmented Reality Task Guidance in Dynamic Environments
+E0471;Accepted;;busca;2024;10.3390/sym16111470;Optimizing Microservice Deployment in Edge Computing with Large Language Models: Integrating Retrieval Augmented Generation and Chain of Thought Techniques
+E0472;Rejected;CE-2;busca;2026;10.1007/978-3-032-23335-6_24;A Theoretical Evaluation of Distributed Large Language Model Inference on a Raspberry Pi 5 Edge Cluster
+E0473;Accepted;;busca;2026;10.1109/blackseacom69760.2026.11598129;Multi-Agent LLM Copilots for System of Systems Management
+E0474;Rejected;CE-2;busca;2026;10.1007/978-3-032-23347-9_13;A Hybrid Microservices Architecture for CAx: Integrating Cloud-Based LLMs, Containerized Services, and Software Decoupling
+E0475;Accepted;;busca;2026;;A Microservice-Based Conversational AI Architecture for Virtual Human Presentations in Cultural Heritage
+E0476;Rejected;CE-4;busca;2026;10.1109/icipcn67432.2026.11439026;AI-Native Observability and Self-Evolving Diagnostics: Generative Troubleshooting, Semantic Correlation, and Embedded Guidance for Large-Scale Cloud Systems
+E0477;Rejected;CE-4;busca;2025;10.1109/temsconglobal64363.2025.11238329;Neural Pathways to Program Success: Hopfield Networks for PERT Analysis
+E0478;Accepted;;busca;2025;10.1109/hpcc67675.2025.00030;Multi-Dimensional Series Forecasting for Multi-Node Microservices: Leveraging Specialized Embedding in LLMs
+E0479;Accepted;;busca;2026;10.1109/tsc.2026.3676262;LLM-Enhanced Failure Localization in Microservices: Integrating Multi-Modal Data and Expert Interpretation
+E0480;Rejected;CE-5;busca;2026;10.1109/cai68641.2026.11536420;The Evolution of Kubernetes Architecture for General-Purpose AI Systems (GPAIS)
+E0481;Accepted;;busca;2025;10.1109/noms57970.2025.11073647;Multi-Agentic Plan-and-Solve Engine for Managing System of Systems via Natural Language
+E0482;Rejected;CE-5;busca;2025;10.1109/ieca66054.2025.00017;Research on Personalized Learning Content Generation and Recommendation Technology Driven by Large Language Models
+E0483;Rejected;CE-5;busca;2023;;Building a Platform for Intelligent Document Processing: Opportunities and Challenges
+E0484;Rejected;CE-5;busca;2025;10.1109/spicscon69221.2025.11503948;AgentBRTA: An LLM and RAG-Based Conversational Agent for Bangladesh Road Transport Authority
+E0485;Rejected;CE-5;busca;2026;10.1109/icosaas68663.2026.11648694;Operationalizing Large Language Models for Automated Software Requirement Interpretation and Change Impact Analysis
+E0486;Rejected;CE-3;busca;2025;10.1109/icdcsw63273.2025.00080;Serverless Orchestration on Edge-Cloud Continuum: From Small Functions to Large Language Models
+E0487;Rejected;CE-3;busca;2026;10.1109/icipcn67432.2026.11438429;Reviewing the Tools Of Creation: Large Language models and AI Agents in Automated software Engineering and Debugging
+E0488;Rejected;CE-5;busca;2025;10.1109/icassp49660.2025.10888663;EagerLog: Active Learning Enhanced Retrieval Augmented Generation for Log-based Anomaly Detection
+E0489;Rejected;CE-5;busca;2026;10.1109/gast67799.2026.11523230;Optimizing the Integration of Large Language Models in 3D Educational Avatars: A Comparative Analysis of Latency Reduction, Speech Synthesis, and System Orchestration Strategies
+E0490;Accepted;;busca;2026;10.1109/icetci68937.2026.11610760;A High-Concurrency Inference Service Framework for Large Language Models Based on Service Mesh and Model Pooling
+E0491;Rejected;CE-3;busca;2026;10.1109/access.2026.3696767;Convergence of Large Language Models, Internet of Things, and Process Mining: A Systematic Literature Review
+E0492;Rejected;CE-5;busca;2026;10.1109/icssit69151.2026.11656515;An On-Premise Multilingual Academic Chatbot using Retrieval-Augmented Generation and Context-Aware Memory for University Assistance
+E0493;Rejected;CE-5;busca;2025;10.1109/icicnis66685.2025.11315793;AutoOptiCode-LLM: An Autonomous Large Language Model Framework for Intelligent Code Generation and Optimization
+E0494;Rejected;CE-5;busca;2026;10.1109/csecs69124.2026.11541611;Approach for Generating and Executing Acceptance Tests Based on Computer Vision and GPT-4
+E0495;Rejected;CE-5;busca;2025;10.1109/iccit68739.2025.11491115;HiddenGuard: Real-Time Detection and Mitigation of Steganographic Prompt Injection Attacks in Multimodal Large Language Models
+E0496;Rejected;CE-5;busca;2026;10.1109/icsa-c68850.2026.00073;CAKE: Cloud Architecture Knowledge Evaluation of Large Language Models
+E0497;Rejected;CE-3;busca;2025;10.1109/dsa66321.2025.00024;Large Language Models for Software Fault Localization: a Survey
+E0498;Rejected;CE-5;busca;2026;10.1109/scm71573.2026.11625923;Multi-Agent System in the AIOps Paradigm: A Layered Architecture for System Telemetry Analysis
+E0499;Rejected;CE-5;busca;2026;10.23919/iccmsocps00092.2026.00024;A Cloud-Native Architecture for Large Language Model–Based Risk Detection using Amazon Bedrock
+E0500;Rejected;CE-5;busca;2026;10.1109/icdcsw72724.2026.00028;Large Language Models as a Stress Test for Enterprise API Gateways
+E0501;Rejected;CE-5;busca;2024;10.1109/swc62898.2024.00226;Intelligent Urban Emergency Response: Integrating Large Language Models, Multi-Objective Optimization, and Reinforcement Learning
+E0502;Rejected;CE-5;busca;2026;10.1109/otcon69332.2026.11629787;AI-Enhanced SaaS Reliability: LLM-Based Log Parsing, OOV Detection, and Early Failure Prediction
+E0503;Rejected;CE-5;busca;2026;10.1109/icctwc68241.2026.11583755;Zero Trust Architectures for DevOps Workflow Automation in Large Language Model Deployments
+E0504;Rejected;CE-5;busca;2025;10.1109/saner64311.2025.00018;Experiences on Using Large Language Models to Re-Engineer a Legacy System at Volvo Group
+E0505;Rejected;CE-5;busca;2025;10.1109/imcec66174.2025.11331966;An Intelligent Monitoring Method for Power Marketing Systems Based on Large Language Models
+E0506;Rejected;CE-5;busca;2024;10.1109/igsc64514.2024.00016;Sustainable LLM Serving: Environmental Implications, Challenges, and Opportunities : Invited Paper
+E0507;Rejected;CE-5;busca;2025;10.1109/isc266238.2025.11293328;Ontology-Driven Building Operating System Integrated with Large Language Models for Intuitive Building Operations
+E0508;Rejected;CE-5;busca;2025;10.1109/sose67019.2025.00027;Practical Integration of Large Language Models into Enterprise CI/CD Pipelines for Security Policy Validation: An Industry-Focused Evaluation
+E0509;Rejected;CE-5;busca;2025;10.1109/prai67447.2025.11412524;CyberLog Analyst: A Real-Time Security Log Analysis Pipeline Powered by LLM - Architecture, Implementation, and Evaluation
+E0510;Rejected;CE-5;busca;2026;10.1109/icsa-c68850.2026.00037;ArchBench: Benchmarking Generative-AI for Software Architecture Tasks
+E0511;Rejected;CE-5;busca;2026;10.1109/satc69565.2026.11542318;AI-Augmented Debugging: Using LLMs and Execution Traces to Explain and Fix Software Failures
+E0512;Rejected;CE-5;busca;2026;10.1109/tqcebt67648.2026.11681799;Agentic AI-Based Legal Advisor System
+E0513;Accepted;;busca;2026;10.1109/conecct68978.2026.11700607;Defense in Depth: Intrusion Detection and Orchestrated Mitigation for Microservices
+E0514;Rejected;CE-5;busca;2026;10.1109/jiot.2025.3648858;ARM: Autonomous Remediation and Management With LLM Agents for Intent-Driven Control
+E0515;Rejected;CE-5;busca;2025;10.1109/ocit66168.2025.11400280;RAG-Enhanced Semantic Code Retrieval & AI-Enhanced Communication for Developer Efficiency
+E0516;Rejected;CE-5;busca;2025;10.1109/fllm67465.2025.11390972;Scalable Document Intelligence for Real-World Administrative Workflows: Evaluation and Deployment of Transformer-Based Inference Pipelines
+E0517;Rejected;CE-5;busca;2026;10.1109/iisec69317.2026.11418473;Automating Software Documentation with n8n and Large Language Models: A GitHub and Jira to Confluence Case Study
+E0518;Rejected;CE-3;busca;2026;10.1109/icsa-c68850.2026.00095;Towards Architecting LLM-Based Systems
+E0519;Rejected;CE-5;busca;2026;10.1109/cicn70047.2026.11594278;Operationalizing LLM-Based Incident Reasoning with Bounded Authority and Execution Guardrails
+E0520;Rejected;CE-5;busca;2026;10.1109/icaic67076.2026.11395822;Leveraging Generative AI And Reinforcement Learning For Autonomous Cyber Threat Mitigation
+E0521;Accepted;;busca;2026;10.1109/tensymp68909.2026.11704070;Centralized Behavior Aware AI Context Management Framework: An MCP Inspired Cross-Platform LLM Personalization System
+E0522;Rejected;CE-5;busca;2025;10.1109/access.2025.3623268;Securing With Dual-LLM Architecture: ChatTEDU an Open Access Chatbot’s Defense
+E0523;Accepted;;busca;2026;10.1109/ies71033.2026.11702720;A Preliminary Study of On-Premises Hospital Operational Analytics Using Microservice Architecture and Local Generative AI
+E0524;Rejected;CE-5;busca;2025;10.1109/icalter69698.2025.11355110;Architecture and Evaluation of a Generative AI Chatbot for Personalized Learning in Secondary Education
+E0525;Accepted;;busca;2026;10.1109/sustech67720.2026.11536606;Predictive Self-Healing for Multi-Agent LLM Pipelines Using Model Predictive Control
+E0526;Rejected;CE-5;busca;2025;10.1109/gcwcn66157.2025.11448404;Adaptive Multi-Cloud Infrastructure for CRM Analytics: Real-Time ML and Data Sync with LLMs
+E0527;Rejected;CE-5;busca;2025;10.1109/bibm66473.2025.11356715;LLM-Driven Cloud-Based Infrastructure Design
+E0528;Rejected;CE-3;busca;2025;10.1109/dsc67331.2025.00067;Unlocking the Next Generation of REST API Security: A Critical Analysis of the Path from Fuzzing to LLMs
+E0529;Rejected;CE-5;busca;2026;10.1109/rage71062.2026.00012;LADbridge: LAnguage-Driven composition of APIs on Distributed Edge Devices
+E0530;Accepted;;busca;2026;10.1109/icemcsi67638.2026.11603148;LLM Based Cognitive AIOps Autonomous Cloud Incident Management
+E0531;Rejected;CE-5;busca;2025;10.1109/cloudcom67567.2025.11331361;Between Generation and Judgment: A Cloud-Native Framework for Adversarial Evaluation of LLM Alignment
+E0532;Rejected;CE-5;busca;2024;10.1109/ants63515.2024.10898244;Leveraging Large Language Models for Intent-Based Generation of Cloud-Native Configurations
+E0533;Rejected;CE-5;busca;2026;10.1109/biosmart71257.2026.11598217;LLM-Driven Configuration of Discrete-Event Healthcare Digital Twins
+E0534;Rejected;CE-3;busca;2026;10.1109/icsa-c68850.2026.00032;Software Architecture Meets Agentic AI
+E0535;Rejected;CE-5;busca;2025;10.1109/icai67591.2025.11324524;Supply Chain Logistics Marine Simulator with Smart AI Assistant
+E0536;Rejected;CE-5;busca;2026;10.1109/icws72778.2026.00045;CognitiveContinuum: Intent-Aware Orchestration Using LLM and Fuzzy Logic
+E0537;Accepted;;busca;2025;10.1109/chilecon66915.2025.11476563;Leveraging Llms for Functional Clustering of Microservices
+E0538;Rejected;CE-4;busca;2026;10.1109/iccvbic71195.2026.11688745;Generative Artificial Intelligence and Temporal Graph Networks for Predictive Failure Analytics in High-Availability Distributed Systems
+E0539;Rejected;CE-5;busca;2025;10.1109/hpcc67675.2025.00205;Performance Testing and Analysis of Token Generation for LLMs Based on MaaS (Model-as-a-Service)
+E0540;Rejected;CE-5;busca;2026;10.1109/iisec69317.2026.11418529;DDD-Enforcer: An AI-Powered Multi-Agent System for Real-Time Domain-Driven Design Enforcement
+E0541;Rejected;CE-5;busca;2025;10.1109/lescdt66758.2025.00030;Intelligent Perception and Early Warning Framework for Agricultural Product Supply Chain Risks Based on Large Language Model and Knowledge Graph
+E0542;Rejected;CE-5;busca;2025;10.1109/access.2025.3637221;AI-Powered Unit Test Generation via Multi-LLM Chaining: A Case Study With GPT-4o, Gemini, and Claude-3.5
+E0543;Accepted;;busca;2025;10.1109/etncc66224.2025.11299622;TraceAI: Intelligent Distributed Tracing Using Large Language Models
+E0544;Rejected;CE-5;busca;2026;10.1109/access.2026.3681110;CarbonWise CX: An Agentic AI Framework for Carbon-Aware Customer Support Analytics Using RAG and LLM-Based Code Generation
+E0545;Accepted;;busca;2026;10.1109/cisat71030.2026.11682397;An Expert Collaboration Framework for Automated API Description Generation from Requirement Specifications in Aviation Microservices
+E0546;Rejected;CE-5;busca;2025;10.1109/icws67624.2025.00136;GWise: A Graph-Structured Multi-Agent Framework for Service-Oriented and Generative-AI-Enabled Financial Trading Analytics
+E0547;Rejected;CE-5;busca;2025;10.1109/ictbig68706.2025.11323919;Agentic AI-Driven CI/CD Pipelines for Autonomous Software Delivery
+E0548;Accepted;;busca;2026;10.1109/fine71157.2026.00045;Architectural Patterns for Scalable Multi-Agent LLM Systems: A Software Engineering Perspective
+E0549;Rejected;CE-5;busca;2026;10.1109/iccsdfai70505.2026.11648021;Identity and Access Management for Agentic AI: A Zero-Trust Security Framework
+E0550;Rejected;CE-5;busca;2025;10.1109/icws67624.2025.00044;LLM4Load: An LLM Prompt-Driven Framework for Multi-Scale Workload Prediction
+E0551;Rejected;CE-5;busca;2026;10.1109/southeastcon63549.2026.11476519;Customer Financial Fraud Detection and Risk Profiling Using a Cloud-Native Swarm of AI Agents on AWS
+E0552;Rejected;CE-5;busca;2026;10.1109/csnt69054.2026.11502391;High-Performance Durable LLM Observability at Scale Architecture and Benchmarking of the Opik Platform
+E0553;Rejected;CE-5;busca;2026;10.1109/southeastcon63549.2026.11476087;Autonomous Reliability Engineering: A Scalable Agentic AI Framework for Enterprise Infrastructure Support
+E0554;Accepted;;busca;2026;10.1109/aiotc71250.2026.11689122;RCAgentOps: Evidence-Grounded LLM Agents for Root Cause Analysis in AIOPs
+E0555;Rejected;CE-5;busca;2026;10.1109/nqcomp68334.2026.11497691;Adaptive Interview Assessment through the Fusion of Large Language Models and Item Response Theory
+E0556;Rejected;CE-5;busca;2026;10.1109/inforino68543.2026.11556789;Development of a Microservice for Categorizing Requests to an AI Assistant Using Intelligent Technologies
+E0557;Rejected;CE-5;busca;2026;10.1109/mpcon69668.2026.11508506;Traditional Keyword Matching Versus AI-Based Resume Analysis in Recruitment Systems
+E0558;Rejected;CE-5;busca;2026;10.1109/icnte66387.2026.11437517;Multimodal LLMs-Assisted Context-Aware Framework for Cyber Forensics
+E0559;Rejected;CE-5;busca;2025;10.1109/metroxraine66377.2025.11340083;A Comparative Evaluation of Function-Calling LLMs in a Cognitive Architecture
+E0560;Rejected;CE-5;busca;2026;10.1109/jlt.2026.3660177;Prompt Once, Manage All: A Unified LLM Framework for Multi-Task Optical Link Management
+E0561;Rejected;CE-5;busca;2025;10.1109/icalt64023.2025.00111;AI-Generated Feedback in Higher Education: The Tool for Analytic Rubrics
+E0562;Rejected;CE-5;busca;2025;10.1109/icodse68111.2025.11351772;Reverse-Engineering and Automating BDD for Modern Software Development with LLMs
+E0563;Accepted;;busca;2026;10.1109/hpsr68369.2026.11615170;BRAT: An Intent-to-Kubernetes Translation via LLM Fine-Tuning
+E0564;Rejected;CE-5;busca;2025;10.1109/csitss67709.2025.11295499;LLM - Driven Autonomous Cloud Automation Agent
+E0565;Rejected;CE-5;busca;2025;10.1109/cars67163.2025.11337620;RAG-Based Code Intelligence for Real-Time Fault Diagnosis in Enterprise Systems
+E0566;Rejected;CE-5;busca;2026;10.1109/icsa-c68850.2026.00090;SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability
+E0567;Rejected;CE-4;busca;2026;10.1109/access.2026.3734498;PRESAGE: Uncertainty-Aware Predictive Elastic Scheduling for Cloud Analytics and GenAI Inference
+E0568;Rejected;CE-5;busca;2026;10.1109/netsoft70012.2026.11603544;Intent-Based 6G Management with Generative AI
+E0569;Rejected;CE-5;busca;2024;10.1109/iisa62523.2024.10786623;LYRICEL: A Rule-Augmented Artificial Intelligence-Empowered Cultural E-Learning with GPT and Machine Learning for Song Lyrics
+E0570;Rejected;CE-5;busca;2025;10.1109/icctdc64446.2025.11158901;Secure LLM-Oriented Data Engineering Pipelines for Scalable AI Workflows in Multi-Cloud Environments
+E0571;Rejected;CE-4;busca;2024;10.1109/ssitcon62437.2024.10797018;English Reading and Learning Platform using Artificial Intelligence, Deep Learning and Micro Services
+E0572;Rejected;CE-5;busca;2025;10.1109/edunine62377.2025.10981351;On the Design of a Data Engineering Learning Platform Using Web Technologies and LLMs
+E0573;Rejected;CE-5;busca;2025;10.1109/jiot.2025.3578512;A Root Cause Analysis Framework for IoT Based on Dynamic Causal Graphs Assisted by LLMs
+E0574;Rejected;CE-5;busca;2025;10.1109/pges66344.2025.11193437;RAG-Enhanced Knowledge Base Construction for Power Grid Planning Education: A Vertical Domain Approach
+E0575;Rejected;CE-5;busca;2025;10.1109/ase63991.2025.00331;LLM-Powered Fully Automated Chaos Engineering: Towards Enabling Anyone to Build Resilient Software Systems at Low Cost
+E0576;Rejected;CE-5;busca;2025;10.1109/ginotech63460.2025.11076719;Unified Data Engineering Frameworks for LLM-Powered Cloud Applications at Scale
+E0577;Rejected;CE-5;busca;2026;10.1109/aiita69518.2026.11567170;A Temporal Causal Retrieval-Augmented Generation Method for Fault Root Cause Analysis in Power Information Systems
+E0578;Rejected;CE-5;busca;2024;10.1109/csr61664.2024.10679480;PENTEST-AI, an LLM-Powered Multi-Agents Framework for Penetration Testing Automation Leveraging Mitre Attack
+E0579;Rejected;CE-5;busca;2025;10.1109/wi-iat67162.2025.00056;Sci2XML: Multimodal Retrieval-Augmented Generation for Scientific Publications
+E0580;Rejected;CE-5;busca;2026;10.1109/ccece68150.2026.11610535;AXL: Executable Intent for Governed LLM-Based Software Maintenance
+E0581;Rejected;CE-5;busca;2026;10.1109/secon68281.2026.11579137;Agentic AI with Emulation-assisted Prevalidation for Edge-Cloud Service Orchestration
+E0582;Rejected;CE-5;busca;2025;10.1109/icpcsn65854.2025.11034933;Detection and Redaction of Sensitive Data in Application Logs using LLMs
+E0583;Rejected;CE-5;busca;2026;10.1109/netsoft70012.2026.11603505;OperAID: Benchmarking LLM Agents for Autonomous Kubernetes Fault Remediation
+E0584;Rejected;CE-5;busca;2025;10.1109/aibthings66987.2025.11296163;Integrating LLMs for Automated Bug Triaging and Root Cause Localization in Software Systems
+E0585;Rejected;CE-5;busca;2025;10.1109/picom68402.2025.00017;AI-assisted Intent-Mapping and translation for Digital Twins Network applications
+E0586;Rejected;CE-5;busca;2025;10.1109/acit68900.2025.11510523;ContextPilot: Adaptive Open Source Software Onboarding
+E0587;Rejected;CE-4;busca;2025;10.1109/aitest66680.2025.00023;Enhancing Adaptive Test Healing with Graph Neural Networks for Dependency-Aware Decision Making
+E0588;Rejected;CE-5;busca;2026;10.1109/icosaas68663.2026.11649277;An Agentic AI Framework for Enterprise Workflow Automation in Cloud Environments
+E0589;Rejected;CE-5;busca;2025;10.1109/iemcon67450.2025.11381148;ArchCrafter: Leveraging LLMs to Scan and Interpretable Software Architecture Flaws
+E0590;Rejected;CE-5;busca;2026;10.1109/icws72778.2026.00117;TFLLM4Load: Time-Frequency Enhanced LLM-Enabled Framework for Multi-Scale Workload Prediction with External Forecasting Priors
+E0591;Rejected;CE-5;busca;2025;10.1109/icac69156.2025.11361517;Generative AI Based Chatbot for Customer IT Support Automation
+E0592;Rejected;CE-5;busca;2024;10.1109/iccns62192.2024.10776060;Cybersecurity Risks of Social Network Data Aggregation: Leveraging Machine Learning and LLMs in Cloud Environments
+E0593;Rejected;CE-5;busca;2026;10.1109/access.2026.3696852;End-to-End Architecture for LLM-Based Business Process Automation: A Low-Code Integration Framework With Performance Benchmarking
+E0594;Rejected;CE-5;busca;2024;10.1109/cinti63048.2024.10830834;Building Domain Specific Chatbot: A Telco Case Study
+E0595;Rejected;CE-4;busca;2025;10.1109/sose67019.2025.00021;GraphQL-Aware Healing in Service-Oriented Architectures via Multi-Signal Learning
+E0596;Rejected;CE-5;busca;2026;10.1109/icicv68925.2026.11554822;AI Cloud Sentinel: Multi-Agent Engine for Proactive Intelligent Disruption Detection and Self-Healing
+E0597;Rejected;CE-5;busca;2026;10.1109/saner67736.2026.00080;Extracting Causal Relations from Log Sequences Using Causal Language Models
+E0598;Rejected;CE-5;busca;2026;10.1109/iceci69159.2026.11519437;Vantum AI: Lightweight Core Enterprise Grade Impact
+E0599;Rejected;CE-5;busca;2026;10.1109/dcoss-iot69657.2026.00158;Persistent and Conversational Multi-Method Explainability for Trustworthy Financial AI
+E0600;Rejected;CE-5;busca;2024;10.1109/icses63760.2024.10910510;Automated Document Processing: Combining OCR and Generative AI for Efficient Text Extraction and Summarization
+E0601;Rejected;CE-5;busca;2025;10.1109/iemcon67450.2025.11381048;CodeClarity: A Framework for Monitoring Code Quality Erosion with LLMs
+E0602;Rejected;CE-5;busca;2026;10.1109/eit68936.2026.11670412;Spatial-Aware Financial Document Understanding: A Region-Segmented OCR-LLM Pipeline with Layout-Encoded Prompting for Key-Value Extraction
+E0603;Rejected;CE-5;busca;2026;10.1109/esci68015.2026.11493287;Trust-Aware Generative AI Agents for Secure and Autonomous Industrial IoT Workflows
+E0604;Rejected;CE-4;busca;2026;10.1109/gaiis69281.2026.11519365;A Multi-modal Imbalance-Aware Method for Microservice Anomaly Detection
+E0605;Rejected;CE-5;busca;2026;10.1109/ecai69016.2026.11613809;OptiCode: An AI-Powered Intelligent Code Analysis Platform for Enhancing Computer Science Education
+E0606;Rejected;CE-5;busca;2026;10.1109/icc59461.2026.11588231;SCALER: Self-Consistent Assessment for SLA Explanation and Resolution in 6G Networks
+E0607;Rejected;CE-5;busca;2026;10.1109/icws72778.2026.00183;Scaling Concurrent LLM Services via Self-Adaptive Load Balancing in Edge Environments
+E0608;Rejected;CE-5;busca;2024;10.1109/iccea62105.2024.10603963;Research on the Construction of Knowledge Platform for Pumped Storage Power Station
+E0609;Rejected;CE-5;busca;2026;10.1109/icws72778.2026.00163;Agentic Service-Oriented Computing: A Manifesto for the Next Frontier of Service-Oriented Computing
+E0610;Rejected;CE-5;busca;2025;10.1109/smartblock4health64843.2025.11189747;Decentralized prescription management and emergency vital data through distributed ledger technology
+E0611;Rejected;CE-5;busca;2026;10.1109/icaiset66439.2026.11541300;OpsAgent: A Governance-Aware Agentic AI Framework for Autonomous Operational Reliability
+E0612;Rejected;CE-5;busca;2026;10.1109/tsc.2026.3675166;LLM4Load-Turbo: A Prompt-Driven LLM Framework With Knowledge Distillation for Efficient Multi-Scale Workload Prediction
+E0613;Rejected;CE-5;busca;2025;10.1109/iccca66364.2025.11325227;Smart Travel Security Framework: AI-Driven Solutions for Threat Detection in IoT-Enabled Mobility Systems
+E0614;Rejected;CE-5;busca;2026;10.1109/icimtech202671078.2026.11698922;aScale: Lightweight Intelligent Kubernetes Autoscaling for Resource Management
+E0615;Rejected;CE-5;busca;2025;10.1109/netsoft64993.2025.11080632;OSS-GPT: An LLM-Powered Intent-Driven Operations Support System for 6G Networks
+E0616;Rejected;CE-5;busca;2025;10.1109/otcon65728.2025.11070393;AI-Powered Strategies for Cloud Infrastructure Management
+E0617;Rejected;CE-4;busca;2026;10.1109/sceecs68810.2026.11429932;Agentic AI Framework for Autonomous and Self-Managing Cloud Services
+E0618;Rejected;CE-4;busca;2025;10.1109/icecai66283.2025.11170930;TraceLM: Temporal Root-Cause Analysis with Contextual Embedding Language Models
+E0619;Rejected;CE-5;busca;2025;10.1109/access.2025.3647111;GenScore: Agent-Based Short-Answer Question Generation and Scoring in Software Engineering Courses
+E0620;Rejected;CE-5;busca;2025;10.1109/re63999.2025.00037;Navigating through Work Items in Issue Tracking Systems via Natural Language Queries
+E0621;Accepted;;busca;2025;10.1109/tsc.2025.3629066;TAMO:Fine-Grained Root Cause Analysis via Tool-Assisted LLM Agent With Multi-Modality Observation Data in Cloud-Native Systems
+E0622;Rejected;CE-5;busca;2026;10.1109/comp-sif69752.2026.11481914;Student Micro-Learning Hub: A Generative AI-Driven Platform for Automated Content Transformation, Active Recall and Gamified Learning
+E0623;Rejected;CE-5;busca;2025;10.1109/aibthings66987.2025.11296159;NetMoniAI: An Agentic AI Framework for Network Security & Monitoring
+E0624;Accepted;;busca;2026;10.1109/cmss69636.2026.11689473;ReplenishGPT: Agentic AI for Autonomous Store-Level Replenishment Decision in Cloud-Native Retail Supply Networks
+E0625;Rejected;CE-5;busca;2026;10.1109/iccubea69821.2026.11702281;CipherDocs-AI: Leveraging Vision Language Models for Intelligent Document Verification, Contextual Analysis and Adaptive Security in Blockchain Systems
+E0626;Rejected;CE-5;busca;2026;10.1109/emr.2026.3698246;RMAS: Risk Mitigation Agent System, An Autonomous Framework for Real-Time Supply Chain Risk Management
+E0627;Rejected;CE-5;busca;2026;10.1109/iccsp68173.2026.11539687;Context-Aware Artificial Intelligence Framework for Automated Clinical Documentation using Advanced Natural Language Processing
+E0628;Accepted;;busca;2026;10.1109/mapr72750.2026.11685760;Artifact-driven Alignment of Project Planning and DevSecOps Pipelines in Microservice Systems
+E0629;Rejected;CE-5;busca;2026;10.1109/hpsr68369.2026.11615208;A Foundation Model-Assisted Observability Framework for Multimodal Anomaly Detection
+E0630;Rejected;CE-5;busca;2025;10.1109/infocomwkshps65812.2025.11152975;Towards On-Demand Metaverse Service Deployment in 6G Vehicular Networks Using Multimodal LLMs
+E0631;Rejected;CE-5;busca;2026;10.23919/ifipnetworking70592.2026.11579155;AICOM: A Novel LLM-based Autonomous Configuration Management in Cloud-Native 5GC
+E0632;Rejected;CE-5;busca;2026;10.1109/ccwc67433.2026.11393696;LLM-Driven Resume Parsing and Job Description Matching: Evaluation on 998 Real Resumes
+E0633;Rejected;CE-5;busca;2026;10.1109/tdsc.2026.3709803;Casbin: A Graph-Based Approach for Efficient and Verifiable Cloud Authorization
+E0634;Rejected;CE-5;busca;2025;10.1109/icws67624.2025.00079;IntentContinuum: Using LLMs to Support Intent-Based Computing Across the Compute Continuum
+E0635;Rejected;CE-5;busca;2023;10.1109/aics60730.2023.10470654;Fine-Tune it Like I'm Five: Supporting Medical Domain Experts in Training NER Models Using Cloud, LLM, and Auto Fine-Tuning
+E0636;Rejected;CE-5;busca;2026;10.1109/ipmml71439.2026.11682590;BudgetSRE: Budget-Aware Multi-Agent Incident Response for Backend Operations
+E0637;Rejected;CE-5;busca;2026;10.1109/icws72778.2026.00028;ATMOcloud: Automated Threat Modeling for Cloud Architectures Through Cyber Threat Intelligence Enrichment and Structured Validation
+E0638;Rejected;CE-5;busca;2026;10.1109/isncc70543.2026.11693861;Release-Aware Prior-Guided Regex Planning for Token-Bounded Log Retrieval in AIOps
+E0639;Rejected;CE-5;busca;2026;10.1109/tile-tec70450.2026.11682259;AI-Enhanced Experimental Teaching Platform for Cultivating Students' Ability to Solve Complex Engineering Problems
+E0640;Rejected;CE-3;busca;2026;10.1109/ais69919.2026.11621817;Autonomous Financial Intelligence: A Systematic Synthesis of Agentic AI Paradigms in Banking and Capital Markets
+E0641;Rejected;CE-3;busca;2025;10.1109/aset66891.2025.11427884;From Models to Systems: Hybrid AI Architectures and Workforce Transformation in IoT-Enabled Enterprises
+E0642;Rejected;CE-3;busca;2026;10.1109/access.2025.3649768;Telemetry and Agentic AI: Foundations for Optical Network Automation
+E0643;Rejected;CE-5;busca;2026;10.1109/cste69562.2026.11649713;Integration Mechanisms and Teaching Models of Multimodal Generative AI in Information Literacy Education
+E0644;Rejected;CE-5;busca;2025;10.1109/icetm67477.2025.11413553;Generative AI and the Evolution of Interactive Digital Textbooks
+E0645;Rejected;CE-3;busca;2022;10.1109/conisoft55708.2022.00033;Architectural Languages for the Microservices Architecture: A systematic mapping study
+E0646;Rejected;CE-5;busca;2026;10.1109/icaibd69640.2026.11637327;An AI-Driven Parent-Child Co-Reading System for Children's Picture Books
+E0647;Rejected;CE-5;busca;2024;10.1109/icsme58944.2024.00075;Developing a Llama-Based Chatbot for CI/CD Question Answering: A Case Study at Ericsson
+E0648;Accepted;;busca;2026;10.1109/southeastcon63549.2026.11476537;KubeNetLLM: An Architectural Framework for Context-Aware Kubernetes Network Configuration Using LLMS and MCP
+E0649;Rejected;CE-5;busca;2026;10.1109/icses66558.2026.11479122;Adaptive Sepsis Prediction and Guidance System Using Machine Learning
+E0650;Rejected;CE-5;busca;2026;10.1109/icws72778.2026.00107;PACT-IP: A Policy-Governed and Auditable Continuous IP Triage Service for SOCs
+E0651;Rejected;CE-5;busca;2023;10.1109/icebe59045.2023.00026;Low-code ChatOps for Microservices Systems Using Service Composition
+E0652;Rejected;CE-4;busca;2024;10.1145/3643794.3648283;MicroMatic: Fully Automated Microservices Identification Approach from Monolithic Systems
+E0653;Rejected;CE-5;busca;2026;10.1109/noms69089.2026.11668412;Capto: End-To-End Assurance for LLM Training and Inference in Datacenters
+E0654;Rejected;CE-5;busca;2026;10.1109/mnet.2026.3720494;IntentWeave: Weaving Human Intents Into Next-Generation Cellular Networks
+E0655;Rejected;CE-5;busca;2025;10.1109/tse.2025.3554562;LLM-Based Automation of COSMIC Functional Size Measurement From Use Cases
+E0656;Rejected;CE-3;busca;2026;10.1109/colcaci71483.2026.11691279;Architectural Adaptations of the Client-Server Model for Calling External AI Tools via API Key
+E0657;Rejected;CE-5;busca;2025;10.1109/icsa-c65153.2025.00053;Dynamic Architectures Leveraging AI Agents and Human-in-the-Loop for Data Center Management
+E0658;Rejected;CE-5;busca;2025;10.1109/isai-nlp66160.2025.11320545;AI-Driven Zero-Trust Cloud Security: Automated Threat Response Leveraging Multi-Cloud Data Lakes and LLMS
+E0659;Rejected;CE-5;busca;2026;10.1109/tcss.2026.3665937;Leveraging Multimodal LLMs and Metaverse Technologies for Early Diagnosis of Elderly Diseases
+E0660;Rejected;CE-5;busca;2025;10.1109/nse66660.2025.00008;Neurosymbolic Architectural Reasoning: Towards Formal Analysis through Neural Software Architecture Inference
+E0661;Rejected;CE-5;busca;2026;10.1109/prmvai70103.2026.11605589;A RAG-Enhanced Multimodal Knowledge Synthesis System for Specialized Video Analysis and Management
+E0662;Rejected;CE-5;busca;2025;10.1109/icca66035.2025.11431026;SPIFFE-Based Zero-Trust Authentication for AI Agent Ecosystems
+E0663;Rejected;CE-5;busca;2025;10.1109/bdkcse67969.2025.11300538;Towards DevOps of Zero-Knowledge Proofs on Blockchain: LLM-Enhanced Proof Generation and Contract Deployment
+E0664;Rejected;CE-5;busca;2024;10.1109/tse.2024.3385835;Domain-Driven Design for Microservices: An Evidence-Based Investigation
+E0665;Rejected;CE-5;busca;2026;10.1109/icws72778.2026.00078;SkaaS: A Skill-as-a-Service Architecture for Stateful Service Reasoning in Manual Procedures via FSM-Constrained Multimodal LLMs
+E0666;Rejected;CE-5;busca;2025;10.1109/icctdc64446.2025.11157955;Autonomous Data Quality Monitoring with AI Agents: Integrating ML with Cloud Warehouses and Data Lakes
+E0667;Rejected;CE-5;busca;2025;10.1109/eee-am66675.2025.11473772;Secure energy data aggregation and analysis using fog-based AI agents with full homomorphic encryption
+E0668;Rejected;CE-5;busca;2026;10.1109/icaibd69640.2026.11637277;AI-Based Validation of Software Releases
+E0669;Rejected;CE-5;busca;2026;10.1109/cisat71030.2026.11682211;ReAct Ops: A Plan-and-Execute ReAct Agent Framework for Autonomous Distributed Cluster Diagnosis
+E0670;Rejected;CE-5;busca;2024;10.1109/iccea62105.2024.10603599;The Study of Ceramic Product Recommendation System based on Knowledge Graph
+E0671;Rejected;CE-5;busca;2025;10.1109/comsnets63942.2025.10885669;Enhancing O-RAN’s Intent-based Management Standards for Seamless Cross-Layer Mobility
+E0672;Rejected;CE-5;busca;2026;10.1109/icaic67076.2026.11395781;Software Engineering Challenges in the Deployment of Generative AI Models at Scale
+E0673;Rejected;CE-5;busca;2026;10.1109/nelex69209.2026.11590727;Explainable and Recourse-Aware Multilingual Agentic AI for Financial Guidance and Loan Decisioning
+E0674;Rejected;CE-5;busca;2025;10.1109/iciteics64870.2025.11340834;From Tokens to Tactics: Operationalizing Generative AI in Enterprise Workflows
+E0675;Accepted;;busca;2026;10.1109/bdai70753.2026.11655159;AI-Driven Root Cause Analysis for Kubernetes Clusters
+E0676;Rejected;CE-5;busca;2026;10.1109/icipcn67432.2026.11438709;Enhancing DevSecOps with Generative AI for Secure Code Review and Threat Modeling
+E0677;Rejected;CE-5;busca;2025;10.1109/etcom66606.2025.11436470;GenAI-Driven Java Framework for Personalized Customer Experience in E-Commerce
+E0678;Rejected;CE-5;busca;2026;10.1109/icseti67678.2026.11637001;Scrumpty: A Modern Open-Source Project Management Platform with AI-Powered GitHub Integration
+E0679;Rejected;CE-5;busca;2026;10.1109/isdfs69419.2026.11459101;GenReachAI: An Agentic Generative AI Framework for Automated Reachability Analysis of Enterprise Software Vulnerabilities
+E0680;Rejected;CE-5;busca;2020;10.1109/icsa-c50368.2020.00024;Automated Security Analysis for Microservice Architecture
+E0681;Rejected;CE-5;busca;2023;10.1109/seaa60479.2023.00044;Meet C4SE: Your New Collaborator for Software Engineering Tasks
+E0682;Rejected;CE-3;busca;2025;10.1109/access.2025.3642631;Service Registration, Indexing, Discovery, and Selection: An Architectural Survey Toward a GenAI-Driven Future
+E0683;Rejected;CE-5;busca;2026;10.1109/cloud72782.2026.00056;WVA: A Global Optimization Control Plane for llmd
+E0684;Rejected;CE-5;busca;2026;10.1109/access.2026.3683195;When to Stop Decomposing: LLM-Assisted Quality Gates for Functional Decomposition in Systems Engineering
+E0685;Rejected;CE-5;busca;2025;10.1109/dasa68193.2025.11498965;BizCollab : An AI-enhanced integrated platform for business management and team collaboration
+E0686;Rejected;CE-5;busca;2021;10.1109/ie51775.2021.9486517;Addressing Expressiveness for a UML Microservices-Based Modeling within the Life Cycle of the Ubiquitous System Development
+E0687;Rejected;CE-5;busca;2026;10.1109/ecmi68341.2026.11602867;A Novel Agentic AI/ML Framework for Autonomous Detection, Diagnosis, and Optimization of Performance Bugs
+E0688;Rejected;CE-5;busca;2024;10.1109/sse62657.2024.00047;Natural Language-Oriented Programming (NLOP): Towards Democratizing Software Creation
+E0689;Rejected;CE-5;busca;2025;10.1109/sse67621.2025.00014;Service-Oriented Evolution of Modern AI: A Position Paper
+E0690;Rejected;CE-5;busca;2025;10.1109/icicnis66685.2025.11315685;Harnessing the Power of AI and Cloud Computing for Next-Generation Web Development: A Focus on Data-Driven Generative AI
+E0691;Rejected;CE-5;busca;2026;10.1109/icaiia70172.2026.11691884;Autonomous AI Decision Control Tower: A Deterministic Multi-Agent Decision Intelligence Framework for Enterprise NoOps
+E0692;Rejected;CE-5;busca;2026;10.1109/icvadv67766.2026.11470418;Design and Development of an Intelligent System for MSME Product Marketing using Generative AI
+E0693;Rejected;CE-5;busca;2026;10.1109/compsac69091.2026.00307;AI-Driven Mapping of Contextual Communications to Enterprise Processes
+E0694;Rejected;CE-5;busca;2021;10.1109/snams53716.2021.9732087;A Staffing Recommender System based on Domain-Specific Knowledge Graph
+E0695;Rejected;CE-5;busca;2025;10.1109/wccct65447.2025.11027982;A Cost-Optimization Approach of Placing Student Models in Edge Networks
+E0696;Rejected;CE-5;busca;2026;10.1109/tensymp68909.2026.11703986;"""FormNexus"" - A Schema-Driven Approach to Full-Stack Automation"
+E0697;Rejected;CE-4;busca;2025;10.1109/i-smac65734.2025.11597592;Anomaly Detection in Microservices Using Word2Vec with Bidirectional Long Short-Term Memory Method
+E0698;Rejected;CE-4;busca;2026;10.1109/icicc71012.2026.11637953;AI-Based Early-Canary Risk Prediction for Backend Releases
+E0699;Rejected;CE-5;busca;2025;10.1109/icisc65841.2025.11187982;VoxGuru: A Multimodal AI for Transformative Conversational Learning in Real-Time Dynamic Environments
+E0700;Rejected;CE-5;busca;2025;10.1109/isgtasia63446.2025.11431362;Intelligent Optimization Method for Project Management Based on Large Models
+E0701;Rejected;CE-5;busca;2026;10.1109/cicn70047.2026.11594167;Intelligent Multi-Agent Orchestration Framework for Enterprise Financial Systems
+E0702;Rejected;CE-5;busca;2026;10.1109/iccnct68477.2026.11590228;AI Driven Lifecycle-Aware Campus Knowledge and Communication System using Hybrid Access Control and RAG
+E0703;Rejected;CE-5;busca;2021;10.1109/ase51524.2021.9678830;Semi-automated Cross-Component Issue Management and Impact Analysis
+E0704;Rejected;CE-5;busca;2025;10.1109/icsa-c65153.2025.00015;Architecture Exploration and Reflection Meet LLM-based Agents
+E0705;Rejected;CE-4;busca;2024;10.1109/mlise62164.2024.10674386;Faulty Interrogative Intent Recognition for Grid Cloud Platform Based on Bert-TextCNN
+E0706;Rejected;CE-5;busca;2023;10.1109/iceccme57830.2023.10252654;Domain-Driven Design as Model Contract in Full-Stack Development
+E0707;Rejected;CE-5;busca;2025;10.1109/raiie65740.2025.11140115;CrossPlatformStack: Enabling High Availability and Safe Deployment for Products Across Meta Services
+E0708;Rejected;CE-5;busca;2025;10.1109/tits.2025.3578586;iFLOW: An Intelligent and Scalable Multi-Model Federated Learning Framework on the Wheels
+E0709;Rejected;CE-5;busca;2025;10.1109/icera66156.2025.11087276;Intelligent Kubernetes Autoscaling Through Generative AI-Driven Workload Predictions
+E0710;Rejected;CE-5;busca;2025;10.1109/ictai66417.2025.00191;Empowering Conversational Systems Through AI Agents Specialized in Reusable APIs Across Software Ecosystems
+E0711;Rejected;CE-5;busca;2026;10.1109/i2cacis69435.2026.11600063;Unified AI Framework for Predictive Pediatric Healthcare in Multilingual, Resource-Limited Settings
+E0712;Rejected;CE-5;busca;2026;10.1109/cai68641.2026.11536580;A Containerized Multimodal Architecture for On-Device Driver-State Feedback with ROS 2 and Edge AI Services
+E0713;Rejected;CE-5;busca;2025;10.1109/dasa68193.2025.11498991;An offline packaged RAG AI Assistant
+E0714;Rejected;CE-4;busca;2025;10.1109/fllm67465.2025.11391144;Empirical Benchmarking of a Low-Latency Cloud-Native Testbed for High-Complexity AI-Enabled Network Functions in B5G Edge
+E0715;Rejected;CE-5;busca;2026;10.1109/icdsaai69492.2026.11505208;Scalable Causal Tracing and Reproducible Episodes for Multi-Agent Systems
+E0716;Rejected;CE-5;busca;2026;10.1109/scm71573.2026.11625873;Automatic Anamnesis Filling Systema
+E0717;Rejected;CE-5;busca;2025;10.1109/uemcon67449.2025.11267710;A Framework for Secure and Scalable State Management in Cloud-Native Multi-Modal AI Agents
+E0718;Rejected;CE-5;busca;2026;10.1109/southeastcon63549.2026.11476330;Explainable AI Agents for Data Cleaning and Pipeline Debugging in Real Time
+E0719;Rejected;CE-5;busca;2025;10.1109/cei66465.2025.11398420;Hierarchical Reasoning and LoRa-Enhanced Large Model Framework for Root Cause Analysis in Distributed Systems
+E0720;Rejected;CE-5;busca;2021;10.1109/icsa-c52384.2021.00013;A Process Model for Microservices Design and Identification
+E0721;Rejected;CE-4;busca;2025;10.1109/icoct64433.2025.11118485;From Ingestion to Action: Architecting Intelligent DataOps Pipelines for Real-Time Consumer Systems
+E0722;Rejected;CE-5;busca;2024;10.1109/icaaic60222.2024.10575306;Optimal Declarative Orchestration of Full Lifecycle of Machine Learning Models for Cloud Native
+E0723;Rejected;CE-5;busca;2026;10.1109/eespe68405.2026.11648792;Enterprise Digital Transformation Stage Identification for Industrial Internet: Network Topology Computation and Multi-Source Attribute Fusion Method
+E0724;Rejected;CE-5;busca;2024;10.1109/icicnis64247.2024.10823252;Deployment of Full Stack Applications with Backend REST API Using Spring Boot and frontend Using ReactJS on A WS Cloud
+E0725;Rejected;CE-5;busca;2026;10.1109/icoeca68095.2026.11485326;GACA-QG: A Graph-Augmented Neuro-Symbolic Framework for Question Generation in Multiplayer Educational Games
+E0726;Rejected;CE-4;busca;2025;10.1109/roedunet68395.2025.11208329;Towards Transparent Judging: Sentiment Analysis and Score Distribution in Educational Competitions
+E0727;Rejected;CE-5;busca;2026;10.1109/icws72778.2026.00158;Towards an Agent Operating System - Lessons from Classical and Cloud OS
+E0728;Rejected;CE-5;busca;2025;10.1109/itcem68692.2025.00031;Research on AIGC-Based Vulnerability Detection and Repair Systems
+E0729;Rejected;CE-4;busca;2019;10.1109/bigdata47090.2019.9006589;Learning a Faceted Customer Segmentation for Discovering new Business Opportunities at Intel
+E0730;Rejected;CE-5;busca;2026;10.23919/splitech70133.2026.11685491;IoT-Driven Metaverse for Sustainable Agri-Food: Real-Time Digital Twin Monitoring and Surplus Management
+E0731;Rejected;CE-4;busca;2026;10.23919/ccictcps00010.2026.00128;Optimizing Cloud-Native Microservices: Leveraging Spring Boot 4.0, Virtual Threads, and GraalVM for Enhanced Performance
+E0732;Rejected;CE-5;busca;2026;10.1109/sse72781.2026.00017;TrustGen: Robust On-Chain Provenance for Generative AI via Orthogonalized Visual Fingerprinting and Lightweight Matching
+E0733;Rejected;CE-5;busca;2020;10.1109/seaa51224.2020.00047;Deriving Microservice Code from Underspecified Domain Models Using DevOps-Enabled Modeling Languages and Model Transformations
+E0734;Rejected;CE-5;busca;2023;10.1109/aeege58828.2023.00010;A Web Attack Detection Method Based on DistilBERT and Feature Fusion for Power Micro-Application Server
+E0735;Rejected;CE-5;busca;2026;10.1109/ccwc67433.2026.11393761;AI-Augmented Software Engineering for Rapid Feature Delivery and Operations Automation
+E0736;Rejected;CE-5;busca;2026;10.1109/icauc68182.2026.11441048;Cognitive AI Agents for Self-Adaptive Security and Compliance Automation in Software Engineering Pipelines
+E0737;Rejected;CE-5;busca;2025;10.1109/mnet.2025.3644039;AGILE-6G: Agentic AI for Autonomous Management of 6G Network/Application Services
+E0738;Rejected;CE-5;busca;2025;10.1109/icmla66185.2025.00220;MCP-AI: Protocol-Driven Intelligence Framework for Autonomous Reasoning in Healthcare
+E0739;Rejected;CE-5;busca;2026;10.1109/esci68015.2026.11493207;MediSync: AI-Based Medical Report Analytics and Virtual Care System
+E0740;Rejected;CE-5;busca;2024;10.1109/inista62901.2024.10683860;Exploring Generative AI’s Impact on Facilitating the Transition of On-Premises Applications to the Cloud
+E0741;Rejected;CE-4;busca;2026;10.1109/tnse.2025.3627391;Graph-Aware Diffusion Policy for Fault-Tolerant Agentic AI Service Migration in Edge Computing Power Networks
+E0742;Rejected;CE-5;busca;2025;10.1109/icsss66939.2025.11346228;AI-Powered Satellite Tracking of Urban Trees
+E0743;Rejected;CE-4;busca;2021;10.1109/access.2021.3069509;Semantic Service Clustering With Lightweight BERT-Based Service Embedding Using Invocation Sequences
+E0744;Accepted;;busca;2025;10.1109/ictc66702.2025.11388772;KubeScribe: LLM-Driven Automation of Runtime Security Policies in Cloud-Native Environments
+E0745;Rejected;CE-5;busca;2024;10.1109/csr61664.2024.10679397;Dynamic Security Provisioning for Cloud-Native Networks: An Intent-Based Approach
+E0746;Rejected;CE-5;busca;2025;10.1109/bcca66705.2025.11229660;SRE-Llama - Fine-Tuned Meta’s Llama LLM, Federated Learning, Blockchain and NFT Enabled Site Reliability Engineering(SRE) Platform for Communication and Networking Software Services
+E0747;Rejected;CE-5;busca;2025;10.1109/iccubea65967.2025.11283732;IamReadyAI: An AI-Powered Mock Interview Platform for Effective Candidate Preparation
+E0748;Accepted;;busca;2025;10.1109/infocom55648.2025.11044592;KUBETEUS: An Intelligent Network Policy Generation Framework for Containers
+E0749;Rejected;CE-4;busca;2024;10.1109/saner60148.2024.00060;OCRCL: Online Contrastive Learning for Root Cause Localization of Business Incidents
+E0750;Rejected;CE-4;busca;2026;10.1109/tic68483.2026.11702843;A Hybrid Graph Neural and Generative AI Framework for Real Time Anomaly Detection in Large Scale Distributed Systems
+E0751;Rejected;CE-5;busca;2026;10.1109/icip61757.2026.11630333;Anatomical Region Powered Laryngoscopic Report System via Vision-Language Model
+E0752;Rejected;CE-5;busca;2025;10.1109/tpwrd.2025.3553848;Training-Free Learning Applied in GIS X-DR Image Analysis
+E0753;Rejected;CE-5;busca;2020;10.1109/hora49412.2020.9152920;Web Service-Based Turkish Automatic Speech Recognition Platform
+E0754;Rejected;CE-5;busca;2025;10.1109/icoicc64033.2025.11052114;Automatic Cloud Formation Using LLM
+E0755;Rejected;CE-4;busca;2025;10.1109/icai67591.2025.11324875;Comparison of Classification Algorithms for Notebook Fault Prediction System Using Machine Learning
+E0756;Rejected;CE-5;busca;2026;10.1109/acit69831.2026.11699957;AR-Based System for Shoulder-Joint Rehabilitation with Markerless Measurement of Ranges of Motion and a Recommendation Module for Correction of Therapeutic Images
+E0757;Rejected;CE-5;busca;2023;10.1109/smap59435.2023.10255189;Dynamic Analysis Pipeline in Real Time Monitoring Scenario
+E0758;Rejected;CE-5;busca;2025;10.1109/icaaic64647.2025.11330626;Resume AI: Smart Hiring through Dual-Sided Intelligent Placement Automation
+E0759;Rejected;CE-5;busca;2025;10.1109/icsp65755.2025.11086868;Research on the Construction and Application Path of Knowledge Base System in the Oil and Gas Industry
+E0760;Rejected;CE-5;busca;2026;10.1109/src70627.2026.11550518;Quotify: A Multi-Agent AI System for Automated Sales Quotation Generation
+E0761;Rejected;CE-5;busca;2026;10.1109/aimlcps68702.2026.11542365;Intelligent Information Flow: Leveraging Artificial Intelligence for Real-Time Decision-Making in Business Management Systems
+E0762;Rejected;CE-4;busca;2026;10.1109/tnsm.2026.3734448;Residual Artifact Governance With ML-Enabled Garbage Collection Prediction in Kubernetes-Based 5G/6G Service-Based Architecture
+E0763;Rejected;CE-5;busca;2025;10.1109/icecmsn68058.2025.11383523;Engineering of a High-Precision Job Matching Engine using Dual Encoders and Graph-based Neural Models
+E0764;Rejected;CE-4;busca;2025;10.23919/fruct67853.2025.11239308;Semantic Metadata Extraction from Online News Using a Modular Media Scraper
+E0765;Rejected;CE-5;busca;2024;10.1109/issre62328.2024.00055;Demystifying and Extracting Fault-indicating Information from Logs for Failure Diagnosis
+E0766;Rejected;CE-5;busca;2025;10.1109/icuis67429.2025.11380545;Smart Trip Planner for Personalized Tourism Itineraries
+E0767;Rejected;CE-5;busca;2019;10.1109/icsa.2019.00011;Aspect-Oriented Modeling of Technology Heterogeneity in Microservice Architecture
+E0768;Rejected;CE-5;busca;2023;10.1109/intercon59652.2023.10326059;Approach for Personalized Recommendations to Enhance Customer Service Process in Peruvian Restaurants using OpenAI Contextual Chatbot
+E0769;Rejected;CE-5;busca;2025;10.1109/iciteics64870.2025.11341483;NeuroTwin Intelligence: Bridging Digital Twins and Self-Evolving AI Agents
+E0770;Rejected;CE-4;busca;2026;10.1109/icsist70215.2026.11705801;A Context-Aware AI Agent for Customer Engagement Prediction and Workflow Optimisation
+E0771;Rejected;CE-5;busca;2026;10.1109/jocici69279.2026.11701727;ISO/IEC 25000 Criteria Extended for Assessing Cloud Native Application Quality
+E0772;Rejected;CE-5;busca;2026;10.1109/icsadl67539.2026.11452056;Real Time Speech to Speech Conversational AI System
+E0773;Rejected;CE-5;busca;2025;10.1109/cai64502.2025.00269;IEEE AI Standards for Agentic Systems
+E0774;Rejected;CE-5;busca;2026;10.1109/tsc.2026.3688576;WARBERT: A Hierarchical BERT-Based Model for Web API Recommendation
+E0775;Rejected;CE-4;busca;2025;10.1109/cloud67622.2025.00058;Temporal Fusion Transformer Based Vertical Scaling Management for Kubernetes
+E0776;Rejected;CE-5;busca;2026;10.1109/isncc70543.2026.11693931;Agentic FinOps: An Autonomous Framework for Real-Time Cost Governance in AI-Infused Cloud Architectures
+E0777;Rejected;CE-5;busca;2024;10.1109/cosmic63293.2024.10871536;WebTrek Learner : AI Integrated Cloud Based Learning Platform
+E0778;Rejected;CE-5;busca;2025;10.1109/icdt63985.2025.10986523;AI-Enhanced Interview System For Automated Recruitment: Shreshta Hire
+E0779;Rejected;CE-5;busca;2026;10.1109/issatk69667.2026.11566890;An AI-Assisted Electronic Medical Records Platform for Enhanced Clinical Documentation and Decision Support
+E0780;Rejected;CE-5;busca;2018;10.1109/eecs.2018.00078;Development of an Intelligent Automated System for Dialogue and Decision-Making in Real Time
+E0781;Rejected;CE-5;busca;2025;10.1109/etfa65518.2025.11205638;IIoT Platform for Assisted Manufacturing Processes: Asset Administration Shell Integration for Fine Grinding Technologies
+E0782;Rejected;CE-5;busca;2026;10.1109/ccge67142.2026.11581804;TalentSphere : Evokes a Sense of Perfect Match and Clear Path for Career
+E0783;Rejected;CE-5;busca;2023;10.1109/models-c59198.2023.00012;Designing Elasticity Policies for Cloud-Native Applications with Slingshot
+E0784;Rejected;CE-5;busca;2026;10.1109/aimla67915.2026.11522498;An Adaptive Web-Based Architecture for Multi-domain Intelligent Chatbot Systems with Personalized Response Modeling
+E0785;Rejected;CE-5;busca;2025;10.1109/bigdata66926.2025.11402186;Ontology-Driven Multimodal Framework for Automated Interpretation and Description of Architecture Diagrams
+E0786;Rejected;CE-5;busca;2026;10.1109/imsa70415.2026.11700248;Design and Implementation of an AI Agent-Driven Block-Based Platform for Full-Stack Web Development in Steam Education
+E0787;Rejected;CE-5;busca;2026;10.1109/ickecs70176.2026.11527545;GenAI-Powered Unified Framework for Deepfake and Malware Detection with Secure Digital Content Analysis
+E0788;Rejected;CE-5;busca;2025;10.1109/nfv-sdn66355.2025.11349649;CubeMig: MTD Live Migration in Kubernetes with LLM-Augmented Post-Incident Analysis
+E0789;Rejected;CE-5;busca;2026;10.1109/access.2026.3665337;An MCP Tool for Bug Localization by Leveraging Modification Frequencies of Similar Bug Reports
+E0790;Rejected;CE-5;busca;2025;10.1109/access.2025.3599723;Geo-Intelligent Solutions for Urban Heat Island (UHI) Detection and Mitigation Framework
+E0791;Rejected;CE-3;busca;2026;10.1109/tsc.2025.3631913;Surveying Root Cause Analysis Techniques: A Comprehensive Review of Aspects for Multi-Service Applications
+E0792;Rejected;CE-5;busca;2025;10.1109/ice/itmc65658.2025.11106570;Enhancing Network Resilience Through Automated Rule-Based Monitoring, Alerting, and Proactive Mitigation
+E0793;Accepted;;busca;2026;10.1109/iccta70480.2026.11706444;Synapse CI: A Closed-Loop DevOps Framework for Intelligent Test Prioritization and Context-Aware Chaos Engineering using Qwen 2.5 Coder
+E0794;Rejected;CE-5;busca;2025;10.1109/ic-eeta66496.2025.11548039;AI-Driven Security In Cloud Networks
+E0795;Rejected;CE-5;busca;2026;10.1109/segah69272.2026.11653319;IMERSIVA: Virtual Reality System for High Impact Teaching Strategies
+E0796;Rejected;CE-5;busca;2026;10.1109/smartindustrycon68821.2026.11492901;StudyFlow Collaborative Note-Taking: New Opportunities for Interactive Learning
+E0797;Rejected;CE-5;busca;2025;10.1109/tase.2025.3568010;Large Pre-Trained Models and Few-Shot Fine-Tuning for Virtual Metrology: A Framework for Uncertainty-Driven Adaptive Process Control in Semiconductor Manufacturing
+E0798;Rejected;CE-4;busca;2026;10.1109/iccvbic71195.2026.11689187;Hybrid Reinforcement Learning and Agentic Artificial Intelligence Framework for Predictive Platform Operations and DevOps Orchestration
+E0799;Rejected;CE-5;busca;2026;10.1109/edunine62390.2026.11547080;A System for Evaluating Compliance with Instructional Design Standards: A Formal Specification Approach Using Semantically-Rich Models
+E0800;Rejected;CE-5;busca;2026;10.1109/access.2026.3665989;Cluster Workload Allocation: Semantic Soft Affinity Using Natural Language Processing
+E0801;Rejected;CE-5;busca;2022;10.23919/fruct56874.2022.9953855;Thesis Review and Analysis Automated System
+E0802;Rejected;CE-5;busca;2026;10.1109/icbase70763.2026.11619369;Design and Development of an AI-Driven Safety Production Automation Early Warning System for Chemical Enterprises Based on Multimodal Data Fusion and Digital Twins
+E0803;Rejected;CE-3;busca;2025;10.1109/iccubea65967.2025.11283710;AI-Driven Cloud Resource Optimization: An in-Depth Analysis
+E0804;Rejected;CE-5;busca;2026;10.1109/icctwc68241.2026.11583143;Collective Intelligence Optimization: Coordinating Large-Scale Multi-Agent AI Systems for Scalable Distributed Learning
+E0805;Rejected;CE-5;busca;2026;10.1109/icnte66387.2026.11437485;MindTrack – Social Media and Mental Health Companion
+E0806;Rejected;CE-3;busca;2026;10.1109/iscbi69404.2026.11495756;The Role of Artificial Intelligence in Driving Digital Transformation in Retail Companies
+E0807;Rejected;CE-5;busca;2026;10.1109/access.2026.3710824;CausalOpsBench: A Reproducible Interventional-Replay Benchmark for Topology-Aware Operational Incident Response
+E0808;Rejected;CE-5;busca;2025;10.1109/punecon67554.2025.11377696;AI Voice Sudoku Solver for Visually Impaired Persons
+E0809;Rejected;CE-5;busca;2025;10.1109/cscs66924.2025.00046;Ratio1 meta-OS - decentralized MLOps and beyond
+E0810;Rejected;CE-3;busca;2025;10.1109/dsc67331.2025.00039;From Heuristics to Intelligence: Evolving Black-Box Scanners for Modern Web Applications
+E0811;Rejected;CE-5;busca;2026;10.1109/iscaie68866.2026.11576496;VisHeart: Computer-Assisted Cardiac Motion Visualisation and Analysis
+E0812;Rejected;CE-5;busca;2025;10.1109/icbaie66852.2025.11326642;Effective Exam Cheating Detection via Large-Small Model Collaboration
+E0813;Rejected;CE-5;busca;2026;10.1109/iceit68991.2026.11521550;Bridging the PBL Gap: A Cloud–Edge–Device Conversational AI Platform for STEM Inquiry and Critical Thinking Development
+E0814;Rejected;CE-5;busca;2025;10.1109/slaai-icai68534.2025.11318524;EdQuad: AI-Powered Education Information Management and Decision Support System
+E0815;Rejected;CE-3;busca;2025;10.1109/bigdia68682.2025.11382836;Advances in AI-Driven Big Data Technologies: A Five-Year Review
+E0816;Rejected;CE-5;busca;2024;10.1109/sera61261.2024.10685627;Automated Theory Substitution Toward Proof-Driven Software Development
+E0817;Rejected;CE-5;busca;2025;10.1109/icscds65426.2025.11166875;Zero Trust Architectures Empowered by AI: A Paradigm Shift in Cloud and Edge Cybersecurity
+E0818;Rejected;CE-5;busca;2025;10.1109/icscss64956.2025.11500889;Machine Learning based Smart Recruiting System with Automatic Resume Screening and Candidate Matching
+E0819;Rejected;CE-5;busca;2025;10.1109/aiot66900.2025.00104;Intelligent Vibration Monitoring and Pressure Correlation Analysis of Fluid-Driven Spindles via Vibe-Agent Architecture
+E0820;Rejected;CE-4;busca;2025;10.1109/ssitcon66133.2025.11342145;NeuroSphere: Optimizing Mental Wellness Through Reinforcement Learning
+E0821;Rejected;CE-5;busca;2026;10.1109/icacke65470.2026.11651188;A Hybrid ML Framework for Intelligent ERP Systems: Clustering, Forecasting, and Anomaly Detection for Small Retail Businesses
+E0822;Rejected;CE-5;busca;2020;10.1109/educon45650.2020.9125110;Insights in Students’ Problems during UML Modeling
+E0823;Rejected;CE-5;busca;2022;10.1109/ccgrid54584.2022.00101;Towards a Model-Based Serverless Platform for the Cloud-Edge-IoT Continuum
+E0824;Rejected;CE-5;busca;2022;10.1109/ucc56403.2022.00053;An Evaluation of Modeling Options for Cloud-native Application Architectures to Enable Quality Investigations
+E0825;Rejected;CE-5;busca;2022;10.1109/access.2022.3162225;Challenges for Model-Driven Development of Strategically Aligned Information Systems
+E0826;Rejected;CE-5;busca;2025;10.1109/iitcee64140.2025.10915503;Sentiment Detection in Financial News: A Deep learning Approach to Extreme and Moderate Classification
+E0827;Rejected;CE-5;busca;2020;10.1109/dasc50938.2020.9256709;The conception of a large-scale Systems Engineering environment
+E0828;Rejected;CE-4;busca;2023;10.1109/ase56229.2023.00131;ESRO: Experience Assisted Service Reliability against Outages
+E0829;Rejected;CE-4;busca;2022;10.1109/dsa56465.2022.00065;FastTransLog: A Log-based Anomaly Detection Method based on Fastformer
+E0830;Rejected;CE-5;busca;2019;10.1109/models.2019.000-4;Model-Based, Platform-Independent Logging for Heterogeneous Targets
+E0831;Rejected;CE-5;busca;2020;10.1109/access.2020.3026941;Converting OCL and CGMES Rules to SHACL in Smart Grids
+E0832;Rejected;CE-5;busca;2024;10.1109/icsa-c63560.2024.00042;A MBSE Framework for the Design and Analysis of Complex Automotive Systems Using SysML and PCE
+E0833;Rejected;CE-5;busca;2024;10.1109/tssa63730.2024.10863842;Analysis on Performance of Semi-Real-Time Transcription on Health App
+E0834;Rejected;CE-5;busca;2025;10.1109/icton67126.2025.11125124;NOBS: A Data-Sovereign Telemetry and Monitoring Framework for 6G Networks
+E0835;Rejected;CE-5;busca;2020;10.1109/wetice49692.2020.00025;Rethinking Simulation Engineering Process for MSaaS
+E0836;Rejected;CE-5;busca;2025;10.1109/cosmic67569.2025.11380995;An AI-Driven Ensemble Framework for Personalized Career Coaching and Job Readiness
+E0837;Rejected;CE-5;busca;2022;10.1109/seaa56994.2022.00066;Web-Based Tracing for Model-Driven Applications
+E0838;Rejected;CE-5;busca;2019;10.1109/icacsis47736.2019.8979729;A Web-based Software Product Line Engineering Framework
+E0839;Rejected;CE-5;busca;2023;10.23919/pnc58718.2023.10314982;Exploring Maritime History through Digital Humanities: The Southeast Asian Maritime Travelogues Corpus (SEA-MTC)
+E0840;Rejected;CE-5;busca;2026;10.1109/ichora69329.2026.11537177;JuriAid: Legal Research and Evidence Assistant
+E0841;Rejected;CE-5;busca;2025;10.1109/icosse65712.2025.00014;Communication and Architectural Patterns for Developing Distributed Systems
+E0842;Rejected;CE-5;busca;2024;10.15439/2024f686;Multi-Level Language Architectures as a Foundation for Advanced Enterprise Systems
+E0843;Rejected;CE-4;busca;2025;10.1109/meditcom64437.2025.11104264;Analysis of AI Techniques for Orchestrating Edge-Cloud Application Migration
+E0844;Rejected;CE-5;busca;2026;10.23919/indiacom70271.2026.11525607;LexSaksham: AI-Enabled Context-Specific Contract Management Platform
+E0845;Rejected;CE-5;busca;2026;10.1109/sose69681.2026.11622370;A System-of-Systems Digital Twin for Organisational Competency Management
+E0846;Rejected;CE-5;busca;2026;10.1109/tqcebt67648.2026.11681234;Realtime Financial News Sentimental Analysis Pipeline Using Big Data Frameworks
+E0847;Rejected;CE-5;busca;2025;10.1109/icebe68123.2025.00051;Deriving Software Services and Goals they Achieve from Business Process Models
+E0848;Rejected;CE-5;busca;2025;10.1109/cars67163.2025.11337544;Security Architecture as a Service (SAaaS) for Visual Modeling and Trade-off Analysis of Security, Availability, and Maintainability
+E0849;Rejected;CE-5;busca;2026;10.1109/iciccs67901.2026.11502813;AI-Based Personal Finance and Investment Management with Stock Prediction and Portfolio Tracking Using Streamlit Dashboard
+E0850;Rejected;CE-5;busca;2026;10.1109/icati69399.2026.11604350;An Intelligent Triage Assistant : Using Sentiment-Aware NLP to Reduce Emergency Overcrowding in Pediatrics
+E0851;Rejected;CE-5;busca;2026;10.1109/comp-sif69752.2026.11481856;Smart Tourist Monitoring Incident System Using Geo-Fencing and Blockchain-Based Digital ID
+E0852;Rejected;CE-5;busca;2025;10.1109/icsa-c65153.2025.00023;A Train Dispatcher in the Cloud Generated from RDF Models
+E0853;Rejected;CE-5;busca;2025;10.23919/date64628.2025.10992802;Exploiting SysML v2 Modeling for Automatic Smart Factories Configuration
+E0854;Rejected;CE-5;busca;2026;10.1109/i3ctcon68242.2026.11507982;DSL for Satellite Operations Simulation
+E0855;Rejected;CE-5;busca;2023;10.1109/trustcom60117.2023.00218;Semantic-Driven Focused Crawling Using LASER and FAISS: A Novel Approach for Threat Detection and Improved Information Retrieval
+E0856;Rejected;CE-3;busca;2025;10.1109/worldsuas66815.2025.11199110;Strategic Integration of AI in Modern Data Management
+E0857;Rejected;CE-4;busca;2026;10.1109/iccvbic71195.2026.11688815;Multiagent Artificial Intelligence for Autonomous Kubernetes Management and Cloud Resource Optimization
+E0858;Rejected;CE-3;busca;2026;10.1109/cisat71030.2026.11682106;A Review on the Development Trend of Mainstream Programming Paradigms in the New Era
+E0859;Rejected;CE-5;busca;2025;10.30420/566698012;Neural Steganography for Fundus Imaging
+E0860;Rejected;CE-5;busca;2026;10.1109/eucnc/6gsummit68295.2026.11577399;Intelligent Connectivity Platform: Intent-Driven Service Orchestration for Rural Networks
+E0861;Rejected;CE-5;busca;2025;10.1109/tmc.2025.3583153;Layer-Aware Cost-Effective Container Updates With Edge-Cloud Collaboration in Edge Computing
+E0862;Rejected;CE-3;busca;2024;10.1109/iceeng58856.2024.10566450;A Technological Survey on Citizen Complaint Management Systems and Future Advances
+E0863;Rejected;CE-5;busca;2026;10.1109/icears67481.2026.11416586;AI - Integrated DevSecOps for Scalable, Secure, and Modern Cloud Architectures
+E0864;Rejected;CE-5;busca;2026;10.1109/icscst70031.2026.11709508;Perceiva: An AI-Powered Smart Wearable System for Assisting Visually Impaired Individuals
+E0865;Rejected;CE-5;busca;2026;10.1109/tic68483.2026.11702974;A Scalable Automation Framework for Financial Fraud Detection: Stress-Testing AI Systems Processing 10M+ Daily Transactions
+E0866;Rejected;CE-5;busca;2025;10.1109/i-pact65952.2025.11308033;Artificial Intelligence in Veterinary Medicine: Advancing Early Diagnosis and Smart Pet Healthcare
+E0867;Rejected;CE-5;busca;2026;10.1109/educon67543.2026.11574328;Process over Product: A Real-Time, Big Data Approach to Plagiarism Detection via Activity Logs
+E0868;Rejected;CE-4;busca;2019;10.1109/empdp.2019.8671554;Heats: Heterogeneity-and Energy-Aware Task-Based Scheduling
+E0869;Rejected;CE-5;busca;2025;10.1109/cei66465.2025.11398615;CREC: A Cross-Domain, Zero-Shot Framework for Real-Time Chinese Named-Entity Correction
+E0870;Rejected;CE-5;busca;2026;10.1109/icnte66387.2026.11437490;Designing Cognitive AI-Enhanced Machine Learning Architectures for Adaptive and Intelligent Network Optimization
+E0871;Rejected;CE-4;busca;2026;10.1109/icsedi66420.2026.11568382;Self-Adaptive Service Meshes for Secure Multi-Cloud Connectivity
+E0872;Rejected;CE-5;busca;2025;10.1109/escience65000.2025.00092;Toward Agents of Intelligence: Bridging the AI Expertise Gap in Domain Sciences
+E0873;Rejected;CE-3;busca;2026;10.1109/icest71230.2026.11623631;Edge Ai Orchestration Across the Edge-Cloud Continuum: From Monitoring to Adaptation
+E0874;Rejected;CE-4;busca;2025;10.1109/apwcs67981.2025.11151933;Monitoring and Predicting Streaming Performance in Containerized Edge Systems Using eBPF
+E0875;Rejected;CE-5;busca;2025;10.1109/idicaihei65991.2025.11378451;EduCheck: An AI-Driven Framework for Multi-Modal Assessment and Performance Analysis
+E0876;Rejected;CE-5;busca;2025;10.1109/icaisg68699.2025.11452145;Dark Web—Driven Threat Intelligence and Machine Learning—Powered Network Anomaly Detection for Automated Firewall Rule Management
+E0877;Rejected;CE-3;busca;2025;10.1109/icsa-c65153.2025.00005;ICSA 2025 - Journal First Track Papers
+E0878;Rejected;CE-5;busca;2025;10.1145/3713081.3731733;ASTRAL: A Tool for the Automated Safety Testing of Large Language Models
+E0879;Accepted;;busca;2026;10.1145/3789262;ThinkFL: Self-Refining Failure Localization for Microservice Systems via Reinforcement Fine-Tuning
+E0880;Rejected;CE-5;busca;2026;10.1145/3819077;A Certification Scheme for Large Language Models-Based Applications
+E0881;Accepted;;busca;2026;10.1145/3842675;AutoEDA: Enabling EDA Flow Automation through Microservice-Based LLM Agents
+E0882;Accepted;;busca;2026;10.1145/3832099;Industrial Practice of LLM-Based Test Case Carving and Assertion Generation (Experience Paper)
+E0883;Rejected;CE-5;busca;2026;10.1145/3807503.3817441;SupportAI: A Multimodal AI Platform for Clinical Decision Support
+E0884;Accepted;;snowballing;2025;10.5220/0013391000003928;LLM-Generated Microservice Implementations from RESTful API Definitions
+E0885;Accepted;;snowballing;2026;10.5753/semish.2026.21828;Cloud Microservices: An Empirical Study of MCP-Orchestrated LLM Agents for Incident Triage

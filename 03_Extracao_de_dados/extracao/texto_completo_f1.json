@@ -1,0 +1,133 @@
+[
+  {
+    "id": "E0123",
+    "modelos": [
+      {"nome": "Mistral-7B-Instruct-v0.1 (ajustado com LoRA, quantização de 4 bits) para classificar falhas em 8 categorias e conduzir o diálogo do chatbot", "tamanho_ou_versao": "7B, v0.1", "acesso": "aberto_local"},
+      {"nome": "BERT (codificador ajustado para o rótulo final de falha; também usado como linha de base)", "tamanho_ou_versao": "nao_informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Istio (service mesh, espelhamento de tráfego)", "Kubernetes (HPA)", "Prometheus", "Redis", "MongoDB", "PostgreSQL", "Apache Kafka", "JMeter"],
+    "avaliacao": "Sistema sintético de loja virtual com 26 microsserviços (GoogleCloudPlatform/microservices-demo ampliado), com injeção de falhas (40% rede, 35% configuração, 25% corrupção de dados) e 12.400 relatórios de falha (n=4200, 4100 e 4100 em três configurações). Métricas: acurácia da classificação e 'ambiguity score' do LLM, número de testes frente ao ótimo teórico, tempo de diagnóstico, redução de CPU/memória/armazenamento do gêmeo digital parcial. Resultados: acurácia da classificação sobe de 63% (sem ajuste fino) para 92% (com ajuste fino), p. 7, Tabela III; gêmeo digital parcial reduz CPU em 72%, memória em 85% e armazenamento em 86,3% frente à clonagem completa, p. 7, Tabela II; mediana do tempo de diagnóstico cai de 8,2 para 2,1 minutos com testes específicos de SAGA e o diagnóstico exige apenas 1 a 2 testes além do ideal, p. 2.",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "LLMs na configuração e remediação trazem novas preocupações: alucinações, não determinismo e necessidade de mecanismos robustos de segurança contra mudanças indesejadas no estado do sistema.", "pagina": 2, "ancora": "concerns such as hallucinations, non-determinism, and the"},
+      {"categoria": "outro", "descricao": "Só foi testado o modelo de 7B; os autores apenas esperam que modelos maiores deem acurácia maior, sem avaliá-los.", "pagina": 7, "ancora": "Note that we used 7B Mistral model; we expect that bigger"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O LLM confunde classes de falha com sintomas parecidos (SN com SS, DE com DC), pois a distinção só pelas métricas observáveis é difícil.", "pagina": 7, "ancora": "This is likely due to symptom overlap, as both conditions"},
+      {"categoria": "custo_recursos", "descricao": "Replicar muitos dados para o gêmeo digital parcial é caro, o que levou a esquemas de amostragem e transformação de consultas; junções preservando seletividade são difíceis.", "pagina": 5, "ancora": "Since replicating a lot of data is expensive, we use an"},
+      {"categoria": "desempenho_latencia", "descricao": "Em grandes conjuntos de registros ou sob alta carga de escrita, calcular hashes de linhas completas gera sobrecarga de latência de até 6%, mitigada por amostragem.", "pagina": 9, "ancora": "a latency overhead of up to 6%, which the system"},
+      {"categoria": "outro", "descricao": "As sondas de filas de mensagens tiveram a menor acurácia (cerca de 87%), por causa da natureza assíncrona e distribuída, com deriva de offsets e jitter.", "pagina": 9, "ancora": "The message queue probes yielded the lowest"},
+      {"categoria": "outro", "descricao": "As sondas de cache são rápidas, porém mais sujeitas a erro por consistência eventual e condições de corrida em sistemas de alto throughput.", "pagina": 9, "ancora": "Cache probes are fast but more error-prone due to"}
+    ],
+    "trabalhos_futuros": [
+      "Explorar mecanismo de aprendizado contínuo para o diagnóstico (p. 9).",
+      "Integrar análise de correlação por janela deslizante para detectar falhas intermitentes (p. 9).",
+      "Avaliar LLMs maiores e mais avançados, esperando acurácia superior (p. 7)."
+    ],
+    "correcao_da_classificacao": "Sim, quanto a abordagem e modelo (resumo dava 'nao_informado'): o componente LLM usa Mistral-7B-Instruct-v0.1 (aberto, execução local) ajustado por LoRA (ajuste fino com dataset instrução-saída em JSONL), combinado com um codificador BERT e diálogo guiado por prompt; a categoria de modelo deve ser aberto e a abordagem, ajuste fino (e prompts). A fase (monitoramento/diagnóstico) e a tarefa (causa raiz) permanecem."
+  },
+  {
+    "id": "E0182",
+    "modelos": [
+      {"nome": "Doubao-pro-128k (modelo geral da ByteDance, usado como está, sem ajuste)", "tamanho_ou_versao": "pro-128k (contexto de 128k)", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Golang", "Python", "Kotlin", "Apache Thrift (IDL)", "Protocol Buffers", "Hive", "Plataforma interna de gestão de APIs e ferramentas de análise estática da ByteDance", "Ambiente isolado (sandbox) com instrumentação de cobertura"],
+    "avaliacao": "Implantação industrial na ByteDance em 1.002 PSMs (14.366 APIs; 1.974.882 linhas de código; 298 PSMs RESTful e 704 baseados em RPC), com 24 horas de teste automático por API; base de comparação: requisições de teste existentes. Métricas: esforço de implantação em pessoa-dias, cobertura de linhas e bugs confirmados por desenvolvedores. Resultados: cobertura de linhas sobe de 28,86% para 37,74% (melhora de 40,52%), p. 8, Tabela 3; 52 bugs reportados (50 de falha e 2 funcionais), todos confirmados, p. 8; implantação de 0,004 pessoa-dia por API contra cerca de 2.400 pessoa-dias de teste manual, p. 8.",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O sistema parte da hipótese, não verificada, de que os LLMs capturaram conhecimento suficiente no treinamento para inferir a semântica dos campos e orientar a geração de testes.", "pagina": 2, "ancora": "As generally hypothesized [25, 39], we assume that"},
+      {"categoria": "outro", "descricao": "A análise estática pode omitir campos-chave, e é difícil inferir com precisão que valores de cada campo mudam o ramo de código executado.", "pagina": 4, "ancora": "it is challenging to accurately infer what values of each key field"},
+      {"categoria": "outro", "descricao": "O sistema só testa APIs escritas em Golang atualmente; outras linguagens ficam para extensão futura.", "pagina": 7, "ancora": "testing microservice APIs written in Golang, since it is the most"},
+      {"categoria": "desempenho_latencia", "descricao": "APIs lentas, com respostas acima de 20 segundos, dificultam métodos como fuzzing; o gerador direcionado atenua apenas em parte e métodos mais adequados são necessários.", "pagina": 9, "ancora": "This latency poses challenges for methods like fuzzing,"},
+      {"categoria": "outro", "descricao": "Requisições geradas por fuzzing têm valores sem semântica de mundo real, difíceis de interpretar; desenvolvedores as consideram improváveis e têm pouca motivação para corrigir os bugs.", "pagina": 9, "ancora": "often contain field values lacking real-world semantics,"}
+    ],
+    "trabalhos_futuros": [
+      "Impor restrições adicionais à direção da geração para produzir requisições com semântica realista (p. 10).",
+      "Estender a implementação a APIs de outras linguagens além de Golang (p. 10).",
+      "Aplicar técnicas pesadas de análise de programa, como execução simbólica, às APIs lentas (p. 9)."
+    ],
+    "correcao_da_classificacao": "Sim, quanto a abordagem e modelo (resumo dava 'nao_informado'): o LLM é o Doubao-pro-128k, modelo proprietário usado sem ajuste fino, acionado por prompts (few-shot com exemplos de requisições, formato de saída definido) e combinado com análise estática e fuzzing; abordagem deve ser prompts (híbrido) e categoria de modelo proprietário. Fase (desenvolvimento_testes) e tarefa (geração de testes) estão corretas."
+  },
+  {
+    "id": "E0241",
+    "modelos": [
+      {"nome": "DistilRoBERTa-base (codificador de aprendizado contrastivo, ajustado por 20 épocas com triplet loss)", "tamanho_ou_versao": "base (destilado)", "acesso": "aberto_local"},
+      {"nome": "TinyBERT (codificador de similaridade semântica/re-ranqueamento, ajustado por 20 épocas)", "tamanho_ou_versao": "nao_informado", "acesso": "aberto_local"},
+      {"nome": "OpenAI text-embedding-ada-002 (modelo de embeddings 'GPT' via API)", "tamanho_ou_versao": "text-embedding-ada-002", "acesso": "api_proprietaria"},
+      {"nome": "RoBERTa (usado apenas na linha de base CLEAR-QQ)", "tamanho_ou_versao": "nao_informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Flask", "Docker", "SentenceTransformers", "OpenAI API (embeddings)", "Swagger UI", "TF-IDF com agrupamento hierárquico", "Textrank", "UMAP e HDBSCAN"],
+    "avaliacao": "Dados do Stack Overflow (dump de 14/06/2023, cerca de 24 milhões de posts), filtrados para 2.868 posts e 178 repositórios GitHub com Dockerfile e README (1.613 para treino, 554 validação, 688 teste). Linhas de base: CLEAR-QQ e a busca do Docker Hub. Métricas: MRR, MAP, precision@k, recall@k e teste de Wilcoxon. Resultados: MicroRec-QRD (BERT) atinge MRR e MAP de 0,5309 contra 0,2926 e 0,1041 do CLEAR-QQ (+81,44% e +410,28%), p. 8; versão com embeddings GPT atinge MRR e MAP de 0,5473, p. 8; em 100 consultas, o Docker Hub acerta 4 e o MicroRec-QRD (GPT) acerta 63, p. 10.",
+    "desafios_declarados": [
+      {"categoria": "custo_recursos", "descricao": "Por limite de contexto e de recursos computacionais, Dockerfiles e READMEs foram truncados em 512 palavras e os READMEs resumidos com Textrank.", "pagina": 7, "ancora": "Due to context length limitations and computing resource con-"},
+      {"categoria": "outro", "descricao": "Em P@5, P@10 e R@10 o MicroRec-QRD ficou abaixo da linha de base CLEAR-QQ; o desempenho nas posições mais baixas do ranking indica espaço para melhoria.", "pagina": 8, "ancora": "the performance at lower ranks suggests potential areas for im-"},
+      {"categoria": "outro", "descricao": "Ameaça interna à validade: a subjetividade e a diversidade dos rótulos do Stack Overflow podem introduzir ruído ou posts pouco relevantes no conjunto de dados.", "pagina": 11, "ancora": "introduce noise or less relevant posts. Additionally, the number of"},
+      {"categoria": "outro", "descricao": "A quantidade coletada de Dockerfiles e READMEs é menor que a de perguntas do Stack Overflow, o que pode afetar o desempenho, sobretudo nas posições inferiores da lista.", "pagina": 11, "ancora": "Dockerfiles and READMEs we collected compared to typical Stack"},
+      {"categoria": "outro", "descricao": "Truncar documentos para caber nos limites de entrada do modelo pode eliminar contexto e informação valiosa, prejudicando o desempenho nos ranks mais baixos.", "pagina": 11, "ancora": "Truncating these documents to fit model input constraints"},
+      {"categoria": "outro", "descricao": "Ameaça externa: dados vêm só de posts do Stack Overflow sobre microsserviços ligados a Dockerfiles; a generalização exige estudo adicional.", "pagina": 11, "ancora": "generalizability of our findings requires further study to assess the"}
+    ],
+    "trabalhos_futuros": [
+      "Incorporar outros LLMs ou arquiteturas híbridas para melhorar a qualidade da recomendação (p. 11).",
+      "Ampliar as fontes de dados para outros fóruns e plataformas, e testar outros domínios além de microsserviços (p. 11).",
+      "Realizar avaliação centrada no usuário com desenvolvedores e especialistas reais (p. 11)."
+    ],
+    "correcao_da_classificacao": "Sim, quanto a abordagem e modelo (resumo dava 'nao_informado'): os 'LLMs' são codificadores de pequeno porte (DistilRoBERTa, TinyBERT, ambos abertos e ajustados com triplet loss e entropia cruzada) e o modelo de embeddings text-embedding-ada-002 da OpenAI via API, não LLMs generativos; a abordagem é ajuste fino e embeddings (não prompts), com categoria de modelo mista (aberto e proprietário). A tarefa (recomendação/descoberta de microsserviços para seleção e reuso) é mal descrita como 'outra' dentro de 'design_decomposicao', pois não há decomposição."
+  },
+  {
+    "id": "E0261",
+    "modelos": [
+      {"nome": "DeepSeek-R1-Distill-Qwen-14B (quantização Q6_K)", "tamanho_ou_versao": "14B", "acesso": "aberto_local"},
+      {"nome": "Gemma 3 (google_gemma-3, Q6_K)", "tamanho_ou_versao": "12B e 27B", "acesso": "aberto_local"},
+      {"nome": "Meta-Llama-3.1-8B-Instruct (Q6_K_L)", "tamanho_ou_versao": "8B", "acesso": "aberto_local"},
+      {"nome": "Qwen3 (Q6_K)", "tamanho_ou_versao": "8B e 32B", "acesso": "aberto_local"},
+      {"nome": "qwen2.5-coder-7b-instruct (Q6_K)", "tamanho_ou_versao": "7B", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Kubernetes (multicluster federado)", "Clingo (Answer Set Programming)", "Prometheus (federação)", "Python", "JSON/YAML (representação intermediária)", "Cliente da API do K8s", "Prompt em Markdown com exemplos (one-shot e few-shot)"],
+    "avaliacao": "Dois experimentos. (1) Tradução de intenção em linguagem natural para JSON válido por LLMs abertos, em one-shot e few-shot (até 3 tentativas com a mensagem de erro do verificador), medindo acurácia sintática e tempo de inferência (GPU Nvidia L40S). (2) Tempo de computação do Clingo para filtragem serviço-cluster com 2 a 30 clusters (10 cenários cada, aplicação de 4 microsserviços), com 1 e 4 threads. Resultados: Gemma3-27B chega a 1,00 de acurácia na 2ª tentativa com 2,99 s de inferência, p. 6, Tabela II; Qwen3-32B precisa de 87,50 s e só chega a 0,72 na 3ª tentativa, p. 6; o tempo do ASP fica abaixo de limiar aceitável mesmo com cerca de 20 clusters, e a versão paralela é mais rápida, p. 5.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A avaliação dos LLMs foi limitada à correção sintática do JSON, devido à dificuldade de avaliar o alinhamento semântico entre a intenção do operador e a política gerada.", "pagina": 5, "ancora": "validation to syntactic correctness due to the challenges in"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Há grande variabilidade entre os modelos; a acurácia na primeira tentativa foi baixa (0,00 a 0,48), exigindo reenvio com mensagem de erro para chegar a JSON válido.", "pagina": 5, "ancora": "how there is a great variability between different models"},
+      {"categoria": "desempenho_latencia", "descricao": "Modelos de raciocínio como o Qwen mostram aumento notável do tempo de inferência (63 a 87 s) sem aumento correspondente de acurácia.", "pagina": 5, "ancora": "presents a notable increase in inference time but without a"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Abordagens neurais carecem de determinismo: dada a mesma entrada, as saídas podem variar, o que dificulta previsibilidade e reprodutibilidade; também funcionam como caixas-pretas.", "pagina": 3, "ancora": "behavior: given the same input, outputs may vary depending"},
+      {"categoria": "outro", "descricao": "A solução está em fase inicial; restam desafios reais, como lidar com intenções ambíguas ou conflitantes de usuários diferentes. O ASP foi validado só pelo tempo de computação.", "pagina": 5, "ancora": "However, our solution is still in an initial phase of develop-"}
+    ],
+    "trabalhos_futuros": [
+      "Estender o raciocínio simbólico para garantia de intenção (intent assurance) e políticas mais complexas, com otimização multiobjetivo e restrições temporais (p. 6).",
+      "Integrar métodos de decisão avançados, como aprendizado por reforço ou algoritmos MCDM (p. 6).",
+      "Suporte à orquestração em tempo real com conectividade intermitente ou recursos limitados e integração neural-simbólica mais profunda (p. 6)."
+    ],
+    "correcao_da_classificacao": "Sim, quanto a modelo e abordagem (resumo dava 'nao_informado'): os LLMs são todos abertos, executados localmente e quantizados (DeepSeek-R1-Distill 14B, Gemma3 12B/27B, Llama 3.1 8B, Qwen3 8B/32B, qwen2.5-coder 7B); a abordagem é prompts (one-shot e few-shot com realimentação do erro de sintaxe) em arquitetura neurossimbólica, combinada com ASP/Clingo. Fase (orquestração/implantação, posicionamento de microsserviços em clusters K8s) está correta."
+  },
+  {
+    "id": "E0326",
+    "modelos": [
+      {"nome": "OpenAI GPT (modelo de linguagem acionado por API REST para gerar causa provável e ação recomendada em JSON; versão não informada)", "tamanho_ou_versao": "nao_informado", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["OpenTelemetry", "Apache Kafka", "Apache Flink", "Isolation Forest, LSTM e Prophet (conjunto de detectores)", "Elasticsearch", "Kibana", "Docker Compose"],
+    "avaliacao": "Ambiente de teste conteinerizado com Docker Compose (gateway de API, autenticação, banco, cache e notificação), cerca de 1 milhão de eventos de log em 48 horas, com falhas injetadas (timeouts de banco, repetições, picos de memória, respostas lentas, rajadas de tráfego). Métricas: acurácia, precisão, revocação, F1 e latência ponta a ponta; avaliação qualitativa das sugestões do LLM. Resultados: acurácia de 98,7%, precisão de 97,8%, revocação de 98,1% e F1 de 97,9%, p. 5; latência média de 2,8 s da ingestão ao alerta, p. 5; orientações do LLM alinhadas às ações esperadas de especialistas 'na maioria dos casos', sem quantificação, p. 5. As tabelas comparativas (p. 5) trazem números inconsistentes com o texto (F1 de 0,99 e acurácia de 96% para o conjunto).",
+    "desafios_declarados": [],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": "Sim, quanto a modelo e abordagem (resumo dava 'nao_informado'): o LLM é um modelo GPT da OpenAI acessado por API (proprietário), acionado por prompt estruturado só após a detecção; o núcleo da detecção é um conjunto de modelos de ML clássicos (Isolation Forest, LSTM, Prophet), não LLM. O estudo não discute limitações, ameaças à validade nem trabalhos futuros próprios (as limitações citadas na seção de trabalhos relacionados são de outros estudos), por isso a lista de desafios fica vazia."
+  },
+  {
+    "id": "E0361",
+    "modelos": [
+      {"nome": "GPT-4 (serviço público, via IBM watsonx; limite de 8.192 tokens)", "tamanho_ou_versao": "GPT-4", "acesso": "api_proprietaria"},
+      {"nome": "LLaMa-2-70B (instalado nas instalações do parceiro industrial, via IBM watsonx; limite de 4.096 tokens)", "tamanho_ou_versao": "70B", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Ansible (playbooks)", "Kubernetes e kubectl", "OpenShift (oc)", "IBM Instana", "IBM Cloud Pak for AIOps", "IBM watsonx", "Chaos Engineering", "Aplicações Robot-shop, Sock-shop e QOTD"],
+    "avaliacao": "Repositório Kubeplaybook (130 playbooks Ansible, com prompts em linguagem natural; 10 usados para aprendizado em contexto e 120 para teste) e arquitetura MAPE-K instanciada duas vezes em Kubernetes e uma em OpenShift. Testes com 71 comandos kubectl e 24 falhas em tempo real, mais playbooks para ambientes não vistos (OpenShift, QOTD). Métricas: correção funcional (pass@k) e correção média (AC). Resultados: GPT-4 com few-shot e temperatura 0,6 atinge 88,89% de correção funcional e 95,83% de AC (LLaMa-2-70B: 70% e 90,01%), p. 7, Tabela 2; em zero-shot LLaMa-2-70B obtém 0% e GPT-4 12,50% de correção funcional, p. 7; em comandos kubectl, GPT-4 chega a 95,45% e 98,86% (LLaMa 77,27% e 95%) e em falhas em tempo real 88% e 92,36% (LLaMa 62,5% e 75%), p. 8, Tabela 3.",
+    "desafios_declarados": [
+      {"categoria": "privacidade_seguranca", "descricao": "Ambientes de produção têm informações confidenciais em logs, traces e eventos e não enviam dados ou prompts a LLMs públicos, favorecendo modelos executados localmente.", "pagina": 8, "ancora": "production environments will not send data or prompts"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Os riscos do código gerado são mitigados envolvendo operadores na análise de causa raiz, no ajuste de prompts e na validação do código Ansible, para minimizar risco e ganhar confiança.", "pagina": 8, "ancora": "and Ansible code validation minimizes risk and maximizes trust. As"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Sem exemplos no prompt, os modelos têm grande dificuldade de gerar código preciso: zero-shot rendeu 0% (LLaMa-2-70B) e 12,5% de correção funcional (GPT-4).", "pagina": 7, "ancora": "the low accuracy underscores the significant difficulty"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Temperatura alta (1,0) aumenta a aleatoriedade e reduz a acurácia; os modelos exigem ajuste de hiperparâmetros para gerar saídas determinísticas e precisas.", "pagina": 7, "ancora": "due to increased randomness, negatively impacting model accuracy."},
+      {"categoria": "custo_recursos", "descricao": "Os limites de tokens (8.192 no GPT-4 e 4.096 no LLaMa-2-70B) restringiram o aprendizado em contexto a apenas 10 exemplos nos dois modelos.", "pagina": 6, "ancora": "Given the token limits of 8,192 for GPT-4 and 4,096 for the"},
+      {"categoria": "outro", "descricao": "As falhas de teste foram escolhidas por falta de um conjunto industrial abrangente de falhas em tempo real, limitando a avaliação.", "pagina": 8, "ancora": "These specific faults were chosen due to the absence of a"},
+      {"categoria": "outro", "descricao": "Ameaça à validade: outros LLMs podem render resultados e acurácias diferentes, e o estudo focou em modelos de escala industrial.", "pagina": 8, "ancora": "Other LLMs can yield varying results and"},
+      {"categoria": "outro", "descricao": "Os resultados podem não se aplicar a outras classes de aplicações ou plataformas além das aplicações e-commerce em Kubernetes e OpenShift testadas.", "pagina": 9, "ancora": "not apply to other classes of applications or platforms. Lastly, the"}
+    ],
+    "trabalhos_futuros": [
+      "Automatizar a construção de prompts a partir de eventos, logs e métricas, incluindo severidade, histórico e dependências (p. 10).",
+      "Incorporar uma segunda camada de LLM para a construção de prompts e um ciclo de realimentação baseado em padrões de falha (p. 10).",
+      "Coletar um conjunto de dados industrial mais diverso para avaliar os LLMs ajustados (p. 8)."
+    ],
+    "correcao_da_classificacao": "Sim, quanto a modelo (resumo dava 'nao_informado'): são dois modelos, GPT-4 (proprietário, serviço público) e LLaMa-2-70B (aberto, instalado no parceiro industrial); a abordagem 'prompts' (aprendizado em contexto few-shot com até 10 exemplos, sem ajuste fino dos pesos) está correta, assim como a fase (monitoramento/autoadaptação, com orquestração em segundo plano)."
+  }
+]

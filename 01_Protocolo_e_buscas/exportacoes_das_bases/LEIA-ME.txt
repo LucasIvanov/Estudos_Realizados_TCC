@@ -1,0 +1,3 @@
+Coloque aqui os arquivos exportados da Scopus, do IEEE Xplore e da ACM DL.
+Nomes esperados: scopus*.bib, ieee*.bib, acm*.bib (a Scopus e a IEEE tambem podem vir em .csv).
+Passo a passo: ver ..\INSTRUCOES_EXPORTACAO.md

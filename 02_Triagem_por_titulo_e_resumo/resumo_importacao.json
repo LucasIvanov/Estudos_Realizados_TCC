@@ -1,0 +1,21 @@
+{
+ "registros_por_base": {
+  "Scopus": 489,
+  "IEEE Xplore": 667,
+  "ACM DL (via OpenAlex)": 50,
+  "ACM DL": 0
+ },
+ "total_identificado": 1206,
+ "duplicatas_removidas": 317,
+ "registros_unicos": 889,
+ "resumos_ausentes_antes": 1,
+ "resumos_recuperados": 1,
+ "descartes_objetivos_por_criterio": {
+  "CE-3": 6
+ },
+ "seguem_para_triagem": 883,
+ "com_rotulo_reaproveitado": 335,
+ "pendentes_de_triagem": 548,
+ "lotes": 5,
+ "sobreposicao_entre_bases": 312
+}

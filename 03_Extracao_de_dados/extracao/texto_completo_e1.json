@@ -1,0 +1,200 @@
+[
+  {
+    "id": "E0091",
+    "modelos": [
+      {"nome": "LLM não nomeado (módulo AI-Agent com RAG sobre banco vetorial)", "tamanho_ou_versao": "não informado", "acesso": "nao_informado"},
+      {"nome": "DistilBERT (categorização de transações; não é LLM generativo)", "tamanho_ou_versao": "não informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": [
+      "FastAPI (API gateway central)",
+      "PostgreSQL",
+      "MongoDB",
+      "Celery (fila assíncrona para tarefas generativas)",
+      "Banco de dados vetorial (contexto financeiro do usuário para RAG)",
+      "SHAP e LIME (XAI, previstos via padrão Facade)",
+      "Open Banking / PSD2",
+      "UML (modelagem do projeto)"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Sem protótipo (fase de modelagem arquitetural em UML): análise funcional comparativa da arquitetura FinAI contra PFM monolítico tradicional e aplicação LLM padrão, mais survey com grupo focal de 50 participantes (30 usuários finais e 20 especialistas) sobre o projeto conceitual.",
+      "metricas": "Comparação qualitativa em escalabilidade, transparência algorítmica, risco de alucinação e segurança; no survey, confiança, usabilidade, percepção de risco e viabilidade técnica (percentuais de concordância).",
+      "resultados": [
+        {"texto": "86% dos usuários céticos quanto a assessores financeiros de IA autônomos; confiança subiu 64% com justificativas XAI; 90% disseram que o RAG mitiga preocupações com alucinação e privacidade.", "pagina": 9},
+        {"texto": "85% dos profissionais de TI afirmaram que o desacoplamento do MLServiceFacade reduz riscos de latência sob carga; 95% dos arquitetos afirmaram que a separação em pacotes reduz vulnerabilidades de implantação.", "pagina": 9}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Os autores tratam as alucinações de LLMs como risco bem documentado em finanças e ancoram o assistente nos dados do usuário via RAG para mitigá-lo.", "pagina": 4, "ancora": "mitigate the well-documented risks of LLM hallucinations, these interactions are"},
+      {"categoria": "privacidade_seguranca", "descricao": "Citam viés algorítmico e preocupações com privacidade de dados como desafios críticos da IA em sistemas financeiros regulados.", "pagina": 1, "ancora": "algorithmic bias, data privacy concerns, and the"},
+      {"categoria": "outro", "descricao": "A natureza de caixa-preta dos modelos de aprendizado profundo é apontada como barreira à adoção em ambientes bancários regulados, motivando XAI.", "pagina": 2, "ancora": "remains a fundamental barrier to their deployment in highly regulated banking environments"},
+      {"categoria": "outro", "descricao": "Limitação de validade: o sistema está apenas em fase de modelagem arquitetural, sem implementação; a avaliação se apoia em análise comparativa e survey sobre o projeto.", "pagina": 8, "ancora": "currently in the architectural modeling phase, its effectiveness and practical viability"}
+    ],
+    "trabalhos_futuros": [
+      "Implementar um MVP baseado no projeto arquitetural.",
+      "Testar desempenho, latência e escalabilidade sob alta carga com dados bancários reais anonimizados.",
+      "Avaliar o efeito de XAI e RAG sobre a confiança e o engajamento dos usuários."
+    ],
+    "correcao_da_classificacao": "avaliacao: 'sem_avaliacao' está incorreta. O texto traz análise funcional comparativa e survey com grupo focal de 50 participantes (p. 8-9), embora sobre o projeto conceitual e sem protótipo; seria 'estudo_de_caso' (ou sem avaliação empírica do sistema, com validação por opinião). Desafios: além de alucinação, o texto declara viés algorítmico, privacidade e caixa-preta/explicabilidade. O LLM é apenas componente (AI-Agent + RAG), não nomeado, então modelo 'nao_informado' está correto."
+  },
+  {
+    "id": "E0145",
+    "modelos": [
+      {"nome": "Foundation models genéricos (transformers e backbones de visão citados como exemplo; nenhum modelo concreto nem LLM específico)", "tamanho_ou_versao": "não informado; avaliação por simulação sem executar modelo real", "acesso": "nao_informado"}
+    ],
+    "ferramentas": [
+      "Programação inteira com restrições de esparsidade (solvers prontos) para posicionamento estático dos serviços core",
+      "Otimização de Lyapunov (drift-plus-penalty)",
+      "Teoria de capacidade efetiva (grandes desvios)",
+      "Heurística gulosa online para serviços leves (Algoritmo 1)",
+      "Modelagem de tarefas de inferência como DAG de microsserviços",
+      "Baselines LBRR (menos carregado + round-robin), GA (metaheurística) e PropAvg (ablação)",
+      "Simulação numérica em rede de borda heterogênea"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Simulação numérica: aplicação de inferência de FM com 4 tipos de tarefa, 6 microsserviços core e 9 leves, em rede de borda heterogênea; parâmetros amostrados de intervalos predefinidos (Tabela I); probabilidade de violação 0,2; três baselines (LBRR, GA, PropAvg) e cargas de 1,0x, 1,5x e 2,0x.",
+      "metricas": "Taxa de conclusão de tarefas dentro do prazo e custo total do sistema.",
+      "resultados": [
+        {"texto": "Taxa média de conclusão no prazo acima de 84%, com custo moderado e distribuição compacta entre execuções.", "pagina": 6},
+        {"texto": "Sob cargas de 1,0x a 2,0x, o framework mantém taxas de conclusão e no prazo altas; PropAvg tem custo ligeiramente menor, mas degrada rapidamente quando o sistema satura; LBRR fica em regime de baixo custo e baixo desempenho.", "pagina": 6}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "privacidade_seguranca", "descricao": "A implantação centralizada de FMs na nuvem consome muita banda e levanta preocupações de privacidade, o que motiva o deslocamento para a borda.", "pagina": 1, "ancora": "consumption and potential privacy concerns. Migrating"},
+      {"categoria": "custo_recursos", "descricao": "A execução monolítica de FMs na borda é inviável sob limites severos de recursos e dinâmica de rede incerta, o que motiva a decomposição em microsserviços.", "pagina": 1, "ancora": "edge remains infeasible under stringent resource limits and"},
+      {"categoria": "desempenho_latencia", "descricao": "Microsserviços core (modelos pesados) têm partida lenta e baixa tolerância a falhas, criando um desafio de coordenação em múltiplas escalas de tempo.", "pagina": 1, "ancora": "exhibit long startup times and limited fault tolerance,"},
+      {"categoria": "desempenho_latencia", "descricao": "Co-localizar serviços em nós heterogêneos e finitos pode gerar atrasos severos de fila e latência de cauda, ameaçando a estabilidade operacional.", "pagina": 1, "ancora": "nodes can lead to severe queuing delays and"},
+      {"categoria": "desempenho_latencia", "descricao": "O problema de implantação é de programação inteira não linear de alta dimensão; métodos exatos são proibitivos em tempo real, o que exige heurísticas.", "pagina": 4, "ancora": "integer nonlinear programming and renders exact solution"}
+    ],
+    "trabalhos_futuros": [
+      "Explorar solucionadores baseados em aprendizado.",
+      "Incluir otimização sensível à acurácia do modelo."
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0148",
+    "modelos": [
+      {"nome": "GPT 5 nano", "tamanho_ou_versao": "GPT-5 nano via API da OpenAI; usado em todo o experimento (limiar de confiança 5/10, 20 arquivos por padrão)", "acesso": "api_proprietaria"},
+      {"nome": "GPT 5", "tamanho_ou_versao": "usado apenas para gerar os Pattern Profiles, depois inspecionados manualmente", "acesso": "api_proprietaria"},
+      {"nome": "SLMs via Ollama", "tamanho_ou_versao": "suportados pela ferramenta; não usados no experimento", "acesso": "aberto_local"}
+    ],
+    "ferramentas": [
+      "MicroPAD (pipeline Python próprio com planejamento, priorização de arquivos, investigação e deliberação)",
+      "API da OpenAI",
+      "Ollama (SLMs locais, opcional)",
+      "ChromaDB (banco vetorial com embeddings dos exemplos de padrões)",
+      "Pattern Profiles em YAML (nome, descrição, globs e exemplos)",
+      "GitHub API e GH Archive (seleção de repositórios)",
+      "LimeSurvey (questionário com contribuidores)",
+      "Zenodo e GitHub (pacote empírico)"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Novo conjunto anotado por humanos com 190 repositórios do GitHub (47 padrões de Richardson consultados, 9 padrões de infraestrutura avaliados); 208 respostas de 4.082 contribuidores contatados em 48 países serviram de verdade-terreno.",
+      "metricas": "Precisão, recall, acurácia e F1 por padrão; File Dominance Index (FDI); correlações de Pearson entre F1, prevalência e FDI.",
+      "resultados": [
+        {"texto": "Geral: acurácia 79,5%, precisão 49,6%, recall 32,8% e F1 39,5% (matriz de confusão: 114 VP, 116 FP, 234 FN, 1.246 VN).", "pagina": 5},
+        {"texto": "F1 por padrão variou de 0,70 (Service instance per container) a 0,09 (3rd party registration); correlação F1 x prevalência r = 0,74.", "pagina": 5},
+        {"texto": "Correlação forte entre F1 e FDI máximo (r = 0,83): padrões com artefatos dominantes e distintivos são detectados com mais confiabilidade.", "pagina": 6}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "custo_recursos", "descricao": "Analisar cada arquivo do repositório individualmente seria proibitivamente caro por causa dos custos de API, o que exigiu um pipeline estruturado de seleção de arquivos.", "pagina": 1, "ancora": "be prohibitively expensive due to API costs. Consequently,"},
+      {"categoria": "outro", "descricao": "Repositórios costumam ser grandes demais para uma única chamada ao LLM, o que obriga a selecionar arquivos e agregar evidências.", "pagina": 1, "ancora": "itories are typically too large to process in a single LLM"},
+      {"categoria": "custo_recursos", "descricao": "Para conter custos de API, a ferramenta trunca arquivos, corta árvores de arquivos e analisa só os 20 principais arquivos, sacrificando completude por viabilidade.", "pagina": 7, "ancora": "trade completeness for feasibility, since each LLM call incurs"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Para padrões com baixo FDI, o desempenho é fraco e os resultados devem ser verificados manualmente pelo profissional.", "pagina": 7, "ancora": "Results for patterns with low FDI should be verified"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O GPT 5 nano não permite temperatura zero; para reprodutibilidade usaram sementes, registro de versões e código aberto (ameaça à validade de conclusão).", "pagina": 8, "ancora": "LLM non-determinism. Since GPT 5 nano does not allow"},
+      {"categoria": "outro", "descricao": "Padrões são construtos subjetivos: profissionais e LLMs podem interpretar a mesma definição de modo distinto, o que introduz variabilidade de medição.", "pagina": 7, "ancora": "Patterns are subjective constructs. Practitioners and"},
+      {"categoria": "outro", "descricao": "Conjunto de dados enviesado para verdadeiros negativos, o que infla artificialmente a acurácia; por isso privilegiam precisão, recall e F1.", "pagina": 7, "ancora": "toward true negatives, artificially inflating baseline accuracy."},
+      {"categoria": "outro", "descricao": "A precisão da etapa de seleção de arquivos não foi validada separadamente, apenas inferida pela correlação entre FDI e sucesso de detecção.", "pagina": 7, "ancora": "File selection accuracy. We did not separately validate"},
+      {"categoria": "outro", "descricao": "Os resultados caracterizam o MicroPAD com GPT 5 nano apenas, em 9 padrões e repositórios de código aberto; a generalização a outros LLMs e a repositórios industriais fica em aberto.", "pagina": 7, "ancora": "GPT 5 nano specifically, and we intentionally scope our claims"}
+    ],
+    "trabalhos_futuros": [
+      "Avaliar a abordagem com LLMs adicionais para saber se o desempenho é específico do modelo.",
+      "Melhorar a seleção de arquivos e otimizar o limiar de detecção por análise de sensibilidade.",
+      "Testar exemplos de padrões mais ricos, SLMs ou LLMs ajustados, e ampliar o catálogo de padrões."
+    ],
+    "correcao_da_classificacao": "desafios: a lista vazia do resumo está incorreta, pois a seção de ameaças à validade (p. 7-8) e a introdução declaram limitações. abordagens: 'prompts' é incompleto; a ferramenta usa embeddings em banco vetorial (ChromaDB) para priorizar arquivos e um pipeline multietapa (planejamento, investigação, deliberação), então 'rag' também se aplica. O texto ressalta que os achados refletem o pipeline MicroPAD como um todo, não o LLM isoladamente. Modelo GPT 5 nano (proprietário via API) confirmado."
+  },
+  {
+    "id": "E0150",
+    "modelos": [
+      {"nome": "GPT-4o", "tamanho_ou_versao": "usado em todas as etapas do protótipo; temperatura 0,6, top-p 1,0, max tokens 1024 (modelo físico) e 2048 (modelo matemático)", "acesso": "api_proprietaria"},
+      {"nome": "GPT-4.1", "tamanho_ou_versao": "citado apenas como exemplo de modelo configurável por prompt na família OpenAI", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": [
+      "Python Flask",
+      "Jinja2",
+      "CKEditor (edição interativa dos modelos)",
+      "LLMs da família OpenAI (Prompt Engine)",
+      "Workflow Engine e Admin Interface (pipelines de prompts configuráveis)",
+      "Supercomputador SKIT (backend de computação de alto desempenho)",
+      "ISCM (Intelligent System of Computer Mathematics)",
+      "Arquitetura modular de microsserviços do sistema AIMM"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Prova de conceito qualitativa do protótipo AISolver/MGWA em um problema real de engenharia (viga em balanço com carga concentrada na extremidade livre), percorrendo as quatro etapas do pipeline de prompts; sem benchmark, sem baseline e sem métricas quantitativas.",
+      "metricas": "Nenhuma métrica quantitativa; apenas observação qualitativa dos modelos gerados e do tempo de resposta do LLM.",
+      "resultados": [
+        {"texto": "Sem resultados numéricos de desempenho; o LLM executa cada etapa tipicamente em poucos segundos, e o desempenho efetivo depende das ações do usuário (formulação da entrada e tempo de interação).", "pagina": 10}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Os autores apontam como aspecto vulnerável os riscos de falta de confiabilidade e operação insegura de sistemas de IA, com comportamento imprevisível fora dos dados de treino.", "pagina": 2, "ancora": "Among the most vulnerable aspects are the risks associated with the unreliability"},
+      {"categoria": "outro", "descricao": "O protótipo passou apenas por validação inicial; testes e refinamento iterativo continuam em andamento para garantir robustez e adaptabilidade em outros domínios de problema.", "pagina": 3, "ancora": "While the system has shown promising results, testing and iterative refinement"},
+      {"categoria": "desempenho_latencia", "descricao": "Embora o LLM responda em segundos, seu desempenho efetivo depende diretamente de ações do usuário, como a formulação da entrada e o tempo de interação.", "pagina": 10, "ancora": "rapid execution (usually within seconds), while its effective performance is directly contingent"}
+    ],
+    "trabalhos_futuros": [
+      "Exportação em PDF, edição colaborativa, métricas de avaliação integradas e registro de atividades.",
+      "Integrar o MGWA aos demais componentes do AIMM para execução automática de tarefas e orquestração de soluções.",
+      "Desenvolver pipelines específicos de domínio (mecânica computacional, engenharia de processos, computação científica)."
+    ],
+    "correcao_da_classificacao": "modelo_categoria: 'nao_informado' está incorreto; o texto informa GPT-4o em todas as etapas do protótipo (GPT-4.1 como exemplo de configuração), via família OpenAI, ou seja, proprietario_api. fase/tarefa (design_decomposicao, 'outra') são discutíveis: o LLM gera modelos matemáticos e esquemas de solução para o usuário, não projeta nem decompõe a arquitetura de microsserviços; a arquitetura modular do AIMM é só contexto. Abordagem 'prompts' (encadeamento de prompts) está correta."
+  },
+  {
+    "id": "E0151",
+    "modelos": [
+      {"nome": "Claude 3.7 Sonnet", "tamanho_ou_versao": "Claude Sonnet 3.7, modelo padrão do raciocínio do agente, temperatura 0,2", "acesso": "api_proprietaria"},
+      {"nome": "Gemini 2.5 Flash", "tamanho_ou_versao": "usado apenas na análise de sensibilidade a modelos e temperaturas", "acesso": "api_proprietaria"},
+      {"nome": "GPT-5 mini", "tamanho_ou_versao": "usado apenas na análise de sensibilidade a modelos e temperaturas", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": [
+      "CodeQL (base das primitivas de busca de código Qname, Qast, Qflow, Qcg, Qinter)",
+      "Z3 e SMT-LIB (validação de restrições de caminho geradas pelo LLM)",
+      "Python (laço agêntico, 4,3 mil linhas; mais 5,8 mil linhas de consultas CodeQL)",
+      "Baselines MScan, EnIGMA (sobre SWE-agent) e CodeQL puro",
+      "Joern (citado como backend alternativo)",
+      "MITRE CVE e NVD (verdade-terreno)",
+      "Protocolos REST, gRPC, Kafka, RabbitMQ, WebSocket e Dubbo (identificação de comunicação entre serviços)"
+    ],
+    "avaliacao": {
+      "dados_cenario": "25 aplicações de microsserviços de código aberto, em 7 linguagens: corpus de avaliação de 21 aplicações e conjunto de verdade-terreno com 20 vulnerabilidades verificadas em 4 aplicações; orçamento de 10 horas por aplicação; comparação com MScan, CodeQL e EnIGMA; estudo de ablação e de variação de LLM.",
+      "metricas": "Verdadeiros e falsos positivos, falsos negativos, precisão e recall; tempo de análise e custo de API; redução de falsos positivos pelas estratégias de validação.",
+      "resultados": [
+        {"texto": "39 verdadeiros positivos em 51 relatos (precisão geral 76,5%); 24 vulnerabilidades zero-day novas; na verdade-terreno, recall 85,0% e precisão 81,0%.", "pagina": 9},
+        {"texto": "Ablação: sem as primitivas de busca (NEO-no-queryop) o recall cai a 4,8%; só com operações privilegiadas básicas, 33,3%; NEO completo, 92,9%.", "pagina": 10},
+        {"texto": "Eficiência: 38,9 horas no total e 1,6 h por aplicação, com custo médio de cerca de 18 USD por aplicação (EnIGMA: 3,4 h e cerca de 25 USD).", "pagina": 14}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "desempenho_latencia", "descricao": "Agentes de código anteriores leem arquivos inteiros como texto, o que limita a escalabilidade e esgota facilmente o contexto do LLM.", "pagina": 2, "ancora": "limits scalability and easily exhausts the context. While"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Restrições de caminho coletadas pelo LLM podem ser inexatas (sintaxe inválida ou incompletas), o que exige instruí-lo a ser conservador.", "pagina": 8, "ancora": "they may introduce inaccuracies. For example, the generated"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Dos 12 falsos positivos, 8 vieram de confundir execução no cliente e no servidor, superestimando o impacto de segurança.", "pagina": 10, "ancora": "confusion arose because NEO failed to distinguish between"},
+      {"categoria": "outro", "descricao": "Um falso negativo decorreu de semântica de URL específica do framework (variáveis de matriz do Spring), que o agente não reconheceu como contorno de autenticação.", "pagina": 10, "ancora": "a limitation in handling framework-specific URL processing"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Pedir ao LLM que gere consultas CodeQL diretamente produz consultas inválidas com muitos erros de sintaxe, o que justifica as primitivas de busca.", "pagina": 11, "ancora": "LLMs mostly generate invalid CodeQL queries with a lot of"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A validação de autenticação e autorização baseada em LLM é inerentemente probabilística e pode classificar errado; sugerem humano no laço.", "pagina": 11, "ancora": "we acknowledge that this LLM-based reasoning is inherently"},
+      {"categoria": "outro", "descricao": "Ameaça à validade: a auditoria manual das primitivas de busca foi feita em uma única aplicação, não no conjunto completo de dados.", "pagina": 11, "ancora": "on a single application, PiggyMetrics [37], rather than on"},
+      {"categoria": "custo_recursos", "descricao": "O alto custo das APIs de modelos tornou inviável, financeira e computacionalmente, rodar a análise de sensibilidade no conjunto completo, restrita à verdade-terreno.", "pagina": 11, "ancora": "cost of model APIs (§6.5), running this sensitivity analysis"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O desempenho é muito sensível ao modelo e à temperatura; acima de T = 0,8 há degradação em todos os modelos por mais alucinações e sinalização de código benigno.", "pagina": 12, "ancora": "increased hallucinations and the flagging of benign code."},
+      {"categoria": "outro", "descricao": "As primitivas herdam as limitações do CodeQL com recursos dinâmicos (chamadas dinâmicas, reflexão, aliasing) e dependem do suporte de linguagens do CodeQL.", "pagina": 15, "ancora": "are built on CodeQL and inherit its limitations in handling"},
+      {"categoria": "outro", "descricao": "A análise cobre código-fonte, não arquivos de configuração (YAML, JSON, XML); falhas por má configuração podem passar despercebidas e estão fora de escopo.", "pagina": 15, "ancora": "nent focuses on source code and cannot directly process"},
+      {"categoria": "outro", "descricao": "O uso de modelo proprietário de código fechado pode gerar desafios de reprodutibilidade; mitigam documentando versões, parâmetros e prompts no artefato.", "pagina": 16, "ancora": "may introduce reproducibility challenges. To mitigate that,"},
+      {"categoria": "privacidade_seguranca", "descricao": "Risco de uso dual: o framework de detecção de vulnerabilidades pode ser estendido ou mal usado para fins maliciosos; mitigado por divulgação responsável.", "pagina": 16, "ancora": "We acknowledge that NEO, as a vulnerability detection"}
+    ],
+    "trabalhos_futuros": [
+      "Refinar a consciência de contexto do LLM para distinguir execução no cliente e no servidor e reduzir falsos positivos.",
+      "Explorar análise híbrida estática, teste dinâmico e execução simbólica, com geração automática de provas de conceito.",
+      "Investigar análise incremental para mudanças de código em pipelines de integração contínua."
+    ],
+    "correcao_da_classificacao": "modelo_categoria: 'nao_informado' está incorreto; o texto informa Claude 3.7 Sonnet como padrão e Gemini 2.5 Flash e GPT-5 mini na sensibilidade, todos proprietarios via API. abordagens: 'multiagente' não se confirma, pois há um único agente LLM em laço agêntico com ferramentas (primitivas CodeQL), mais validação por solver Z3; o rótulo adequado é agente único com uso de ferramentas. desafios: a lista vazia do resumo está incorreta; a seção Discussion (Limitations) e a avaliação declaram várias limitações."
+  }
+]

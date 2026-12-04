@@ -1,0 +1,602 @@
+[
+ {
+  "id": "E0019",
+  "d": "E",
+  "r": "CE-4",
+  "n": "RCA com GAT; LLM apenas como baseline"
+ },
+ {
+  "id": "E0024",
+  "d": "D",
+  "r": "CE-5",
+  "n": "LLMs em diagnostico medico; microsservicos so hierarquicos, limitrofe"
+ },
+ {
+  "id": "E0030",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Modulos GPT/NLP; microsservicos conteinerizados na arquitetura; limitrofe"
+ },
+ {
+  "id": "E0053",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs na etapa estrategica de DDD para microsservicos"
+ },
+ {
+  "id": "E0067",
+  "d": "I",
+  "r": "CI-1",
+  "n": "RCA em microsservicos com raciocinio LLM e contexto de dependencias"
+ },
+ {
+  "id": "E0083",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentes LLM detectam vulnerabilidades entre servicos de microsservicos"
+ },
+ {
+  "id": "E0089",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Revisao sistematica de GenAI nativa de nuvem na AWS"
+ },
+ {
+  "id": "E0103",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey de frameworks multiagente LLM"
+ },
+ {
+  "id": "E0116",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Plataforma de microsservicos com raciocinio de IA prototipo; LLM pouco claro"
+ },
+ {
+  "id": "E0121",
+  "d": "E",
+  "r": "CE-4",
+  "n": "RCA com PageRank distribuido, sem LLM"
+ },
+ {
+  "id": "E0135",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Livro sobre IA biomedica"
+ },
+ {
+  "id": "E0136",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Classificacao de texto com PLM; sem microsservicos"
+ },
+ {
+  "id": "E0151",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agente LLM detecta escalonamento de privilegio em microsservicos poliglotas"
+ },
+ {
+  "id": "E0163",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Decomposicao por aprendizado nao supervisionado, sem LLM"
+ },
+ {
+  "id": "E0179",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Orquestracao com LLM e agentes embrulhados como microsservicos"
+ },
+ {
+  "id": "E0184",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Microsservico de busca consumindo GPT; limitrofe CE-5"
+ },
+ {
+  "id": "E0199",
+  "d": "D",
+  "r": "CE-5",
+  "n": "LLMs para seguranca em Kubernetes multi-cluster; microsservicos nao explicitos"
+ },
+ {
+  "id": "E0209",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Revisao sistematica de IA para logs de microsservicos"
+ },
+ {
+  "id": "E0211",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Teste a partir de requisitos; microsservicos so no contexto"
+ },
+ {
+  "id": "E0218",
+  "d": "I",
+  "r": "CI-1",
+  "n": "RCA em microsservicos baseada em LLM"
+ },
+ {
+  "id": "E0219",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Geracao de microsservicos por MDA, sem LLM"
+ },
+ {
+  "id": "E0236",
+  "d": "I",
+  "r": "CI-1",
+  "n": "RAG com LLM e agentes para RCA em microsservicos Kubernetes"
+ },
+ {
+  "id": "E0258",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Artefato de reproducao, nao trabalho primario completo"
+ },
+ {
+  "id": "E0285",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Plataforma de microsservicos; IA/LLM nao claro nem substantivo"
+ },
+ {
+  "id": "E0292",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Agentes LLM em CI/CD; microsservicos apenas um dominio; limitrofe"
+ },
+ {
+  "id": "E0298",
+  "d": "D",
+  "r": "AGENTIC",
+  "n": "Microsservicos na borda e agentes de IA sem LLM claro"
+ },
+ {
+  "id": "E0302",
+  "d": "D",
+  "r": "AGENTIC",
+  "n": "Agentes autonomos em microsservicos Python sem LLM claro"
+ },
+ {
+  "id": "E0319",
+  "d": "E",
+  "r": "CE-5",
+  "n": "GNN e LLM em grafos de ciberseguranca; sem microsservicos"
+ },
+ {
+  "id": "E0326",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Monitoramento de logs de microsservicos com LLM e remediacao"
+ },
+ {
+  "id": "E0357",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Agentes de impacto de mudanca; microsservicos apenas um estudo de caso"
+ },
+ {
+  "id": "E0372",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Qwen em sistema documental com arquitetura de microsservicos; limitrofe"
+ },
+ {
+  "id": "E0373",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Servidores MCP como microsservicos para agentes de IA"
+ },
+ {
+  "id": "E0387",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Agentic AI com CNN/LSTM/DQN, sem LLM"
+ },
+ {
+  "id": "E0406",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Toolkit de dialogo; microsservicos so como backend"
+ },
+ {
+  "id": "E0412",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentes LLM remediam incidentes em microsservicos Kubernetes"
+ },
+ {
+  "id": "E0423",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Refatoracao JS com LLM; microsservicos so no prototipo"
+ },
+ {
+  "id": "E0428",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Agente com LLM e motor de calculo em microsservicos; limitrofe"
+ },
+ {
+  "id": "E0453",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Arquitetura orquestrando LLMs; microsservicos nao explicitos"
+ },
+ {
+  "id": "E0461",
+  "d": "D",
+  "r": "CE-5",
+  "n": "RAG local com arquitetura de microsservicos; limitrofe"
+ },
+ {
+  "id": "E0485",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM para requisitos e impacto; sem microsservicos"
+ },
+ {
+  "id": "E0489",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Latencia de avatares LLM; sem microsservicos"
+ },
+ {
+  "id": "E0495",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Injecao de prompt multimodal; sem microsservicos"
+ },
+ {
+  "id": "E0496",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Benchmark de LLMs sobre arquitetura nativa de nuvem; microsservicos incertos"
+ },
+ {
+  "id": "E0500",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Servir LLMs via API gateways empresariais; limitrofe"
+ },
+ {
+  "id": "E0501",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM em resposta a emergencias; sem microsservicos"
+ },
+ {
+  "id": "E0503",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Zero Trust para implantacao de LLMs em DevOps; microsservicos implicitos"
+ },
+ {
+  "id": "E0512",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Assistente juridico LLM; sem microsservicos"
+ },
+ {
+  "id": "E0517",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Documentacao com n8n e Gemini; sem microsservicos"
+ },
+ {
+  "id": "E0520",
+  "d": "E",
+  "r": "CE-5",
+  "n": "GenAI e RL em ciberseguranca; sem microsservicos"
+ },
+ {
+  "id": "E0524",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Chatbot educacional GenAI; arquitetura de nuvem generica"
+ },
+ {
+  "id": "E0527",
+  "d": "D",
+  "r": "CE-5",
+  "n": "LLM gera especificacoes e implantacoes conteinerizadas; microsservicos nao explicitos"
+ },
+ {
+  "id": "E0529",
+  "d": "D",
+  "r": "CE-5",
+  "n": "LLM compoe APIs distribuidas na borda; limitrofe"
+ },
+ {
+  "id": "E0531",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Avaliacao de alinhamento de LLM em pipeline de nuvem"
+ },
+ {
+  "id": "E0533",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM configura gemeo digital; sem microsservicos"
+ },
+ {
+  "id": "E0542",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Geracao de testes unitarios com LLM; sem microsservicos"
+ },
+ {
+  "id": "E0554",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentes LLM para RCA em microsservicos"
+ },
+ {
+  "id": "E0555",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM e IRT em entrevistas; sem microsservicos"
+ },
+ {
+  "id": "E0557",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Triagem de curriculos; sem microsservicos"
+ },
+ {
+  "id": "E0567",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Previsao de series temporais com RL; sem LLM"
+ },
+ {
+  "id": "E0569",
+  "d": "E",
+  "r": "CE-5",
+  "n": "GPT para letras de musica; sem microsservicos"
+ },
+ {
+  "id": "E0572",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Plataforma educacional com chatbot LLM"
+ },
+ {
+  "id": "E0576",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Engenharia de dados para LLM; microsservicos ausentes"
+ },
+ {
+  "id": "E0580",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Linguagem de execucao para manutencao com LLM"
+ },
+ {
+  "id": "E0587",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Testes instaveis com GNN e LLM; sem microsservicos"
+ },
+ {
+  "id": "E0589",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM para falhas arquiteturais; microsservicos ausentes"
+ },
+ {
+  "id": "E0600",
+  "d": "E",
+  "r": "CE-5",
+  "n": "OCR e Gemini para documentos"
+ },
+ {
+  "id": "E0602",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Pipeline OCR-LLM; sem microsservicos"
+ },
+ {
+  "id": "E0610",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM e blockchain em prescricoes"
+ },
+ {
+  "id": "E0618",
+  "d": "E",
+  "r": "CE-5",
+  "n": "RCA temporal com modelos de embedding; microsservicos ausentes"
+ },
+ {
+  "id": "E0625",
+  "d": "E",
+  "r": "CE-5",
+  "n": "VLM para documentos em blockchain"
+ },
+ {
+  "id": "E0628",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Alinhamento DevSecOps em microsservicos; papel do LLM pouco claro"
+ },
+ {
+  "id": "E0636",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Agentes LLM de resposta a incidentes; microsservicos implicitos (AIOpsLab)"
+ },
+ {
+  "id": "E0638",
+  "d": "D",
+  "r": "CE-5",
+  "n": "LLM em RCA com logs de sistemas distribuidos; microsservicos implicitos"
+ },
+ {
+  "id": "E0644",
+  "d": "E",
+  "r": "CE-5",
+  "n": "GenAI em livros didaticos"
+ },
+ {
+  "id": "E0649",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Predicao de sepse com RAG; sem microsservicos"
+ },
+ {
+  "id": "E0650",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Triagem de IP em SOC com LLM; sem microsservicos"
+ },
+ {
+  "id": "E0652",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Identificacao de microsservicos por ML, sem LLM"
+ },
+ {
+  "id": "E0653",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Garantia de cargas LLM em datacenter; sem microsservicos"
+ },
+ {
+  "id": "E0654",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes LLM para intencoes em redes 6G"
+ },
+ {
+  "id": "E0658",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM em seguranca zero trust multi-cloud"
+ },
+ {
+  "id": "E0664",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Revisao sistematica e survey sobre DDD; sem LLM"
+ },
+ {
+  "id": "E0792",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Autocura com regras em Kubernetes, sem IA generativa"
+ },
+ {
+  "id": "E0794",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM em seguranca de nuvem; sem microsservicos"
+ },
+ {
+  "id": "E0797",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Modelo generativo para metrologia de semicondutores"
+ },
+ {
+  "id": "E0798",
+  "d": "D",
+  "r": "AGENTIC",
+  "n": "RL e agentic AI para DevOps sem LLM claro"
+ },
+ {
+  "id": "E0802",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Alerta de seguranca quimica com raciocinio de grande modelo"
+ },
+ {
+  "id": "E0804",
+  "d": "D",
+  "r": "CE-5",
+  "n": "Resumo trata Zero Trust para DevOps de LLM; titulo diverge; limitrofe"
+ },
+ {
+  "id": "E0814",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sistema educacional com ML e LLM"
+ },
+ {
+  "id": "E0815",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Revisao sobre big data e IA"
+ },
+ {
+  "id": "E0822",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Ensino de UML; sem LLM"
+ },
+ {
+  "id": "E0832",
+  "d": "E",
+  "r": "CE-5",
+  "n": "MBSE automotivo; sem LLM"
+ },
+ {
+  "id": "E0835",
+  "d": "E",
+  "r": "CE-5",
+  "n": "MSaaS e simulacao; sem LLM"
+ },
+ {
+  "id": "E0836",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Coach de carreira com Gemini; sem microsservicos"
+ },
+ {
+  "id": "E0837",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Rastreamento em modelos; sem LLM"
+ },
+ {
+  "id": "E0841",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Padroes de comunicacao; sem LLM"
+ },
+ {
+  "id": "E0842",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Arquitetura multinivel empresarial; sem LLM"
+ },
+ {
+  "id": "E0846",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Pipeline de sentimento financeiro; sem LLM"
+ },
+ {
+  "id": "E0851",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Seguranca de turistas com blockchain; sem LLM"
+ },
+ {
+  "id": "E0860",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM em orquestracao de redes; sem microsservicos"
+ },
+ {
+  "id": "E0875",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Avaliacao com Gemini e MERN; microsservicos ausentes"
+ }
+]

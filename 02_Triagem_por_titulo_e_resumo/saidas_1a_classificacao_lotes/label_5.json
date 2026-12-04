@@ -1,0 +1,530 @@
+[
+ {
+  "id": "E0790",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0792",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Automação baseada em regras, sem LLM."
+ },
+ {
+  "id": "E0793",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentes com Qwen2.5-Coder priorizam testes e caos em microsserviços."
+ },
+ {
+  "id": "E0794",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0795",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Aplicação educacional VR que apenas consome LLMs via arquitetura orientada a serviços."
+ },
+ {
+  "id": "E0796",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Plataforma de microsserviços com reconhecimento de fala, sem LLM."
+ },
+ {
+  "id": "E0797",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0798",
+  "d": "E",
+  "r": "CE-4",
+  "n": "RL (DQN/PPO) para operações; agentes sem LLM, sem microsserviços."
+ },
+ {
+  "id": "E0799",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0800",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLM em scheduler Kubernetes; microsserviços não explícitos; limítrofe."
+ },
+ {
+  "id": "E0801",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0802",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0803",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey de IA para alocação de recursos em nuvem."
+ },
+ {
+  "id": "E0804",
+  "d": "D",
+  "r": "CI-1",
+  "n": "DevOps/ZTA para implantar LLMs; microsserviços implícitos; limítrofe."
+ },
+ {
+  "id": "E0805",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0806",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Revisão sobre IA no varejo."
+ },
+ {
+  "id": "E0807",
+  "d": "D",
+  "r": "CI-1",
+  "n": "Benchmark RCA com agentes LLM; microsserviço é um de vários domínios."
+ },
+ {
+  "id": "E0808",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sudoku por voz; microsserviços e Gemini apenas como detalhe."
+ },
+ {
+  "id": "E0809",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0810",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Revisão de scanners black-box."
+ },
+ {
+  "id": "E0811",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0812",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0813",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Plataforma educacional com LLM na borda; sem microsserviços."
+ },
+ {
+  "id": "E0814",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0815",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey de big data e IA."
+ },
+ {
+  "id": "E0816",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0817",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Zero Trust cloud-edge; LLM para políticas, sem microsserviços."
+ },
+ {
+  "id": "E0818",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0819",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0820",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Q-Learning para bem-estar mental, sem LLM."
+ },
+ {
+  "id": "E0821",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Framework ERP com NL2SQL Phi-3; sem microsserviços."
+ },
+ {
+  "id": "E0822",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0823",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Plataforma serverless baseada em modelos, sem LLM."
+ },
+ {
+  "id": "E0824",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0825",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0826",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0827",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0828",
+  "d": "E",
+  "r": "CE-4",
+  "n": "RCA com grafos causais e recuperação, sem LLM."
+ },
+ {
+  "id": "E0829",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Detecção de anomalia em logs com Fastformer, sem LLM."
+ },
+ {
+  "id": "E0830",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0831",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0832",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0833",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0834",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0835",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0836",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0837",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0838",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0839",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0840",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0841",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Padrões de comunicação distribuídos, sem LLM."
+ },
+ {
+  "id": "E0842",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0843",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Planejamento e RL para migração edge-cloud, sem LLM."
+ },
+ {
+  "id": "E0844",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0845",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0846",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0847",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Derivação de serviços SOA de modelos de processo, sem LLM."
+ },
+ {
+  "id": "E0848",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0849",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0850",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0851",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0852",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Geração de código a partir de RDF; sem LLM."
+ },
+ {
+  "id": "E0853",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0854",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0855",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0856",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey/análise comparativa de IA em gestão de dados."
+ },
+ {
+  "id": "E0857",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Multiagente com RL profundo para Kubernetes, sem LLM."
+ },
+ {
+  "id": "E0858",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Revisão de paradigmas de programação."
+ },
+ {
+  "id": "E0859",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0860",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM para intenção em rede rural; sem microsserviços."
+ },
+ {
+  "id": "E0861",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Atualização de contêineres via RL; LLM só como exemplo de aplicação."
+ },
+ {
+  "id": "E0862",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey de sistemas de reclamação cidadã."
+ },
+ {
+  "id": "E0863",
+  "d": "D",
+  "r": "CI-1",
+  "n": "LLM ajustado em DevSecOps cloud-native; microsserviços não explícitos; limítrofe."
+ },
+ {
+  "id": "E0864",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0865",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Testes de detecção de fraude; agentic genérico sem microsserviços."
+ },
+ {
+  "id": "E0866",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0867",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0868",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Escalonamento heterogêneo de contêineres, sem LLM."
+ },
+ {
+  "id": "E0869",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0870",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0871",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Service mesh com RL, sem LLM."
+ },
+ {
+  "id": "E0872",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0873",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Survey de orquestração de Edge AI."
+ },
+ {
+  "id": "E0874",
+  "d": "E",
+  "r": "CE-4",
+  "n": "eBPF e predição em contêineres de streaming, sem LLM."
+ },
+ {
+  "id": "E0875",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Fora do escopo: sem LLM e microsserviços substantivos."
+ },
+ {
+  "id": "E0876",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Gemini em firewall de segurança; sem microsserviços."
+ },
+ {
+  "id": "E0877",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Front matter de trilha Journal First do ICSA."
+ },
+ {
+  "id": "E0882",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs geram testes de regressão de API em sistemas de microsserviços."
+ }
+]

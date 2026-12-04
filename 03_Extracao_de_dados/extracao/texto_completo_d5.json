@@ -1,0 +1,770 @@
+[
+ {
+  "id": "E0356",
+  "modelos": [
+   {
+    "nome": "Claude 3.5 Sonnet",
+    "tamanho_ou_versao": "3.5 Sonnet (todos os agentes e os baselines)",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes",
+   "Docker",
+   "Terraform",
+   "CloudFormation",
+   "FastAPI",
+   "React",
+   "OpenAPI",
+   "ReAct (baseline de agente único)"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "CloudDevBench, proposto pelos autores: 50 tarefas (20 de projetos open source, 20 sintéticas, 10 complexas multisserviço); baselines LLM único e agente único com o mesmo modelo",
+   "metricas": [
+    "CSR (compilação)",
+    "TPR (testes)",
+    "DSR (implantação em Kubernetes)",
+    "ACS (consistência de API)",
+    "tokens e tempo",
+    "avaliação humana por 3 desenvolvedores"
+   ],
+   "resultados_numericos": [
+    {
+     "resultado": "CloudMAS: CSR 0,92, TPR 0,81, DSR 0,84, ACS 0,89; agente único: 0,78, 0,59, 0,52, 0,71; LLM único: 0,62, 0,41, 0,28, 0,55",
+     "pagina": 4
+    },
+    {
+     "resultado": "Em tarefas complexas multisserviço (n=10), DSR de 70% contra 35% (agente único) e 20% (LLM único)",
+     "pagina": 4
+    },
+    {
+     "resultado": "Custo de US$ 0,8 a 1,5 em tarefas simples e US$ 4 a 8 em complexas (450K a 650K tokens); em tarefas simples o agente único é mais rápido (8 contra 15 min), em complexas CloudMAS leva 68 contra 95 min",
+     "pagina": 5
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Consumo de tokens e custo de API seguem altos em tarefas multisserviço, de 4 a 8 dólares por cenário, por causa das muitas iterações de feedback.",
+    "pagina": 6,
+    "ancora": "Token consumption and API costs remain substantial for complex"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Em tarefas simples o agente único é mais rápido (8 contra 15 minutos), pois a sobrecarga de coordenação entre agentes supera os benefícios.",
+    "pagina": 5,
+    "ancora": "as multi-agent coordination overhead exceeds"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Implementação suporta poucas pilhas (Python/FastAPI, React, Terraform); novas linguagens exigem novos prompts e integrações, e arquiteturas monolíticas ou serverless são mal suportadas.",
+    "pagina": 6,
+    "ancora": "limited set of technology stacks (Python/FastAPI, React,"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaça à validade: todos os experimentos usam um único LLM; a transferência para outros modelos fundacionais (GPT-4, modelos abertos) não foi validada.",
+    "pagina": 6,
+    "ancora": "all experiments use a single underlying"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O benchmark CloudDevBench tem apenas 50 tarefas, predominantemente em Python/FastAPI e React, o que limita a generalização.",
+    "pagina": 6,
+    "ancora": "contains only 50 tasks"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A avaliação foca correção funcional e implantação; requisitos não funcionais como vulnerabilidades de segurança, desempenho sob carga e manutenibilidade não foram avaliados.",
+    "pagina": 6,
+    "ancora": "assess non-functional requirements such as security vulnerabilities,"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Estender o CloudMAS a outras pilhas tecnológicas",
+   "Incorporar refinamento com humano no laço",
+   "Explorar colaboração multiagente em aplicações empresariais maiores e ampliar o CloudDevBench"
+  ],
+  "correcao_da_classificacao": "modelo_categoria 'nao_informado' estava incorreto: o texto informa Claude 3.5 Sonnet (api_proprietaria) em todos os agentes e baselines (p3). Fase, abordagem multiagente e tipo de avaliação foram confirmadas."
+ },
+ {
+  "id": "E0360",
+  "modelos": [
+   {
+    "nome": "Llama-3",
+    "tamanho_ou_versao": "8B, ajuste fino com LoRA (r=32), um modelo por agente (5 agentes)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "GPT-4",
+    "tamanho_ou_versao": "versão não informada (usado apenas no baseline RCACopilot)",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Transformer de grafos com atenção residual e atributos de aresta",
+   "LoRA (ajuste fino eficiente)",
+   "Banco de dados vetorial para RAG de incidentes",
+   "GRU para memória de raciocínio",
+   "Busca aproximada de vizinhos com métrica aprendida",
+   "Train-Ticket",
+   "Online-Boutique",
+   "Sock-Shop"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "Train-Ticket (41 serviços), Online-Boutique (11) e Sock-Shop (14); baselines MicroRCA, CausalRCA, CloudRanger, RCACopilot (GPT-4), TraceRCA e LogParser-RCA",
+   "metricas": [
+    "Top-k accuracy (A@k)",
+    "MAP",
+    "MTTD",
+    "velocidade de convergência",
+    "acurácia de transferência entre domínios",
+    "resiliência a observabilidade parcial",
+    "latência de inferência",
+    "vazão"
+   ],
+   "resultados_numericos": [
+    {
+     "resultado": "Train-Ticket: A@1 76,8, A@5 92,7, MAP 82,3 contra 69,3, 88,4 e 75,6 do melhor baseline (RCACopilot); ganho de 7,3 a 7,6 pontos em A@1 nos três conjuntos",
+     "pagina": 7
+    },
+    {
+     "resultado": "MTTD de 31,5 s; 82% de acurácia com 50% de perda de dados e 68,9% de acurácia zero-shot entre domínios",
+     "pagina": 7
+    },
+    {
+     "resultado": "Ablação em Train-Ticket: variante orquestrada (sem coreografia) cai para A@1 65,2 e MTTD 45,3 s",
+     "pagina": 7
+    }
+   ],
+   "observacao": "Preprint do TechRxiv sem revisão por pares (p1). Sem seção de limitações ou ameaças à validade; o resumo cita 7,6% e a conclusão 7,5% de ganho em Top-1."
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Agentes baseados em Llama-3 geram ocasionalmente hipóteses conflitantes a partir de observações locais, produzindo estados de consenso oscilantes; mitigado com mecanismo de revisão de crenças.",
+    "pagina": 3,
+    "ancora": "Agents would occasionally generate conflicting hypotheses"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Tempestades de comunicação em grandes falhas, quando todos os agentes transmitem ao mesmo tempo; reduzidas com limitação por prioridade, que cortou 60% das mensagens.",
+    "pagina": 4,
+    "ancora": "This approach initially led to communication storms during"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Ajustar o Llama-3 para cada tipo de agente trouxe desafios computacionais, sobretudo ao implantar várias instâncias de agentes; os autores adotam LoRA.",
+    "pagina": 5,
+    "ancora": "Fine-tuning Llama-3 models for each agent type presented"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "LoRA padrão causou esquecimento catastrófico da capacidade geral de raciocínio; foi preciso uma arquitetura LoRA modificada com componentes compartilhados e específicos por tarefa.",
+    "pagina": 5,
+    "ancora": "catastrophic forgetting of general reasoning capabilities"
+   }
+  ],
+  "trabalhos_futuros": [],
+  "correcao_da_classificacao": "abordagens: o resumo só indica 'multiagente'; o texto completo também usa RAG com banco vetorial de incidentes históricos (p3, p4) e ajuste fino com LoRA do Llama-3-8B (p5). Acrescentar rag e ajuste fino. Modelo aberto_local confirmado; o baseline RCACopilot usa GPT-4. Trabalhos futuros não são declarados."
+ },
+ {
+  "id": "E0368",
+  "modelos": [
+   {
+    "nome": "Qwen 2.5",
+    "tamanho_ou_versao": "0,5B, 1,5B, 3B, 7B, 14B e 32B, pré-treinado, implantado em nó do cluster com GPU NVIDIA L40S",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Claude 3.7 Sonnet",
+    "tamanho_ou_versao": "3.7 Sonnet (usado só para gerar 33 prompts de teste)",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "OpenShift (Kubernetes)",
+   "Tekton (pipelines CI/CD)",
+   "ArgoCD (GitOps)",
+   "Helm charts",
+   "Ansible Playbooks",
+   "SR-IOV Operator",
+   "Prometheus",
+   "InfluxDB e Grafana"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "Cluster OpenShift com 13 nós (x86/ARM, GPUs NVIDIA) e rádios Foxconn e NI; implantação e teste de pilhas O-RAN (OAI, NVIDIA ARC, srsRAN, Open5GS); 33 prompts de implantação executados 10 vezes para cada tamanho de Qwen2.5",
+   "metricas": [
+    "taxa de sucesso das implantações via LLM",
+    "tempo de execução",
+    "número de iterações",
+    "vazão TCP/iPerf",
+    "latência ICMP",
+    "tempo de implantação"
+   ],
+   "resultados_numericos": [
+    {
+     "resultado": "Rede 5G privada ponta a ponta implantada em menos de 60 s, com pico de 1,6 Gbps (RuSIM)",
+     "pagina": 2
+    },
+    {
+     "resultado": "Qwen2.5:32B chega a até 80% de respostas corretas; a correção diminui com o tamanho do modelo e o de 1,5B tem o maior tempo de execução",
+     "pagina": 13
+    },
+    {
+     "resultado": "Vazão OTA em downlink de até 820 Mbps, similar ao bare metal; RTT ICMP médio de 18 ms (ARC original e AutoRAN similares)",
+     "pagina": 15
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Alucinações do LLM podem gerar configuração de rede incorreta, resultados de teste enganosos e até quedas; os autores restringem a saída com grafo de compatibilidade e chamada de ferramentas.",
+    "pagina": 11,
+    "ancora": "any hallucination could result in incorrect network"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Modelos seguem parte das instruções longas da tarefa, mas raramente todas ao mesmo tempo, o que exige laço iterativo de realimentação com relatórios de erros de configuração.",
+    "pagina": 11,
+    "ancora": "most models manage to follow some of"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Modelos menores (como Qwen2.5 de 1,5B) não encontram configuração válida e estouram o tempo; só o de 32B chega a cerca de 80% de respostas corretas.",
+    "pagina": 13,
+    "ancora": "model struggles to find any valid configuration"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Logs do acelerador L1 mostram slots atrasados ocasionais na implantação sobre OpenShift, provavelmente por kernel não otimizado, sem efeito aparente no desempenho.",
+    "pagina": 15,
+    "ancora": "worth mentioning that the cuBB logs show some delayed"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Pilhas RAN de código aberto não estão otimizadas para comunicações ultra confiáveis de baixa latência (URLLC), o que limita a avaliação desses casos de uso.",
+    "pagina": 15,
+    "ancora": "not optimized for Ultra Reliable and Low Latency"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Por limitações das pilhas de protocolo usadas, é preciso nova instanciação do pipeline para reiniciar o gNB após realocar a carga; o ajuste do timeout de remoção fica para depois.",
+    "pagina": 16,
+    "ancora": "due to limitations of the protocol"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Gerenciar NICs adicionais e outras combinações de hardware, incluindo configuração de RU via M-Plane",
+   "Implantar automaticamente componentes auxiliares da RAN",
+   "Estender os testes automatizados a smartphones como UEs e analisar o timeout de remoção de pods"
+  ],
+  "correcao_da_classificacao": "modelo_categoria 'nao_informado' incorreto: o LLM é o Qwen 2.5 (0,5B a 32B) implantado localmente (aberto_local), e Claude 3.7 Sonnet serve só para gerar prompts de teste (p13). abordagens 'nao_informado' incorreto: é um agente LLM com chamada de ferramentas e validação por grafo de compatibilidade em laço iterativo (p11). Escopo: domínio Open RAN/5G sobre OpenShift; o LLM é só a camada de tradução de intenção e os 'microsserviços' são os componentes cloud-native da RAN, o que merece reavaliação de aderência ao tema."
+ },
+ {
+  "id": "E0392",
+  "modelos": [
+   {
+    "nome": "Claude Sonnet 4.6",
+    "tamanho_ou_versao": "4.6, backend dos agentes avaliados (SWE-Agent, Mini SWE-Agent, Claude Code)",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "GPT 5.3 Codex",
+    "tamanho_ou_versao": "5.3, backend do agente avaliado Codex CLI",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Daytona (sandboxes)",
+   "AWS S3",
+   "AWS CloudWatch",
+   "AWS Lambda",
+   "AWS CDK",
+   "PostgreSQL",
+   "Docker",
+   "PyTest"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "Quatro agentes (SWE-Agent, Mini SWE-Agent, Claude Code, Codex CLI) executados em SWE-bench Verified e Terminal-Bench 2.0 por meio do framework, como prova de conceito",
+   "metricas": [
+    "acurácia dos agentes em cada benchmark",
+    "ausência de configuração manual por execução"
+   ],
+   "resultados_numericos": [
+    {
+     "resultado": "Acurácia (SWE-bench / Terminal-Bench 2.0): SWE-Agent 77,6 / 56,17; Mini SWE-Agent 76,2 / 61,79; Claude Code 51,4 / 57,3; Codex CLI 66,0 / 66,29",
+     "pagina": 3
+    },
+    {
+     "resultado": "Resultados consistentes com os placares oficiais, sem configuração manual por execução além do registro inicial do agente",
+     "pagina": 4
+    }
+   ],
+   "observacao": "Os LLMs são o objeto avaliado, não parte da arquitetura de microsserviços. Não há seção de limitações; a seção 'Problems' trata de falhas de frameworks existentes, e não de limites do Valkyrie."
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "outro",
+    "descricao": "SWE-Agent e Mini SWE-Agent exigiram modificações para rodar fora do layout padrão do SWE-bench, ilustrando o desafio de portabilidade de agentes.",
+    "pagina": 4,
+    "ancora": "illustrating the agent portability challenge described in"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "A vazão do benchmark é limitada apenas pelos limites de taxa de API do agente; com limites suficientes, as 500 instâncias do SWE-bench poderiam rodar em paralelo.",
+    "pagina": 2,
+    "ancora": "Benchmark throughput is limited only by"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Dependência de um único provedor de sandbox (Daytona); suporte a outros provedores é trabalho futuro, motivado por custo, latência ou requisitos de conformidade.",
+    "pagina": 4,
+    "ancora": "support for additional sandbox providers beyond"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Análise automatizada de logs para achar padrões de falha e regressões",
+   "Suporte multi-inquilino com dados e controle de acesso isolados",
+   "Suporte a outros provedores de sandbox além do Daytona"
+  ],
+  "correcao_da_classificacao": "Escopo invertido: microsserviços são usados para construir uma infraestrutura de avaliação de agentes de IA; nenhum LLM é usado para projetar, gerar ou operar microsserviços (LLMs aparecem só como agentes avaliados, p3). A fase 'design_decomposicao' refere-se à arquitetura do próprio framework. Recomenda-se reavaliar a inclusão (provável exclusão por estar fora do escopo)."
+ },
+ {
+  "id": "E0399",
+  "modelos": [
+   {
+    "nome": "GPT-4-Turbo",
+    "tamanho_ou_versao": "versão não informada",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "GPT-3.5-Turbo",
+    "tamanho_ou_versao": "versão não informada",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes",
+   "Prometheus",
+   "Elastic",
+   "Jaeger",
+   "DeepFlow",
+   "Chaos Mesh",
+   "Google Online Boutique",
+   "K8sGPT e HolmesGPT (baselines)"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "Google Online Boutique (mais de 10 serviços) em Kubernetes, com 9 tipos de falha injetados via Chaos Mesh, gerando 90 incidentes; baselines K8sGPT, HolmesGPT, CoT, ReAct e Reflexion",
+   "metricas": [
+    "Root Cause Location Accuracy (LA)",
+    "Root Cause Type Accuracy (TA)",
+    "Average Path Length (APL)"
+   ],
+   "resultados_numericos": [
+    {
+     "resultado": "Flow-of-Action com GPT-4-Turbo: LA 70,89, TA 57,12, média 64,01 contra 35,50 do ReAct; supera o estado da arte em 23% (LA) e 28% (TA)",
+     "pagina": 8
+    },
+    {
+     "resultado": "K8sGPT e HolmesGPT ficam em 11,11 por tratarem só um tipo de falha",
+     "pagina": 8
+    },
+    {
+     "resultado": "Ablação com GPT-3.5-Turbo: sem conhecimento de SOP a média cai de 54,06 para 15,39",
+     "pagina": 8
+    }
+   ],
+   "observacao": "Sem seção de limitações ou ameaças à validade; avaliação em um único sistema de e-commerce com falhas injetadas."
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Aleatoriedade e alucinações em qualquer etapa afetam a trajetória seguinte da análise de causa raiz e impedem identificar a causa real.",
+    "pagina": 2,
+    "ancora": "Instances of randomness or hallucinations at"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Com o contexto crescente, o agente extrai parâmetros de forma imprecisa e falha na invocação de ferramentas, ou invoca ferramentas de modo incoerente com o contexto.",
+    "pagina": 2,
+    "ancora": "inaccurate parameter extraction leading to failures"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O código gerado a partir do SOP nem sempre é correto e pode ter erros de sintaxe ou variáveis incorretas, exigindo regeneração.",
+    "pagina": 6,
+    "ancora": "generation of code is not always accurate and may lead"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "SOPs gerados automaticamente por LLM são pouco precisos, embora a direção geral da análise seja correta.",
+    "pagina": 5,
+    "ancora": "Although not highly precise,"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Em incidentes com tipos novos de falha nem sempre é possível casar um SOP pertinente, o que exige gerar novos SOPs por LLM.",
+    "pagina": 5,
+    "ancora": "instances may arise where pertinent SOPs cannot be matched."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "LLMs interpretam mal dados estruturados como métricas, sobretudo com ruído, exigindo pré-processamento por remoção de ruído e conversão em texto.",
+    "pagina": 4,
+    "ancora": "their effectiveness in interpreting structured data types"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Comprimento de caminho de diagnóstico excessivo eleva o consumo de recursos e gera acúmulo de conhecimento irrelevante.",
+    "pagina": 7,
+    "ancora": "Excessive values can escalate resource"
+   }
+  ],
+  "trabalhos_futuros": [],
+  "correcao_da_classificacao": "modelo_categoria 'nao_informado' incorreto: usa GPT-4-Turbo e GPT-3.5-Turbo (api_proprietaria) (p8). abordagens: além de multiagente, usa RAG (base de conhecimento de SOPs e incidentes históricos recuperada por embeddings, p3) e engenharia de prompt; acrescentar rag. Trabalhos futuros não são declarados."
+ },
+ {
+  "id": "E0403",
+  "modelos": [
+   {
+    "nome": "DeepSeek V3",
+    "tamanho_ou_versao": "versão não informada, usado para enriquecer nós com pontuações a partir de logs e gerar planos de recuperação",
+    "acesso": "nao_informado"
+   },
+   {
+    "nome": "BGE-M3",
+    "tamanho_ou_versao": "modelo de embeddings para recuperar casos históricos",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes",
+   "Prometheus",
+   "Fluent Bit",
+   "Chaos-Mesh",
+   "Locust",
+   "GAT (graph attention network, GATConv)",
+   "RAG com biblioteca de 500 casos de recuperação",
+   "SockShop"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "Três conjuntos: Customer Service, Power Grid Resource e SockShop (8.981 a 23.183 traces; 15 a 89 serviços; 6 tipos de falha); baselines MicroRank, GCN, GraphSAGE, MicorEGRCL, DiagFusion e PDiagnose; 500 casos de recuperação",
+   "metricas": [
+    "Top-1, Top-3 e Top-10",
+    "MRR",
+    "acurácia de estratégia de recuperação por sobreposição de ações"
+   ],
+   "resultados_numericos": [
+    {
+     "resultado": "GALR obtém MRR médio de 0,931 contra cerca de 0,902 do melhor baseline (PDiagnose), ganho relativo de 3,2%",
+     "pagina": 14
+    },
+    {
+     "resultado": "Top-1 do GALR: 0,842 (Customer Service), 0,883 (Power Grid) e 0,931 (SockShop)",
+     "pagina": 14
+    },
+    {
+     "resultado": "Acurácia da estratégia de recuperação: LLM+RAG entre 70,1% e 79,2%, contra 48,9% a 62,5% do zero-shot nos três conjuntos",
+     "pagina": 15
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Em grafos grandes, a agregação de vizinhança e a anotação/recuperação via LLM elevam a latência, o que pode atrapalhar a resposta quase em tempo real.",
+    "pagina": 16,
+    "ancora": "side annotation/retrieval can increase latency, which may hinder near-real-time incident"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A eficácia depende da qualidade do alinhamento multimodal e de práticas estáveis de log e monitoramento; diferenças de taxonomia de logs reduzem a confiabilidade dos priors semânticos.",
+    "pagina": 16,
+    "ancora": "system integration is context-dependent. The effectiveness of GALR relies on"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Mesmo com recuperação de casos, os LLMs podem gerar estratégias de recuperação incompletas ou alucinadas diante de mudanças de distribuição, como falhas inéditas ou logs ruidosos.",
+    "pagina": 16,
+    "ancora": "LLMs may still produce incomplete or hallucinated strategies under distribution shifts"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "O planejamento de recuperação é a parte mais crítica para segurança; planos inseguros precisam de restrições de parâmetros e confirmação manual antes de qualquer execução.",
+    "pagina": 16,
+    "ancora": "recovery planning is the most safety-critical part."
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaça à validade: a injeção de falhas não cobre a diversidade e a cauda longa de incidentes reais, e rótulos por janela podem não capturar efeitos tardios ou em cascata.",
+    "pagina": 16,
+    "ancora": "does not fully cover the diversity and long-tail"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaça à validade: resultados são médias de apenas duas execuções com a mesma configuração, sem teste de significância estatística.",
+    "pagina": 16,
+    "ancora": "averaged over two runs under the same configuration,"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Os planos de recuperação são avaliados offline por sobreposição de ações, sem valores de parâmetros nem execução, logo medem validade de ação e não sucesso operacional.",
+    "pagina": 13,
+    "ancora": "We do not explicitly evaluate environment-specific parameter values"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Melhorar escalabilidade e latência com anotação seletiva e incremental por LLM, com cache e políticas de atualização",
+   "Criar salvaguardas mais rígidas para a execução da recuperação (ações restritas e validação de parâmetros)",
+   "Estabelecer verificação online controlada e protocolos e benchmarks mais fiéis para eficácia da recuperação"
+  ],
+  "correcao_da_classificacao": "modelo_categoria 'nao_informado' incorreto: usa DeepSeek V3 (p13), sem informar se por API ou local. abordagens 'multiagente' incorreta: há um único agente LLM de recuperação com RAG, não um sistema multiagente (p13, p15); corrigir para rag, com LLM como enriquecimento semântico de uma GNN."
+ },
+ {
+  "id": "E0414",
+  "modelos": [
+   {
+    "nome": "GPT-4o",
+    "tamanho_ou_versao": "versão não informada",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "GPT-o1",
+    "tamanho_ou_versao": "versão não informada (modelo de raciocínio)",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "GPT-4o-mini",
+    "tamanho_ou_versao": "versão não informada (usado no time_series_expert)",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Claude 3.5 Sonnet",
+    "tamanho_ou_versao": "3.5 Sonnet (RAG sobre código e documentação)",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "AIOpsLab",
+   "Kubernetes e kubectl",
+   "AutoGen GroupChat",
+   "ReAct",
+   "ColBERTv2 (RAG)",
+   "Prometheus",
+   "Jaeger",
+   "DeathStarBench (SocialNetwork, HotelReservation)"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "AIOpsLab com cerca de 40 casos de falha (aplicações SocialNetwork e HotelReservation, com injeção de falhas estendida) e MSACausalBench, com 112 perguntas abertas sobre a aplicação DSB Hotel; quatro arquiteturas de agente (RE1, RE2, AG1, AG2) repetidas 5 vezes",
+   "metricas": [
+    "Acc@1",
+    "Acc@3",
+    "tempo",
+    "tokens de entrada e saída",
+    "passos de raciocínio",
+    "custo em dólares"
+   ],
+   "resultados_numericos": [
+    {
+     "resultado": "MSACausalBench com ColBERTv2-RAG: código bruto 0,93, documentação 0,59 e ambos 0,89 de acurácia geral",
+     "pagina": 3
+    },
+    {
+     "resultado": "Com ferramentas de domínio, RE2 tem aumento de 55% em Acc@1 e custo cerca de 5 vezes menor em problemas de desempenho",
+     "pagina": 4
+    },
+    {
+     "resultado": "Invocações erradas de API são mais de 4 vezes mais frequentes em execuções que falham; em até 28 execuções o agente chama get_logs com o texto literal 'service-name'",
+     "pagina": 5
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "As falhas de tomada de decisão persistem mesmo com modelos de raciocínio recentes, prompts avançados e arquiteturas multiagente.",
+    "pagina": 2,
+    "ancora": "these issues can manifest even with recent"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Agentes aplicam correções superficiais e deixam de achar a causa raiz, ficando superconfiantes e relatando que não há problemas.",
+    "pagina": 4,
+    "ancora": "agents quickly apply shallow remedies yet fail to identify"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Há invocações de ferramentas malformadas ou alucinadas e erros de parâmetros, mais frequentes nas arquiteturas multiagente; agentes repetem o erro sem consciência dele.",
+    "pagina": 5,
+    "ancora": "we observe malformed or hallucinated tool"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Agentes carecem de consciência de erro e persistem na ação errada mesmo após observar a falha de execução.",
+    "pagina": 5,
+    "ancora": "agents lack error awareness"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Agentes desperdiçam tokens emitindo ações em sequência ilógica mesmo quando a ordem correta das chamadas é direta.",
+    "pagina": 5,
+    "ancora": "agents can waste tokens by issuing actions in"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Em execuções sem falha, o agente gasta cerca de 5 vezes mais tokens por passo e chega a tentar mudar o CoreDNS ou criar índice no MongoDB sem relação.",
+    "pagina": 5,
+    "ancora": "5× more tokens-per-step on average compared to faulty"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Sem ferramentas que resumam a telemetria, o agente-base consome muitos tokens de entrada (5 mil contra 1 mil) e sofre alucinações e estouro da janela de contexto.",
+    "pagina": 4,
+    "ancora": "number of input tokens consumed by the model (1k"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Algumas ações dos agentes são desnecessárias, ineficazes e potencialmente prejudiciais ao sistema, com ações indesejadas que perturbam a aplicação.",
+    "pagina": 5,
+    "ancora": "(i) unnecessary, (ii) ineffective and (iii) potentially harmful"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Para uma RCA autônoma segura é preciso tratar alucinações, melhorar o planejamento e impor salvaguardas (guardrails) sobre as ações dos agentes.",
+    "pagina": 6,
+    "ancora": "improving planning, and enforcing guardrails are necessary"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O GPT-4o-mini usado como especialista em séries temporais fica facilmente sobrecarregado por esses dados, reduzindo o impacto da ferramenta.",
+    "pagina": 4,
+    "ancora": "which we found to be easily overwhelmed by time-series"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Escolher qual informação recuperar em um RAG sobre código e documentação não é trivial e depende da tarefa; descrições em linguagem natural podem piorar a acurácia.",
+    "pagina": 3,
+    "ancora": "Therefore, selecting what information to retrieve in a RAG"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O AIOpsLab não suporta nativamente injeções de falha sequenciais ou assíncronas, o que limita avaliar escalonamento de falhas; os autores estenderam o injetor.",
+    "pagina": 2,
+    "ancora": "natively support sequential or asynchronous fault injections"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Adotar o ChatTS para dados de séries temporais no time_series_expert",
+   "Delegar o processamento de telemetria a agentes especialistas",
+   "Tornar a RCA guiada por LLM mais robusta, com melhor planejamento e proteções contra alucinação"
+  ],
+  "correcao_da_classificacao": "modelo_categoria 'nao_informado' incorreto: usa GPT-4o, GPT-o1, GPT-4o-mini e Claude 3.5 Sonnet, todos proprietários (p2 a p4). abordagens: além de multiagente (AutoGen), compara agentes únicos ReAct, usa RAG (ColBERTv2, p3) e agentes como ferramenta; acrescentar rag. O estudo inclui ainda avaliação de compreensão de código e dependências de microsserviços (MSACausalBench), além de RCA."
+ },
+ {
+  "id": "E0431",
+  "modelos": [
+   {
+    "nome": "GPT-4o",
+    "tamanho_ou_versao": "versão não informada",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Llama-3-70B",
+    "tamanho_ou_versao": "70B, descrito como modelo open-source",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes v1.26",
+   "Docker",
+   "SonarQube",
+   "OWASP ZAP",
+   "Semantic Code Property Graph",
+   "Chain-of-Thought (CoT)",
+   "TrainTicket e PiggyMetrics",
+   "OpenAPI/Swagger"
+  ],
+  "avaliacao": {
+   "conjunto_cenario": "TrainTicket (mais de 40 serviços), PiggyMetrics e BLV-Bench, conjunto próprio com 50 falhas de lógica de negócio injetadas (21 IDOR, 17 escalada de privilégio, 12 corrida/bypass de estado); baselines SonarQube (SAST) e OWASP ZAP com fuzzer lógico (DAST)",
+   "metricas": [
+    "precisão",
+    "recall",
+    "F1",
+    "tempo de geração de PoC",
+    "consumo de tokens"
+   ],
+   "resultados_numericos": [
+    {
+     "resultado": "LLM-SID detecta 44 de 50 falhas, com recall de 88,0% e precisão de 84,6%; SonarQube 12,0% de recall e 92,3% de precisão; OWASP ZAP 22,0% e 78,5%",
+     "pagina": 7
+    },
+    {
+     "resultado": "GPT-4o alcança F1 de 0,86 no mapeamento de dependências entre serviços contra 0,79 do Llama-3-70B; PoC em 3,2 min com 72% de sucesso contra 4,5 h manualmente",
+     "pagina": 7
+    },
+    {
+     "resultado": "Sem a formalização por máquina de Turing, a taxa de falsos positivos sobe 28%",
+     "pagina": 8
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "O uso de LLMs proprietários em nuvem traz riscos de privacidade, pois estruturas de API e restrições de fluxo seguem para serviços de terceiros em sistemas de energia sensíveis.",
+    "pagina": 7,
+    "ancora": "the use of cloud-based proprietary LLMs introduces potential privacy risks"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "As medidas de mitigação (prompts mínimos, anonimização, modelo local) reduzem a exposição de ativos de API, mas não eliminam todos os riscos de privacidade.",
+    "pagina": 7,
+    "ancora": "measures do not eliminate all privacy risks"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Falsos positivos causados por alucinações do LLM exigem que o verificador execute o PoC em sandbox em vez de aceitar a explicação textual do agente.",
+    "pagina": 5,
+    "ancora": "To reduce false positives caused by LLM hallucinations,"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Sem o modelo formal de transições, o LLM alucina restrições lógicas inexistentes no código, elevando em 28% a taxa de falsos positivos.",
+    "pagina": 8,
+    "ancora": "as it often hallucinated logical constraints [15] that did not"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Os autores reconhecem como limitação o custo de tokens no processamento de grafos em larga escala e as alucinações ocasionais do LLM.",
+    "pagina": 8,
+    "ancora": "particularly regarding the token cost associated with large-scale"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "O TrainTicket tem custo de tokens mais alto, pois a topologia maior exige mais resumos de subgrafo e raciocínio entre serviços; o custo sobe com o número de APIs envolvidas.",
+    "pagina": 7,
+    "ancora": "TrainTicket incurs a higher"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A capacidade de inferência semântica depende bastante do modelo subjacente: o modelo aberto fica atrás do GPT-4o no mapeamento de dependências entre serviços.",
+    "pagina": 7,
+    "ancora": "We observed that the semantic inference capability is highly dependent"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ainda é necessária revisão humana nos casos não verificados em que o verificador vê mudanças parciais de estado mas não distingue vulnerabilidade real de PoC incompleto.",
+    "pagina": 5,
+    "ancora": "human review is only required for unresolved unverified cases"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Otimizar os algoritmos de poda do SCPG para ganhar escalabilidade",
+   "Explorar pequenos modelos de linguagem ajustados para garantir privacidade local e menor custo computacional"
+  ],
+  "correcao_da_classificacao": "modelo_categoria 'nao_informado' incorreto: usa GPT-4o (api_proprietaria) e Llama-3-70B (aberto_local) (p5). Fase, tarefa de segurança e abordagem multiagente foram confirmadas; o método também usa grafo semântico de propriedades de código, formalização por máquina de Turing e prompting CoT (p4, p5)."
+ }
+]

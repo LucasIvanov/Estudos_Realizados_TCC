@@ -1,0 +1,815 @@
+[
+  {
+    "id": "E0201",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "iac_configuracao_implantacao",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "sem_avaliacao",
+    "desafios": [],
+    "obs": "Propõe LLMs para extrair metadados de manuais e tunar configurações; sem avaliação."
+  },
+  {
+    "id": "E0202",
+    "tipo_pesquisa": "validacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "decomposicao_migracao",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "prova_de_conceito",
+    "desafios": [],
+    "obs": "Metodologia automática de refatoração; avaliação qualitativa em três aplicações benchmark, sem métricas."
+  },
+  {
+    "id": "E0207",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "arquitetura_para_servir_llm",
+    "abordagens": [
+      "rag"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "sem_avaliacao",
+    "desafios": [],
+    "obs": "Plataforma RAG em Kubernetes descrita; demonstração apenas prevista ('will demonstrate')."
+  },
+  {
+    "id": "E0210",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "decomposicao_migracao",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "proprietario_api",
+    "modelos": [
+      "ChatGPT"
+    ],
+    "avaliacao": "sem_avaliacao",
+    "desafios": [],
+    "obs": "Propõe nomes de microsserviços por NLP, grafos e ChatGPT; nenhuma avaliação descrita."
+  },
+  {
+    "id": "E0212",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "projeto_de_arquitetura",
+    "abordagens": [
+      "prompts",
+      "multiagente"
+    ],
+    "modelo_categoria": "ambos",
+    "modelos": [
+      "Llama 4",
+      "Gemini 2.0",
+      "OpenAI o3"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Avalia Llama 4, Gemini 2.0 e o3 gerando arquitetura, com prompts e refinamento iterativo entre LLMs."
+  },
+  {
+    "id": "E0233",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "desenvolvimento_testes",
+    "fase_secundaria": "design_decomposicao",
+    "tarefa": "geracao_de_codigo",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "prova_de_conceito",
+    "desafios": [],
+    "obs": "Arquitetura com geração de código por IA; protótipo com calouros valida viabilidade técnica."
+  },
+  {
+    "id": "E0234",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "autoscaling_recursos",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Auto-scaling com canal semântico por LLM; reduz violações de SLO em 78-85% frente ao HPA."
+  },
+  {
+    "id": "E0236",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "deteccao_anomalias_logs",
+    "abordagens": [
+      "rag",
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Engine de logs com raciocínio RAG e orquestração multiagente; benchmarks HDFS e BGL."
+  },
+  {
+    "id": "E0245",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "monitoramento_autoadaptacao",
+    "tarefa": "geracao_de_codigo",
+    "abordagens": [
+      "rag",
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Cinco agentes geram pipelines de ML com autocorreção por LLM; 84,7% de sucesso em 150 tarefas."
+  },
+  {
+    "id": "E0246",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "LLMs geram agentes de coleta de dados para RCA e análise de risco; compara três implementações."
+  },
+  {
+    "id": "E0247",
+    "tipo_pesquisa": "validacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "decomposicao_migracao",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Decomposição monólito-microsserviços por embeddings e otimização multiobjetivo; resultados preliminares."
+  },
+  {
+    "id": "E0248",
+    "tipo_pesquisa": "validacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "projeto_de_arquitetura",
+    "abordagens": [
+      "multiagente",
+      "rag"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "nao_informado",
+    "desafios": [],
+    "obs": "Arquitetura multiagente com RAG para análise financeira; avaliações iniciais sem método descrito."
+  },
+  {
+    "id": "E0257",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "operacao_conversacional",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "proprietario_api",
+    "modelos": [
+      "ChatGPT"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Assistente LLM para métricas de contêineres; experimentos de carga e comparação de QA com ChatGPT."
+  },
+  {
+    "id": "E0265",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "confiabilidade_alucinacao"
+    ],
+    "obs": "Agente de RCA com verificação de evidências; melhora Top-1 em três benchmarks, acurácia ainda limitada."
+  },
+  {
+    "id": "E0268",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "desenvolvimento_testes",
+    "tarefa": "iac_configuracao_implantacao",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "estudo_de_caso",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Implantação real de framework ML em suíte SaaS; reuso 1,15 a 2x mais rápido; GenAI sem ganhos claros."
+  },
+  {
+    "id": "E0280",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "prompts",
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Agente de reranking com prompts estruturados para RCA; ACC@1 avaliado em três datasets cloud-edge."
+  },
+  {
+    "id": "E0281",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "iac_configuracao_implantacao",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "ambos",
+    "modelos": [
+      "GPT 4",
+      "BERT"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Arquitetura com GPT-4 e BERT em CI/CD Kubernetes; métricas reportadas sem método descrito."
+  },
+  {
+    "id": "E0308",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "arquitetura_para_servir_llm",
+    "abordagens": [
+      "rag",
+      "prompts"
+    ],
+    "modelo_categoria": "aberto_local",
+    "modelos": [
+      "Llama 3.3",
+      "e5-base-v2",
+      "MiniLM"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "LMS com RAG e Llama 3.3 em cluster Kubernetes com GPU; latência e relevância medidas."
+  },
+  {
+    "id": "E0314",
+    "tipo_pesquisa": "validacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "projeto_de_arquitetura",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Arquitetura orientada a serviços com analistas virtuais LLM para reclamações; testes de carga e latência."
+  },
+  {
+    "id": "E0326",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "deteccao_anomalias_logs",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Monitoramento de logs com OpenTelemetry e Kafka; LLM gera recomendações de remediação; acurácia experimental."
+  },
+  {
+    "id": "E0331",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "operacao_conversacional",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "aberto_local",
+    "modelos": [
+      "Qwen3-30B-A3B-Instruct"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Compara LLMs abertos em assistente multimodal sobre 4 milhões de registros; Qwen3 mais rápido e preciso."
+  },
+  {
+    "id": "E0336",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "projeto_de_arquitetura",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "proprietario_api",
+    "modelos": [
+      "ChatGPT"
+    ],
+    "avaliacao": "nao_informado",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Avalia ChatGPT com código e representação intermediária de microsserviços; limitações do modelo tratadas."
+  },
+  {
+    "id": "E0337",
+    "tipo_pesquisa": "validacao",
+    "fase": "desenvolvimento_testes",
+    "fase_secundaria": "",
+    "tarefa": "geracao_de_testes",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "estudo_de_caso",
+    "desafios": [],
+    "obs": "Protótipo de agentes que geram testes de desempenho; estudos exploratórios com DeathStarBench."
+  },
+  {
+    "id": "E0343",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "prompts",
+      "rag",
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "LLMDebug combina prompts, RAG e agentes; 89,3% de acurácia em 12 cenários de falha, com baselines."
+  },
+  {
+    "id": "E0354",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Agente LLM com busca regressiva reconstrói caminhos de erro; 97% de acurácia em 67 microsserviços."
+  },
+  {
+    "id": "E0368",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "iac_configuracao_implantacao",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "LLM traduz intenções em configurações; rede 5G privada implantada em menos de 60 s com 1,6 Gbps."
+  },
+  {
+    "id": "E0372",
+    "tipo_pesquisa": "validacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "orquestracao_implantacao",
+    "tarefa": "projeto_de_arquitetura",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "aberto_local",
+    "modelos": [
+      "Qwen"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Arquitetura de workflow documental com Qwen; acurácia de 75% para 92% e intervenção manual -76,5%."
+  },
+  {
+    "id": "E0374",
+    "tipo_pesquisa": "validacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "monitoramento_autoadaptacao",
+    "tarefa": "projeto_de_arquitetura",
+    "abordagens": [
+      "prompts",
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Sistema multiagente com engenharia de prompts constrói grafos de dependência; 88,3% no Train Ticket."
+  },
+  {
+    "id": "E0377",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "monitoramento_autoadaptacao",
+    "tarefa": "iac_configuracao_implantacao",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "prova_de_conceito",
+    "desafios": [],
+    "obs": "ChatOps gera configurações CI/CD por prompts estruturados; resultados experimentais sem métricas numéricas."
+  },
+  {
+    "id": "E0380",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "outra",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "sem_avaliacao",
+    "desafios": [],
+    "obs": "Plataforma de treinamento com agentes de IA via MCP; sem avaliação, apenas expectativas de melhoria."
+  },
+  {
+    "id": "E0392",
+    "tipo_pesquisa": "validacao",
+    "fase": "desenvolvimento_testes",
+    "fase_secundaria": "",
+    "tarefa": "outra",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "prova_de_conceito",
+    "desafios": [],
+    "obs": "Framework de benchmark de agentes de IA em microsserviços; validado com quatro agentes e dois benchmarks."
+  },
+  {
+    "id": "E0394",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "autorremediacao_incidentes",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "sem_avaliacao",
+    "desafios": [],
+    "obs": "Framework MAPE-K com IA agêntica para detecção e remediação de anomalias; sem avaliação no resumo."
+  },
+  {
+    "id": "E0400",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Alinhamento multimodal com LLM para RCA; experimentos no RCAEval superam baselines no ranking."
+  },
+  {
+    "id": "E0402",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "projeto_de_arquitetura",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "sem_avaliacao",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Arquitetura de referência conceitual para serviços estocásticos (LLMs); sem avaliação empírica."
+  },
+  {
+    "id": "E0405",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "arquitetura_para_servir_llm",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Framework de agentes com DAG e decomposição dinâmica por LLM; comparado ao LangChain e implantado por 14 dias."
+  },
+  {
+    "id": "E0414",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "confiabilidade_alucinacao",
+      "outro"
+    ],
+    "obs": "Avalia arquiteturas de agentes LLM com ferramentas em incidentes; identifica alucinações e uso ineficiente de contexto."
+  },
+  {
+    "id": "E0419",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "outra",
+    "abordagens": [
+      "rag"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Sistema de decisão para estufas com MCP e LLM; avaliação experimental mostra ganho com contexto multifonte."
+  },
+  {
+    "id": "E0426",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "orquestracao_implantacao",
+    "tarefa": "autorremediacao_incidentes",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "proprietario_api",
+    "modelos": [
+      "GPT-4"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Dataset de 130 prompts gera scripts Ansible de auto-remediação; 98,86% de acurácia em testes manuais."
+  },
+  {
+    "id": "E0438",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "autorremediacao_incidentes",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "aberto_local",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "LLMs locais de baixo parâmetro com prompt chaining para autocura; 96,67% de acurácia em 15 falhas."
+  },
+  {
+    "id": "E0442",
+    "tipo_pesquisa": "visao_ou_opiniao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "decomposicao_migracao",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "estudo_de_caso",
+    "desafios": [],
+    "obs": "Posição defendendo LLMs na migração para microsserviços; método de prompts aplicado a sistema real."
+  },
+  {
+    "id": "E0444",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "desenvolvimento_testes",
+    "fase_secundaria": "orquestracao_implantacao",
+    "tarefa": "geracao_de_testes",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "prova_de_conceito",
+    "desafios": [],
+    "obs": "Pipeline sem código com análise e geração de testes; demonstra fluxo com várias ferramentas, sem métricas."
+  },
+  {
+    "id": "E0458",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "autoscaling_recursos",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "LLM formula e resolve alocação de microsserviços em redes de satélites; resultados próximos ao ótimo."
+  },
+  {
+    "id": "E0467",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "rag",
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "sem_avaliacao",
+    "desafios": [],
+    "obs": "Framework AIOps com Isolation Forest e agente LangChain que correlaciona logs para RCA; sem avaliação."
+  },
+  {
+    "id": "E0472",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "arquitetura_para_servir_llm",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "sem_avaliacao",
+    "desafios": [
+      "desempenho_latencia"
+    ],
+    "obs": "Análise teórica de inferência distribuída de LLM em Raspberry Pi; latência de comunicação domina a resposta."
+  },
+  {
+    "id": "E0478",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "orquestracao_implantacao",
+    "tarefa": "autoscaling_recursos",
+    "abordagens": [
+      "ajuste_fino"
+    ],
+    "modelo_categoria": "aberto_local",
+    "modelos": [
+      "LLaMA"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "LLaMA pré-treinado ajustado para prever séries de carga em microsserviços; acurácia superior aos baselines."
+  },
+  {
+    "id": "E0532",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "iac_configuracao_implantacao",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Converte intenções em configurações Kubernetes com few-shot e zero-shot; validação via kubectl e Kubeval."
+  },
+  {
+    "id": "E0563",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "iac_configuracao_implantacao",
+    "abordagens": [
+      "ajuste_fino",
+      "prompts"
+    ],
+    "modelo_categoria": "aberto_local",
+    "modelos": [
+      "Granite-3B"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "custo_recursos",
+      "outro"
+    ],
+    "obs": "Granite-3B ajustado com dataset de intenção-manifesto; melhora média de 110%; prompts custam até 66% mais."
+  },
+  {
+    "id": "E0621",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "prompts",
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Agente LLM com ferramentas para RCA multimodal; supera estado da arte em dois datasets benchmark."
+  },
+  {
+    "id": "E0793",
+    "tipo_pesquisa": "validacao",
+    "fase": "desenvolvimento_testes",
+    "fase_secundaria": "orquestracao_implantacao",
+    "tarefa": "geracao_de_testes",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "aberto_local",
+    "modelos": [
+      "Qwen2.5-Coder"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Agentes QA e Chaos com Qwen2.5-Coder priorizam testes em CI/CD; 41,9% menos testes em 60 pull requests."
+  },
+  {
+    "id": "E0885",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "proprietario_api",
+    "modelos": [
+      "Gemini 2.5 Flash"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Experimento controlado com agentes LLM via MCP; 71,1% de acerto em RCA; modelos menores mais voláteis."
+  }
+]

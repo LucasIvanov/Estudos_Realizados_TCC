@@ -1,0 +1,171 @@
+[
+  {
+    "id": "E0453",
+    "modelos": [
+      {"nome": "LLM do subsistema de agentes (não nomeado; raciocínio ReAct/CoT via n8n)", "tamanho_ou_versao": "não informado", "acesso": "nao_informado"},
+      {"nome": "YOLOv11 (detecção de objetos, visão computacional)", "tamanho_ou_versao": "v11", "acesso": "aberto_local"},
+      {"nome": "VGGFace (reconhecimento facial)", "tamanho_ou_versao": "não informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["MQTT (Mosquitto)", "NGINX (API Gateway)", "MariaDB", "MinIO", "NVIDIA Triton Inference Server", "n8n (DAGs de raciocínio)", "banco vetorial para RAG", "padrões Sidecar, Circuit Breaker e MAPE"],
+    "avaliacao": "Implementação de referência da arquitetura ARGUS (microsserviços orientados a eventos, borda-nuvem), com carga sintética: pipeline de visão em 3 nós de borda heterogêneos (0,25 a 5 req/s, 150 requisições por nível) e motor de recomendação em nuvem privada (1000 mensagens, 0,25 a 3 msg/s). Métricas: latência fim a fim, Tproc, Tqueue, falhas, uso de CPU/RAM. Resultados: orquestração ~7 ms contra 1,50 s de inferência, menos de 1% do tempo (p.7); com 3 nós o sistema sustentou 5 req/s com falhas quase nulas, ao passo que 1 nó saturou a partir de 2 req/s (p.7); limite de vazão do recomendador ~1,5 msg/s (p.7). Não há avaliação quantitativa do componente LLM/agentes.",
+    "desafios_declarados": [
+      {"categoria": "privacidade_seguranca", "descricao": "Ambientes inteligentes exigem privacidade por projeto: o processamento de dados visuais sensíveis é mantido na borda, o que motiva a arquitetura borda-nuvem.", "pagina": 1, "ancora": "must ensure privacy by design, processing sensitive visual data"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A natureza não determinística dos LLMs é mitigada modelando o raciocínio como grafos acíclicos explícitos e usando ferramentas determinísticas para consultar o estado real dos dispositivos.", "pagina": 5, "ancora": "To mitigate the non-deterministic nature of LLMs"},
+      {"categoria": "custo_recursos", "descricao": "O alto custo computacional da inferência de LLM obriga a impor cotas de recursos pelo orquestrador, cache de consultas e uso de modelos mais leves como alternativa.", "pagina": 6, "ancora": "Given the computational cost of LLM inference"},
+      {"categoria": "desempenho_latencia", "descricao": "O treinamento incremental síncrono do recomendador cria um ponto de saturação (~1,5 msg/s) em que a fila cresce e a responsividade fim a fim se degrada.", "pagina": 7, "ancora": "observed boundary implies an effective"},
+      {"categoria": "desempenho_latencia", "descricao": "Com apenas um nó de borda, o sistema satura a partir de 2 req/s, com variância de latência e descarte de respostas; é preciso escalar horizontalmente.", "pagina": 7, "ancora": "dropped responses emerged, consistent with local"},
+      {"categoria": "outro", "descricao": "Por acordo de confidencialidade com o parceiro industrial, o código-fonte e os artefatos da implementação não puderam ser divulgados, limitando a replicação.", "pagina": 1, "ancora": "Due to Non-Disclosure Agreement (NDA) restrictions"}
+    ],
+    "trabalhos_futuros": ["Remover o gargalo sequencial com treinamento mais assíncrono", "Habilitar aprendizado federado entre ambientes", "Políticas de orquestração com posicionamento ciente de energia"],
+    "correcao_da_classificacao": "Parcial: no texto completo o subsistema de agentes usa LLM com padrão ReAct, fluxos em DAG (n8n) e memória vetorial com RAG (p.5-6), portanto abordagens deveria incluir 'multiagente' e 'rag' em vez de 'nao_informado'; o LLM não é nomeado (modelo segue 'nao_informado'). A avaliação mede somente visão e recomendação, não o LLM."
+  },
+  {
+    "id": "E0458",
+    "modelos": [
+      {"nome": "ChatGPT-4 (agente LLM que formula o modelo de otimização e gera o código)", "tamanho_ou_versao": "GPT-4", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Gurobi (solver MIP)", "RAG com base de modelos MILP", "testes unitários e laço de autocorreção", "constelação Walker Delta simulada", "heurística gulosa e método branch-and-bound (linhas de base)"],
+    "avaliacao": "Simulação de rede LEO (Walker Delta, 48 satélites na configuração base; 48, 60 e 72 nos testes de escala) com aplicações de sensoriamento remoto modeladas como DAGs de microsserviços. Compara implantação aleatória, heurística gulosa, ótima (branch-and-bound) e a gerada pelo LLM, pela latência total da aplicação. Resultado: o método com LLM supera os métodos aleatório e heurístico em todos os tamanhos de constelação e fica próximo do ótimo (p.5-6); os resultados são apresentados só em gráficos, sem valores numéricos no texto.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A heterogeneidade dos satélites e a alta mobilidade da órbita LEO tornam a alocação de microsserviços difícil, com taxas de transmissão variáveis no tempo.", "pagina": 1, "ancora": "However, a significant challenge arises from the inherent"},
+      {"categoria": "custo_recursos", "descricao": "Abordagens com aprendizado por reforço exigem muito conhecimento de domínio e retreinamento caro a cada mudança de requisito de QoS, o que as torna impraticáveis; motiva o uso de LLM.", "pagina": 1, "ancora": "demanding substantial expert involvement and high training"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O código de solver gerado pelo LLM pode falhar por erros de sintaxe/execução ou de modelagem, exigindo laço de autocorreção com testes e limite de iterações.", "pagina": 5, "ancora": "syntactic or runtime issues within the generated code"}
+    ],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": "Parcial: o modelo é ChatGPT-4 (p.5), isto é, proprietário via API, e não 'nao_informado'; a abordagem inclui RAG com modelos MILP e autocorreção (p.4-5). Os autores não discutem limitações da própria abordagem com LLM nem trabalhos futuros (seção de conclusão sem essa discussão); os desafios listados são do domínio e dos métodos anteriores, e o desafio 'custo_recursos' do resumo refere-se aos recursos limitados dos satélites."
+  },
+  {
+    "id": "E0459",
+    "modelos": [
+      {"nome": "LLM localizado para análise de sentimento financeiro (não nomeado; prompts adaptados por região e refinamento)", "tamanho_ou_versao": "não informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Apache Kafka 3.x", "Spring Boot (Java 17)", "Docker", "armazenamento NoSQL distribuído", "coletores REST", "grupos de consumidores Kafka"],
+    "avaliacao": "Cerca de 1,2 milhão de textos financeiros multilíngues (notícias, redes sociais, fóruns) em fluxo; cluster com 3 brokers Kafka, 6 instâncias Spring Boot e 4 nós de inferência LLM. Compara com inferência centralizada e com classificador LSTM. Resultados: latência média de 420 ms (centralizado) para ~165 ms (p.4); vazão de ~850 msg/s com 1 nó para 3.200 msg/s com 4 nós (p.4); acurácia 92,8% e F1 0,91 do LLM localizado distribuído contra 84,3% do LSTM (p.4); recuperação de falha de nó em menos de 3,2 s sem perda de dados (p.4).",
+    "desafios_declarados": [
+      {"categoria": "desempenho_latencia", "descricao": "A inferência de LLM é computacionalmente cara e, se implantada de forma centralizada, gera gargalos de latência em fluxos financeiros de alta frequência.", "pagina": 1, "ancora": "bottlenecks in terms of latency"},
+      {"categoria": "desempenho_latencia", "descricao": "A implantação de LLM em sistemas financeiros em tempo real impõe complexidade computacional, com latência de inferência e grande demanda de memória.", "pagina": 2, "ancora": "computational complexity, such as inference latency"},
+      {"categoria": "custo_recursos", "descricao": "Replicar a inferência de LLM em vários nós exige mais memória e GPUs, elevando custo de infraestrutura; sugerem quantização, LLMs leves e autoescalonamento dinâmico.", "pagina": 5, "ancora": "creates issues of resource usage and the cost of infrastructure"},
+      {"categoria": "outro", "descricao": "Muitas implementações atuais atendem só línguas dominantes e carecem de flexibilidade para jargão financeiro regional e contextos multilíngues.", "pagina": 1, "ancora": "no flexibility to localized financial discourse patterns"}
+    ],
+    "trabalhos_futuros": ["Estratégias adaptativas de autoescalonamento", "Otimização de LLMs leves", "Modelagem preditiva de mercado"],
+    "correcao_da_classificacao": "Parcial: o resumo registra 'desafios' vazio, mas o texto declara latência de inferência (p.1-2) e custo de recursos/infraestrutura (p.5); a abordagem não é só 'nao_informado': há adaptação regional de prompts e refinamento/fine-tuning (p.5). O LLM não é nomeado."
+  },
+  {
+    "id": "E0461",
+    "modelos": [
+      {"nome": "Mistral (quantizado, via Ollama)", "tamanho_ou_versao": "não informado", "acesso": "aberto_local"},
+      {"nome": "Qwen2.5 (quantizado, via Ollama)", "tamanho_ou_versao": "não informado", "acesso": "aberto_local"},
+      {"nome": "BAAI/bge-m3 (embeddings)", "tamanho_ou_versao": "não informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Ollama", "FastAPI", "Qdrant (banco vetorial)", "Apache Tika", "Tesseract OCR", "Docker Compose (rede Docker privada)", "JWT e RBAC", "STRIDE (modelagem de ameaças)"],
+    "avaliacao": "Sistema RAG totalmente local em arquitetura de microsserviços, testado em hardware de consumo (RTX 3050 Ti 4 GB, RTX 3070 8 GB e RTX 4090 24 GB) e comparado qualitativamente com LangChain RAG, LlamaIndex e PrivateGPT. Resultados: ingestão de documento de 1,6 MB em 5,56 s (p.5); recuperação de 0,3 s, a menor entre os comparados (p.6); ~20 tokens/s e latência total de 27,38 s na 3050 Ti contra ~98 tokens/s e 7,1 s na 4090, e mais de 90 s só com CPU (p.5); uso total de 4,5 GB de RAM (p.6). Sem métrica quantitativa de taxa de alucinação.",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Recuperação baseada só em similaridade de cosseno traz muitos documentos pouco relevantes, o que gera ruído no contexto e leva o modelo a alucinar; o filtro por lacunas de relevância visa reduzir isso.", "pagina": 1, "ancora": "marginally relevant documents that introduce noise"},
+      {"categoria": "desempenho_latencia", "descricao": "Sem GPU, a geração leva mais de 90 segundos, aceitável só para lote assíncrono e inviável para uso interativo.", "pagina": 5, "ancora": "results in response times exceeding 90 seconds"},
+      {"categoria": "custo_recursos", "descricao": "A velocidade de inferência depende da VRAM disponível; recomendam no mínimo 8 GB de VRAM para latência interativa, e a geração é parcialmente limitada pela CPU em GPUs pequenas.", "pagina": 5, "ancora": "8 GB of dedicated VRAM is recommended"},
+      {"categoria": "desempenho_latencia", "descricao": "A disponibilidade de GPU para inferência do LLM continua sendo o principal gargalo em implantações corporativas de grande escala.", "pagina": 6, "ancora": "remains the primary bottleneck in large-scale environments"},
+      {"categoria": "privacidade_seguranca", "descricao": "A análise de ameaças identificou vulnerabilidade residual na comunicação entre contêineres, a ser tratada com TLS mútuo entre microsserviços.", "pagina": 6, "ancora": "residual inter-container communication"}
+    ],
+    "trabalhos_futuros": ["Decodificação especulativa para acelerar a geração limitada pela CPU", "Suporte a formatos estruturados (Excel e SQL) na ingestão", "Provedor de identidade centralizado e TLS mútuo entre microsserviços"],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0466",
+    "modelos": [
+      {"nome": "Gemini 2.5 Pro (descoberta semântica de caminhos e geração de entradas)", "tamanho_ou_versao": "2.5 Pro", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["DeathStarBench", "SockShop", "TrainTicket", "Docker Swarm", "CloudLab", "Locust", "Prometheus", "Grafana", "Jaeger"],
+    "avaliacao": "Ataque DDoS de baixa taxa contra benchmarks de microsserviços (DeathStarBench, SockShop, TrainTicket; 5 a 40+ serviços), comparado a uma linha de base (Gu et al.), com 10 repetições e intervalos de confiança de 95%. Resultados: 285 caminhos descobertos contra 201 (+42%) no DeathStarBench (p.4); taxa de falsos positivos na validação de caminhos de 2,7% contra 9,5% (p.4); cerca de 35,4% menos RPS para aumento de 12 vezes no tempo de resposta (p.5).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Os autores reconhecem riscos de alucinação de parâmetros e má interpretação de lógica complexa pelo LLM e usam laço de realimentação semântica para corrigir saídas.", "pagina": 2, "ancora": "hallucination or misinterpretation of complex logic"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Permanece em aberto a robustez do LLM diante de APIs altamente ofuscadas, avaliada apenas em ambientes de benchmark controlados.", "pagina": 5, "ancora": "robustness against highly obfuscated APIs"},
+      {"categoria": "outro", "descricao": "Ameaça à validade: a pontuação de detecção e a importância de negócio são estimadas por heurística e a escalabilidade do mapeamento ativo de dependências em ambientes grandes é incerta.", "pagina": 5, "ancora": "the heuristic nature of current"},
+      {"categoria": "outro", "descricao": "Por razões éticas, todos os experimentos ocorreram em benchmarks controlados e nenhum teste foi feito em ambientes de produção reais, limitando a generalização.", "pagina": 4, "ancora": "no testing of PhantomRift was performed"}
+    ],
+    "trabalhos_futuros": ["Raciocínio de LLM para modelagem temporal multicaminho e geração autônoma de cadeias de exploração", "Estratégias adaptativas com aprendizado por reforço contra defesas dinâmicas", "Ampliar contribuições de código aberto"],
+    "correcao_da_classificacao": "Parcial: o modelo é Gemini 2.5 Pro (p.2), proprietário via API, e não 'nao_informado'. O estudo é uma ferramenta de ataque ofensivo para teste de estresse/segurança de microsserviços; a fase 'monitoramento_autoadaptacao' não descreve bem o uso (não há monitoramento nem autoadaptação por LLM), mas está dentro do escopo (LLM e microsserviços)."
+  },
+  {
+    "id": "E0467",
+    "modelos": [
+      {"nome": "LLM de uso geral do agente de RCA (não nomeado)", "tamanho_ou_versao": "não informado", "acesso": "nao_informado"},
+      {"nome": "Isolation Forest (detecção de anomalias, modelo clássico por entidade)", "tamanho_ou_versao": "contaminação 5%", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Kubernetes v1.29", "Prometheus", "Fluent Bit", "Elasticsearch", "Kubeflow", "LangChain (agente ReAct)", "Parquet em Persistent Volume", "FastAPI e PostgreSQL"],
+    "avaliacao": "Cluster Kubernetes de 3 nós (1 controle e 2 workers com 4 vCPU e 8 GB) com nginx, operado por 48 horas, com 5 cenários de falha injetados (HTTP flood, Slow Loris, exaustão de descritores de arquivo, crash loop de pod e pico HTTP transitório). Resultado: as 4 falhas sustentadas foram detectadas e escaladas após 3 a 5 ciclos consecutivos (p.5) e o pico transitório foi filtrado sem alerta (p.5). A qualidade do RCA do LLM não foi medida quantitativamente.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A implantação não foi validada sob cargas adversariais ou muito variáveis em clusters grandes; avaliação em benchmarks públicos padronizados fortaleceria a validação empírica.", "pagina": 6, "ancora": "validated under adversarial or highly"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A qualidade prática do RCA gerado pelo LLM ainda não foi validada por engenheiros SRE experientes; o agente é instruído a expressar incerteza em vez de conclusões infundadas.", "pagina": 5, "ancora": "validation from experienced Site Reliability Engineering"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O LLM atual é de propósito geral, sem ajuste ao domínio; sugerem RAG com documentação histórica de incidentes para melhorar a especificidade do RCA.", "pagina": 6, "ancora": "The current LLM is a general"},
+      {"categoria": "outro", "descricao": "Em falhas em cascata são gerados relatórios de anomalia independentes por entidade, sem narrativa unificada nem análise causal entre entidades.", "pagina": 5, "ancora": "independent anomaly reports"}
+    ],
+    "trabalhos_futuros": ["Modelagem de dependências em grafo (Neo4j) para narrativas unificadas de incidentes", "Agente de autocorreção (operador Kubernetes) para remediação", "Autoencoder LSTM como camada de modelagem sequencial"],
+    "correcao_da_classificacao": "Sim, a avaliação: o resumo registra 'sem_avaliacao', mas há avaliação experimental pequena (48 h, cluster de 3 nós, 5 falhas injetadas; seção VIII, p.5). O LLM não é nomeado (modelo segue 'nao_informado')."
+  },
+  {
+    "id": "E0468",
+    "modelos": [
+      {"nome": "PulseCore: transformer ajustado (Hugging Face) com atenção dinâmica sobre grafos, referências CodeBERT/GraphCodeBERT", "tamanho_ou_versao": "não informado", "acesso": "aberto_local"},
+      {"nome": "LSTM (previsão de tendência de risco no ScaleSync Forecaster)", "tamanho_ou_versao": "não informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["SHAP e LIME (explicabilidade)", "PageRank modificado (SurgeMesh)", "extensão VS Code", "Git hooks", "pipelines CI/CD", "Java Spring, Kafka e PostgreSQL (sistema bancário)"],
+    "avaliacao": "Dois conjuntos de dados: sistema bancário proprietário com 50 microsserviços Java Spring (~200 mil linhas, 120 diagramas UML) e plataforma web de código aberto com 30 serviços Node.js/React (~150 mil linhas, 80 diagramas). Resultados: precisão 0,92 e revocação 0,89, superando ScaleGuard e ConstraintMesh (p.5); ganho de vazão de cerca de 30% (p.5); análise de 2,1 s por commit contra 1,2 s do ScaleGuard (p.3); 85% dos participantes consideraram úteis os relatórios SHAP/LIME (p.5). A seção de metodologia de avaliação só descreve os conjuntos de dados.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Ameaça à validade: a avaliação cobriu apenas dois sistemas, deixando linguagens como Python e Go sem exploração.", "pagina": 5, "ancora": "Our evaluation covered only two systems"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A acurácia depende da qualidade do ajuste fino e de grafos de dependência limpos, que podem não existir em projetos mal documentados.", "pagina": 5, "ancora": "exist in poorly documented projects"},
+      {"categoria": "outro", "descricao": "O SurgeMesh usa pesos estáticos e ignora telemetria de execução, como latência e profundidade de filas.", "pagina": 5, "ancora": "omits telemetry such as latency or"},
+      {"categoria": "custo_recursos", "descricao": "A inferência em tempo hábil requer recursos de GPU.", "pagina": 5, "ancora": "Finally, GPU resources are needed for"},
+      {"categoria": "desempenho_latencia", "descricao": "Em uso apenas com CPU, a latência de inferência aumenta.", "pagina": 5, "ancora": "CPU-only use increases latency"}
+    ],
+    "trabalhos_futuros": ["Ampliar conjuntos de dados e linguagens", "Integrar sinais de execução (telemetria)", "Melhorar a eficiência do modelo"],
+    "correcao_da_classificacao": "Parcial: abordagens consta 'nao_informado', mas o texto descreve transformer ajustado (fine-tuned, p.3) com explicabilidade SHAP/LIME, ou seja, 'ajuste_fino'. O PulseCore é um transformer híbrido no estilo CodeBERT, não um LLM generativo de grande porte nomeado; não há LLM por API."
+  },
+  {
+    "id": "E0469",
+    "modelos": [
+      {"nome": "ChatGPT (estimativa de LOC e horas por tarefa via prompts)", "tamanho_ou_versao": "versão não informada", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["BPMN", "diagramas ER", "ontologia e triplas semânticas (sujeito-predicado-objeto)", "engenharia de prompts", "COCOMO II e análise de pontos de função (apenas como referência de comparação futura)"],
+    "avaliacao": "Sem avaliação experimental: apenas exemplo ilustrativo (microsserviço 'Course Conduction', derivado de um BPMN de gestão de cursos) com 10 tarefas estimadas por três prompts. Resultado do exemplo (Tabela IV, p.7): 3.100 a 5.100 linhas de código, 720 a 1.440 horas e 36.000 a 72.000 USD (a US$ 50 por hora). Os autores afirmam que a avaliação numérica fica para trabalho futuro.",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A acurácia das estimativas do ChatGPT ainda não foi investigada; pretendem compará-las com métodos tradicionais (pontos de função e COCOMO II).", "pagina": 6, "ancora": "the accuracy of ChatGPT estimation"},
+      {"categoria": "outro", "descricao": "A solução é de alto nível, sem detalhar especificidades, e depende de análise manual do sistema, que precisa ser automatizada.", "pagina": 6, "ancora": "without delving into specific details"},
+      {"categoria": "outro", "descricao": "Escalabilidade e adaptabilidade da solução a diferentes domínios e tamanhos de projeto não foram avaliadas.", "pagina": 6, "ancora": "scalability and adaptability of the"}
+    ],
+    "trabalhos_futuros": ["Automatizar a análise para reduzir esforço manual", "Investigar escalabilidade e adaptabilidade em outros domínios e tamanhos", "Avaliação numérica em microsserviços heterogêneos contra métodos tradicionais"],
+    "correcao_da_classificacao": "Parcial: a classificação 'design_decomposicao' está correta apenas em parte; o objeto central é a estimativa de esforço de desenvolvimento, e os microsserviços são conceituais, derivados de triplas semânticas de BPMN (p.3-4). A intersecção com microsserviços é fraca mas existe; sem LLM em arquitetura de microsserviços operacional."
+  },
+  {
+    "id": "E0473",
+    "modelos": [
+      {"nome": "LLM do copiloto multiagente (não nomeado; GPT-4o aparece apenas como exemplo no referencial teórico)", "tamanho_ou_versao": "não informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Eclipse Arrowhead (SoS orientado a serviços)", "plugins descritos por OpenAPI", "agentes RAG_AGENT e PLANNER_AGENT", "busca vetorial para RAG", "guardrails de entrada", "aprovação humana (human-in-the-loop)"],
+    "avaliacao": "Teste funcional baseado em cenários (4 testes: descoberta de capacidades, consulta à documentação, guardrail e inspeção de API do Service Registry, implantação do Arrowhead), sem pretensão de benchmark estatístico. Resultados (Tabela I, p.2-4): rota esperada escolhida em todos os cenários; tempos de resposta de ~3 s (rejeição por guardrail) a ~10 s (planejador); um sucesso parcial por erro 'Not Found' causado por indisponibilidade do endpoint, relatado no rastro do fluxo (p.3).",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Limitação declarada: os cenários são feitos à mão e cobrem comportamento funcional, sem teste em larga escala; avaliação não é benchmark estatisticamente representativo.", "pagina": 5, "ancora": "The evaluation has several limitations"},
+      {"categoria": "desempenho_latencia", "descricao": "Os resultados valem como validação inicial de roteamento e transparência, não como evidência de desempenho geral ou escalabilidade; faltam medições sob diferentes cargas.", "pagina": 5, "ancora": "of general performance or scalability"},
+      {"categoria": "privacidade_seguranca", "descricao": "Testes de robustez focados em segurança ainda não foram realizados e são listados como necessários em trabalhos futuros.", "pagina": 5, "ancora": "security-focused robustness"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Pedidos fora do domínio causariam uso desnecessário de ferramentas e comportamento não confiável do modelo; guardrails de entrada servem para bloqueá-los.", "pagina": 3, "ancora": "unreliable model behavior outside the"},
+      {"categoria": "outro", "descricao": "A única falha parcial veio de indisponibilidade do endpoint do Arrowhead (conectividade em tempo de execução), não de erro de planejamento do copiloto.", "pagina": 3, "ancora": "attributed to a runtime connectivity issue"}
+    ],
+    "trabalhos_futuros": ["Suítes de teste maiores com tentativas repetidas", "Medições de tempo de resposta sob diferentes cargas e comparação com métodos de interação de referência", "Testes de robustez focados em segurança"],
+    "correcao_da_classificacao": "Parcial: modelo_categoria 'nao_informado' está correto (o LLM do copiloto não é nomeado no texto); abordagem 'multiagente' confirmada, e há também RAG, guardrails e aprovação humana (p.2)."
+  },
+  {
+    "id": "E0478",
+    "modelos": [
+      {"nome": "LLaMA 3.2 (ajustado por fine-tuning para previsão de séries temporais)", "tamanho_ou_versao": "1B parâmetros", "acesso": "aberto_local"},
+      {"nome": "GPT-2 (modelo base alternativo no estudo de ablação)", "tamanho_ou_versao": "Base", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["camada de embedding convolucional de múltiplos campos receptivos", "máscara de atenção adaptativa", "GPU NVIDIA V100", "linhas de base LSTM, GNN, DLinear, PatchTST e GPT4TS"],
+    "avaliacao": "Previsão de carga multidimensional de microsserviços em dados operacionais reais de 10 nós, 18 atributos, ~20.000 registros a cada minuto, em dois conjuntos (0822 e 0823). Métricas MAE e RMSE. Resultados: no conjunto 0822 o método obteve MAE 0,1840 e RMSE 0,3184 contra 0,1996 e 0,3685 do GPT4TS (p.6); no 0823, MAE 0,5264 e RMSE 0,8180, melhor que todas as linhas de base (p.6); sem ajuste fino, MAE 0,2624 e RMSE 0,4672 (p.6).",
+    "desafios_declarados": [
+      {"categoria": "custo_recursos", "descricao": "A escolha da versão de 1 bilhão de parâmetros do LLaMA busca equilibrar desempenho e eficiência, reduzindo o custo computacional do modelo.", "pagina": 5, "ancora": "key advantages of selecting the 1B parameter version"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Modelos menores convergem mais rápido, mas sofrem sobreajuste mais severo e generalizam pior em dados não vistos do que modelos maiores.", "pagina": 6, "ancora": "severe overfitting to the training data"},
+      {"categoria": "outro", "descricao": "O framework atual não trata previsão de longo prazo (LTSF), apontada como extensão necessária para ampliar a aplicabilidade.", "pagina": 6, "ancora": "extending the current framework to handle"}
+    ],
+    "trabalhos_futuros": ["Avaliar e integrar LLMs mais avançados", "Incorporar dados multimodais de logs e traces", "Estender para previsão de longo prazo (LTSF)"],
+    "correcao_da_classificacao": ""
+  }
+]

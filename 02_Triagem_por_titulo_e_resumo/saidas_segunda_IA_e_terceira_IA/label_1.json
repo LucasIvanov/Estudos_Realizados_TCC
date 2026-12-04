@@ -1,0 +1,1064 @@
+[
+  {
+    "id": "E0001",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0002",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0003",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0004",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0005",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0006",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0007",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0008",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0009",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundario/terciario"
+  },
+  {
+    "id": "E0010",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0011",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0012",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0013",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0014",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0015",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0016",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0017",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0018",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0019",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0020",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0021",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0022",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0023",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0024",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0025",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0026",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0027",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0028",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsservicos"
+  },
+  {
+    "id": "E0029",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0030",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0031",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0032",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0033",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0034",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0035",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0036",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0037",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0038",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0039",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0040",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0041",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0042",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0043",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0044",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0045",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0046",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0047",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0048",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0049",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0050",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0051",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0052",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0053",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0054",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0055",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0056",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0057",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0058",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0059",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0060",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0061",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0062",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0063",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0064",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0065",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0066",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0067",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0068",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0069",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0070",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0071",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0072",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0073",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0074",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0075",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0076",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0077",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0078",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsservicos"
+  },
+  {
+    "id": "E0079",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0080",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0081",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0082",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0083",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0084",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0085",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0086",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0087",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0088",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0089",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundario/terciario"
+  },
+  {
+    "id": "E0090",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0091",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0092",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0093",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0094",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0095",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsservicos"
+  },
+  {
+    "id": "E0096",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0097",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0098",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0099",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0100",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0101",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0102",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0103",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundario/terciario"
+  },
+  {
+    "id": "E0104",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0105",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0106",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0107",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0108",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0109",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0110",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0111",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0112",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0113",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0114",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0115",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0116",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0117",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsservicos"
+  },
+  {
+    "id": "E0118",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0119",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0120",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0121",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0122",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0123",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0124",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0125",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0126",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0127",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0128",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0129",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0130",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0131",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0132",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0133",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0134",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0135",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0136",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Nao aborda tema relevante"
+  },
+  {
+    "id": "E0137",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0138",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0139",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0140",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsservicos"
+  },
+  {
+    "id": "E0141",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0142",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0143",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0144",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0145",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0146",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0147",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0148",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0149",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0150",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0151",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0152",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0153",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0154",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0155",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0156",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0157",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0158",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0159",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0160",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0161",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0162",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0163",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0164",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0165",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0166",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0167",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0168",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0169",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0170",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0171",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0172",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0173",
+    "d": "E",
+    "r": "CE-5",
+    "n": "Microsservicos sem LLM"
+  },
+  {
+    "id": "E0174",
+    "d": "E",
+    "r": "CE-5",
+    "n": "LLM sem microsservicos"
+  },
+  {
+    "id": "E0175",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0176",
+    "d": "I",
+    "r": "CI-1",
+    "n": "LLM/GenAI em microsservicos"
+  },
+  {
+    "id": "E0177",
+    "d": "E",
+    "r": "CE-3",
+    "n": "Trabalho secundario/terciario"
+  }
+]

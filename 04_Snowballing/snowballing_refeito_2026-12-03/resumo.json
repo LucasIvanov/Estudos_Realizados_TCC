@@ -1,0 +1,17 @@
+{
+ "incluidos_localizados": 219,
+ "backward_referencias_unicas": 3564,
+ "backward_obtidos": 3469,
+ "forward_citacoes": 1252,
+ "unicos_back_fwd": 4529,
+ "filtros_objetivos": {
+  "ja_no_corpus": 144,
+  "ano_anterior_2018": 528,
+  "idioma_nao_ingles": 24,
+  "tipo_invalido": 653,
+  "sem_titulo": 3
+ },
+ "apos_filtros_objetivos": 3177,
+ "apos_prefiltro_lexico": 37,
+ "sem_resumo": 2
+}

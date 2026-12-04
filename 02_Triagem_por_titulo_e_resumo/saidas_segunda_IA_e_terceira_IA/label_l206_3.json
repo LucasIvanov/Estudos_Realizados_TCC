@@ -1,0 +1,314 @@
+[
+ {
+  "id": "E0036",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Estudo educacional sobre ferramentas de busca; LLM/ChatGPT apenas uma das ferramentas, sem uso em microsserviços"
+ },
+ {
+  "id": "E0040",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Orquestração de microsserviços via Digital Twin, RL e CI; LLM citado só como carga de trabalho"
+ },
+ {
+  "id": "E0065",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Pipeline LangChain/FastAPI; 'Microservice' só nas palavras-chave, sem arquitetura de microsserviços no resumo"
+ },
+ {
+  "id": "E0079",
+  "d": "E",
+  "r": "CE-4",
+  "n": "RCA de microsserviços; 'log-tailored language model' usado apenas para representação de logs (encoder)"
+ },
+ {
+  "id": "E0090",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Diagnóstico com Bi-Mamba e GCN; explicações geradas por LLM são insumo periférico"
+ },
+ {
+  "id": "E0098",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Autoscaling por programação genética; chatbot LLM é apenas sistema de estudo de caso"
+ },
+ {
+  "id": "E0111",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM corrige data races em Go; microsserviços citados só como contexto da linguagem"
+ },
+ {
+  "id": "E0146",
+  "d": "E",
+  "r": "CE-3",
+  "n": "'This poster proposes' arquitetura de referência MS + LLM-MAS; pôster, não trabalho primário completo"
+ },
+ {
+  "id": "E0163",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Decomposição de monólito por análise estática e clustering; keyword 'Generative AI' sem papel descrito no resumo"
+ },
+ {
+  "id": "E0167",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Vision paper com roadmap; método LLM para anti-padrões de microsserviços ainda sem validação"
+ },
+ {
+  "id": "E0190",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Arquitetura de microsserviços retrieval-augmented; resumo não explicita se há LLM/geração"
+ },
+ {
+  "id": "E0198",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Tradução de paradigmas Python com LLMs; microsserviços só mencionados como contexto poliglota"
+ },
+ {
+  "id": "E0199",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Segurança de clusters Kubernetes com LLM; microsserviços apenas em palavra-chave, foco em infraestrutura"
+ },
+ {
+  "id": "E0203",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Apresentação de esforços iniciais de MLOps conversacional com LLM/MCP; trabalho incompleto"
+ },
+ {
+  "id": "E0259",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Revisão multivocal da literatura sobre GenAI em arquitetura de software; estudo secundário"
+ },
+ {
+  "id": "E0269",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes de IA em bibliotecas; microsserviços do FOLIO apenas tangenciais, estudo conceitual"
+ },
+ {
+  "id": "E0272",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Núcleo é ML hierárquico (regressão logística); Gemini é complemento periférico no sistema de 5 microsserviços"
+ },
+ {
+  "id": "E0294",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM para RCA avaliado no dataset SMD; microsserviços só no contexto introdutório"
+ },
+ {
+  "id": "E0297",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Plataforma GenAI com GraphRAG multiagente; nenhuma menção a microsserviços"
+ },
+ {
+  "id": "E0320",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Detecção de plágio em microsserviços; GPT-2 perplexidade e BERT usados só como features de classificador"
+ },
+ {
+  "id": "E0341",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Ecossistema baseado em microsserviços com agentes LangGraph e LLMs multimodais para KYC"
+ },
+ {
+  "id": "E0342",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs geram testes e insights de causa raiz; validado em plataformas SaaS baseadas em microsserviços"
+ },
+ {
+  "id": "E0363",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Framework de agentes LLM para resposta a intrusões avaliado em aplicação real de microsserviços"
+ },
+ {
+  "id": "E0390",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Marketplace com BERT e chatbot RAG; microsserviços só como implantação; experimentos apenas no BERT"
+ },
+ {
+  "id": "E0395",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Leitura de símbolos com LLM; arquitetura de microsserviços apenas descrita para implantação futura"
+ },
+ {
+  "id": "E0406",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Toolkit de diálogo com LLMs; 'microservice-based backend' é detalhe de implementação"
+ },
+ {
+  "id": "E0408",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Framework empreendedor citando GenAI e microsserviços genericamente, sem uso integrado"
+ },
+ {
+  "id": "E0411",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Agentic AI com teoria dos jogos e cadeias de Markov; sem LLM"
+ },
+ {
+  "id": "E0413",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Chatbot RAG; apenas 'a locally hosted microservice', sem arquitetura de microsserviços"
+ },
+ {
+  "id": "E0423",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Refatoração guiada por LLM implementada como protótipo de microsserviços (detector, roteamento de prompts, orquestrador)"
+ },
+ {
+  "id": "E0444",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Assurance holística de microsserviços com geração de testes por IA generativa ('Generative AI testing')"
+ },
+ {
+  "id": "E0449",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Roteamento de prompts com BERT/LightGBM; microsserviços Docker só como forma de distribuição"
+ },
+ {
+  "id": "E0480",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Evolução do Kubernetes para cargas de IA; microsserviços só como contexto histórico"
+ },
+ {
+  "id": "E0499",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Detecção de risco com LLM no Bedrock; 'cloud-native' sem arquitetura de microsserviços descrita"
+ },
+ {
+  "id": "E0503",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Zero Trust para DevOps de LLMs; sem microsserviços explícitos"
+ },
+ {
+  "id": "E0519",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Raciocínio de incidentes com LLM em sistemas distribuídos; microsserviços não mencionados"
+ },
+ {
+  "id": "E0531",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Pipeline cloud-native de avaliação adversarial de LLMs; sem microsserviços"
+ },
+ {
+  "id": "E0546",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Multiagente LLM via web services e APIs cloud-native; microsserviços não explícitos"
+ },
+ {
+  "id": "E0611",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes LLM para confiabilidade operacional; microsserviços não mencionados"
+ },
+ {
+  "id": "E0629",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Foundation models como encoders para observabilidade cloud-native; sem microsserviços explícitos"
+ },
+ {
+  "id": "E0631",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes LLM para configuração de 5GC cloud-native/Kubernetes; microsserviços não explícitos"
+ },
+ {
+  "id": "E0636",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agentes LLM para resposta a incidentes no AIOpsLab; microsserviços não mencionados no resumo"
+ },
+ {
+  "id": "E0642",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Consolida avanços da literatura em redes ópticas e agentic AI; estudo secundário"
+ },
+ {
+  "id": "E0643",
+  "d": "E",
+  "r": "CE-5",
+  "n": "GenAI no ensino de letramento informacional; sem microsserviços"
+ },
+ {
+  "id": "E0669",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Agente ReAct LLM diagnostica clusters Kubernetes; microsserviços não explícitos"
+ },
+ {
+  "id": "E0717",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Gerenciamento de estado de agentes em Kubernetes; sem microsserviços nem LLM explícitos"
+ },
+ {
+  "id": "E0727",
+  "d": "E",
+  "r": "CE-3",
+  "n": "Artigo de posição sobre sistema operacional para agentes; sem estudo primário"
+ },
+ {
+  "id": "E0754",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Geração de Terraform/IaC; sem microsserviços mencionados"
+ },
+ {
+  "id": "E0762",
+  "d": "E",
+  "r": "CE-4",
+  "n": "Coleta de lixo com predição por ML em SBA; 'RAG' é residual artifact governance, sem LLM"
+ },
+ {
+  "id": "E0788",
+  "d": "E",
+  "r": "CE-5",
+  "n": "LLM explica forense de contêineres Kubernetes; microsserviços não mencionados"
+ },
+ {
+  "id": "E0802",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Sistema de alerta químico cloud-native com RAG; sem arquitetura de microsserviços"
+ },
+ {
+  "id": "E0807",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Benchmark de resposta a incidentes inclui domínio de microsserviços e RCAEval; avalia agentes LLM locais"
+ }
+]

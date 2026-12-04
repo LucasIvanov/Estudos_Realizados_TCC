@@ -1,0 +1,862 @@
+[
+  {
+    "id": "E0004",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "operacao_conversacional",
+    "abordagens": [
+      "rag",
+      "multiagente"
+    ],
+    "modelo_categoria": "aberto_local",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "confiabilidade_alucinacao",
+      "custo_recursos",
+      "outro"
+    ],
+    "obs": "Framework testado com resultados experimentais; LLMs locais com function calling e RAG; sem nomes de modelos."
+  },
+  {
+    "id": "E0005",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "autoscaling_recursos",
+    "abordagens": [
+      "rag"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Propõe RAG-DRL avaliado em testbed com métricas de SLA e latência; LLM não identificado."
+  },
+  {
+    "id": "E0010",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "deteccao_anomalias_logs",
+    "abordagens": [
+      "rag"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "sem_avaliacao",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Propõe framework de anomalias em logs com RAG; resumo não descreve avaliação nem resultados."
+  },
+  {
+    "id": "E0012",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "desenvolvimento_testes",
+    "fase_secundaria": "",
+    "tarefa": "geracao_de_codigo",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "prova_de_conceito",
+    "desafios": [],
+    "obs": "Metodologia com LLM gera código de interface; protótipo demonstra viabilidade, sem métricas."
+  },
+  {
+    "id": "E0013",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "operacao_conversacional",
+    "abordagens": [
+      "rag"
+    ],
+    "modelo_categoria": "ambos",
+    "modelos": [
+      "GPT-4.1 mini",
+      "Claude Sonnet 4.5",
+      "DeepSeek V4-Flash"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "confiabilidade_alucinacao"
+    ],
+    "obs": "Arquitetura avaliada em dataset de 716 registros com três LLMs; F1 e taxa de alucinação medidos."
+  },
+  {
+    "id": "E0018",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "monitoramento_autoadaptacao",
+    "tarefa": "autoscaling_recursos",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "ambos",
+    "modelos": [
+      "Llama",
+      "Deepseek",
+      "GPT-5"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Compara oito implementações de autoscaling com agentes LLM em nuvem pública; resultados empíricos."
+  },
+  {
+    "id": "E0020",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "autoscaling_recursos",
+    "abordagens": [
+      "rag",
+      "multiagente",
+      "ajuste_fino"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Método R-AM com RAG, LLM como orquestrador de ferramentas e ajuste fino; testado em cluster Kubernetes real."
+  },
+  {
+    "id": "E0023",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "decomposicao_migracao",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "ambos",
+    "modelos": [
+      "OpenAI o3-model",
+      "DeepSeek-V3",
+      "Claude 3.5 Sonnet"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Compara três LLMs com prompting zero-shot e few-shot na decomposição de requisitos; F1 em benchmarks."
+  },
+  {
+    "id": "E0028",
+    "tipo_pesquisa": "relato_de_experiencia",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "outra",
+    "abordagens": [
+      "prompts",
+      "ajuste_fino"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "estudo_de_caso",
+    "desafios": [],
+    "obs": "Plataforma de microsserviços com LLM em uso real em bancos e seguradoras; resultados operacionais reportados."
+  },
+  {
+    "id": "E0031",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "autoscaling_recursos",
+    "abordagens": [
+      "rag"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Planejador LLM com RAG e agentes DRL; validado por simulações de latência e violações de SLA."
+  },
+  {
+    "id": "E0034",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "decomposicao_migracao",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Estudo exploratório com quatro LLMs e sete estratégias de sumarização na decomposição de monólitos."
+  },
+  {
+    "id": "E0035",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "autorremediacao_incidentes",
+    "abordagens": [
+      "prompts",
+      "rag"
+    ],
+    "modelo_categoria": "ambos",
+    "modelos": [
+      "LlaMa3-70B",
+      "GPT-4",
+      "Claude 3.7"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "RCA com RAG gera scripts de correção; avaliado em duas aplicações com três LLMs e few-shot."
+  },
+  {
+    "id": "E0042",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "deteccao_anomalias_logs",
+    "abordagens": [
+      "rag"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Detecção de anomalias com RAG e busca vetorial; avaliação em microsserviços com MTTR e F1."
+  },
+  {
+    "id": "E0044",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "seguranca",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Agentes LLM geram políticas Istio a partir de YAML e tracing; acurácia medida em cinco sistemas."
+  },
+  {
+    "id": "E0045",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "desenvolvimento_testes",
+    "fase_secundaria": "",
+    "tarefa": "outra",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "aberto_local",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "confiabilidade_alucinacao"
+    ],
+    "obs": "Avalia quatro LLMs open-source em verificação de políticas, com benchmark de 4.000 pares e viés conservador."
+  },
+  {
+    "id": "E0046",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "rag"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Framework de RCA com RAG e grafo causal; avaliado no DeathStarBench com acurácia top-k."
+  },
+  {
+    "id": "E0049",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "deteccao_anomalias_logs",
+    "abordagens": [
+      "ajuste_fino"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "LLM ajustado com vizinhança de grafo para anomalias em traces, logs e métricas; cinco datasets."
+  },
+  {
+    "id": "E0050",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Framework de incidentes com LLMs multimodais; avaliado em detecção, triagem e localização; implantado em produção."
+  },
+  {
+    "id": "E0053",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "projeto_de_arquitetura",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "estudo_de_caso",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Estudo exploratório de prompting zero-shot em DDD estratégico; análise manual e taxonomia de erros."
+  },
+  {
+    "id": "E0057",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "arquitetura_para_servir_llm",
+    "abordagens": [
+      "ajuste_fino"
+    ],
+    "modelo_categoria": "aberto_local",
+    "modelos": [
+      "Qwen-2.5-14B"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "custo_recursos"
+    ],
+    "obs": "Arquitetura serverless para LLMs compactos ajustados na borda; comparação com baseline Qwen em seis métricas."
+  },
+  {
+    "id": "E0059",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "arquitetura_para_servir_llm",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "sem_avaliacao",
+    "desafios": [
+      "privacidade_seguranca"
+    ],
+    "obs": "Propõe arquitetura de microsserviços com orquestrador para LLMs; sem avaliação experimental no resumo."
+  },
+  {
+    "id": "E0067",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "rag"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Metodologia com 68 cenários de RCA e ground truth; avalia estratégias com LLM e trade-offs de precisão."
+  },
+  {
+    "id": "E0069",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "orquestracao_implantacao",
+    "tarefa": "autorremediacao_incidentes",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "estudo_de_caso",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Agente de autocura em pipelines CI/CD com LLM; implantado em 320 microsserviços de três startups com MTTR."
+  },
+  {
+    "id": "E0071",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "arquitetura_para_servir_llm",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "prova_de_conceito",
+    "desafios": [],
+    "obs": "Arquitetura de microsserviços com LLM e grafos de conhecimento no domínio jurídico; exemplo ilustrativo, sem métricas."
+  },
+  {
+    "id": "E0074",
+    "tipo_pesquisa": "validacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "decomposicao_migracao",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Framework híbrido GNN e LLM para decompor monólitos; experimentos comparativos com técnicas convencionais."
+  },
+  {
+    "id": "E0076",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "arquitetura_para_servir_llm",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "proprietario_api",
+    "modelos": [
+      "GPT-3.5-turbo"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "custo_recursos",
+      "desempenho_latencia"
+    ],
+    "obs": "Avalia cinco arquiteturas de inferência de LLM em chatbot com latência, throughput e custo medidos."
+  },
+  {
+    "id": "E0084",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "outra",
+    "abordagens": [
+      "prompts",
+      "ajuste_fino"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "MLLM com CoT e ajuste fino LoRA para diagnóstico de falhas fotovoltaicas; acurácia em dados simulados e reais."
+  },
+  {
+    "id": "E0092",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "desenvolvimento_testes",
+    "fase_secundaria": "orquestracao_implantacao",
+    "tarefa": "geracao_de_codigo",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "sem_avaliacao",
+    "desafios": [],
+    "obs": "Framework DevOps para software quântico com LLM gerando microsserviços; sem avaliação experimental no resumo."
+  },
+  {
+    "id": "E0096",
+    "tipo_pesquisa": "validacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "projeto_de_arquitetura",
+    "abordagens": [
+      "rag"
+    ],
+    "modelo_categoria": "ambos",
+    "modelos": [
+      "GPT",
+      "sentence-transformer"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Mapeamento DevOps–MSA com RAG (embeddings e GPT); avaliação quantitativa de precisão e estudos industriais."
+  },
+  {
+    "id": "E0104",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "operacao_conversacional",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "aberto_local",
+    "modelos": [
+      "GPT-OSS 120B",
+      "Qwen 3 32B",
+      "GPT-OSS 20B",
+      "DeepSeek R1",
+      "Distill Llama 70B",
+      "Kimi K2"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "confiabilidade_alucinacao"
+    ],
+    "obs": "Assistente de saúde com cinco modelos abertos e agregador que verifica fontes; acurácia de 96% relatada."
+  },
+  {
+    "id": "E0105",
+    "tipo_pesquisa": "validacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "outra",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [
+      "GAN",
+      "VAE"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "IA generativa (GAN e VAE) com microsserviços e edge para cidades inteligentes; resultados percentuais reportados."
+  },
+  {
+    "id": "E0109",
+    "tipo_pesquisa": "validacao",
+    "fase": "desenvolvimento_testes",
+    "fase_secundaria": "",
+    "tarefa": "geracao_de_testes",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "proprietario_api",
+    "modelos": [
+      "GPT-5"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Gera testes de autorização guiando GPT-5 por análise estática; comparado com EvoMaster e EvoSuite."
+  },
+  {
+    "id": "E0122",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "autorremediacao_incidentes",
+    "abordagens": [
+      "ajuste_fino"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "custo_recursos"
+    ],
+    "obs": "Modelo ajustado por reforço gera playbooks de remediação; benchmark próprio com comparação a nove LLMs."
+  },
+  {
+    "id": "E0123",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Gêmeo digital com LLM conversacional para diagnóstico online de falhas; acurácia de categorização de 92%."
+  },
+  {
+    "id": "E0125",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "deteccao_anomalias_logs",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "privacidade_seguranca",
+      "custo_recursos",
+      "outro"
+    ],
+    "obs": "Arquitetura Java com LangChain4j para análise de logs; avaliada em LogHub e CIC-IoT-2023 com acurácia de 98,1%."
+  },
+  {
+    "id": "E0130",
+    "tipo_pesquisa": "proposta_de_solucao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "prova_de_conceito",
+    "desafios": [],
+    "obs": "Demonstração de RCA conversacional em Kubernetes com LLM e grafos; sem métricas no resumo."
+  },
+  {
+    "id": "E0131",
+    "tipo_pesquisa": "validacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "orquestracao_implantacao",
+    "tarefa": "projeto_de_arquitetura",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "confiabilidade_alucinacao",
+      "outro"
+    ],
+    "obs": "Táticas arquiteturais para integrar LLM em software educacional; avaliação de consistência e desempenho sob carga."
+  },
+  {
+    "id": "E0132",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "seguranca",
+    "abordagens": [
+      "prompts",
+      "ajuste_fino"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Geração de políticas de segurança com LLM ajustado e engenharia de prompts; BLEU medido na avaliação."
+  },
+  {
+    "id": "E0138",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "iac_configuracao_implantacao",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Pipeline agêntico com LLM para implantação de atualizações OTA em veículos; comparado com baselines."
+  },
+  {
+    "id": "E0144",
+    "tipo_pesquisa": "validacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "outra",
+    "abordagens": [
+      "rag"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "confiabilidade_alucinacao"
+    ],
+    "obs": "Geração de propostas com LLM modular e literatura recuperada; resultados experimentais sem métricas nomeadas."
+  },
+  {
+    "id": "E0145",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "autoscaling_recursos",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "desempenho_latencia",
+      "privacidade_seguranca",
+      "custo_recursos"
+    ],
+    "obs": "Inferência de modelos fundacionais na borda com otimização de rede; simulações de conclusão de tarefas."
+  },
+  {
+    "id": "E0148",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "projeto_de_arquitetura",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "proprietario_api",
+    "modelos": [
+      "GPT 5 nano"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Avalia GPT 5 nano na detecção de padrões arquiteturais de microsserviços; F1 variou de 0,09 a 0,70."
+  },
+  {
+    "id": "E0151",
+    "tipo_pesquisa": "validacao",
+    "fase": "desenvolvimento_testes",
+    "fase_secundaria": "",
+    "tarefa": "seguranca",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Agente LLM com análise de programa detecta escalonamento de privilégio; precisão e recall medidos."
+  },
+  {
+    "id": "E0153",
+    "tipo_pesquisa": "validacao",
+    "fase": "design_decomposicao",
+    "fase_secundaria": "",
+    "tarefa": "outra",
+    "abordagens": [
+      "rag"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Converte conversas de requisitos em user stories com RAG em microsserviços; validado com 75 conversas reais."
+  },
+  {
+    "id": "E0154",
+    "tipo_pesquisa": "visao_ou_opiniao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "analise_causa_raiz",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "custo_recursos"
+    ],
+    "obs": "Artigo de posição com experimentos exploratórios de RCA com LLM em traços; propõe agenda de pesquisa."
+  },
+  {
+    "id": "E0155",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "desenvolvimento_testes",
+    "fase_secundaria": "",
+    "tarefa": "geracao_de_codigo",
+    "abordagens": [
+      "prompts"
+    ],
+    "modelo_categoria": "proprietario_api",
+    "modelos": [
+      "GPT-5.2 Extended Thinking",
+      "Claude Opus 4.5",
+      "Gemini 3 Pro"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Estudo empírico de refatoração de microsserviços com protocolo de prompts em três fases e três LLMs."
+  },
+  {
+    "id": "E0160",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "outra",
+    "abordagens": [
+      "multiagente"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [
+      "LSTM",
+      "Graph Neural Networks",
+      "transformer",
+      "vision transformers"
+    ],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Microsserviços de fraude orquestrados por agentes com LLM; AUC, FPR e validação em PaySim e IEEE-CIS."
+  },
+  {
+    "id": "E0170",
+    "tipo_pesquisa": "avaliacao",
+    "fase": "desenvolvimento_testes",
+    "fase_secundaria": "",
+    "tarefa": "geracao_de_codigo",
+    "abordagens": [
+      "multiagente",
+      "prompts"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Estudo empírico de agentes de IA gerando e validando microsserviços Spring Boot, comparado a humanos e Copilot."
+  },
+  {
+    "id": "E0175",
+    "tipo_pesquisa": "validacao",
+    "fase": "monitoramento_autoadaptacao",
+    "fase_secundaria": "",
+    "tarefa": "deteccao_anomalias_logs",
+    "abordagens": [
+      "ajuste_fino"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [
+      "outro"
+    ],
+    "obs": "Detecção de anomalias em logs com LLM treinado e rede Bayesiana para causa-raiz; relata falsos positivos."
+  },
+  {
+    "id": "E0178",
+    "tipo_pesquisa": "validacao",
+    "fase": "orquestracao_implantacao",
+    "fase_secundaria": "",
+    "tarefa": "autoscaling_recursos",
+    "abordagens": [
+      "nao_informado"
+    ],
+    "modelo_categoria": "nao_informado",
+    "modelos": [],
+    "avaliacao": "experimento_quantitativo",
+    "desafios": [],
+    "obs": "Método com LLMs espaço-temporais para pré-implantação de microsserviços na borda; resultados de qualidade de serviço."
+  }
+]

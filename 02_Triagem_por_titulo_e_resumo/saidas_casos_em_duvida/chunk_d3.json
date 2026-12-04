@@ -1,0 +1,612 @@
+[
+{
+"id": "E0468",
+"title": "ScalePulse: Combinatorial Llm Framework for Scalability Constraint",
+"year": 2026,
+"venue": "Conference Proceedings - IEEE SOUTHEASTCON",
+"keywords": "Codes (symbols); Information management; Open source software; Open systems; Scalability; Combinatorial large language model method; GenAI; Language model; Large-scale software systems; Model method; Performance degradation; Postdeployment; Static metrics; Tightly-coupled; Under loads; Software design",
+"abstract": "Large-scale software systems frequently encounter hidden scalability constraints, such as tightly coupled modules or non-parallelizable code paths that trigger bottlenecks under load. Existing techniques largely rely on static metrics or postdeployment profiling, detecting issues only after performance degradation occurs. To address this gap, we present ScalePulse, a lightweight, combinatorial large language model (LLM)-driven framework that continuously analyzes code and architectural artifacts to identify and explain emerging scalability risks in real time. The framework integrates four key components: PulseCore, a hybrid transformer with dynamic attention over dependency graphs and UML models to compute per-module constraint-risk scores; SurgeMesh, a propagation engine that models systemic risk using a modified PageRank algorithm; ScaleSync Forecaster, which predicts future bottlenecks via risktrend time-series modeling; and XAI-Scale Explainer, which applies SHAP and LIME to produce developer-centric justifications for each recommendation. Evaluations on a 50-module banking microservices platform and a large open-source web application demonstrate 92% precision, 89% recall, and up to 30% throughput improvement, with less than 2.5 seconds of runtime overhead per commit. By embedding explainable, predictive scalability assessment directly into IDEs, Git workflows, and CI/CD pipelines, ScalePulse enables proactive refactoring and makes scalable design a natural part of everyday software development. © 2026 IEEE.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Escalabilidade em plataforma bancária de microsserviços; LLM duvidoso"
+},
+{
+"id": "E0469",
+"title": "An Approach for Software Development Effort Estimation Using ChatGPT",
+"year": 2023,
+"venue": "Proceedings of the Workshop on Enabling Technologies: Infrastructure for Collaborative Enterprises, WETICE",
+"keywords": "Enterprise resource management; Software design; Business process management notation; Business process management notation (BMPN); ChatGPT; Conceptual model; Effort Estimation; Expert judgment; Micro services; Software development effort; Software metrics; Software project; Semantics",
+"abstract": "Effort estimation poses a significant challenge in software development as it encompasses the determination of the necessary time and resources for the completion of a project. Several approaches have been proposed to estimate the effort in software development, but they often exhibit various limitations which can be grouped into three main categories. Firstly, these methods heavily rely on expert judgment, introducing subjectivity and variations in estimation. Secondly, they can be complex to comprehend and implement, requiring a deep understanding of software metrics and project attributes. Finally, they usually need manual effort in collecting and analyzing data, leading to potentially time-consuming tasks and the possibility of errors. This paper presents a solution that addresses these challenges by utilizing established conceptual models like Business Process Management Notation (BPMN) to develop a comprehensive system description through the extraction of entities and their relationships as semantic triples. This approach lays the foundation for identifying conceptual micro-services, enabling a precise breakdown of system functionalities, and incorporates prompt engineering with ChatGPT for suitable effort estimation of each micro-service. © 2023 IEEE.",
+"motivo_da_duvida": "CE-5",
+"nota_da_triagem": "ChatGPT para estimar esforço de microsserviços conceituais; limítrofe"
+},
+{
+"id": "E0470",
+"title": "A Microservice Architecture for AI-Enhanced Augmented Reality Task Guidance in Dynamic Environments",
+"year": 2026,
+"venue": "SN Computer Science",
+"keywords": "3D positioning; Adaptive feedback; Artificial intelligence; Augmented reality; Calibration and Synchronization; Oculus Quest Pro; Spatial navigation; Task guidance system",
+"abstract": "This paper presents an augmented reality (AR) task guidance system enhanced by artificial intelligence (AI), demonstrated through two distinct scenarios: an indoor application guiding a user to open a door handle, and an outdoor application supporting spatial navigation and interactive object identification on a university campus. Leveraging a modular architecture, the system integrates a mass-market AR headset with an AI backend that employs real-time object detection, 3D spatial tracking, and conversational interaction powered by a large language model. A key contribution of this work lies in the system-level design of a flexible AR task guidance architecture that integrates perception, tracking, navigation, and natural language interaction, and supports multiple deployment modes across edge and cloud resources. The system supports on-edge (offline) and hybrid deployment configurations, enabling the same task guidance pipeline to adapt to connectivity constraints, computational availability, and interaction requirements without modification of the core design. Further, a quantitative system-level empirical evaluation of the system consistently shows processing times below 100 ms for simultaneous tracking of multiple objects, visualization latency within acceptable real-time thresholds, and positional accuracy within centimeters in indoor scenarios. This research establishes a measured performance baseline and provides a scalable, adaptable framework for low-latency, context-aware AR task guidance suitable for diverse real-world applications. © The Author(s), under exclusive licence to Springer Nature Singapore Pte Ltd. 2026.",
+"motivo_da_duvida": "SEM-RESUMO",
+"nota_da_triagem": "Arquitetura de microsserviços para AR com IA; sem resumo"
+},
+{
+"id": "E0474",
+"title": "A Hybrid Microservices Architecture for CAx: Integrating Cloud-Based LLMs, Containerized Services, and Software Decoupling",
+"year": 2026,
+"venue": "Lecture Notes on Data Engineering and Communications Technologies",
+"keywords": "Architecture; Automation; Computational geometry; Computer aided design; Computer aided software engineering; Computer architecture; Computer simulation languages; Computer software; Containers; Modeling languages; Simulation platform; User interfaces; Web services; CAx; Cloud-based; Computer-aided technologies; Containerization; Decouplings; Geometric models; Hybrid microservice architecture; Language model; Large language model; Software decoupling; Computational fluid dynamics",
+"abstract": "This paper proposes a hybrid microservices architecture for Computer-aided technologies (CAx) systems, integrating on-premise processing with cloud-based computation to enhance design automation and collaboration. The architecture containerizes core functionalities—such as geometric modeling, simulation workflows, and generative design—deploying them locally or in the cloud based on their requirements for computational power. Key components include a Transformer-based Large Language Model (LLM) for design intent interpretation and automation, a geometric modeling kernel microservice, a simulation orchestration module, and a user interface web services module. The design builds on our prior work in cloud-based LLMs for engineering domains, LLM-augmented automation in hydraulic pipeline design, and simulation workflow integration. By unifying these elements, our hybrid model enables low-latency interaction for local Computer-aided design (CAD) tasks and scalable cloud resources for intensive computations (e.g. computational fluid dynamics simulation). We address the challenges of container orchestration, security, and software decoupling, proposing an architecture that is adaptable to next-generation engineering design platforms. © The Author(s), under exclusive license to Springer Nature Switzerland AG 2026.",
+"motivo_da_duvida": "SEM-RESUMO",
+"nota_da_triagem": "Sem resumo; arquitetura híbrida de microsserviços com LLMs em nuvem"
+},
+{
+"id": "E0476",
+"title": "AI-Native Observability and Self-Evolving Diagnostics: Generative Troubleshooting, Semantic Correlation, and Embedded Guidance for Large-Scale Cloud Systems",
+"year": 2026,
+"venue": "Proceedings of the 2026 6th International Conference on Image Processing and Capsule Networks, ICIPCN 2026",
+"keywords": "AI-Native Observability; Cloud Monitoring; Generative Troubleshooting; Self-Evolving Diagnostics; Semantic Correlation",
+"abstract": "Modern microservices architectures are too complex for traditional threshold-based monitoring, necessitating a shift toward AI-native observability. This paper presents a new methodology for generative artificial intelligence based self-evolving diagnostics that go well beyond passive alerting. By combining semantic correlation engines with generative troubleshooting models, the system reasons about the motivations of system anomalies rather than simply indicating metric deviations. The study uses a unique data set of 416 separate cyber event logs, generated from a simulated hyperscale cloud environment. The proposed observability pipeline is validated through an experimental validation implemented with a custom-built software package written in Python and using the TensorFlow library for DL applications and the Scikit-learn for clustering. The key process is a two-tier neural model that maps unstructured log data over structured metric streams into human-interpretable action recommendations. The proposed system reduces mean time to resolution by 59% and achieves a strong success rate in predicting cascading failures before they affect service availability. The results demonstrate that embedding generative guidance within the observability stack, a.k.a. explanatory reporting, enables the system to evolve its own diagnostic capabilities by learning from prior resolutions, allowing it to handle novel failures without manual rule setting or reconfiguration. © 2026 IEEE.",
+"motivo_da_duvida": "CE-4",
+"nota_da_triagem": "Observabilidade em microsserviços com IA generativa; implementação TensorFlow, LLM incerto"
+},
+{
+"id": "E0496",
+"title": "CAKE: Cloud Architecture Knowledge Evaluation of Large Language Models",
+"year": 2026,
+"venue": "2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)",
+"keywords": "Modeling;Printing;Accuracy;Tools;Software architecture;Design methodology;Large language models;Cognition;Cognitive systems;Generative Pre-trained transformer;software architecture;large language models;benchmark;cloud-native;architectural knowledge;Bloom's taxonomy",
+"abstract": "In today's software architecture, large language models (LLMs) serve as software architecture co-pilots. However, no benchmark currently exists to evaluate large language models' actual understanding of cloud-native software architecture. For this reason we present a benchmark called CAKE, which consists of 188 expert-validated questions covering four cognitive levels of Bloom's revised taxonomy-recall, analyze, design, and implement-and five cloud-native topics. Evaluation is conducted on 22 model configurations (0.5B-70B parameters) across four LLM families, using three-run majority voting for multiple-choice questions (MCQs) and LLM-as-a-judge scoring for free-responses (FR). Based on this evaluation, four notable findings were identified. First, MCQ accuracy plateaus above 3B parameters, with the best model reaching 99.2%. Second, free-response scores scale steadily across all cognitive levels. Third, the two formats capture different facets of knowledge, as the MCQ accuracy approaches a ceiling while free-responses continue to differentiate models. Finally, reasoning augmentation (+think) improves free-response quality, while tool augmentation (+tool) degrades performance for small models. These results suggest that the evaluation format fundamentally shapes how we measure architectural knowledge in LLMs.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Benchmark de LLMs em arquitetura cloud-native; microsserviços incerto"
+},
+{
+"id": "E0498",
+"title": "Multi-Agent System in the AIOps Paradigm: A Layered Architecture for System Telemetry Analysis",
+"year": 2026,
+"venue": "2026 XXIX International Conference on Soft Computing and Measurements (SCM)",
+"keywords": "Modeling;Telemetry;Open systems;Architecture;Computer architecture;Protocols;Measurement;Large language models;Printing;Retrieval augmented generation;system telemetry;AIOps;large language models;multi-agent systems;OSI model;Agent-OSI;AgentOps",
+"abstract": "This paper addresses the integration of large language models and multi-agent systems within the AIOps (Artificial Intelligence for IT Operations) paradigm for automating system telemetry analysis and failure root cause identification. A decomposed analysis architecture is presented, encompassing stages from basic metric collection to intelligent inference using a network of interacting AI agents. The paper examines root cause localization methods based on chain-of-thought reasoning, the application of Retrieval-Augmented Generation (RAG) to mitigate hallucination risks, as well as inter-agent communication protocols and security control considerations. The emphasis is placed on overcoming the limitations of single-model approaches through task distribution among specialized agents, thereby improving diagnostic reliability and enabling the transition toward autonomous self-healing of IT infrastructures.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Agentes LLM em AIOps para RCA; microsserviços não explícito"
+},
+{
+"id": "E0500",
+"title": "Large Language Models as a Stress Test for Enterprise API Gateways",
+"year": 2026,
+"venue": "2026 IEEE 46th International Conference on Distributed Computing Systems Workshops (ICDCSW)",
+"keywords": "Large language models;Modeling;Middleware;Application programming interfaces;Observability;Limiting;Printing;Authentication;Conferences;Semantics;API gateway;large language models;middleware;failure amplification;observability",
+"abstract": "Enterprise deployments of large language model (LLM) services increasingly place API gateways and middleware on the critical path of inference, yet their behavior under LLM workloads remains poorly understood. We present an empirical study of production LLM services deployed behind an enterprise API management layer. Our results show that LLM workloads act as a stress test for existing middleware abstractions: the latency, cost, and quota characteristics of LLM requests amplify gateway-layer failures and make retries and rate limiting more disruptive than under conventional cloud workloads; interactions among authentication mechanisms, SDKs, and model interfaces create abstraction leaks in which identity choices affect runtime behavior; and private enterprise deployments weaken observability and make fault localization substantially harder. These findings suggest that serving LLMs through existing middleware is feasible, but not operationally neutral, and motivate LLM-aware designs for gateway control, identity handling, and observability.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "LLM atrás de API gateways corporativos; limítrofe"
+},
+{
+"id": "E0504",
+"title": "Experiences on Using Large Language Models to Re-Engineer a Legacy System at Volvo Group",
+"year": 2025,
+"venue": "2025 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+"keywords": "Industries;Foundation models;Databases;Scalability;Large language models;Aging;Software;Time factors;Optimization;Faces;Foundation Models;Maintenance and Evolution;Software Modernization;Industry Report",
+"abstract": "Digital processes driven by data are the basis for industry operations nowadays. Despite relying on software for such processes, the industry faces significant challenges due to legacy systems. Legacy systems are pieces of software that, despite being vital for industry operations, have limitations in terms of performance and scalability needs. Thus, to ensuring that these systems can still continue to deliver business value, there is a need for re-engineering such legacy system. This is a situation faced by Volvo Group, with their system called SCORE, initially implemented in 2017, and used by HR teams and managers to manage team structures, employee data, and operational workflows. The SCORE system faces challenges related to performance issues, database inefficiencies, outdated user interface, lack of flexibility, and lack of modern software engineering practices. As a strategy to keep the business value of SCORE, Volvo has started using Large Language Models (LLMs) to speed up it re-engineering. This paper presents the experiences of using LLMs at Volvo Group. More specifically, we describe how GPT-4 and Claude AI were applied, with three learning strategies (i.e. zero shot, one shot, and few shot), to address the challenges of the legacy system. The prompts and examples of the responses given by the Foundations Models are presented and discussed. By adopting the insights provided by LLMs, we were able to reduce API response times from 20–30 seconds to 3 seconds, improve UI usability by restructuring elements for easier navigation, and enhance scalability with better database queries and code modularization. The CI/CD pipeline was also streamlined, enabling faster and more reliable deployments. As an additional contribution, we report six lessons learned, allowing other industries and researchers to comprehend the strategic value of integrating LLMs into legacy system modernization.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Reengenharia de sistema legado com GPT-4/Claude; arquitetura incerta"
+},
+{
+"id": "E0508",
+"title": "Practical Integration of Large Language Models into Enterprise CI/CD Pipelines for Security Policy Validation: An Industry-Focused Evaluation",
+"year": 2025,
+"venue": "2025 IEEE International Conference on Service-Oriented System Engineering (SOSE)",
+"keywords": "Training;Codes;Reviews;Service-oriented systems engineering;Large language models;Pipelines;Manuals;Security;Bamboo;Testing;automation;cloud security;continuous deployment;continuous integration;DevSecOps;Infrastructure as Code;large language models;policy as code;security operations",
+"abstract": "Manual security policy validation of Infrastructure-as-Code (IaC) creates bottlenecks in enterprise CI/CD pipelines, with 90% of cloud breaches involving misconfigured IaC. Traditional static analyzers struggle with evolving cloud services and custom policies. We propose a production-ready framework augmenting conventional scans with Large Language Models (LLMs) for Kubernetes, IAM, and Terraform validation. Our evaluation on 500 synthetic IaC cases shows ensemble methods achieve F1 = 0.95 at 3.1s latency. LLMs detect complex violations missed by rule-based tools, reducing manual review by 60% and maintenance by 70%. Real-world testing in Jenkins and Bamboo confirms cross-platform compatibility. We provide: (i) privacy-preserving CI/CD architecture, (ii) safeguards against prompt injection and hallucination, and (iii) phased rollout strategy for regulated enterprises balancing security and velocity.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "LLM valida IaC Kubernetes em CI/CD; microsserviços implícito"
+},
+{
+"id": "E0510",
+"title": "ArchBench: Benchmarking Generative-AI for Software Architecture Tasks",
+"year": 2026,
+"venue": "2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)",
+"keywords": "Modeling;Software architecture;Large language models;Measurement;Printing;Codes;Tools;Benchmark testing;Pipelines;Architecture;software architecture;large language models;coding agents;benchmarking;evaluation",
+"abstract": "Benchmarks for large language models (LLMs) have progressed from snippet-level function generation to repositorylevel issue resolution, yet they overwhelmingly target implementation correctness. Software architecture tasks remain underspecified and difficult to compare across models, despite their central role in maintaining and evolving complex systems. We present ArchBench, the first unified platform for benchmarking LLM capabilities on software architecture tasks. ArchBench provides a command-line tool with a standardized pipeline for dataset download, inference with trajectory logging, and automated evaluation, alongside a public web interface with an interactive leaderboard. The platform is built around a plugin architecture where each task is a self-contained module, making it straightforward for the community to contribute new architectural tasks and evaluation results. We use the term LLMs broadly to encompass generative AI (GenAI) solutions for software engineering, including both standalone models and LLM-based coding agents equipped with tools. Both the CLI tool and the web platform are openly available to support reproducible research and community-driven growth of architectural benchmarking.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Benchmark de GenAI em tarefas de arquitetura; microsserviços incerto"
+},
+{
+"id": "E0514",
+"title": "ARM: Autonomous Remediation and Management With LLM Agents for Intent-Driven Control",
+"year": 2026,
+"venue": "IEEE Internet of Things Journal",
+"keywords": "Prevention and mitigation;Monitoring;Natural languages;Runtime;Edge computing;Cognition;Cloud computing;Large language models;Translation;Root cause analysis;Agentic systems;artificial intelligence for IT operations (AIOps);autonomous infrastructure management;closed-loop control;edge computing;intent-based networking (IBN);internet of things (IoT) orchestration;Kubernetes;large language models (LLMs);service-level agreement (SLA) monitoring",
+"abstract": "The growing complexity of cloud-native, edge, and internet of things (IoT) infrastructures has made manual configuration, fault remediation, and lifecycle management increasingly unsustainable. Traditional automation techniques—such as rule-based logic or bespoke machine learning pipelines—struggle with adaptability and explainability in dynamic environments. Recent advances in large language models (LLMs), however, have introduced new opportunities for autonomous, intent-driven infrastructure control. In this work, we present a closed-loop framework that integrates LLM agents for automated root cause analysis (RCA) and mitigation of faults within cloud–edge and IoT systems. When service-level agreement (SLA) violations are detected, the agent identifies likely root causes and selects corrective actions—such as pod rescheduling, scaling, or configuration updates—executed via a model context protocol (MCP) server exposing management tool functionalities through an application programming interface (API). This RCA-plus-mitigation loop enables fault handling that is both explainable and adaptive. We evaluate our system on a cluster running synthetic IoT workloads under emulated stressors using a reproducible benchmarking setup. Results show that the agent identifies SLA violations with 52.9% accuracy and mitigates 70.7% of them successfully. Notably, the agent incorporates validation steps to ensure system stability after interventions. These findings highlight the feasibility of LLMs for real-time infrastructure healing and their potential role in future artificial intelligence for IT operations (AIOps) workflows.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Agentes LLM com MCP para RCA em nuvem-borda; microsserviços incerto"
+},
+{
+"id": "E0519",
+"title": "Operationalizing LLM-Based Incident Reasoning with Bounded Authority and Execution Guardrails",
+"year": 2026,
+"venue": "2026 IEEE 18th International Conference on Computational Intelligence and Communication Networks (CICN)",
+"keywords": "Large language models;Writing;Authorization;Modeling;Media;Planning;Planing;Tools;Art;Automation;Large Language Models;Incident Response;Bounded Authority;Execution Guardrails;Distributed Systems;Fencing Tokens;Authorization;Production Safety",
+"abstract": "Large Language Models (LLMs) can accelerate incident response by synthesizing alerts, logs, metrics, and change events into concise hypotheses and investigation plans. However, directly coupling LLM “tool calling” to privileged production actions introduces unacceptable operational risk: unsafe writes, concurrent conflicting remediations across responders, replay/stale execution, and reduced accountability. This paper proposes a bounded-authority architecture that preserves LLM-driven reasoning while enforcing controlled execution through (i) strict separation between a remote control plane and gateway-based execution plane, (ii) step-level locality constraints (REMOTE OK vs GATEWAY ONLY), (iii) late-bound authorization and approvals validated at execution time, and (iv) lock + fencing-token semantics to prevent stale or conflicting write actions. We illustrate how the approach enables safe automation for mixed infrastructure and application incidents—such as feature-flag rollback, traffic shift, certificate expiry, and database connection pool saturation—while improving on-call speed, safety, and auditability. Future work will focus on stronger gateway attestation, richer policy constraints, and standardized provider metadata to further improve verification and operational robustness.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Incidentes com LLM e execução limitada; microsserviços incerto"
+},
+{
+"id": "E0527",
+"title": "LLM-Driven Cloud-Based Infrastructure Design",
+"year": 2025,
+"venue": "2025 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+"keywords": "Data analysis;Translation;Large language models;Genomics;Manuals;Containers;Life sciences;Prompt engineering;Logic;Bioinformatics;large language models;cloud;containers;infrastructure generation;genomics",
+"abstract": "Artificial intelligence has become integral to the life sciences, enabling large-scale data analysis and accelerating discovery. However, deploying these analytical capabilities depends on cloud infrastructures that are often complex to design, validate, and operate. Current approaches rely heavily on manual, time-consuming configuration by experts. This paper explores how artificial intelligence, specifically Large Language Models, can support not only genomic data analysis but also the automated creation of the underlying computational infrastructure. We propose a methodology that translates naturallanguage user stories and requirements into cloud-architectural specifications and containerized deployments, bridging the gap between user intent and executable infrastructure. Preliminary results indicate that LLM-driven synthesis can reduce human effort in defining container relationships and deployment logic, advancing automation in cloud-native bioinformatics.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "LLM gera especificações e implantações containerizadas; limítrofe"
+},
+{
+"id": "E0529",
+"title": "LADbridge: LAnguage-Driven composition of APIs on Distributed Edge Devices",
+"year": 2026,
+"venue": "2026 IEEE 5th Real-Time and Intelligent Edge Computing Workshop (RAGE)",
+"keywords": "Modeling;Large language models;Planning;Cognition;Cognitive systems;Natural languages;Printing;Retrieval augmented generation;Internet of Things;Architecture;Large Language Models;Distributed LLMs;Retrieval-Augmented Generation;Edge Computing;Natural Language Orchestration;Service Composition",
+"abstract": "The growth of edge computing and Internet of Things platforms is reshaping distributed systems, introducing challenges related to device heterogeneity, limited resources, and dynamic environments. Existing orchestration approaches largely rely on centralized cloud infrastructures and static workflows. This paper presents LADbridge, a system that enables natural language–driven composition and invocation of distributed APIs in edge and IoT ecosystems. The architecture shifts LLM-based reasoning from the cloud to edge nodes, supporting dynamic service discovery, semantic matching, and language-guided orchestration of heterogeneous endpoints. Experimental results show that LADbridge accurately interprets user requests and generates executable service plans across diverse service environments while maintaining practical latency. Its lightweight design allows deployment on resource-constrained edge devices without requiring specialized hardware.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "LLM compõe APIs distribuídas na borda; limítrofe"
+},
+{
+"id": "E0536",
+"title": "CognitiveContinuum: Intent-Aware Orchestration Using LLM and Fuzzy Logic",
+"year": 2026,
+"venue": "2026 IEEE International Conference on Web Services (ICWS)",
+"keywords": "Clouds;Printing;Timing;Costing;Costs;Modeling;Central Processing Unit;Large language models;Internet of Things;Conferences;Intent-driven orchestration;Edge-cloud continuum;Large Language Models (LLMs);Fuzzy logic decision-making;Adaptive resource management",
+"abstract": "The heterogeneity of compute continuum environments challenges traditional orchestration frameworks that depend on low-level directives and rigid rules. Users, however, think in terms of goals such as responsiveness, cost-efficiency, energy savings, or reliability rather than infrastructure details. To bridge this gap, we present CognitiveContinuum, an intent-aware orchestration framework integrating three modules: large language models (LLMs) to interpret natural language intents, a fuzzy reasoning engine for adaptive decision-making, and a Greedy Scheduler (GS) extending Kubernetes to optimize replica placement across edge and cloud nodes. CognitiveContinuum translates natural language and high-level user objectives into provisioning and placement strategies, dynamically rebalancing configurations as workloads evolve. Built on Kubernetes and SDN controllers, it integrates seamlessly with existing platforms. Evaluation on a multi-service IoT application shows 95% accuracy in intent interpretation and consistent fulfillment of user objectives, balancing latency, cost, power, and reliability across varying workloads.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "LLM e Kubernetes para orquestração intent-based; limítrofe"
+},
+{
+"id": "E0540",
+"title": "DDD-Enforcer: An AI-Powered Multi-Agent System for Real-Time Domain-Driven Design Enforcement",
+"year": 2026,
+"venue": "2026 5th International Informatics and Software Engineering Conference (IISEC)",
+"keywords": "Codes;Accuracy;Software architecture;Large language models;Trees (botanical);Retrieval augmented generation;Static analysis;Real-time systems;Software development management;Multi-agent systems;Domain-Driven Design;Software Architecture;Large Language Models;Multi-Agent Systems;Retrieval-Augmented Generation;Static Analysis;VS Code Extension;Technical Debt",
+"abstract": "Domain Model Degradation increases architectural technical debt by violating ubiquitous language and bounded contexts. This paper presents DDD-Enforcer, a VS Code extension that enforces DDD principles through real-time analysis combining Abstract Syntax Tree (AST) inspection with Large Language Models (LLMs). The system employs a four-stage multi-agent architecture to extract domain models from SRS-related documents and integrates a Retrieval-Augmented Generation (RAG) pipeline for requirement traceability. Experiments demonstrate 100% detection accuracy across 15 violation cases with an average latency of 4.49 seconds. The RAG component achieves 76.8% Top-1 accuracy, remaining robust under noisy conditions. Additionally, preliminary results for the MVC Test Orchestrator suggest potential for automated testing workflows. These findings confirm that hybrid LLM-static analysis effectively maintains DDD compliance.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "LLM e AST impõem DDD; microsserviços implícito"
+},
+{
+"id": "E0548",
+"title": "Architectural Patterns for Scalable Multi-Agent LLM Systems: A Software Engineering Perspective",
+"year": 2026,
+"venue": "2026 International Conference on Future and Intelligent Networking (FINE)",
+"keywords": "Large language models;Modeling;Springs;Information rates;Memory;Observability;Throughput;Design methodology;Booting;Fault tolerance;multi-agent systems;LLM orchestration;software architecture;distributed AI;Kafka;MongoDB;AWS;Spring Boot;Docker;microservices;scalable systems",
+"abstract": "The proliferation of large language model (LLM)-based autonomous agents has created a new class of distributed system: the multi-agent LLM network. While significant research focuses on the intelligence of individual agents, comparatively little work addresses the software architectural concerns that govern how fleets of such agents are composed, orchestrated, and scaled. This paper identifies and formalizes four recurring architectural patterns (Hierarchical Orchestration, Event-Driven Agent Mesh, Capability-Indexed Agent Registry, and Stateless Execution with Persistent Memory Offload), drawing on well-established technologies including Apache Kafka, MongoDB, AWS, Spring Boot, and Docker. All experiments were conducted exclusively on synthetically generated data using a locally hosted reference implementation on a personal development machine. No enterprise, production, or personally identifiable data was involved in this work. We analyze each pattern with respect to throughput, fault tolerance, observability, and latency trade-offs using a fully controlled synthetic workload, ensuring complete reproducibility. Our evaluation demonstrates that no single pattern dominates across all dimensions, and that composition of patterns yields the strongest results. This work provides a foundation for treating multi-agent LLM system design as a first-class software engineering discipline. Note: The four patterns operate at complementary abstraction levels coordination (Patterns 1 and 2), discovery and routing (Pattern 3), and state management (Pattern 4) and are designed for deliberate composition rather than as parallel alternatives.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Padrões arquiteturais distribuídos para sistemas multiagente LLM"
+},
+{
+"id": "E0556",
+"title": "Development of a Microservice for Categorizing Requests to an AI Assistant Using Intelligent Technologies",
+"year": 2026,
+"venue": "2026 8th International Conference on Information Technologies in Engineering Education (Inforino)",
+"keywords": "Modeling;Artificial intelligence;Retrieval augmented generation;Timing;Printing;Statistics;Architecture;Computer architecture;Databases;artificial intelligence;AI-assistant;microservice;usage statistics;request categorization;question classification",
+"abstract": "The paper presents the development of a microservice designed for intelligent categorization of user requests to an AI assistant and subsequent analysis of system usage statistics. The microservice automatically assigns one to three categories to each request, maintains a category bank considering the number of requests per category, and also forms consolidated category groups. Additionally, temporal request statistics are collected, allowing for the analysis of load dynamics and user interests across days, weeks, and months. The proposed approach can be used to improve the quality of the assistant's responses, assess interest in the AI assistant, plan resources for specific operating periods, and support management decisions.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Microsserviço de categorização para assistente de IA; tecnologia \"inteligente\" pouco clara"
+},
+{
+"id": "E0562",
+"title": "Reverse-Engineering and Automating BDD for Modern Software Development with LLMs",
+"year": 2025,
+"venue": "2025 IEEE International Conference on Data and Software Engineering (ICoDSE)",
+"keywords": "Industries;Software testing;Costs;Codes;Automation;Reviews;Pipelines;Natural language processing;Distance measurement;Payloads;Behavior-Driven Development (BDD);Generative AI;Gherkin;Human-in-the-Loop;Inference;Large Language Models (LLMs);Llama;Natural Language Processing (NLP);Software Testing Frameworks;Test Automation",
+"abstract": "Behavior-Driven Development (BDD) frameworks like Cucumber and Behave align business requirements with executable tests but remain costly to author and maintain, especially for legacy or evolving systems [1], [2]. We present a novel LLM-driven approach, leveraging LLaMA to reverse-engineer requirements from schemas, API payloads, and partial tests to automatically generate Gherkin feature files with corresponding step definitions. Generated artifacts are drafted into automated pull requests and merged into the repositories via human review [3]. Our proposed method when tested across two enterprise systems, over six sprints, reduced authoring time by about 75%, expanded negative test coverage by 30%, and achieved cost savings ranging from $7,725 in conservative adoption to over $40,000 in high-volume adoption, maintaining infrastructure overhead costs below 3%. Beyond efficiency gains, the approach lowers barriers for teams new to BDD and demonstrates a practical, cost-effective path for industry adoption while opening avenues for research in adaptive prompting, coverage-aware generation, and retrieval-augmented workflows. [3].",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "LLaMA gera testes BDD a partir de schemas/payloads de API; microsserviços implícitos"
+},
+{
+"id": "E0564",
+"title": "LLM - Driven Autonomous Cloud Automation Agent",
+"year": 2025,
+"venue": "2025 9th International Conference on Computational System and Information Technology for Sustainable Solutions (CSITSS)",
+"keywords": "Cloud computing;Automation;Large language models;Security management;Decision making;Semantics;Computer architecture;Transformers;Zero Trust;Telemetry;LLM-driven automation;Cloud Native Orchestration;Zero Trust Security;Autonomous Cloud Agents;DevSecOps Enhanced by AI;Policy-as-code synthesis",
+"abstract": "Traditional automation and security management cannot handle the operational complexity brought about by the emergence of hyperscale cloud computing and dynamic DevSecOps workflows. We provide a novel system based on a Large Language Model (LLM)-Driven Autonomous Cloud Automation Agent[1] to overcome these issues. This agent uses adaptive policy enforcement, continuous learning, and intelligent decision-making to manage, secure, and optimize native cloud settings. Our agent uses the cognitive power of transformer-based LLMs to reason over multimodal telemetry, interpret natural language questions, and independently carry out security and operational regulations. The architecture seamlessly integrates with Kubernetes and service mesh environments and includes AI-based anomaly detection, dynamic access restriction, and enhanced identity verification. When our approach is evaluated using adversarial security events and simulated cloud operations, it outperforms traditional systems in terms of mean time to remediation (MTTR), policy enforcement accuracy, and responsiveness. This work introduces self-adaptive, LLM-driven orchestration that is in line with the Zero Trust principles, which represents a major improvement in cloud security and automation.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Agente LLM para automação cloud com Kubernetes e service mesh; limítrofe"
+},
+{
+"id": "E0566",
+"title": "SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability",
+"year": 2026,
+"venue": "2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)",
+"keywords": "Large language models;Modeling;Generative Pre-trained transformer;Interoperability;Cognition;Cognitive systems;Costing;Costs;Middleware;Accuracy;software architecture;interoperability;large language models;generative AI;middleware;schema matching;runtime adaptation",
+"abstract": "Modern distributed systems integrate heterogeneous services, REST APIs with different schema versions, GraphQL endpoints, and IoT devices with proprietary payloads that suffer from persistent schema mismatches. Traditional static adapters require manual coding for every schema pair and cannot handle novel combinations at runtime. We present SAGAI-MID, a FastAPI-based middleware that uses large language models (LLMs) to dynamically detect and resolve schema mismatches at runtime. The system employs a five-layer pipeline: hybrid detection (structural diff plus LLM semantic analysis), dual resolution strategies (per-request LLM transformation and LLM-generated reusable adapter code), and a threetier safeguard stack (validation, ensemble voting, rulebased fallback). We frame the architecture through Bass et al.'s interoperability tactics, transforming them from design-time artifacts into runtime capabilities. We evaluate SAGAI-MID on 10 interoperability scenarios spanning REST version migration, IoT-to-analytics bridging, and GraphQL protocol conversion across six LLMs from two providers. The best-performing configuration achieves 0.90 pass@1 accuracy. The CODEGEN strategy consistently outperforms DIRECT (0.83 vs 0.77 mean pass@1), while cost varies by over 30× across models with no proportional accuracy gain; the most accurate model is also the cheapest. We discuss implications for software architects adopting LLMs as runtime architectural components.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Middleware com LLM para interoperabilidade de serviços REST/GraphQL; limítrofe"
+},
+{
+"id": "E0575",
+"title": "LLM-Powered Fully Automated Chaos Engineering: Towards Enabling Anyone to Build Resilient Software Systems at Low Cost",
+"year": 2025,
+"venue": "2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+"keywords": "Chaos;Costs;Systematics;Large language models;Production;Manuals;Software systems;Planning;Resilience;Software engineering;Large Language Models;AI Agents;AIOps;Chaos Engineering;Failure Management;Software Systems",
+"abstract": "Chaos Engineering (CE) is an engineering technique aimed at improving the resilience of distributed systems. It involves intentionally injecting faults into a system to test its resilience, uncover weaknesses, and address them before they cause failures in production. Recent CE tools automate the execution of predefined CE experiments. However, planning such experiments and improving the system based on the experimental results still remain manual. These processes are labor-intensive and require multi-domain expertise. To address these challenges and enable anyone to build resilient systems at low cost, this paper proposes ChaosEater, a system that automates the entire CE cycle with Large Language Models (LLMs). It predefines an agentic workflow according to a systematic CE cycle and assigns subdivided processes within the workflow to LLMs. ChaosEater targets CE for software systems built on Kubernetes. Therefore, the LLMs in ChaosEater complete CE cycles through software engineering tasks, including requirement definition, code generation, testing, and debugging. We evaluate ChaosEater through case studies on small- and large-scale Kubernetes systems. The results demonstrate that it consistently completes reasonable CE cycles with significantly low time and monetary costs. Its cycles are also qualitatively validated by human engineers and LLMs.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Chaos engineering via LLM em sistemas Kubernetes; microsserviços não explícitos"
+},
+{
+"id": "E0583",
+"title": "OperAID: Benchmarking LLM Agents for Autonomous Kubernetes Fault Remediation",
+"year": 2026,
+"venue": "2026 IEEE 12th International Conference on Network Softwarization (NetSoft)",
+"keywords": "Modeling;Tools;Large language models;Radio access networks;Regional area networks;Printing;Medical diagnosis;Poles and zeros;5G mobile communication;Costing;5G Core;autonomous operations;fault remediation;Kubernetes;benchmark",
+"abstract": "As 5G networks adopt cloud-native architectures, operational complexity motivates automation of several parts of the network, especially fault management. While Large Language Models (LLMs) show promise as autonomous operators, current evaluations rely on static benchmarks that measure plausibility rather than functionality. We introduce OperAID, an open-source testbed that evaluates LLM agents through a closed-loop pipeline comprising fault injection, diagnosis, remediation, and executionbased verification on a live Open5GS deployment in Kubernetes. Across 900 experiments spanning three fault scenarios with five open-source LLMs, we find that: (i) tool access increases average performance from 10.9 % to 61.1 %; (ii) model size alone does not guarantee success even with tools; and (iii) without tools, models fail to diagnose faults requiring live system observation.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Agentes LLM remediam falhas em Kubernetes (Open5GS cloud-native); limítrofe"
+},
+{
+"id": "E0589",
+"title": "ArchCrafter: Leveraging LLMs to Scan and Interpretable Software Architecture Flaws",
+"year": 2025,
+"venue": "2025 IEEE 16th Annual Information Technology, Electronics and Mobile Communication Conference (IEMCON)",
+"keywords": "Runtime;Accuracy;Scalability;Unified modeling language;Training data;Transformers;Real-time systems;Graph neural networks;Telemetry;Software development management;LLMs;GenAI;AI for software engineering",
+"abstract": "Hidden architectural flaws such as tight coupling, dependency bloat, and tangled module interactions can silently erode scalability and maintainability until problems become critical. In this paper, we introduce ArchCrafter, an interactive framework powered by large language models (LLMs) that detects architectural issues in real time and supports teams in designing more resilient systems. At its center, CraftCore integrates transformer-based language understanding with dynamic graph neural networks to analyze codebases and UML diagrams, pinpointing structural risks as they emerge. The FlawMesh component then maps these risks onto intuitive module graphs. Complementary modules include the DesignSync Forecaster for predictive insights, the TeamAlign Annotator for collaborative feedback, the RefactorGuide Assistant (enhanced by SHAP and LIME) for actionable recommendations, and the FlawHeat Visualizer for highlighting high-risk regions. Evaluated on 500 open-source repositories and the ArchBench dataset, ArchCrafter achieved 90% detection accuracy, 85% prioritization precision, and improved performance by 30% on a banking-system prototype. By integrating seamlessly with Git, CI/CD pipelines, and UML editors, ArchCrafter enhances both code quality and developer trust, with 90% of users reporting positive experiences. We conclude with insights from real-world deployment and outline directions for multimodal, explainable architectural analysis.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "LLM detecta falhas arquiteturais (acoplamento); microsserviços não explícitos"
+},
+{
+"id": "E0595",
+"title": "GraphQL-Aware Healing in Service-Oriented Architectures via Multi-Signal Learning",
+"year": 2025,
+"venue": "2025 IEEE International Conference on Service-Oriented System Engineering (SOSE)",
+"keywords": "Runtime;Uncertainty;Adaptive systems;Large language models;Semantics;Reinforcement learning;Graph neural networks;Service-oriented architecture;Telemetry;Testing;Adaptive Test Healing;Large Language Models (LLMs);Reinforcement Learning (RL);Flaky Tests;Graph Neural Networks (GNN)",
+"abstract": "This paper introduces an adaptive test and runtime healing approach that delivers resolver-level resilience for GraphQL service-oriented architectures by unifying three telemetry streams: semantic log embeddings obtained from large language models, structural dependencies encoded via graph neural networks, and statistically grounded operational metrics. These signals are fused into a single reinforcement learning state vector, enabling a deep Q-network to learn context-aware recovery actions including selective retry, safe skip, dependency reordering, and escalation without obscuring root causes. The approach is evaluated in a production-grade case study involving a real-world lifestyle coaching platform used by thousands of active users. The application's asynchronous, cloud-native architecture with complex resolver interactions and AI-powered personalization provides a realistic and challenging environment for assessing the system's robustness. Across more than one thousand simulated failure episodes that inject realistic cloud uncertainty, the approach improves test and runtime success rates from 68.7% to 92%, reduces mean-time-to-recovery from 687 ms to 203 ms, and trims CI compute time by 61% using a KL-stability early-stop rule. It also preserves tail-latency accuracy within a 5% error bound while incurring only 11.8 ms median inference overhead per healed request. These results demonstrate that statistically principled, reinforcement-learning-driven healing offers a practical, fine-grained self-recovery solution for serviceoriented systems deployed in modern, real-world cloud applications.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Embeddings LLM de logs + GNN + RL em arquitetura orientada a serviços"
+},
+{
+"id": "E0596",
+"title": "AI Cloud Sentinel: Multi-Agent Engine for Proactive Intelligent Disruption Detection and Self-Healing",
+"year": 2026,
+"venue": "2026 7th International Conference on Intelligent Communication Technologies and Virtual Mobile Networks (ICICV)",
+"keywords": "Clouds;Modeling;Artificial intelligence;Timing;Monitoring;Printing;Large language models;Signal detection;Architecture;Computer architecture;AI-Powered Cloud Computing;Cloud Resilience;Autonomous Self-Healing Systems;Multi-Agent Systems;Large Language Models (LLMs);Semantic Operational Analysis;Cloud-Native Architectures",
+"abstract": "The brisk advancement of AI-driven cloud services has advanced the infrastructural intricacy, which introduces systems to outages related to resource competition, configuration drift, ripple effect failures in service chains, and dynamical workload oscillations. The conventional rule-based monitoring and manual remediation methods can not be used to handle the adaptive and distributed nature of the modern cloud-native environment. The paper provides a proposal of AI Cloud Sentinel, a smart multi-agent autonomous resilience architecture, which can guarantee high availability and self-healing of AI-driven cloud ecosystems. The architecture contributes semantic operational analysis with large language models, adaptive decision-making with reinforcement learning that allows proactive detection of anomalies, root cause analysis, and automated remediation as well as coordinated agent orchestration. The system dynamically optimizes its recovery strategies by constantly learning the real time cloud telemetry and feedback. The experimental findings indicate that there is a substantial increase in resilience indicators, decreased average time to detection (MTTD) and recovery (MTTR) and better service dependability than the traditional methods of monitoring.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Multiagente com LLM+RL para autocura em cadeias de serviços cloud-native"
+},
+{
+"id": "E0607",
+"title": "Scaling Concurrent LLM Services via Self-Adaptive Load Balancing in Edge Environments",
+"year": 2026,
+"venue": "2026 IEEE International Conference on Web Services (ICWS)",
+"keywords": "Loading;Modeling;Memory;Large language models;Load management;Tail;Information rates;Monitoring;Throughput;Routing;Large Language Models;Edge Computing;Load Balancing;MAPE-K Framework;Distributed Inference",
+"abstract": "The growing adoption of LLM-based multi-agent services demands concurrent processing capabilities that singlenode edge deployments cannot sustain. Edge-cloud collaboration offers a promising path by distributing inference workloads across heterogeneous nodes, yet realizing its concurrency potential requires intelligent load balancing that can keep pace with dynamic, unpredictable agent request patterns. This paper presents EdgeLLMBalancer, a MAPE-K-based adaptive load balancing architecture specifically designed for distributed LLM inference in heterogeneous edge environments. The proposed architecture implements a complete autonomic computing loop that continuously monitors multi-dimensional performance metrics, analyzes system bottlenecks across compute, memory, queue, and tail latency dimensions, formulates adaptive routing strategies using epsilon-greedy exploration, and executes load balancing decisions in real-time. EdgeLLMBalancer was evaluated on heterogeneous testbeds of three, five, and seven edge nodes, and benchmarked against Random, Round-Robin, Least Outstanding Requests (LOR), and a sequence-length oracle baseline. Experimental results demonstrated that the proposed approach achieved up to 6× higher median throughput than LOR and approached oracle-level performance across all cluster sizes, while reducing tail latency by over 50% compared to stateless baselines under dynamic workload conditions including request hotspots and variable sequence lengths. EdgeLLMBalancer provides a practical and effective solution for autonomous load balancing in distributed edge LLM inference, enabling robust performance optimization without manual intervention.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Balanceamento de carga para serviços LLM em borda; arquitetura de serviço de LLM"
+},
+{
+"id": "E0609",
+"title": "Agentic Service-Oriented Computing: A Manifesto for the Next Frontier of Service-Oriented Computing",
+"year": 2026,
+"venue": "2026 IEEE International Conference on Web Services (ICWS)",
+"keywords": "Modeling;Contracts;Quality of service;Tools;Printing;Large language models;Service computing;System-on-chip;Security;Artificial intelligence;Agentic Service-Oriented Computing;Agentic Services Architecture;Service-Oriented Computing;ServiceOriented Architecture;Foundation Models;Large Language Models;Multi-Agent Systems;AI Governance;Service Composition;Agent Lifecycle;Service Engineering;Autonomous Agents;Trustworthy AI",
+"abstract": "The rapid emergence of LLM-powered autonomous and semi-autonomous agents is reshaping software systems from static, request-response components into goal-directed, adaptive, and tool-using computational actors. As these agents move from isolated cognitive prototypes into complex distributed workflows, they confront challenges that the Service-Oriented Computing community has studied for more than two decades: composition, interoperability, quality of service, lifecycle management, governance, security, and trust. Yet much of today's agentic AI ecosystem is developing these foundations ad hoc, without the engineering rigour required for dependable enterprise and societal deployment. This paper introduces Agentic Service-Oriented Computing (ASOC) as a new research and practice area concerned with engineering agents as services, orchestrating services through autonomous and semi-autonomous agents, and governing ecosystems of agents and services under constraints of trust, cybersecurity, compliance, performance, and accountability. We articulate six foundational principles of ASOC (harness-ability, composability, lifecycle engineering, trustworthiness by design, goal-driven orchestration, and observability/accountability) and organise a five-dimensional research agenda spanning: (i) agentic services foundations and lifecycle engineering; (ii) composition, orchestration, and interoperability; (iii) governance, observability, and accountability; (iv) security, trust, and risk management; and (v) evaluation, certification, and Agentic QoS. We argue that the Services Computing community is especially well positioned to provide the conceptual and engineering spine for this emerging field, transforming agentic AI from fragmented demonstrations into dependable, service-based systems worthy of human and organisational trust.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Manifesto de computação orientada a serviços com agentes LLM; posição/visão"
+},
+{
+"id": "E0611",
+"title": "OpsAgent: A Governance-Aware Agentic AI Framework for Autonomous Operational Reliability",
+"year": 2026,
+"venue": "2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)",
+"keywords": "Large language models;Modeling;Printing;Cognition;Cognitive systems;Costing;Costs;Planning;Equations;Conferences;Agentic AI;autonomous operational automation;reliability engineering;multi-agent systems;governance;LLM-based agents;site reliability engineering;root-cause analysis;policy enforcement",
+"abstract": "This paper presents OpsAgent, a four-layer agentic AI framework for autonomous operational reliability that integrates Observation, Reasoning, Execution, and Governance into a unified architecture. OpsAgent formulates operational reliability as a constrained multi-objective optimization balancing system availability, mean time to recover (MTTR), and policy compliance rate (PCR). A formally defined Hierarchical Policy Graph (HPG), implemented as an Open Policy Agent (OPA) Rego bundle, encodes approval levels, change-management windows, and regulatory requirements. Evaluation across 1,074 fault-injection scenarios in three trace-grounded simulated environments over 30 days shows that OpsAgent reduces MTTR by 67.3% ± 4.1%, improves availability by 0.38–0.43 percentage points, and sustains PCR ≥ 98.5% relative to a rule-based baseline. Ablation studies confirm that the LLM Orchestrator contributes the largest MTTR reduction (−3.5 min), while the HPG Governance Layer provides the largest PCR gain (+11.1 pp) at minimal latency cost. Sensitivity analysis, cost characterization, and escalation-path validation further demonstrate the framework’s practical viability.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Framework agêntico com orquestrador LLM para confiabilidade operacional; limítrofe"
+},
+{
+"id": "E0624",
+"title": "ReplenishGPT: Agentic AI for Autonomous Store-Level Replenishment Decision in Cloud-Native Retail Supply Networks",
+"year": 2026,
+"venue": "2026 International Conference on Modern Sustainable Systems (CMSS)",
+"keywords": "Forecasting;Modeling;Printing;Artificial intelligence;Cognition;Cognitive systems;Equations;Optimization;Limiting;Tools;Agentic AI;Retail Replenishment;Multi-Agent Systems;Cloud-Native Supply Networks;Retrieval-Augmented Generation;autonomous decision;responsible AI;inventory optimisation",
+"abstract": "Dynamic consumer demand, supply chain interruptions, inventory limits, and organisational governance needs make rule-based and forecast-only retail store-level replenishment difficult. RestockGPT, an agentic AI framework for autonomous store-level replenishment in cloud-native retail supply networks, is proposed in this paper. The framework generates explainable, policy-compliant, and auditable replenishment choices using specialised software agents, retrieval-augmented reasoning, controlled enterprise tool orchestration, event-driven microservices, and human approval processes. Demand forecasting, contextual reasoning, multiagent negotiation, and governance-aware decision making were used in the replenishment process in a replicable experimental assessment utilising the public M5 retail forecasting dataset. The results show enhanced on-shelf product availability, reduced stock-out and overstock rates, greater inventory turnover, and much lower decision latency than rule-based and forecast-driven replenishment approaches. The system also improves suggestion acceptability and auditability through transparent reasoning and policy-based implementation. The suggested architecture supports next-generation cloud-native retail supply chain optimisation by merging autonomous decision making with operational control to provide a scalable, trustworthy, and enterprise-ready intelligent retail inventory management system.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Agentes/RAG com microsserviços orientados a eventos para reposição de varejo; limítrofe"
+},
+{
+"id": "E0628",
+"title": "Artifact-driven Alignment of Project Planning and DevSecOps Pipelines in Microservice Systems",
+"year": 2026,
+"venue": "2026 International Conference on Multimedia Analysis and Pattern Recognition (MAPR)",
+"keywords": "Pipelines;Planning;Security;Modeling;DevOps;Printing;Artificial intelligence;Feedback;Large language models;Limiting;DevSecOps;cross-layer traceability;Human–AI collaboration;microservices",
+"abstract": "This paper proposes AAPD, an artifact-driven framework to improve alignment between project planning and DevSecOps pipeline execution through bidirectional traceability and feedback propagation. AAPD organizes software delivery into operational and mapping layers connected through validated cross-layer references among planning, abstraction, architectural, execution, and pipeline artifacts. A unified artifact meta-model, reference validation rules, and trace structures support impact analysis, provenance tracking, and traceability across development activities. Pipeline execution feedback is propagated to planning artifacts to support iterative planning refinement across development rounds. Human-AI collaboration is integrated through provenance, confidence evaluation, and supplementary review mechanisms for controlled cross-layer referencing. We evaluated AAPD on an e-wallet microservice case study across six change scenarios and ten development rounds, using manual Jira-based reconstruction and context-free LLM mapping as baselines. AAPD outperformed both baselines in cross-layer reference accuracy and achieved 87.5% end-to-end trace completion, 100% feedback-loop effectiveness, and a 59.4% average reduction in remediation scope. These results demonstrate AAPD’s capacity to align planning artifacts with DevSecOps execution while supporting remediation scoping and feedback-driven planning refinement.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Rastreabilidade DevSecOps em sistema de microsserviços; LLM como baseline/apoio"
+},
+{
+"id": "E0629",
+"title": "A Foundation Model-Assisted Observability Framework for Multimodal Anomaly Detection",
+"year": 2026,
+"venue": "2026 IEEE 27th International Conference on High Performance Switching and Routing (HPSR)",
+"keywords": "Modeling;Measurement;Foundation models;Training;Printing;Timing;Windows;Anomaly detection;Architecture;Computer architecture",
+"abstract": "The increasing complexity of cloud-native environments has made traditional unimodal monitoring tools insufficient for managing the massive volumes of heterogeneous telemetry data. Although Foundation Models (FMs) have improved performance in individual domains by enabling transferable representations, leveraging their capabilities for unified, multimodal observability remains an open challenge. To address this, we introduce a modular framework that orchestrates modality-specific, pre-trained FMs to jointly process metrics and logs. While the devised architecture supports a wide range of management tasks, this work focuses on multimodal anomaly detection. Notably, we propose a Contrastive Alignment mechanism to project disparate modalities into a common latent space, effectively bridging the semantic gap between unstructured text and structured time series. To rigorously evaluate our approach, a composite dataset is curated by combining the public suite with new data collected from an OpenTelemetry-instrumented testbed. A comparative analysis of zero-shot inference and parameter-efficient fine-tuning (LoRA) indicates that lightweight heads trained on frozen foundation model embeddings achieve competitive detection performance. Finally, to promote reproducibility, the prototype implementation of the framework and the compiled dataset are released under a permissive open-source license.",
+"motivo_da_duvida": "PLM",
+"nota_da_triagem": "Modelos de fundação pré-treinados para anomalias em métricas/logs cloud-native"
+},
+{
+"id": "E0631",
+"title": "AICOM: A Novel LLM-based Autonomous Configuration Management in Cloud-Native 5GC",
+"year": 2026,
+"venue": "2026 IFIP Networking Conference (IFIP Networking)",
+"keywords": "Large language models;Modeling;Automation;Configuration management;Management;Artificial intelligence;5G mobile communication;Manuals;Architecture;Computer architecture;5GC;Configuration Management;Automation;Network Orchestration;AI-driven Management;LLM;Intent-based Networking",
+"abstract": "The shift to cloud-native 5G core (5GC) networks has introduced new challenges for configuration management, demanding higher automation, flexibility, and reliability. This paper presents a unified architecture for Automated and Intelligent COnfiguration Management for cloud-native 5GC (AICOM), integrating deterministic automation frameworks, Kubernetes-based orchestration, and Large Language Model (LLM)-enabled agents. Our approach separates Intelligence Layer understanding from Network Automation Layer execution, leveraging GitOps and Artificial Intelligence (AI)-driven intent processing to automate and standardize configuration workflows. It also minimizes the dependency on agents seen in current state-of-the-art intelligent architectures for configuration management by implementing a hybrid approach to task orchestration. We deeply evaluate our proposed solution on a real testbed, demonstrating reliable automation, strong performance across diverse operator intents, and robust recovery mechanisms. While the hybrid model effectively balances deterministic reliability and agentic flexibility, our results reveal current limitations in LLM intelligence and adaptability for novel demands. These findings highlight the need for further advances in LLM architectures and standardization to fully realize autonomous, scalable configuration management in next-generation 5G networks.The proposed approach is currently under discussion within the 3GPP SA5 standardization group.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Agentes LLM e Kubernetes para configuração de 5GC cloud-native; limítrofe"
+},
+{
+"id": "E0636",
+"title": "BudgetSRE: Budget-Aware Multi-Agent Incident Response for Backend Operations",
+"year": 2026,
+"venue": "2026 3rd International Conference on Image Processing, Multimedia Technology and Machine Learning (IPMML)",
+"keywords": "Modeling;Printing;Large language models;Costing;Costs;Tools;Cognition;Cognitive systems;Clouds;Poles and zeros;AIOps;incident response;multi-agent systems;large language models;root cause analysis;budget-constrained inference",
+"abstract": "Modern cloud incident response increasingly relies on large language model (LLM) powered agents, yet operational deployments face a critical and often overlooked constraint: cost. Unconstrained agents can consume thousands of tokens and dozens of tool calls per incident, incurring non-trivial monetary and latency overhead while occasionally issuing unsafe remediation actions. We present BudgetSRE, a multi-agent framework that treats budget—tokens, tool calls, and action depth—as a first-class design parameter alongside response quality and safety. BudgetSRE comprises a lightweight Scout Agent for cheap triage, a Specialist Agent invoked only when diagnostic uncertainty is high, an Action Planner that orders remediations by risk-to-benefit ratio, and a Budget Controller that dynamically reallocates quotas across agents. We formulate budget allocation as a constrained optimization problem and derive a greedy Pareto-style policy. Experiments on the AIOpsLab benchmark show that BudgetSRE achieves a success rate within 4–6 percentage points of an unconstrained oracle at medium budget, outperforms single-agent ReAct by up to 17.9 points at low budget, and reduces unsafe-action incidence by up to 53% compared with naive multi-agent baselines.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Multiagente LLM para resposta a incidentes backend (AIOpsLab); microsserviços implícitos"
+},
+{
+"id": "E0638",
+"title": "Release-Aware Prior-Guided Regex Planning for Token-Bounded Log Retrieval in AIOps",
+"year": 2026,
+"venue": "2026 International Symposium on Networks, Computers and Communications (ISNCC)",
+"keywords": "Modeling;Cognition;Cognitive systems;Equations;Large language models;Printing;Poles and zeros;Runtime;Current;Timing;Artificial Intelligence for IT Operations;Log retrieval;Large Language Models;Regex planning;Release-aware priors;Token-bounded retrieval;Cloud observability",
+"abstract": "Large language models are increasingly being explored for incident triage and root-cause analysis in AIOps, but their practical use in cloud operations is constrained by the volume of logs produced during incident windows. In large distributed systems, a single fault can generate hundreds of thousands of log messages across services, dependencies, and infrastructure layers, making it infeasible to forward raw evidence directly to a reasoning model without exceeding token budgets and obscuring salient signals. This paper presents a release-aware, prior-guided, token-aware log retrieval framework that reduces the search space before downstream LLM reasoning. The central idea is to treat log retrieval as a planning problem rather than a purely generative task. The method constructs lightweight release-specific priors from deployment-time keyword harvesting and runtime support statistics, uses incident and observability context to narrow the likely fault space, and generates regex candidates that are evaluated not only for semantic relevance but also for their ability to partition the candidate log set under execution and token-cost constraints. A Split-Cost scoring rule supports iterative pruning until the retained evidence fits the downstream budget. Results from a controlled cloud simulation suggest that the proposed retrieval layer preserves most injected fault evidence while reducing log volume by nearly three orders of magnitude. More broadly, the framework addresses a key challenge in cloud-native AIOps: deciding which logs are worth reasoning over before reasoning begins.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Recuperação de logs para raciocínio LLM em RCA de sistemas distribuídos; limítrofe"
+},
+{
+"id": "E0662",
+"title": "SPIFFE-Based Zero-Trust Authentication for AI Agent Ecosystems",
+"year": 2025,
+"venue": "2025 International Conference on Computer and Applications (ICCA)",
+"keywords": "Authorization;Concurrent computing;Ecosystems;Pipelines;Authentication;Production;Manuals;Computer architecture;Cryptography;Engines;SPIFFE;zero-trust authentication;AI agents;workload identity;certificate-based authentication;X.509 SVID",
+"abstract": "AI agent ecosystems commonly rely on API key-based authentication, which introduces security risks related to credential exposure, manual rotation procedures, and weak guarantees of workload identity. This paper presents a SPIFFE (Secure Production Identity Framework for Everyone) based approach to AI multi-agent orchestration, providing a zero-trust authentication framework that eliminates static API keys for inter-agent communication through certificate-based workload identity. We implement a multi-agent security pipeline on Kubernetes, where each of five agents receives short-lived X.509 SVIDs (one-hour TTL) automatically issued and rotated by SPIRE at 50% lifetime intervals. All inter-agent communication is authenticated through mutual TLS using verifiable SPIFFE identities, mitigating credential theft, workload impersonation, man-in-the-middle attacks, and unauthorized LLM access. Experimental evaluation demonstrates zero authentication failures during continuous certificate rotation while maintaining end-to-end cryptographic verification. The findings establish that SPIFFE-based workload identity provides a practical and secure alternative to API keys for AI agent frameworks, reducing attack surface through automatic credential lifecycle management and enabling fine-grained identity-based authorization.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Autenticação SPIFFE para pipeline multiagente de IA em Kubernetes; limítrofe"
+},
+{
+"id": "E0669",
+"title": "ReAct Ops: A Plan-and-Execute ReAct Agent Framework for Autonomous Distributed Cluster Diagnosis",
+"year": 2026,
+"venue": "2026 9th International Conference on Computer Information Science and Application Technology (CISAT)",
+"keywords": "Medical diagnosis;Large language models;Planning;Tools;Reflection;Printing;Codes;Modeling;Cognition;Cognitive systems;AIOps;LLM Agent;ReAct;Cluster Diagnosis;Autonomous Operations;Agent Skills",
+"abstract": "Diagnosing failures in distributed clusters remains a labor-intensive bottleneck: operations teams spend hours manually investigating logs, metrics, and configurations across inter-connected components, while existing AIOps tools only surface alerts without solving the underlying reasoning challenge. In this paper, we present REACT OPS, a Plan-and-Execute ReAct Agent framework that leverages Large Language Models (LLMs) with code execution to autonomously diagnose cluster faults. Our system introduces three key innovations: (1) a unified Supervisor-Action architecture that integrates reasoning, planning, and execution within each iteration cycle; (2) a Reflection mechanism that validates outputs at every step, completely eliminating early-stopping failures; and (3) an Agent Skills Library following the open standard that enables LLMs to flexibly compose diagnostic code from existing cluster management tools. Evaluated on 12 fault scenarios in a Kubernetes environment, REACT OPS achieves 91.7% diagnosis accuracy—matching experienced human operators—while reducing mean time to diagnose (MTTD) by 88.8% (from 2,475s to 278s). These results demonstrate that carefully designed LLM agent architectures can deliver production-grade diagnostic reliability, shifting cluster operations from reactive firefighting to systematic problem resolution.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Agente ReAct com LLM diagnostica falhas em clusters Kubernetes; limítrofe"
+},
+{
+"id": "E0683",
+"title": "WVA: A Global Optimization Control Plane for llmd",
+"year": 2026,
+"venue": "2026 IEEE 19th International Conference on Cloud Computing (CLOUD)",
+"keywords": "Modeling;Optimization;Large language models;Costing;Costs;Measurement;Engines;Loading;Hardware;Safety;Autoscaling;Kubernetes;LLM Inference;Heterogeneity;Cost Optimization",
+"abstract": "As Large Language Models (LLMs) scale to handle massive concurrent traffic, optimizing the infrastructure required for inference has become a primary challenge. To manage the high cost of GPU resources while ensuring strict service-level objectives (SLOs), operators increasingly deploy models across heterogeneous hardware clusters that multiplex latency-sensitive online requests and throughput-oriented offline requests. However, traditional resource-centric autoscalers like the Kubernetes horizontal pod autoscaler (HPA) do not consider application-specific SLOs, hardware heterogeneity, or internal engine state (like KV cache utilization) globally. This leads to unnecessary scaling, severe resource underutilization, and disrupted stateful inference. To address these limitations, we introduce the Workload Variant Autoscaler (WVA), a specialized control plane co-designed with llmd that tightly couples scaling decisions with the inference server’s internal saturation state. By utilizing proactive headroom-based scaling and fragmentation-aware scale-down, our experiments demonstrate that WVA achieves a 37% improvement in effective throughput and a 10x reduction in request failures compared to HPA. Furthermore, WVA’s cost-aware tiering intrinsically reduces overall power consumption by prioritizing lower-cost, energy-efficient hardware variants over homogeneous scaling on high-end accelerators.",
+"motivo_da_duvida": "CE-5",
+"nota_da_triagem": "Autoscaler Kubernetes para inferência de LLM (llm-d); microsserviços não citados, serving limítrofe."
+},
+{
+"id": "E0684",
+"title": "When to Stop Decomposing: LLM-Assisted Quality Gates for Functional Decomposition in Systems Engineering",
+"year": 2026,
+"venue": "IEEE Access",
+"keywords": "Telemetry;Aerospace and electronic systems;Aerospace electronics;Payloads;Circuits;Feedback;Large scale integration;Semiconductor lasers;Switching circuits;Central Processing Unit;Systems engineering;functional decomposition;stopping criteria;axiomatic design;large language models;FR-DP-IM mapping;zigzagging principle",
+"abstract": "Functional decomposition is a foundational technique in systems engineering, but a persistent practical challenge remains: determining when to stop decomposing. Over-decomposition fragments the system into incoherent parts and increases integration cost, while under-decomposition leaves requirements ambiguous and unverifiable. This paper synthesizes theoretical, mathematical, architectural, and standards-based perspectives to establish a rigorous framework for stopping criteria grounded in the FR (Functional Requirement) → DP (Design Parameter) → IM (Implementation Module) mapping at each hierarchical level. Drawing from Axiomatic Design’s zigzagging principle, we demonstrate that decomposition must alternate between domains at each level, with sub-functions at level $n+1$ dependent on the design parameter chosen at level $n$ . The stopping point emerges when three conditions converge: functional requirements are independent and verifiable, design parameters create natural architectural boundaries, and implementation modules cleanly contain solutions without scattering logic across artifacts. To operationalize these principles, we present an LLM (Large Language Model)-assisted workflow with structured prompts that enforce the zigzag discipline through five iterative steps: Define/Refine FR, Select DP, Assign IM, Review Mapping Quality via gate checks, and Decide to stop or zigzag down. This integration of AI-assisted tooling with rigorous theoretical foundations offers a practical methodology for determining an appropriate atomic level of system function.",
+"motivo_da_duvida": "CE-5",
+"nota_da_triagem": "Decomposição funcional assistida por LLM; módulos/fronteiras arquiteturais, microsserviços não explícitos."
+},
+{
+"id": "E0689",
+"title": "Service-Oriented Evolution of Modern AI: A Position Paper",
+"year": 2025,
+"venue": "2025 IEEE International Conference on Software Services Engineering (SSE)",
+"keywords": "Industries;Technological innovation;Software architecture;Generative AI;Computer architecture;Market research;Software;Object recognition;Artificial intelligence;Research and development;agentic ai;architectural styles;ai agent;ai evolution;serverless;service-dominant logic;service-oriented evolution;software architecture",
+"abstract": "[Context]: It is well known that understanding the evolution of technologies and its cause is essential for more discoveries and innovations. In the Artificial Intelligence (AI) domain, it has also been identified that scrutinising the development context and path of AI will be able to help both academia and industry better understand the current AI limitations, reveal future AI trends, and facilitate AI/digital transformations. [Objectives]: Given the dramatic boom of modern AI, this research aims to unearth the evolution pattern along the recent three AI waves (namely predictive AI, generative AI and agentic AI), and accordingly to guide AI research and development to focus on the most promising directions. [Method]: We employed analogical reasoning as the research method and referred to the existing software architectural styles to inspire our understanding of the architectural evolution of modern AI technologies. [Results]: We see a service-oriented trend in modern AI's working mechanisms, and the offering of AI power seems to be transiting from a heavyweight and monolithic paradigm to an organisational and collaborative paradigm with more and more specific separation of concerns. Following this service-oriented evolution trend, we borrow software architecture lessons and foresee opportunities to grow the current AI wave to a further height, e.g., standardising AI agent-friendly APIs and developing serverless AI agents. [Conclusions]: What is happening in the AI domain has happened before in the software engineering domain. It is worth reusing software architecture knowledge to evolve the architecture of AI technologies.",
+"motivo_da_duvida": "AGENTIC",
+"nota_da_triagem": "Position paper: evolução orientada a serviços de IA generativa/agentic; analogia arquitetural, sem microsserviços reais."
+},
+{
+"id": "E0691",
+"title": "Autonomous AI Decision Control Tower: A Deterministic Multi-Agent Decision Intelligence Framework for Enterprise NoOps",
+"year": 2026,
+"venue": "2026 IEEE 1st International Conference on Artificial Intelligence Implementation & Applications (ICAIIA)",
+"keywords": "Modeling;Equations;Costing;Costs;Optimization;Retrieval augmented generation;Cognition;Cognitive systems;Clouds;Tagging;Decision Intelligence;Multi-Agent Orchestration;Constrained MDP;PPO;Autonomous Enterprise;NoOps;AIOps;Control Tower;Retrieval-Augmented Generation",
+"abstract": "The contemporary paradigm shift toward true “NoOps” environments necessitates an epistemological transition from traditional reactive monitoring to a regime of proactive, high-dimensional reasoning. This paper introduces the Autonomous AI Decision Control Tower (A-ADCT), an avantgarde framework designed to conceptualize enterprise operations as a stochastic, high-entropy state space governed by a set of competing multi-variate constraints. Unlike conventional AIOps platforms that focus on symptom identification, A-ADCT synthesizes a decentralized Multi-Agent System (MAS) with a Deep Reinforcement Learning (DRL) meta-orchestrator to resolve the inherent tension between performance utility, fiscal prudence, and security-compliance risk. We formalize this interaction as a Constrained Markov Decision Process (CMDP) and introduce a novel Consensus-weighted Scoring mechanism that projects agent-specific utility vectors onto a collective decision manifold. By decoupling semantic reasoning from deterministic execution, the framework mitigates the “Remediation Paradox”—where localized automated fixes trigger cascading systemic failures. Evaluation across a production-grade, cloud-native landing zone reveals a 28.3% reduction in Mean Time to Resolution (MTTR) versus the strongest autonomous-agent baseline (AIOpsLab; 198 s vs. 142 s)—and up to 87% versus legacy scripted remediation—a 99.9% policy compliance rate, and a 29% reduction in marginal operational costs versus legacy scripted remediation (7% versus AIOpsLab). A working prototype implementing this architecture demonstrates real-time anomaly-to-decision autonomy across distributed infrastructure states. This work demonstrates significant improvements for enterprise-scale decision intelligence, providing a scalable, hallucination-mitigated architecture for autonomous infrastructure management.",
+"motivo_da_duvida": "AGENTIC",
+"nota_da_triagem": "Multi-agent NoOps com DRL e raciocínio semântico em landing zone cloud-native; LLM/microsserviços pouco claros."
+},
+{
+"id": "E0701",
+"title": "Intelligent Multi-Agent Orchestration Framework for Enterprise Financial Systems",
+"year": 2026,
+"venue": "2026 IEEE 18th International Conference on Computational Intelligence and Communication Networks (CICN)",
+"keywords": "Modeling;Routing;Equations;Artificial intelligence;Printing;Accuracy;Tagging;Error analysis;Decision making;Timing;Multi-Agent Systems;Intelligent Orchestration;Enterprise Financial Systems;Hybrid Routing Strategy;Large Language Models (LLM);Agent-Based Architecture;Model Context Protocol (MCP)",
+"abstract": "The complexity of enterprise financial systems is growing because of the presence of heterogeneous services, stringent regulatory demands, and real-time processing needs, and conventional rule-based systems tend to be neither scalable nor adaptable. This paper introduces a smart multi-agent synchronisation system of demand routing and efficient routing of requests to specific service units. The framework uses a hybrid routing policy, a combination of deterministic rule-based matching and large language model (LLM) intent classification, with a trade-off between accuracies and responding time. A central registry of agents enhances a dynamic capability discovery system, and a fallback system based on confidence facilitates high-quality treatment of uncertain requests. The Model Context Protocol (MCP) integration makes it possible for the financial platforms that are heterogeneous to be interoperable. The system enables transaction processing and risk assessment, compliance verification, and customer advisory services agents. Experimental test shows a routing score of 94.2, precision is 93.6 and recall of 92.8 with a low error rate of 5.8. The latency of the framework is 95 ms and it minimizes the manual handling by 67 percent and first-contact resolution rate is 81 percent, indicating that it is effective and can be scaled.",
+"motivo_da_duvida": "CE-5",
+"nota_da_triagem": "Orquestração multiagente com LLM para roteamento a service units/MCP; microsserviços não explícitos."
+},
+{
+"id": "E0704",
+"title": "Architecture Exploration and Reflection Meet LLM-based Agents",
+"year": 2025,
+"venue": "2025 IEEE 22nd International Conference on Software Architecture Companion (ICSA-C)",
+"keywords": "Feedback loop;Software architecture;Generative AI;Natural languages;Decision making;Computer architecture;Reflection;Software;Faces;architecture-exploration;automated-tools;agents;llms;reflection",
+"abstract": "The exploration of architecture alternatives is an essential part of the architecture design process, in which designers search and assess solutions for their requirements. Although automated tools and techniques have been proposed for this process, they still face adoption challenges. Nowadays, the emergence of generative AI techniques creates an opportunity for leveraging natural language representations in architecture design, particularly through LLM-based agents. To date, these agents have been mostly focused on coding-related tasks or requirements analysis. In this work, we investigate an approach for defining design agents, which can autonomously search for architectural patterns and tactics for a particular system and requirements using a textual format. In addition to incorporating architectural knowledge, these agents can reflect on the pros and cons of the proposed decisions, enabling a feedback loop towards improving the decisions' quality. We present a proof-of-concept called ReArch that adapts elements from the ReAct and LATS agent frameworks, and discuss initial results of applying our LLM-based agents to a case study considering different patterns.",
+"motivo_da_duvida": "CE-5",
+"nota_da_triagem": "Agentes LLM exploram padrões e táticas arquiteturais; microsserviços não explícitos no resumo."
+},
+{
+"id": "E0705",
+"title": "Faulty Interrogative Intent Recognition for Grid Cloud Platform Based on Bert-TextCNN",
+"year": 2024,
+"venue": "2024 4th International Conference on Machine Learning and Intelligent Systems Engineering (MLISE)",
+"keywords": "Deep learning;Accuracy;Intent recognition;Microservice architectures;Bidirectional control;Predictive models;Feature extraction;cloud platform;faulty questioning;intent recognition;Bert;TextCNN",
+"abstract": "With the increase of business complexity of power information system, the traditional fault processing methods can no longer meet the requirements of fast and accurate, so this study uses deep learning technology to classify the intent of microservice fault interrogation sentences of the grid cloud platform by constructing a Bert- TextCNN model, which combines the bi-directional encoding feature extraction capability of BERT and the local feature capture capability of TextCNN. The experimental results show that the method outperforms other baseline models in terms of precision, recall and F1 value, and can effectively improve the efficiency and accuracy of fault processing.",
+"motivo_da_duvida": "PLM",
+"nota_da_triagem": "BERT-TextCNN classifica perguntas de falha em plataforma de microsserviços"
+},
+{
+"id": "E0710",
+"title": "Empowering Conversational Systems Through AI Agents Specialized in Reusable APIs Across Software Ecosystems",
+"year": 2025,
+"venue": "2025 IEEE 37th International Conference on Tools with Artificial Intelligence (ICTAI)",
+"keywords": "Surveys;Adaptation models;Accuracy;Natural languages;Ecosystems;Security;Artificial intelligence;Software reusability;Multi-agent systems;Software Reuse;Multi-agent;AI-based Conversational Interface",
+"abstract": "Software reuse is a key strategy in modern engineering practices, yet it remains underexploited in enterprise environments due to technical barriers and limited accessibility to existing functionalities. This paper presents a novel architecture that integrates LLMs with AI agents to enhance conversational systems, enabling intelligent reuse of enterprise APIs through natural language commands. To test the feasibility of this solution, a multi-agent system with three roles was designed - LLM interpreter, recommender agent, and executor agent - deployed in a real-world setting. The solution evaluation combined automated accuracy tests, a TAM-based user satisfaction survey, and focus groups with developers. The bge-m3 embedding model achieved the highest top-5 recommendation accuracy. Users reported increased perceived usefulness and ease of use. Developers valued the modularity of the architecture, but expressed concerns about operational risks. The proposed architecture effectively connects user intent to actionable enterprise APIs, enhancing reuse, accessibility, and adaptability while pointing to future improvements in security, learning, and transparency.",
+"motivo_da_duvida": "CE-5",
+"nota_da_triagem": "Agentes LLM para reuso de APIs corporativas, arquitetura modular; microsserviços não explícitos."
+},
+{
+"id": "E0716",
+"title": "Automatic Anamnesis Filling Systema",
+"year": 2026,
+"venue": "2026 XXIX International Conference on Soft Computing and Measurements (SCM)",
+"keywords": "Modeling;Speech recognition;Equations;Licenses;Timing;Medical services;Speech to text;automation of anamnesis filling;dialogue between doctor and patient;speech recognition;transcription;medical information system;microservice architecture",
+"abstract": "The problem of automatically completing anamnesis data based on dialogue between a doctor and a patient is discussed. Proposals are presented for the technical implementation of a medical information system with a microservice architecture, including services for speech recognition, anamnesis generation, and patient registration. It is shown that this task is relevant in the context of resource constraints and the need to work with sensitive medical data without internet access. Justifications are provided for the selection of speech recognition technologies and tools and natural language processing models for integration into the medical system.",
+"motivo_da_duvida": "PLM",
+"nota_da_triagem": "Arquitetura de microsserviços médica com NLP/geração de anamnese; modelos NLP não especificados."
+},
+{
+"id": "E0717",
+"title": "A Framework for Secure and Scalable State Management in Cloud-Native Multi-Modal AI Agents",
+"year": 2025,
+"venue": "2025 IEEE 16th Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON)",
+"keywords": "Technological innovation;Patents;Quantum computing;Neuromorphic engineering;Focusing;Production;Machine learning;Mobile communication;Security;Intelligent agents;secure state management;cloud-native;multimodal agents;decentralized trust;quantum machine learning",
+"abstract": "This paper investigates the critical challenge of secure state management for multi-modal, multi-agent AI systems operating within cloud-native environments. We analyze the architectural paradigm clash between inherently stateless cloud-native principles and the stateful requirements of intelligent agents that process heterogeneous data streams including text, image, code, and audio. We conduct a comprehensive analysis of the emergent security threat landscape, focusing on vulnerabilities that arise from both inter-agent interactions and cross-modal data fusion. A rigorous comparative study of leading distributed key-value stores-Redis, etcd, Consul, and ZooKeeper-is presented, evaluating their consistency models, performance characteristics, and security postures against the unique demands of agentic workloads. The primary contribution is a novel, security-first framework for designing and implementing state management systems for AI agents in Kubernetes. We propose a hybrid architectural pattern that leverages different state stores for distinct state temporalities, incorporating configuration container technologies from recent patent innovations, and demonstrate performance improvements of up to 15x in token efficiency through optimized state management strategies.",
+"motivo_da_duvida": "AGENTIC",
+"nota_da_triagem": "Estado de agentes multimodais em Kubernetes cloud-native; LLM implícito (tokens), microsserviços não citados."
+},
+{
+"id": "E0722",
+"title": "Optimal Declarative Orchestration of Full Lifecycle of Machine Learning Models for Cloud Native",
+"year": 2024,
+"venue": "2024 3rd International Conference on Applied Artificial Intelligence and Computing (ICAAIC)",
+"keywords": "Runtime;Scalability;Graphics processing units;Random access memory;Metals;Machine learning;Natural language processing;Kubernetes;Orchestration;API;Operator",
+"abstract": "The widespread use of Large Language Models (LLMs) in natural language processing tasks has become increasingly common. LLMs have the ability to produce content that is both coherent and contextually relevant. Notwithstanding, there exist notable obstacles in effectively implementing and overseeing these models within operational settings, especially in infrastructures that are cloud native. A cloud-native system for optimizing and delivering live learning modules on Kubernetes clusters is presented in this study. There are many obstacles in the way of effectively deploying inference services on the cloud. After obtaining a trained model, cloud operators need to specify hardware configurations for every model-serving container. These settings cover a wide range of topics, including CPU core counts, GPU specs, GPU RAM, possible setups for GPU sharing, and runtime parameters like batch size. When combined, these factors provide a vast and intricate configuration space. By utilizing the declarative resource management that Kubernetes provides, the suggested approach leverages declarative resource management capabilities of Kubernetes and allows users to easily train and serve LLMs on those clusters. Kubernetes clusters from a variety of cloud providers, including KIND (provisioned on bare metal), Google Kubernetes Engine (GKE), and Amazon Elastic Kubernetes Service (EKS), are specifically supported by the framework. This Kubernetes custom resource enables users to maximize the performance and cost-effectiveness of LLM deployments by utilizing Kubernetes’ scalability, flexibility, and resource allocation properties and allows to maintain the stable state with use of operators and watch pattern.",
+"motivo_da_duvida": "CE-5",
+"nota_da_triagem": "Orquestração declarativa Kubernetes para serving de LLM em containers; microsserviços não citados."
+},
+{
+"id": "E0731",
+"title": "Optimizing Cloud-Native Microservices: Leveraging Spring Boot 4.0, Virtual Threads, and GraalVM for Enhanced Performance",
+"year": 2026,
+"venue": "2026 Eight International Conference on Computational Intelligence and Communication Technologies (CCICT)",
+"keywords": "Springs;Booting;Educational institutions;Information rates;Modeling;Throughput;microservices architecture;springboot;graalvm;aot compliation;event-driven architecture",
+"abstract": "Traditional Java based frameworks face significant obstacles in memory efficiency, startup latency, and I/O concurrency as microservices approach ten years of industry dominance. In this study, the \"2026 Microservices Stack,\" which combines Graal VM Native Images, Java 25 Virtual Threads, and Spring Boot 4.0, is assessed against predetermined 2024–2025 benchmarks. We show that switching from JIT-based platform threads to AOT-compiled virtual threads results in a 380% increase in maximum throughput and a 75% decrease in memory footprint using a controlled comparative analysis of an e-commerce order processing system. Moreover, effective \"Scale- to-Zero\" operations were made possible by lowering the cold-start latency from 3.8 seconds to 58 milliseconds. Additionally, the study presents Agentic AI Root Cause Analysis, which resulted in a 94% reduction in Mean Time to Resolution (MTTR). Our results demonstrate that the suggested architecture successfully addresses the long-standing \"32% performance tax\" and complexity gaps mentioned in earlier literature, offering a technical roadmap for the next generation of high-density, sustainable, and self- healing distributed systems.",
+"motivo_da_duvida": "AGENTIC",
+"nota_da_triagem": "Stack de microsserviços Spring Boot com RCA por Agentic AI; LLM não explícito."
+},
+{
+"id": "E0737",
+"title": "AGILE-6G: Agentic AI for Autonomous Management of 6G Network/Application Services",
+"year": 2025,
+"venue": "IEEE Network",
+"keywords": "6G mobile communication;Cognition;Protocols;Collaboration;Artificial intelligence;Engines;Resilience;Real-time systems;Planning;Optimization",
+"abstract": "As mobile networks evolve beyond 5G, the convergence of cloud, edge and network domains renders siloed orchestration unsustainable. Achieving the adaptability and autonomy required by 6G requires an intelligence layer capable of reasoning, coordination, and continuous learning across distributed systems. While Generative AI (GenAI) and Large Language Models (LLMs) have introduced cognitive automation, the next step is Agentic AI, where autonomous agents reason, negotiate and act collaboratively. This article introduces two key contributions: 1) a blueprint for Domain Agentic Systems (DASs), i.e., composite, scope-bounded subsystems that combine multiple agents, service engines and a communication bus to deliver specific orchestration functionalities, and 2) the AGILE-6G framework, a next-generation orchestration paradigm that embeds an agentic intelligence layer above traditional management systems. AGILE-6G organizes DASs across end-to- end (global) and specialized domains (e.g., Radio Access Network), enabling context-aware decision-making, self-healing and adaptive service management through agent collaboration. Two representative use cases illustrate how AGILE-6G achieves automatic reconfiguration of network and application services, highlighting its potential to realize scalable and trustworthy orchestration in 6G systems.",
+"motivo_da_duvida": "AGENTIC",
+"nota_da_triagem": "Agentic AI para orquestração de serviços 6G, cita GenAI/LLM; não é microsserviços."
+},
+{
+"id": "E0749",
+"title": "OCRCL: Online Contrastive Learning for Root Cause Localization of Business Incidents",
+"year": 2024,
+"venue": "2024 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+"keywords": "Location awareness;Runtime;Scalability;Semantics;Microservice architectures;Contrastive learning;Rendering (computer graphics);Root cause localization;online contrastive learning;business incidents",
+"abstract": "Microservices architecture has garnered extensive attention for its stability and scalability. However, in the complex and dynamic landscape of microservices systems, a incident in one service can propagate to others, resulting in significant economic losses and degraded user experiences. Therefore, the effective and precise localization of incidents in microservices systems becomes a critical concern. Previous research has leveraged runtime data (logs, metrics, call traces) and historical incident data to assist in root cause localization. However, due to the scarcity of business incidents (those causing severe impacts on business operations) and the fact that many incidents are reported by users, relevant run-time data and sufficient historical data are often unavailable, rendering previous methods impractical. In response to this challenge, we propose an online contrastive learning-based method for root cause localization of business incidents(OCRCL). We fully exploit incident tickets and the static dependency graph of services, integrating both textual semantic information and structural information from the dependency graph to discover root causes. Furthermore, we suggest that online contrastive learning can exhibit excellent performance with limited data and enable real-time model updates, making it better suited for industrial scenarios. Our approach demonstrates significant improvements over baseline methods across three real-world industrial datasets, highlighting its effectiveness in root cause localization.",
+"motivo_da_duvida": "PLM",
+"nota_da_triagem": "RCA em microsserviços via aprendizado contrastivo em tickets textuais; modelo de texto não especificado."
+},
+{
+"id": "E0750",
+"title": "A Hybrid Graph Neural and Generative AI Framework for Real Time Anomaly Detection in Large Scale Distributed Systems",
+"year": 2026,
+"venue": "2026 Technology and Innovation Conference (TIC)",
+"keywords": "Modeling;Telemetry;Timing;Anomaly detection;Equations;Printing;Monitoring;Learning (artificial intelligence);Graph neural networks;Signal detection;Real-Time Anomaly Detection;Distributed Systems Monitoring;Graph Neural Networks (GNN);Generative Artificial Intelligence;Structural Dependency Modeling;Dynamic System Graphs;Telemetry Analytics",
+"abstract": "Microservice environments and cloud platforms are generating scale and complexity in telemetry that is beyond the ability of rule-based monitoring to handle. The capture of the structural interaction of system entities can provide a way of enhanced detection of anomalies. This architecture applies to detect anomalies in systems with high scale through the combination of Graph Neural Networks and generative AI. It eliminates in two phases. To begin with, GNNs are trained on spatial representations on a dynamic graph of system components. This is followed by a generative module which constructs probabilistic models of normal behavior. Anything that does not conform to these states, is considered an anomaly. The inference pipeline is a streaming process and graph updates and anomaly scores occur in real-time. Assessment of artificial data demonstrates the architecture to be better than the existing baselines. All the experiments are performed on synthetically generated data, no data were involved in production and proprietary data.",
+"motivo_da_duvida": "CE-4",
+"nota_da_triagem": "GNN mais módulo generativo probabilístico para anomalias em microsserviços; não é LLM, limítrofe."
+},
+{
+"id": "E0754",
+"title": "Automatic Cloud Formation Using LLM",
+"year": 2025,
+"venue": "2025 International Conference on Intelligent and Cloud Computing (ICoICC)",
+"keywords": "Industries;Cloud computing;Codes;Automation;Collaboration;Manuals;Generators;Software reliability;Best practices;Software development management;IAC;Automation;Generation;Terraform;Template",
+"abstract": "Introduces a groundbreaking IAC Code Generator for automated Terraform script creation. Empowers developers by treating infrastructure as a versioned, programmable artifact. Enhances efficiency, reduces time-to-market, ensures consistency, and promotes collaboration between development and operations teams. Features an intuitive interface, customizable templates, and integrates industry best practices for accessible and accelerated development cycles.",
+"motivo_da_duvida": "CE-5",
+"nota_da_triagem": "Gerador de Terraform com LLM; resumo curto, microsserviços não citados."
+},
+{
+"id": "E0776",
+"title": "Agentic FinOps: An Autonomous Framework for Real-Time Cost Governance in AI-Infused Cloud Architectures",
+"year": 2026,
+"venue": "2026 International Symposium on Networks, Computers and Communications (ISNCC)",
+"keywords": "Modeling;Costing;Costs;Artificial intelligence;Optimization;Printing;Simulation;Timing;Clouds;Limiting;FinOps. Autonomous Cost Governance;Agentic AI;Multi-Agent Systems;Token Economics;GPU Optimization;UCI;ATQB;FOCUS Standard;Application Stability;SLO-Aware Control",
+"abstract": "As enterprises scale Generative AI from experimental pilots to mission critical production, cloud expenditures have shifted toward volatile, token based and GPU intensive consumption models. Traditional reactive FinOps frameworks fail to address the nonlinear cost dynamics of large language models (LLMs) and distributed AI workloads. This paper introduces Agentic FinOps, an autonomous governance framework that leverages multi-agent AI systems to move beyond passive cost reporting toward proactive real time execution. Agents embedded in the cloud orchestration layer enable autonomous resource right sizing, predictive budget enforcement via token quota management, and cross cloud GPU optimization. We propose a novel Unit Cost of Inference (UCI) metric that aligns AI engineering decisions with business value, and an Autonomous Token-Quota Balancing (ATQB) algorithm enforces hard budget limits while preserving Service Level Objectives (SLOs). A reference Multi-Agent Governance (MAG) architecture demonstrates how autonomous interventions reduce waste and maintain resilience. SLO-aware execution controls constrain cost interventions within an application stability envelope, making the framework suitable for latency-sensitive distributed environments.",
+"motivo_da_duvida": "AGENTIC",
+"nota_da_triagem": "FinOps multiagente para cargas LLM em orquestração cloud; microsserviços não citados."
+},
+{
+"id": "E0800",
+"title": "Cluster Workload Allocation: Semantic Soft Affinity Using Natural Language Processing",
+"year": 2026,
+"venue": "IEEE Access",
+"keywords": "Semantics;Resource management;Translation;Natural languages;Prototypes;Accuracy;Standards;Logic;Internet;Dynamic scheduling;Artificial intelligence;Kubernetes;load balancing;semantic parsing;soft-affinity;task assignment",
+"abstract": "Cluster workload allocation often requires complex configurations, creating a usability gap. This paper introduces a semantic, intent-driven scheduling paradigm for cluster systems using Natural Language Processing. The system employs a Large Language Model (LLM) integrated via a Kubernetes scheduler extender to interpret natural language allocation hint annotations for soft affinity preferences. A prototype featuring a cluster state cache and an intent analyzer (using AWS Bedrock) was developed. Empirical evaluation demonstrated high LLM parsing accuracy (>95% Subset Accuracy on an evaluation ground-truth dataset) for top-tier models like Amazon Nova Pro/Premier and Mistral Pixtral Large, significantly outperforming a baseline engine. Scheduling quality tests across six scenarios showed the prototype achieved superior or equivalent placement compared to standard Kubernetes configurations, particularly excelling in complex and quantitative scenarios and handling conflicting soft preferences. The results validate using LLMs for accessible scheduling but highlight limitations like synchronous LLM latency, suggesting asynchronous processing for production readiness. This work confirms the viability of semantic soft affinity for simplifying workload orchestration and presents a proof-of-concept design.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "LLM em scheduler Kubernetes; microsserviços não explícitos; limítrofe."
+},
+{
+"id": "E0804",
+"title": "Collective Intelligence Optimization: Coordinating Large-Scale Multi-Agent AI Systems for Scalable Distributed Learning",
+"year": 2026,
+"venue": "2026 International Conference on Computing Theory and Wireless Communications (ICCTWC)",
+"keywords": "Modeling;Optimization;Multi-agent systems;Resource management;Scalability;Learning (artificial intelligence);Hybrid learning;Federated learning;Timing;Artificial intelligence;Multi-Agent Systems;Collective Intelligence;Distributed Learning;Federated Learning;Reinforcement Learning;Scalable Systems;Cloud Computing;Event-Driven Architecture;Supply Chain Optimization",
+"abstract": "The rapid adoption of large language models (LLMs) in enterprise environments has introduced new challenges in security, compliance, and automation across the DevOps lifecycle. Traditional perimeter-based security mechanisms are no longer adequate for distributed model pipelines that span cloud, edge, and hybrid infrastructures. This paper explores the application of Zero Trust Architecture (ZTA) principles to automate DevOps workflows for LLM deployment and maintenance. It presents a layered framework that enforces continuous verification, micro-segmentation, and least-privilege policies throughout model training, CI/CD pipelines, and inference services. A modular automation strategy is proposed, integrating policy-as-code, secure API orchestration, and identity-aware access management for end-to-end model governance. Through architectural analysis and simulated DevSecOps scenarios, the study demonstrates that Zero Trust-driven automation significantly enhances the resilience, observability, and scalability of LLM production systems while reducing human intervention and compliance risk. The work bridges operational efficiency with proactive security, offering a unified blueprint for safe and automated AI deployment pipelines.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "DevOps/ZTA para implantar LLMs; microsserviços implícitos; limítrofe."
+},
+{
+"id": "E0807",
+"title": "CausalOpsBench: A Reproducible Interventional-Replay Benchmark for Topology-Aware Operational Incident Response",
+"year": 2026,
+"venue": "IEEE Access",
+"keywords": "Modeling;Topology;Seeds (agriculture);Poles and zeros;Safety;Labeling;Aggregates;Timing;Grounding;Contracts;Root-cause analysis;benchmark testing;incident response;interventional replay;artificial intelligence;synthetic data",
+"abstract": "Artificial intelligence agents for operational incident response must detect faults in heterogeneous telemetry, localize root causes, present evidence, and select safe interventions. The missing evaluation contract is matched replay: the same incident should expose no-op, submitted-policy, and oracle outcomes while scoring evidence, action safety, and hidden-seed robustness together. CausalOpsBench is built to expose whether reproducible native replay performance transfers to external diagnostic traces: high native replay scores do not imply external diagnostic transfer or field-ready autonomy. This paper introduces CausalOpsBench, a deterministic synthetic benchmark across microservice, smart-building heating, ventilation, and air-conditioning, water-grid, manufacturing, and bioprocess domains. Each episode exposes time-stamped sensor streams, logs, operator notes, manuals, topology, constrained actions, and contrasts of no-op, policy, and oracle replays. CausalOpsBench scores timely detection, topology-aware root-cause localization, evidence matching, replay intervention value, confidence anchoring, efficiency, and safety-cap compliance. On 2,500 native episodes, classical baselines establish a no-op-to-oracle sanity range, and seven Ollama-backed local open-weight agents test the public evidence-action interface. The strongest local model, gemma4:26b, achieves a 0.939 native replay composite score, but removing evidence drops it to 0.493. A 2,800-prediction hidden-seed audit keeps gemma4:26b at 0.941 on both topology variants. On 780 public RCAEval RE2 and Lawrence Berkeley National Laboratory fault-detection episodes, threshold and topology heuristics achieve an External Portability Score of 0.789, whereas gemma4:26b and gemma4:e4b score 0.364 and 0.240. Throughout, “causal” denotes the controlled-interventional-replay setting—comparing submitted, no-op, and oracle action sets under the same seeded incident—rather than structural-causal-model identification.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "Benchmark RCA com agentes LLM; microsserviço é um de vários domínios."
+},
+{
+"id": "E0863",
+"title": "AI - Integrated DevSecOps for Scalable, Secure, and Modern Cloud Architectures",
+"year": 2026,
+"venue": "2026 International Conference on Electronics and Renewable Systems (ICEARS)",
+"keywords": "Cloud computing;Costs;Codes;Automation;Pipelines;Software;Zero Trust;Security;Artificial intelligence;Anomaly detection;AI-Integrated DevSecOps;Cloud-Native Security;Policy-as-Code;Secure CI/CD Pipelines;Vulnerability Detection;Machine Learning;Anomaly Detection;Risk-Based Prioritization;Kubernetes Security;Zero Trust Architecture",
+"abstract": "Software delivery pipelines now need to be more secure, scalable, and robust due to the rapid use of cloud-native architectures. Security bottlenecks and lengthy release cycles are caused by traditional DevSecOps frameworks' high false positive rates, vulnerability to slow vulnerability alerts, and lack of automation. In order to solve these problems, this paper offers an AI-Integrated DevSecOps paradigm which integrates automation, intelligence, and continuous compliance into an already-existing CI/CD pipeline. The framework was developed through a design science research approach by combining reference architecture design, policy-as-code enforcement, artificial intelligence (AI) model integration and a controlled experiment. Fine-tuning of large language models for secure code review, risk-based vulnerability prioritisation based on machine learning, and a time-series anomaly detection model to track runtime telemetry were developed. Red team simulations and a production-scale cloud testbed with seeded controlled vulnerabilities were utilized to assess the system. With a mean time to detect of 4.5 minutes, a mean time to remediate of 12 minutes, a false positive rate of 3.2, and an F1-score of 97.5—much better than five state-of-the-art methods—the quantitative results are also encouraging. The findings demonstrate that the AI Integrated DevSecOps can provide software releases that are safe, quick, and dependable, which will aid in bridging the gap between security assurance and delivery agility after the tasks are carried out.",
+"motivo_da_duvida": "CI-1",
+"nota_da_triagem": "LLM ajustado em DevSecOps cloud-native; microsserviços não explícitos; limítrofe."
+},
+{
+"id": "E0881",
+"title": "AutoEDA: Enabling EDA Flow Automation through Microservice-Based LLM Agents",
+"year": 2026,
+"venue": "ACM Transactions on Design Automation of Electronic Systems",
+"keywords": "",
+"abstract": "Electronic Design Automation (EDA) remains heavily reliant on tool command language (Tcl) scripting to drive complex RTL-to-GDSII flows. This scripting-based paradigm is labor-intensive, error-prone, and difficult to scale across large design projects. Recent advances in large language models (LLMs) suggest a new paradigm of natural language–driven automation. However, existing EDA efforts remain limited and face key challenges, including the absence of standardized interaction protocols and dependence on external APIs that introduce privacy risks. We present AutoEDA , a framework that leverages the Model Context Protocol (MCP) to support natural-language construction and execution of evaluated RTL-to-GDSII design flows. AutoEDA combines a locally fine-tuned intent-to-IR client with stage-level MCP tools and deterministic server procedures for validation, template rendering, artifact management, execution, and report collection. We further contribute a benchmark generation pipeline for diverse EDA scenarios and extend CodeBLEU with Tcl-specific enhancements for domain-aware script-fidelity evaluation. Empirical results show that AutoEDA achieves up to 9.9 × higher CodeBLEU than the direct-generation baseline while reducing token usage by approximately 97% compared with in-context learning. Our evaluation focuses on the reliability layer of natural-language EDA automation: generating executable Tcl flows that preserve stage dependencies and produce reports for downstream timing, area, power, and routing analysis. It does not claim closed-loop QoR optimization or industrial sign-off quality.",
+"motivo_da_duvida": "CE-5",
+"nota_da_triagem": "Agentes LLM EDA baseados em microsserviços (título); domínio é EDA"
+},
+{
+"id": "E0883",
+"title": "SupportAI: A Multimodal AI Platform for Clinical Decision Support",
+"year": 2026,
+"venue": "",
+"keywords": "",
+"abstract": "Healthcare digitalization demands platforms capable of integrating heterogeneous biomedical data and delivering AI-powered clinical decision support at scale [1, 2]. The SupportAI project, funded by the Italian National Recovery and Resilience Plan (PNRR) through the Tech4You program (grant ECS 00000009, Spoke 6, Line B, Project 2.1), addresses this challenge through a comprehensive modular platform that unifies real-time clinical data integration, advanced 3D imaging, generative AI assistance, and collaborative tools within a standards-compliant architecture. The platform’s core architectural innovation is the embedding of Retrieval-Augmented Generation (RAG) directly within live HL7 FHIR R4 and DICOM infrastructure. Unlike offline RAG systems that operate on pre-exported or periodically updated datasets, SupportAI queries the Microsoft FHIR Server and Orthanc PACS at inference time, ensuring AI-generated responses always reflect the patient’s current multimodal record with full traceability to FHIR resource IDs and DICOM study UIDs. Additional contributions include Fourier frequency-domain imaging for anomaly detection beyond the spatial domain, an AI-assisted 3D bioprinting pipeline converting DICOM studies into patient-specific STL anatomical models, and a Jitsi-based telecollaboration infrastructure for multidisciplinary remote consultation. The platform comprises seven interconnected microservices: a Multimodal Data Source Module with automated ETL pipelines and GDPR pseudonymization; a FHIR Server organizing clinical information via RESTful APIs; an Orthanc PACS for DICOMweb-compatible image access; an Advanced 3D Imaging Module with GPU-accelerated Cornerstone3D rendering; a 3D Bioprinting Module supporting AI-assisted MONAI segmentation and manual VTK workflows for STL generation; an AI Module implementing LangChain-orchestrated generative assistance grounded in live clinical records; and a Collaboration Module providing Jitsi-based video consultation in virtual 3D laboratory environments. Security is enforced through TLS 1.3, OAuth 2.0/OpenID Connect, and role-based access control. Technical validation at Technology Readiness Level 6 was conducted using Apache JMeter with 10 concurrent virtual users. Results demonstrate platform robustness across all modules. 3D imaging visualization, AI segmentation, and FHIR patient reads achieved sub-15 ms mean response times; the 3D bioprinting pipeline completed end-to-end within minutes even for complex studies; and the generative chat pipeline averaged 23,629 ms, consistent with GPT-4-class deployments under equivalent context complexity. All eight tested configurations achieved a 0.00% error rate under concurrent load. Static code analysis (SonarQube) on the full 1,214k-line codebase achieved Quality Gate: Passed with zero open security issues. Functional correctness was confirmed through complete User Acceptance Testing across all modules and four representative clinical scenarios: 3D imaging and bioprinting, generative AI clinical assistance, AI-assisted image segmentation, and telecollaboration. Physician evaluators reported substantially increased trust in AI outputs due to transparent source attribution, and post-segmentation manual correction requirements were markedly reduced compared to purely manual workflows. These results confirm the technical feasibility of unified multimodal biomedical data integration within a standards-compliant clinical AI platform and establish SupportAI as a solid foundation for AI-powered decision support targeting personalized, accessible healthcare.",
+"motivo_da_duvida": "CE-5",
+"nota_da_triagem": "Plataforma modular com RAG sobre FHIR; resumo truncado, microsserviços incerto"
+}
+]

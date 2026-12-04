@@ -1,0 +1,202 @@
+[
+  {
+    "id": "E0545",
+    "modelos": [
+      {"nome": "GLM-4-Flash", "tamanho_ou_versao": "Flash (único backbone de todos os papéis e do baseline; temperatura 0,7 na geração e 0,3 na avaliação)", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Python (random, seed 42)", "base de conhecimento de domínio (mapeamento de terminologia 100+ pares, few-shot, taxonomia de subsistemas)", "verificador por expressões regulares (camelCase/PascalCase)", "repositório de 1086 especificações de API de aviação", "laço de refinamento iterativo (Tmax = 2)"],
+    "avaliacao": "Piloto com 10 casos sorteados de um repositório real de 1086 especificações de API de microsserviços de aviação (52 subsistemas); baseline = LLM único com o mesmo contexto de domínio; ablação em subconjunto de 8 casos. Métricas: validade estrutural, conformidade de nomes, completude de tipos, precisão/revocação/F1 de métodos e campos, tempo médio. Resultados (p.5): conformidade de nomes 0,987 vs 0,637; validade estrutural 100% vs 90%; F1 de métodos 0,078 vs 0,900 (o framework perde em cobertura); tempo médio 100,7 s vs 69,1 s.",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O framework sobre-abstrai: colapsa muitas operações detalhadas em poucos métodos genéricos, perdendo a maioria das operações exigidas (F1 de métodos 0,078 contra 0,900 do baseline).", "pagina": 5, "ancora": "(ii) The expert framework over-abstracts: independently of"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O verificador baseado em LLM não é sensível o bastante à cobertura de métodos para orientar o refinamento, de modo que o laço quase não corrige a perda de operações.", "pagina": 6, "ancora": "structural and naming criteria, and the checker is not sensitive"},
+      {"categoria": "outro", "descricao": "Ameaça à validade: requisitos reconstruídos a partir da especificação-alvo vazam os nomes dos métodos e inflam a cobertura aparente de sistemas que apenas copiam nomes.", "pagina": 6, "ancora": "leak target method names and inflate the apparent coverage"},
+      {"categoria": "outro", "descricao": "Todos os papéis e o baseline usam um único modelo de base (GLM-4-Flash); a sobre-abstração pode refletir o viés de sumarização desse modelo, e não só a estrutura do pipeline.", "pagina": 6, "ancora": "a single backbone (GLM-4-Flash). Accordingly, future work"},
+      {"categoria": "outro", "descricao": "Avaliação é apenas um piloto com 10 casos, sensível a poucas especificações grandes; os autores não fazem alegações de significância estatística.", "pagina": 6, "ancora": "The evaluation is a pilot on 10 cases, so its mean"},
+      {"categoria": "desempenho_latencia", "descricao": "Requisições ao endpoint do modelo falharam de forma intermitente (timeouts e HTTP 500) nas especificações maiores; dois casos foram excluídos da ablação.", "pagina": 5, "ancora": "error messages. The first is a client-side read timeout,"},
+      {"categoria": "custo_recursos", "descricao": "Decompor em mais papéis multiplicaria chamadas ao LLM e mensagens entre agentes, com custo crescendo aproximadamente de forma linear com o número de papéis.", "pagina": 2, "ancora": "(cost scales roughly linearly with"}
+    ],
+    "trabalhos_futuros": ["Verificador de conformidade sensível à cobertura, que penalize operações ausentes", "Avaliação em maior escala, com teste de significância e requisitos reais em texto livre com mascaramento de nomes", "Integração humano-no-laço com engenheiros do domínio de aviação"],
+    "correcao_da_classificacao": "Modelo: o texto informa GLM-4-Flash como único modelo (p.4), acessado por endpoint de API (p.5); o resumo classificou como nao_informado."
+  },
+  {
+    "id": "E0548",
+    "modelos": [
+      {"nome": "Nenhum LLM real invocado (respostas dos agentes simuladas por modelo estocástico de latência log-normal, média 1,2 s, desvio 0,4 s)", "tamanho_ou_versao": "", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Apache Kafka 3.6", "MongoDB", "Cassandra (vetores)", "Spring Boot 3.2", "Docker", "AWS (ECS)", "OpenTelemetry", "JUnit e Mockito"],
+    "avaliacao": "Quatro padrões arquiteturais (mais composição híbrida P1+P4) avaliados em carga sintética de 500 tarefas por nível de complexidade, em máquina de desenvolvimento local, média de 5 execuções; métricas: vazão, tolerância a falhas (20% de agentes com falha injetada), latência P95 e escore de observabilidade. Resultados (p.5): Stateless+Memory Offload com 11,7 tps e P95 de 3,8 s; Híbrido com 9,1 tps, 90,2% de tolerância a falhas e P95 de 4,3 s; Hierarchical com 71,2% de tolerância a falhas.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Todos os experimentos rodaram em uma estação de trabalho pessoal com cargas sintéticas, e não em infraestrutura de nuvem distribuída nem em traços reais de produção.", "pagina": 5, "ancora": "development workstation using synthetically generated workloads,"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A avaliação cobre só o substrato de orquestração e comunicação; modos de falha próprios de LLM (alucinação, estouro de contexto, saídas não determinísticas) não foram medidos.", "pagina": 5, "ancora": "communication substrate but does not capture LLM-specific failure"},
+      {"categoria": "desempenho_latencia", "descricao": "O padrão de execução sem estado com memória externa é o mais sensível a picos de latência de recuperação; a recuperação de memória vira o principal gargalo de desempenho.", "pagina": 5, "ancora": "is most sensitive to retrieval latency spikes."},
+      {"categoria": "desempenho_latencia", "descricao": "Comportamentos de cauda em ambientes de concorrência extrema (mais de 10.000 agentes simultâneos) podem não ser capturados pelo benchmark sintético.", "pagina": 5, "ancora": "this approach is that tail behaviors unique to extreme-concurrency"},
+      {"categoria": "outro", "descricao": "A pilha de teste reflete convenções corporativas (Java/Spring Boot, Kafka, MongoDB); a validação em outras pilhas fica para trabalhos futuros e exige confirmação empírica.", "pagina": 5, "ancora": "enterprise tooling conventions. Cross-stack validation against"}
+    ],
+    "trabalhos_futuros": ["Validação em infraestrutura de nuvem em escala, substituindo a latência simulada por inferência real de LLM aberto", "Validação cruzada em outras pilhas (Python/FastAPI, Redis/Celery, LangGraph em Kubernetes)", "Estender a taxonomia com padrões de segurança e confiança e com uma álgebra formal de composição de padrões"],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0554",
+    "modelos": [
+      {"nome": "LLM não identificado (agente seleciona chamadas de ferramenta tipadas e redige hipóteses; protótipo avaliado descrito como determinístico)", "tamanho_ou_versao": "", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Métricas, logs e traces (Prometheus e Jaeger citados como exemplos de esquema)", "Grafo de topologia/dependências", "Registros de evidência estruturados (ledger)", "Consulta a mudanças (deploys, configs, feature flags)", "Busca em runbooks", "Agente crítico determinístico (checagens temporal, topológica e de cobertura)"],
+    "avaliacao": "Protótipo determinístico mediado por ferramentas (p.4) avaliado nos benchmarks públicos de RCA RCAEval e ICASSP 2022 AIOps Challenge, contra baselines determinísticos (só métrica, topologia+métrica, traço+log) e ablações. Resultados (p.5): top-1 0,852, top-3 0,913 e MRR 0,884 (vs 0,247 / 0,521 / 0,391 só métrica); sem o crítico o top-1 cai a 0,642; custo de 13,4 chamadas e 8,7 registros por incidente. A fidelidade da explicação não foi validada por humanos (p.4).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Um assistente de RCA ingênuo baseado em LLM é perigoso em produção: pode inventar evidências, confiar demais em uma única mensagem de log e esconder incerteza em prosa fluente.", "pagina": 1, "ancora": "it may invent evidence, over-trust a single log message, or"},
+      {"categoria": "privacidade_seguranca", "descricao": "Logs podem conter identificadores de clientes, tokens ou cargas proprietárias, então a camada de ferramentas deve ocultar segredos antes de passar resumos ao LLM.", "pagina": 4, "ancora": "may contain customer identifiers, tokens, or proprietary pay-"},
+      {"categoria": "privacidade_seguranca", "descricao": "Ações destrutivas (rollback, redirecionamento de tráfego, limpeza de cache) devem ficar fora do conjunto de ações autônomas, preservando o controle humano sobre operações arriscadas.", "pagina": 4, "ancora": "or cache flushing, must remain outside the autonomous action"},
+      {"categoria": "outro", "descricao": "A fidelidade da explicação é tratada como propriedade de auditabilidade por citação, e não como métrica de julgamento humano plenamente validada.", "pagina": 4, "ancora": "fully validated human-judgment metric. A report is faithful"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A maioria dos erros restantes ocorre quando o serviço causador não mostra sinal local e só há sintomas a jusante, levando a ranquear primeiro um serviço propagado.", "pagina": 5, "ancora": "root causes from propagated symptoms. Most remaining errors"},
+      {"categoria": "custo_recursos", "descricao": "Em relação a baselines de sinal único, o framework acarreta custo adicional de coleta de evidências (mais chamadas de ferramenta e registros por incidente).", "pagina": 5, "ancora": "incurs additional evidence-collection cost, but the richer evi-"}
+    ],
+    "trabalhos_futuros": ["Validar o fluxo de trabalho em benchmarks instrumentados", "Validar com incidentes históricos"],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0624",
+    "modelos": [
+      {"nome": "LLM não identificado (citados apenas 'modelos de linguagem que usam ferramentas' e um modelo de embeddings genérico para busca de políticas)", "tamanho_ou_versao": "", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Python 3.11", "pandas/NumPy", "scikit-learn", "FastAPI ou gRPC", "Docker e Kubernetes", "Apache Kafka", "PostgreSQL ou armazenamento de objetos", "OpenTelemetry e banco vetorial (configuração representativa)"],
+    "avaliacao": "Simulação de reposição loja-item sobre o conjunto público M5 (vendas diárias, calendário, preços), comparando regra de ponto de pedido, previsão apenas e ReplenishGPT. Resultados (Tabela 2, p.5): disponibilidade em prateleira 96,0% vs 92,4% (regra); ruptura 4,5% vs 7,8%; latência média de decisão 24 min vs 180 min (regra) e 95 min (previsão); aceitação de recomendações 88% vs 71%. Os autores descrevem os valores como direção de benefício projetada.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A avaliação atual é baseada em simulação, sem validação industrial real; ampliação para escala empresarial fica como trabalho futuro.", "pagina": 6, "ancora": "simulation-based, but future work will focus on enterprise-"},
+      {"categoria": "outro", "descricao": "Os valores da avaliação indicam a direção projetada do benefício do framework, e não medições em operação real.", "pagina": 5, "ancora": "projected benefit direction. Table 2 shows that"}
+    ],
+    "trabalhos_futuros": ["Implantação em escala empresarial e validação industrial real no varejo", "Negociação adaptativa por aprendizado por reforço e raciocínio causal de demanda", "Otimização multiobjetivo e integração com precificação e transporte"],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0628",
+    "modelos": [
+      {"nome": "LLM guiado por prompt na camada de arquitetura do AAPD (modelo não nomeado)", "tamanho_ou_versao": "", "acesso": "nao_informado"},
+      {"nome": "Claude 3 Sonnet", "tamanho_ou_versao": "v1 (baseline 'LLM Only' e avaliador independente)", "acesso": "api_proprietaria"},
+      {"nome": "Claude 3 Haiku", "tamanho_ou_versao": "v1 (avaliador independente)", "acesso": "api_proprietaria"},
+      {"nome": "Amazon Nova Pro", "tamanho_ou_versao": "v1 (avaliador independente)", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Jira", "Pipelines DevSecOps (build, teste, varredura de segurança, deploy)", "BlackDuck Scan", "Docker Compose", "Helm charts", "Manifestos Kubernetes", "YAML de pipeline", "Meta-modelo unificado de artefatos com registros de rastreio"],
+    "avaliacao": "Estudo de caso de e-wallet com 7 microsserviços, 6 cenários de mudança e 10 rodadas, contra baselines 'Dev + Jira' (reconstrução manual) e 'LLM Only' (Claude 3 Sonnet sem contexto); referência montada por 3 LLMs com 900 saídas revisadas por especialistas (p.4). Resultados (p.5-6): acurácia de referência entre camadas média de 82,9% (h), 92,7% (f), 53,8% (g) e 72,0% (m) para o AAPD, contra 64,6/69,1/41,7/0 (Dev+Jira) e 50,3/17,4/21,7/0 (LLM Only); recomendação de colaboração humano-IA correta em 90,0% (vs 30,0% e 0%); conclusão de rastro de 87,5%, efetividade de laço de feedback de 100% e redução média de escopo de remediação de 59,4%.",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O baseline apenas com LLM propaga com frequência referências entre camadas incorretas ou inexistentes e não acessa resultados de pipeline, produzindo acurácia muito inferior.", "pagina": 5, "ancora": "records, whereas LLM Only frequently propagates incorrect"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Uma tarefa de biblioteca compartilhada foi atribuída incorretamente ao modo Code-automated em vez de exigir verificação humana (90% de acerto na recomendação de colaboração).", "pagina": 5, "ancora": "shared-library task is incorrectly assigned to Code-automated."},
+      {"categoria": "outro", "descricao": "Métricas de conclusão de rastro e efetividade do laço de feedback não puderam ser avaliadas no Sprint 6, pois seus pipelines ainda não haviam sido executados.", "pagina": 6, "ancora": "Sprint 6 TCR and FLE are not evaluated because its pipelines had"},
+      {"categoria": "desempenho_latencia", "descricao": "Escalabilidade do framework ainda não foi medida: custo de geração de referências e latência de validação em grafos de dependência de serviços maiores ficam para o futuro.", "pagina": 6, "ancora": "Future work will assess scalability by measuring reference-"},
+      {"categoria": "outro", "descricao": "Validade externa limitada a um estudo de caso; falta validar em ambientes industriais com pilhas tecnológicas heterogêneas, várias equipes e ciclos de vida mais longos.", "pagina": 6, "ancora": "in industrial settings with heterogeneous technology stacks,"}
+    ],
+    "trabalhos_futuros": ["Medir custo de geração de referências e latência de validação em grafos de serviços maiores", "Estender a avaliação de confiança de proveniência com feedback de execução do pipeline", "Validar o AAPD em ambientes industriais com pilhas heterogêneas"],
+    "correcao_da_classificacao": "Modelo e abordagem: o texto identifica Claude 3 Sonnet/Haiku e Amazon Nova Pro v1 (p.4, acesso por API) e uso de LLM guiado por prompt para estruturar a camada de arquitetura (p.2); o resumo classificou modelo e abordagem como nao_informado."
+  },
+  {
+    "id": "E0648",
+    "modelos": [
+      {"nome": "Llama 3.2 (via Ollama)", "tamanho_ou_versao": "3B, Ollama v0.1.24, janela de 8.192 tokens", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Kubernetes v1.32.0 (cluster kind de nó único)", "Ollama", "Model Context Protocol (MCP) com 5 ferramentas via kubectl", "kubectl dry-run", "Benchmarks CIS Kubernetes e NIST", "NGINX (cenário simples)", "Python (broker MCP assíncrono)", "RBAC e políticas de rede"],
+    "avaliacao": "Cinco cenários (web simples, microsserviços, multiambiente, focado em segurança, casos extremos) em cluster kind local; métricas: tempo de geração, tokens, tempo de implantação, desempenho do validador e aprovação. Resultados (p.4-5): tempo médio de geração 9,75 s (DP 2,77 s), 3.394 tokens no total (679 por cenário), implantação de 0,67 s em média, 10 recursos prontos, 10 avisos de validação e 0 erros; execução MCP total de 0,741 s com 100% de sucesso; escore médio de segurança 55/100. Tabela comparativa com manual/Helm/LLM básico sem dados medidos para esses.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Escala de teste limitada: apenas um cluster kind de nó único e cinco cenários.", "pagina": 5, "ancora": "1. Limited Test Scale: Testing with single-node kind cluster"},
+      {"categoria": "outro", "descricao": "Somente um modelo foi testado, o Llama 3.2 de 3B parâmetros; GPT-4 e Claude são suportados pela arquitetura mas não foram testados.", "pagina": 5, "ancora": "2. Single LLM Model: Only tested with Llama 3.2 (3B"},
+      {"categoria": "privacidade_seguranca", "descricao": "A avaliação de segurança implementada é básica, com escore médio de apenas 55/100 nas configurações geradas.", "pagina": 5, "ancora": "3. Basic Security Scoring: Current implementation pro-"},
+      {"categoria": "outro", "descricao": "As ferramentas MCP são funcionais mas imaturas e precisam de consultas mais sofisticadas.", "pagina": 5, "ancora": "4. MCP Tool Maturity: While functional, MCP tools could"},
+      {"categoria": "outro", "descricao": "O resumo admite que a implementação atual usa respostas MCP simuladas, em tensão com a alegação de integração real com kubectl no corpo do texto.", "pagina": 1, "ancora": "our current implementation uses simulated MCP responses."},
+      {"categoria": "privacidade_seguranca", "descricao": "Identificam quatro categorias de ameaça específicas de IA (injeção de prompt, envenenamento de configuração, escalonamento de privilégio, cadeia de suprimentos) que exigem mitigação.", "pagina": 4, "ancora": "we identified four threat categories"}
+    ],
+    "trabalhos_futuros": ["Ferramentas MCP com métricas em tempo real e integração RBAC organizacional", "Ampliar cenários para StatefulSets, federação multi-cluster e service mesh", "Otimizar desempenho com cache e execução MCP paralela e adicionar recursos corporativos (SAML/OIDC, auditoria, multi-tenant)"],
+    "correcao_da_classificacao": "Abordagem: o texto descreve geração com LLM local mais uso de ferramentas via MCP (p.4) e validação hierárquica em quatro níveis (p.3), e não 'nao_informado'; há inconsistência interna: resumo diz MCP simulado (p.1), corpo diz integração real com kubectl (p.4)."
+  },
+  {
+    "id": "E0675",
+    "modelos": [
+      {"nome": "Modelo GPT de 8B ajustado (fine-tuned), consultado como modelo de linguagem on-premises", "tamanho_ou_versao": "8B", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes 1.24.x (3 mestres, 5 workers)", "Prometheus (coleta a cada 15 s)", "Jaeger", "Fluentd e Elasticsearch", "Grafana", "Embeddings de 128 dimensões com busca por similaridade de cosseno", "Detecção de anomalias gaussiana multivariada/isolation forest", "Integração com GitHub issues e Slack"],
+    "avaliacao": "Testbed Kubernetes real (~150 serviços, ~1000 pods; aplicação de microsserviços Hipster Shop modificada), cargas sintéticas e reproduzidas por 24 h, injeção de ~1 falha/hora, 100 cenários de falha rotulados por post-mortems; baselines: limiares estáticos e RCA de ML sem feedback. Resultados (Tabela II, p.4): acurácia 78,0% / 90,0% / 96,0% (estático / sem feedback / AstraRCA-FB); F1 73,5 / 87,5 / 96,0; MTTR 95 / 60 / 45 min; escalar de 5 para 20 nós aumentou o atraso em apenas 10% (p.5).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O desempenho depende da qualidade do feedback dos engenheiros; entradas escassas ou inconsistentes podem tornar as atualizações por reforço ruidosas.", "pagina": 5, "ancora": "depends on feedback quality: if engineer inputs are sparse or"},
+      {"categoria": "custo_recursos", "descricao": "O raciocínio do LLM impõe sobrecarga computacional e exige infraestrutura especializada (GPU ou hospedagem local do modelo de 8B).", "pagina": 5, "ancora": "overhead and requires specialized infrastructure (GPU or on-"},
+      {"categoria": "desempenho_latencia", "descricao": "Em cenários com requisitos de latência extremamente baixos, o custo do raciocínio do LLM pode ser proibitivo.", "pagina": 5, "ancora": "low-latency requirements, these costs could be prohibitive."},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O sistema trata todo feedback como igualmente confiável, sem ponderar por confiança do engenheiro ou gravidade do incidente.", "pagina": 5, "ancora": "equally reliable; future work should weigh feedback based on"},
+      {"categoria": "outro", "descricao": "A abordagem é menos adequada a ambientes totalmente não supervisionados ou sem humano no laço, onde não há feedback.", "pagina": 5, "ancora": "less suited to entirely unsupervised settings or systems without"}
+    ],
+    "trabalhos_futuros": ["Aprendizado autossupervisionado", "Generalização dos modelos de RCA entre clusters", "Integração mais estreita com ferramentas de remediação automática"],
+    "correcao_da_classificacao": "Avaliação: o resumo foi classificado como sem_avaliacao, mas o texto traz avaliação experimental completa (p.4: 100 cenários de falha, acurácia 78/90/96%, MTTR 95/60/45 min). Modelo: citado como GPT de 8B ajustado, on-premises (p.4)."
+  },
+  {
+    "id": "E0709",
+    "modelos": [
+      {"nome": "Claude 3.7 Sonnet (via Amazon Bedrock)", "tamanho_ou_versao": "3.7 Sonnet", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Amazon EKS", "Amazon Bedrock", "Prometheus e PromQL (coleta a cada 30 s)", "API do Kubernetes", "K6 (teste de carga)", "Aplicação de exemplo em Go com MySQL", "Horizontal Pod Autoscaler (HPA, como referência)", "Serviço autoscaler com ServiceAccount"],
+    "avaliacao": "Um único teste de carga com K6 (50 a 150 usuários virtuais em estágios de 3 min) sobre uma aplicação REST de exemplo em Go no EKS; CPU e memória históricas em CSV enviadas ao Claude 3.7 com prompt otimizado para prever o número de pods nos próximos 5 minutos. Resultado (Tabela IV, p.4): réplicas subiram de 2 para 5 quando a CPU aumentou e voltaram a 3 quando a carga caiu; o texto não traz métricas numéricas comparativas com o HPA, apesar de o resumo afirmar comparação.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "O modelo de predição considera apenas CPU e memória, sem latência, taxa de requisições ou E/S de disco, que também afetam o desempenho da aplicação.", "pagina": 5, "ancora": "considered. Current prediction models only consider CPU"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "As previsões dependem fortemente da qualidade e completude dos dados históricos disponíveis.", "pagina": 5, "ancora": "are highly dependent on the quality and completeness of the"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Os prompts precisam ser cuidadosamente projetados para que o modelo não produza saídas ambíguas ou inconsistentes.", "pagina": 5, "ancora": "carefully designed so that the model does not produce"},
+      {"categoria": "outro", "descricao": "Faltam testes adicionais e comparação com outros modelos generativos para avaliar estabilidade e acurácia das previsões em condições variadas.", "pagina": 5, "ancora": "and comparison with other generative models are needed to"}
+    ],
+    "trabalhos_futuros": ["Incluir latência, taxa de requisições e E/S como parâmetros preditivos", "Comparar outros modelos do Bedrock, como DeepSeek R1", "Aplicar a abordagem a outros deployments com cargas distintas para testar generalização"],
+    "correcao_da_classificacao": "ESCOPO: usa LLM (Claude 3.7 Sonnet), mas trata o autoescalonamento de pods de uma única aplicação de exemplo no EKS (p.4: 'are endpoints from a sample Go application deployment,'); 'microservice' aparece só em trabalhos relacionados (p.2) e referências, sem tratar arquitetura de microsserviços ou de serviços."
+  },
+  {
+    "id": "E0744",
+    "modelos": [
+      {"nome": "DeepSeek-Coder-7B-Instruct (ajustado com QLoRA)", "tamanho_ou_versao": "v1.5, 7B (6,92B parâmetros, 15,7M treináveis)", "acesso": "aberto_local"},
+      {"nome": "Code LLaMA / Meta-Llama3 (ajustado com QLoRA)", "tamanho_ou_versao": "7B-8B Instruct (6,75B parâmetros)", "acesso": "aberto_local"},
+      {"nome": "Mistral-7B-Instruct (ajustado com QLoRA)", "tamanho_ou_versao": "v0.2, 7,26B parâmetros", "acesso": "aberto_local"},
+      {"nome": "GPT-4 (Intent Parser)", "tamanho_ou_versao": "GPT-4", "acesso": "api_proprietaria"},
+      {"nome": "GPT-4o (baseline de comparação; na tabela aparece como OpenAI-gpt-4)", "tamanho_ou_versao": "GPT-4o", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Kubernetes v1.29 e containerd v1.7", "KubeArmor", "Tetragon", "Cilium", "Falco (coletor de logs em DaemonSet)", "Hugging Face Transformers com QLoRA", "Validador de CRD (JSON Schema) e validador de recursos", "Online Boutique (10+ microsserviços)"],
+    "avaliacao": "Geração de políticas de segurança em tempo de execução para KubeArmor, Tetragon e Cilium; ajuste fino de três modelos de 7B (GPU RTX 4090) com políticas coletadas do GitHub e docs, testadas na aplicação Online Boutique. Métricas: BLEU, ROUGE, METEOR, taxa de compilação e cobertura. Resultados (p.79): modelos base com compilação abaixo de 10% e cobertura abaixo de 40%; após ajuste fino, DeepSeek-Coder-7B atinge BLEU 0,93, ROUGE-L 0,96, compilação de 75% e cobertura de 93%, superando o GPT-4o.",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Sem adaptação, LLMs costumam gerar políticas de segurança sintaticamente válidas porém semanticamente inconsistentes, em que esquemas rígidos e relações entre campos precisam ser preservados.", "pagina": 4, "ancora": "tactically valid but semantically inconsistent security policies,"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Quando os prompts são subespecificados ou ambíguos, as políticas geradas podem representar mal requisitos essenciais de segurança, bloqueando cargas legítimas ou deixando de impedir comportamento adversário.", "pagina": 22, "ancora": "When prompts are underspecified or am-"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Automação baseada apenas em LLM é insuficiente para aplicação segura em tempo de execução sem fundamentação adicional no contexto de execução.", "pagina": 22, "ancora": "alone is insufficient for safe runtime enforcement without"},
+      {"categoria": "privacidade_seguranca", "descricao": "Logs sem rótulos de verdade fazem as ferramentas tratar todo comportamento observado como legítimo, o que mina a confiabilidade e arrisca codificar práticas inseguras nas políticas.", "pagina": 22, "ancora": "reliability and introduces risks of codifying insecure practices"},
+      {"categoria": "outro", "descricao": "Abordagens baseadas em logs ficam presas aos formatos de cada motor, dificultando políticas consistentes entre motores (KubeArmor, Tetragon, Cilium).", "pagina": 22, "ancora": "cross-engine policies difficult to achieve. They also assume"}
+    ],
+    "trabalhos_futuros": ["Estender o framework a outros backends de segurança", "Adaptação dinâmica de políticas com base em feedback em tempo real"],
+    "correcao_da_classificacao": "Modelo e abordagem: o texto mostra ajuste fino com QLoRA de DeepSeek-Coder-7B, CodeLlama e Mistral-7B (modelos abertos) mais GPT-4/GPT-4o via API (p.78-79), com prompts enriquecidos por logs e laço de validação; o resumo classificou modelo e abordagem como nao_informado."
+  },
+  {
+    "id": "E0748",
+    "modelos": [
+      {"nome": "Meta-Llama-3-Instruct (ajustado com LoRA)", "tamanho_ou_versao": "8B (8,03B parâmetros)", "acesso": "aberto_local"},
+      {"nome": "DeepSeek-Coder-Instruct (ajustado com LoRA)", "tamanho_ou_versao": "7B v1.5 (6,91B parâmetros)", "acesso": "aberto_local"},
+      {"nome": "Mistral-Instruct (ajustado com LoRA)", "tamanho_ou_versao": "7B v0.2 (7,24B parâmetros)", "acesso": "aberto_local"},
+      {"nome": "CodeGemma-it (ajustado com LoRA)", "tamanho_ou_versao": "7B (8,54B parâmetros)", "acesso": "aberto_local"},
+      {"nome": "CodeLlama-Instruct (ajustado com LoRA)", "tamanho_ou_versao": "7B", "acesso": "aberto_local"},
+      {"nome": "BERT-base e RoBERTa (classificador NER de entidades)", "tamanho_ou_versao": "base", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Kubernetes", "Cilium e Calico (CNIs)", "LoRA com otimização bayesiana de hiperparâmetros", "NER de domínio (13 tipos de entidade)", "Validação multiestágio (CRD, existência de recursos, propriedades)", "containerd", "Martian Bank, Bookinfo e demos de e-commerce", "GPU NVIDIA H100 80 GB"],
+    "avaliacao": "Dois componentes avaliados em servidor com H100 e cluster Kubernetes com CNIs Kubernetes, Cilium e Calico, usando microsserviços de demonstração: classificador de entidades de intenção (20% do conjunto como teste) e LLMs ajustados contra seus modelos base. Resultados (p.8): BERT com F1 de 97,3% e RoBERTa semelhante; DeepSeek-Coder-7B passa de BLEU 0,52 para 0,76 (cerca de +46%) e ROUGE-1 de 0,71 para 0,87; melhora média de cerca de 70% em BLEU, 25% em ROUGE-1 e 15% em chrF++. O resumo reporta +360% de BLEU e +233% de ROUGE-2 no melhor caso. Não há seção de limitações ou ameaças à validade.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Sistemas atuais de geração de políticas não captam o contexto dinâmico de ambientes de microsserviços: abordagens por logs e por análise estática não refletem relações em constante mudança entre serviços.", "pagina": 3, "ancora": "This approach struggles to continuously reflect the real-time"},
+      {"categoria": "outro", "descricao": "Gerar políticas consistentes com CNIs heterogêneos é difícil porque os sistemas automáticos costumam ser acoplados a um CNI específico, exigindo intervenção do administrador.", "pagina": 3, "ancora": "generation systems are often closely integrated with a specific"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A maioria dos sistemas de geração de políticas cria políticas sem verificar sua correção, e dependências complexas entre serviços favorecem erros de configuração.", "pagina": 3, "ancora": "focus on creating policies without verifying their correctness."},
+      {"categoria": "privacidade_seguranca", "descricao": "Pequenos erros, como erros de digitação ou configurações ausentes, podem comprometer a segurança de todo o sistema em políticas de rede.", "pagina": 1, "ancora": "settings, can compromise the security of the entire system."},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Cerca de 3% das entidades do classificador seguem erradas, tipicamente entidades ambíguas (nomes de serviço confundidos com nomes de pod) e formatos não padrão.", "pagina": 8, "ancora": "cases typically involve ambiguous entities (e.g., service names"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Em YAML, até pequenos erros de sintaxe invalidam toda a configuração, de modo que a geração exige estrutura correta e alinhamento preciso com as regras pretendidas.", "pagina": 8, "ancora": "minor syntactic errors in network policies expressed in YAML"}
+    ],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": "Modelo: o resumo classificou modelo_categoria como nao_informado, mas o texto mostra cinco LLMs abertos de 7-8B ajustados com LoRA (p.5) e classificadores BERT/RoBERTa; o texto não declara trabalhos futuros."
+  },
+  {
+    "id": "E0793",
+    "modelos": [
+      {"nome": "Qwen2.5-Coder", "tamanho_ou_versao": "32B, quantizado em 4 bits (GPTQ), em duas GPUs NVIDIA A100 80 GB", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Neo4j (grafo de dependências)", "FAISS (memória de falhas)", "LitmusChaos", "javalang (AST de Java)", "Docker 24", "Kubernetes 1.29", "OpenTelemetry", "JaCoCo e GitHub API"],
+    "avaliacao": "Benchmark de e-commerce com 14 microsserviços Java (347 testes unitários e 128 de integração) e 60 pull requests em 45 dias, comparando execução total, TIA por cobertura (JaCoCo), caos aleatório e Synapse CI. Resultados (p.1 e p.5): redução de 41,9% nos testes executados, de 50,0% no tempo de pipeline e 97,4% de detecção de falhas; experimentos de caos com contexto acharam 14 vulnerabilidades contra 9 (+55,6%) e o tempo até a primeira detecção caiu de 41,3 para 28,9 min (30,0%).",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Limiares calibrados em pequeno conjunto reservado da mesma aplicação do benchmark podem introduzir viés otimista; é preciso calibrar em sistemas independentes.", "pagina": 5, "ancora": "were calibrated on a small hold-out set drawn from the same"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O ganho com memória de falhas não garante proteção contra bugs lógicos novos; vale só onde o sistema já observou evidência de resiliência.", "pagina": 5, "ancora": "result should not be interpreted as a guarantee against novel"},
+      {"categoria": "outro", "descricao": "Falhas fora do catálogo do LitmusChaos, como corrupção de dados, erros lógicos e má especificação semântica, ficam fora do escopo de detecção, tornando o resultado um limite inferior.", "pagina": 5, "ancora": "bugs, logic errors, or semantic mis-specification—remain out-"},
+      {"categoria": "outro", "descricao": "Validade externa limitada: benchmark só em Java e com 14 serviços, que pode não representar topologias, densidades de chamadas e disciplinas de teste diferentes.", "pagina": 5, "ancora": "The evaluation uses a Java-only benchmark"},
+      {"categoria": "privacidade_seguranca", "descricao": "Para adoção em produção, as decisões dos agentes exigiriam registro de auditoria mais forte, controle de acesso por papéis e mecanismos de reprodutibilidade para atender requisitos de conformidade.", "pagina": 5, "ancora": "require stronger audit logging, role-based access control, and"}
+    ],
+    "trabalhos_futuros": ["Estender o analisador a microsserviços poliglotas (Python, Go, TypeScript)", "Avaliar em grafos de serviços de código aberto maiores para medir escalabilidade", "Verificação formal de políticas para restrições de raio de impacto do agente de caos"],
+    "correcao_da_classificacao": ""
+  }
+]

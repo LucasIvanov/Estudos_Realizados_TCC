@@ -1,0 +1,268 @@
+{
+ "_nota": "Ajustes aplicados por Busca/scripts/consolidar_texto_completo.py depois da leitura dos textos completos (decisao do autor em 13/10/2026: aplicar as correcoes de fase e de abordagem). Mudei so o que o texto completo afirma de forma explicita; casos 'discutivel' ficaram como estavam. A definicao de 'multiagente' e 'um ou mais agentes baseados em LLM, com ferramentas ou papeis', entao um agente unico com ferramentas continua como multiagente.",
+ "abordagens": {
+  "E0022": [
+   "prompts"
+  ],
+  "E0031": [
+   "rag",
+   "multiagente",
+   "ajuste_fino"
+  ],
+  "E0050": [
+   "multiagente",
+   "prompts"
+  ],
+  "E0088": [
+   "prompts"
+  ],
+  "E0093": [
+   "multiagente",
+   "prompts"
+  ],
+  "E0112": [
+   "prompts",
+   "rag"
+  ],
+  "E0120": [
+   "ajuste_fino",
+   "rag"
+  ],
+  "E0122": [
+   "ajuste_fino",
+   "multiagente"
+  ],
+  "E0127": [
+   "prompts"
+  ],
+  "E0131": [
+   "rag",
+   "prompts"
+  ],
+  "E0154": [
+   "prompts"
+  ],
+  "E0181": [
+   "prompts",
+   "multiagente"
+  ],
+  "E0186": [
+   "prompts"
+  ],
+  "E0201": [
+   "ajuste_fino",
+   "prompts"
+  ],
+  "E0224": [
+   "multiagente",
+   "rag"
+  ],
+  "E0228": [
+   "prompts",
+   "ajuste_fino"
+  ],
+  "E0233": [
+   "rag",
+   "prompts",
+   "ajuste_fino"
+  ],
+  "E0274": [
+   "ajuste_fino"
+  ],
+  "E0368": [
+   "multiagente"
+  ],
+  "E0399": [
+   "multiagente",
+   "rag"
+  ],
+  "E0414": [
+   "multiagente",
+   "rag"
+  ],
+  "E0438": [
+   "prompts",
+   "rag",
+   "multiagente"
+  ],
+  "E0441": [
+   "prompts"
+  ],
+  "E0450": [
+   "prompts"
+  ],
+  "E0465": [
+   "prompts"
+  ],
+  "E0471": [
+   "rag",
+   "prompts"
+  ],
+  "E0882": [
+   "multiagente"
+  ],
+  "E0148": [
+   "prompts",
+   "rag"
+  ],
+  "E0884": [
+   "prompts",
+   "multiagente"
+  ],
+  "E0123": [
+   "ajuste_fino",
+   "prompts"
+  ],
+  "E0182": [
+   "prompts"
+  ],
+  "E0241": [
+   "ajuste_fino"
+  ],
+  "E0261": [
+   "prompts"
+  ],
+  "E0326": [
+   "prompts"
+  ],
+  "E0418": [
+   "prompts"
+  ],
+  "E0004": [
+   "rag",
+   "multiagente",
+   "ajuste_fino"
+  ],
+  "E0005": [
+   "rag",
+   "ajuste_fino"
+  ],
+  "E0012": [
+   "prompts"
+  ],
+  "E0015": [
+   "rag",
+   "prompts"
+  ],
+  "E0020": [
+   "rag",
+   "ajuste_fino"
+  ],
+  "E0108": [
+   "prompts"
+  ],
+  "E0109": [
+   "prompts"
+  ],
+  "E0130": [
+   "rag"
+  ],
+  "E0138": [
+   "rag"
+  ],
+  "E0142": [
+   "multiagente",
+   "rag"
+  ],
+  "E0178": [
+   "prompts"
+  ],
+  "E0193": [
+   "multiagente",
+   "rag"
+  ],
+  "E0202": [
+   "prompts"
+  ],
+  "E0244": [
+   "multiagente",
+   "rag",
+   "prompts"
+  ],
+  "E0257": [
+   "ajuste_fino"
+  ],
+  "E0264": [
+   "ajuste_fino"
+  ],
+  "E0265": [
+   "rag"
+  ],
+  "E0280": [
+   "prompts"
+  ],
+  "E0374": [
+   "multiagente",
+   "prompts",
+   "rag"
+  ],
+  "E0412": [
+   "rag"
+  ],
+  "E0453": [
+   "multiagente",
+   "rag"
+  ],
+  "E0458": [
+   "rag"
+  ],
+  "E0459": [
+   "prompts",
+   "ajuste_fino"
+  ],
+  "E0468": [
+   "ajuste_fino"
+  ],
+  "E0473": [
+   "multiagente",
+   "rag"
+  ],
+  "E0521": [
+   "prompts",
+   "rag",
+   "ajuste_fino"
+  ],
+  "E0543": [
+   "prompts"
+  ],
+  "E0628": [
+   "prompts"
+  ],
+  "E0744": [
+   "ajuste_fino",
+   "prompts"
+  ]
+ },
+ "fase": {
+  "E0246": "orquestracao_implantacao"
+ },
+ "desafios_paginas_manter": {
+  "E0110": [
+   14,
+   20
+  ]
+ },
+ "tipo_pesquisa": {
+  "E0383": "proposta_de_solucao"
+ },
+ "avaliacao": {
+  "E0383": "sem_avaliacao",
+  "E0091": "estudo_de_caso",
+  "E0139": "prova_de_conceito",
+  "E0312": "sem_avaliacao",
+  "E0371": "estudo_de_caso",
+  "E0377": "estudo_de_caso",
+  "E0385": "experimento_quantitativo",
+  "E0401": "sem_avaliacao",
+  "E0467": "prova_de_conceito",
+  "E0675": "experimento_quantitativo"
+ },
+ "sem_correcao_efetiva": [
+  "E0087",
+  "E0092",
+  "E0105",
+  "E0299",
+  "E0473",
+  "E0144"
+ ]
+}

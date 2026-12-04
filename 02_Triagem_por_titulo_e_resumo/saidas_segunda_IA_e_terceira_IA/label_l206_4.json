@@ -1,0 +1,14 @@
+[
+ {"id":"E0051","d":"E","r":"CE-5","n":"XAI de vídeo com VideoLLaMA; 'cloud-native microservices' é apenas detalhe genérico de implantação."},
+ {"id":"E0072","d":"E","r":"CE-5","n":"App de microsserviços para redes sociais; assistente GPT-3.5 é só um recurso periférico entre vários."},
+ {"id":"E0152","d":"E","r":"CE-3","n":"'systematic mapping study analyzing 22 primary studies': estudo secundário."},
+ {"id":"E0219","d":"E","r":"CE-5","n":"Geração de microsserviços via MDA/Zynerator; LLM só nas palavras-chave, sem componente generativo no resumo."},
+ {"id":"E0255","d":"E","r":"CE-4","n":"Detecção de anomalias em microsserviços com Sentence-BERT como encoder e RGCN/SVDD; sem LLM generativo."},
+ {"id":"E0304","d":"I","r":"CI-1","n":"FuseGuard, 'LLM-enhanced framework' para detecção de anomalias few-shot em microsserviços (TrainTicket, GAIA)."},
+ {"id":"E0370","d":"E","r":"CE-5","n":"CI/CD em Kubernetes para microsserviços; LLM apenas recomendado como módulo adicional futuro."},
+ {"id":"E0439","d":"T","r":"TEXTO-COMPLETO","n":"ATeam com LLMs em manutenção; 'interdependent microservices' só como banco de avaliação, papel arquitetural incerto."},
+ {"id":"E0508","d":"E","r":"CE-5","n":"LLMs validam políticas IaC (Kubernetes, Terraform) em CI/CD; microsserviços não são mencionados."},
+ {"id":"E0550","d":"E","r":"CE-5","n":"LLM4Load prevê carga de nuvem/contêineres via prompting; sem arquitetura de microsserviços explícita."},
+ {"id":"E0634","d":"E","r":"CE-5","n":"LLMs para gestão de recursos e RCA no compute continuum edge-cloud; microsserviços ausentes."},
+ {"id":"E0737","d":"E","r":"CE-5","n":"Agentic AI/LLMs para orquestração de serviços 6G; sem arquitetura de microsserviços explícita."}
+]

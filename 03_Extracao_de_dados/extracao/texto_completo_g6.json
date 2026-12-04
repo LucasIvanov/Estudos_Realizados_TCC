@@ -1,0 +1,272 @@
+[
+  {
+    "id": "E0216",
+    "modelos": [
+      {"nome": "LLM do roteador e da sintese do Master Agent (nao nomeado no texto)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"},
+      {"nome": "DeepSeek-R1-Distill-Llama-8B (modelo de ML executado no cluster monitorado, nao o LLM do agente)", "tamanho_ou_versao": "8B", "acesso": "nao_informado"},
+      {"nome": "GPT-2 (modelo de ML executado no cluster monitorado, nao o LLM do agente)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["LangGraph", "Model Context Protocol (MCP)", "Python", "PageRank (analise causal no backend de RCA)", "RCAgent (inspiracao)", "switches Juniper QFX (topologia leaf-spine)"],
+    "avaliacao": {
+      "dados": "Testbed com 8 servidores (1 GPU NVIDIA RTX 6000 Ada cada) em topologia leaf-spine com switches Juniper QFX; consultas de exemplo em linguagem natural sobre grafos de cluster",
+      "metricas": "Nenhuma metrica quantitativa de desempenho; validacao apenas demonstrativa (respostas de exemplo dos agentes)",
+      "resultados": [
+        {"texto": "Exemplo de resposta de saude: 26/30 nos saudaveis (86,7%), 6/8 GPUs e 6/8 NICs saudaveis", "pagina": 2},
+        {"texto": "Os autores afirmam que a abordagem acelera a solucao de problemas, sem medir MTTR", "pagina": 2}
+      ]
+    },
+    "desafios_declarados": [],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": "",
+    "observacao": "Demo de 2 paginas: o texto nao discute desafios, limitacoes nem ameacas a validade, e nao apresenta trabalhos futuros."
+  },
+  {
+    "id": "E0217",
+    "modelos": [
+      {"nome": "GPT-2 (backbone LLM do LAT-LLM e do Time-LLM)", "tamanho_ou_versao": "nao informado", "acesso": "aberto_local"},
+      {"nome": "Llama (citado como alternativa de backbone do Time-LLM)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Docker", "Java Virtual Machine", "cAdvisor", "Prometheus", "RESTful API", "OpenCV (Haar Cascade/DNN)", "RevIN", "Time-LLM"],
+    "avaliacao": {
+      "dados": "Conjunto proprio de 48 h de simulacao: 34.560 registros de metricas (a cada 5 s) e cerca de 15.000 logs de um servico de deteccao de faces em Docker/JVM; GPUs RTX 4090 24 GB",
+      "metricas": "MSE e MAE em previsao de curto e longo prazo; baselines Autoformer, DLinear, Informer e Time-LLM (ablacao sem logs)",
+      "resultados": [
+        {"texto": "Longo prazo: LAT-LLM MSE 0,395 e MAE 0,415 contra DLinear 0,424 (reducao relativa de 6,8% no MSE)", "pagina": 5},
+        {"texto": "Curto prazo: LAT-LLM MSE 0,285 e MAE 0,305 contra DLinear 0,342 (reducao de 16,7% no MSE)", "pagina": 5},
+        {"texto": "Ablacao: remover logs (Time-LLM) eleva o MSE de curto prazo de 0,285 para 0,328", "pagina": 6}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Pesquisas multimodais com semantica de logs ainda nao resolvem o desalinhamento temporal entre logs e metricas nem a incompletude de conjuntos de dados, o que limita a previsao de recursos.", "pagina": 1, "ancora": "temporal misalignment and dataset"}
+    ],
+    "trabalhos_futuros": [
+      "Substituir o LLM do arcabouco por modelos mais avancados",
+      "Usar a capacidade de seguir instrucoes de LLMs avancados para converter as estatisticas em sugestoes interpretaveis em linguagem natural",
+      "Gerar diretamente decisoes de operacao e manutencao"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0218",
+    "modelos": [
+      {"nome": "DeepSeek-V3", "tamanho_ou_versao": "671B", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes", "PyArrow (Parquet)", "Anytree", "LangChain (PromptTemplate, StructuredOutputParser)", "HipsterShop (Google)", "Python", "gRPC", "metricas APM"],
+    "avaliacao": {
+      "dados": "Dataset publico do CCF AIOps 2025 RCA Challenge sobre o HipsterShop: 10 microsservicos, 30 Pods, 8 VMs, 400 casos de falha (nivel de servico, Pod e no), sem alarmes previos; sem RAG",
+      "metricas": "Acuracia de localizacao da causa raiz e numero medio de passos de raciocinio do LLM",
+      "resultados": [
+        {"texto": "AHF-LLM final: acuracia de 48,25% com 3,4 passos medios", "pagina": 7},
+        {"texto": "Estrategia original (dados brutos ao LLM): 23,75% de acuracia e 6,2 passos", "pagina": 7},
+        {"texto": "Estrategias intermediarias: 28,50% (metricas APM) e 41,75% (cadeias de trace)", "pagina": 7}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Fenomenos de alucinacao e propagacao de erros em LLMs frequentemente levam a localizacao imprecisa da causa raiz (afirmacao baseada na literatura citada).", "pagina": 3, "ancora": "hallucination phenomena and er"},
+      {"categoria": "desempenho_latencia", "descricao": "A abordagem ingenua de enviar dados de telemetria brutos ao LLM mostrou estouro do contexto, baixa acuracia e alta latencia de resposta.", "pagina": 7, "ancora": "context-length overflow, low accuracy, and high response"},
+      {"categoria": "outro", "descricao": "Na localizacao ao nivel de no, a discriminacao insuficiente de metricas e a pouca evidencia semantica de logs impedem distinguir replicas do mesmo servico, gerando erros de identificacao.", "pagina": 8, "ancora": "insufficient fine-grained metric discrimination and limited log"}
+    ],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0221",
+    "modelos": [
+      {"nome": "Detectores de guardrails (ex.: detector de conteudo HAP usado nos testes)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"},
+      {"nome": "Granite Guardian e Llama Guard (citados como LLMs que podem ser servidos como detectores)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"},
+      {"nome": "LLM do servidor de geracao (mesmo modelo nas duas arquiteturas; nao nomeado)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["caikit / caikit-nlp", "TGIS", "FastAPI", "gRPC", "REST/HTTP", "Rust (orquestrador)", "OpenAI chat completions API", "vLLM", "LightLLM"],
+    "avaliacao": {
+      "dados": "Teste de desempenho monolito vs microsservicos com 8 CPUs e 16 GB em ambos; 25 usuarios concorrentes, 50 requisicoes cada (1250 no total), entrada de 1691 caracteres, detector HAP na saida, decodificacao gulosa",
+      "metricas": "Tempo de resposta medio e percentil 95 (ms) nos endpoints unario e streaming; observacoes de producao",
+      "resultados": [
+        {"texto": "Endpoint unario: media 1156,12 ms (monolito) vs 1361,74 ms (microsservicos); p95 1369,05 vs 1704,00 ms", "pagina": 5},
+        {"texto": "Endpoint streaming: media 1489,40 vs 1451,64 ms; p95 1893,45 vs 1873,80 ms", "pagina": 5},
+        {"texto": "Em producao a escala foi de um digito para centenas de usuarios concorrentes; tempo para entregar novos detectores caiu de semanas para horas ou dias", "pagina": 5}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "desempenho_latencia", "descricao": "No monolito havia preocupacoes de desempenho com uso concorrente, pois a lentidao de um detector exigia ampliar todo o servidor.", "pagina": 1, "ancora": "However, there were various performance"},
+      {"categoria": "privacidade_seguranca", "descricao": "Entradas de usuarios e comportamento do modelo imprevisiveis podem causar vazamento de dados confidenciais e prejuizo, motivando os guardrails.", "pagina": 1, "ancora": "unpredictable, leading to problems such as leakage of confidential"},
+      {"categoria": "outro", "descricao": "Detectar conteudo na saida em streaming foi um dos maiores desafios: acumular texto suficiente para cada detector e devolver resultados em ordem.", "pagina": 2, "ancora": "of the biggest challenges of the guardrails effort"},
+      {"categoria": "outro", "descricao": "No monolito, adicionar um modelo detector exigia conhecimento especializado da implementacao, pois os modelos estavam embutidos no servidor.", "pagina": 2, "ancora": "adding a detector model usually required expert"},
+      {"categoria": "outro", "descricao": "Limitacao atual: os servidores de geracao TGIS e Caikit NLP nao podem coexistir na mesma configuracao.", "pagina": 2, "ancora": "TGIS and Caikit NLP cannot coexist in"},
+      {"categoria": "desempenho_latencia", "descricao": "Havia preocupacao de que a latencia de rede adicionada pelos microsservicos prejudicasse o desempenho global; os testes indicaram que nao foi relevante.", "pagina": 4, "ancora": "network latency added by microservices would impact the"}
+    ],
+    "trabalhos_futuros": [
+      "Suporte a multiplas modalidades",
+      "Suportar nao apenas deteccoes, mas texto reescrito apos a deteccao",
+      "Conteudo atualizado para outras modalidades"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0222",
+    "modelos": [
+      {"nome": "LLM dos agentes PRISM (Triage, Investigator, RCA Specialist; nao nomeado no texto)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes", "Prometheus", "Loki", "Tempo", "Google Online Boutique", "gRPC", "modulos de ferramentas compartilhados (MetricsReader, TrafficReader, EventInspector, LogScanner, TraceAnalyzer)"],
+    "avaliacao": {
+      "dados": "Dataset do Google Online Boutique (11 microsservicos, gRPC, telemetria a cada 15 s) com 16 cenarios de falha injetada manualmente em 4 categorias (Pod, estresse de recursos, rede, configuracao)",
+      "metricas": "Acuracia de localizacao de servico e de classificacao do tipo de falha",
+      "resultados": [
+        {"texto": "Localizacao 93,8% e classificacao 100% nos 16 cenarios", "pagina": 4},
+        {"texto": "Falhas de rede: localizacao de 80% (as demais categorias 100%)", "pagina": 4}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Alimentar logs brutos em um unico prompt excede a capacidade de tokens da maioria dos modelos (limite de janela de contexto).", "pagina": 1, "ancora": "First, raw telemetry data far exceeds the token capacity of"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Modelos podem gerar diagnosticos plausiveis porem incorretos por falta de mecanismos rigorosos de verificacao de fatos (alucinacao).", "pagina": 1, "ancora": "generate plausible but incorrect diagnoses due to a lack of"},
+      {"categoria": "outro", "descricao": "Um desafio central ao construir agentes e definir modulos de ferramentas que recuperem informacao suficiente, mas nao excessiva.", "pagina": 3, "ancora": "A key challenge in building effective agents is defining tool"},
+      {"categoria": "outro", "descricao": "O estudo se limita a um unico benchmark com 16 falhas injetadas manualmente, e as regras do agente especialista seguem a taxonomia do dataset.", "pagina": 4, "ancora": "However, the study is limited to a single"},
+      {"categoria": "outro", "descricao": "A generalizacao para ambientes de producao maiores e heterogeneos, com padroes de falha desconhecidos, permanece nao estudada.", "pagina": 4, "ancora": "its generalizability to larger, heterogeneous"}
+    ],
+    "trabalhos_futuros": [
+      "Melhorar a escalabilidade do Triage Agent",
+      "Integrar acoes automatizadas de remediacao"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0223",
+    "modelos": [
+      {"nome": "LLaMA (planejado para geracao de codigo)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"},
+      {"nome": "Codex (planejado)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"},
+      {"nome": "Modelos da serie GPT (planejado)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"},
+      {"nome": "CodeBERT, GPT-Neo e GPT-NeoX (citados como promissores para geracao de codigo)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes", "Ansible (runbooks)", "Robot-shop", "Online Boutique", "Chaos Mesh", "Instana", "GitHub e Ansible Galaxy (coleta de dados)", "BLEU, CodeBLEU e BLEURT"],
+    "avaliacao": {
+      "dados": "Proposta de tese: testbed com Robot-shop e Online Boutique sob injecao de falhas (Chaos Mesh) e criacao de um repositorio de prompts e codigo Ansible a partir do GitHub/Ansible Galaxy",
+      "metricas": "Planejadas: BLEU, CodeBLEU, BLEURT e correcao funcional, em cenarios zero-shot e few-shot",
+      "resultados": [
+        {"texto": "Nenhum resultado numerico: o trabalho esta na fase de revisao da literatura (Objetivo 1) e preparacao da plataforma (Objetivo 2)", "pagina": 2}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A falta de corpora de prompts abertos e de alta qualidade dificulta o aprendizado baseado em prompts nesses modelos.", "pagina": 1, "ancora": "high-quality prompt corpora hinders effective prompt-based"},
+      {"categoria": "outro", "descricao": "Estrategias automatizadas de reparo podem atrasar a recuperacao e nem sempre resolvem os problemas.", "pagina": 1, "ancora": "automated repair strategies may cause delayed recovery and"},
+      {"categoria": "outro", "descricao": "A disponibilidade de conjuntos de codigo abertos para ajuste fino de LLMs em auto-remediacao e limitada.", "pagina": 2, "ancora": "The availability of open-source code datasets for fine"},
+      {"categoria": "custo_recursos", "descricao": "Criar prompts manualmente ou de forma semiautomatica seria demorado, dado o grande conjunto de dados necessario.", "pagina": 2, "ancora": "prompts by hand or even semi-automated methods could be"}
+    ],
+    "trabalhos_futuros": [
+      "Construir o repositorio de prompts e codigo Ansible a partir de web scraping",
+      "Propor uma ferramenta centralizada de orquestracao de automacao com LLMs para AIOps",
+      "Avaliar LLaMA e modelos GPT na geracao de runbooks"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0234",
+    "modelos": [
+      {"nome": "Llama-3-8B-Instruct com quantizacao de 4 bits (canal semantico)", "tamanho_ou_versao": "8B", "acesso": "aberto_local"},
+      {"nome": "PatchTST (previsor de series temporais, nao e LLM)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes v1.28 (HPA)", "Google Online Boutique", "Prometheus", "Locust", "PatchTST", "LSTM", "Prophet", "API de escala do Deployment"],
+    "avaliacao": {
+      "dados": "Online Boutique (10 camadas) em cluster Kubernetes com 6 nos; 4 cenarios de 60 min (diurno normal, promocao planejada, noticia de ultima hora, tempestade de retentativas); 5 repeticoes",
+      "metricas": "Taxa de violacao de SLO (P99 acima de 120 ms), razao de superprovisionamento e tempo de resposta de escala; baselines K8s HPA, LSTM, Prophet e ablacao sem canal semantico",
+      "resultados": [
+        {"texto": "Violacao de SLO na promocao planejada: HPA 18,7% vs TrafficGPT 2,9%; noticia de ultima hora: 22,4% vs 4,1%", "pagina": 5},
+        {"texto": "Tempo medio de resposta de escala de 62 s contra 187 s do HPA (reducao de 67%)", "pagina": 5},
+        {"texto": "Superprovisionamento de 11,3% contra 5,8% do HPA", "pagina": 5}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "desempenho_latencia", "descricao": "Mesmo com o calendario disponivel 30 minutos antes, o controlador so aciona a pre-escala cerca de 5 minutos antes do pico, quando o horizonte de previsao cobre o evento.", "pagina": 5, "ancora": "the controller triggers pre-scaling only"},
+      {"categoria": "custo_recursos", "descricao": "O canal semantico adiciona 2,9 pontos percentuais de superprovisionamento, por escala preventiva conservadora nas janelas sinalizadas.", "pagina": 5, "ancora": "stem from conservative pre-scaling during semantically flagged"},
+      {"categoria": "outro", "descricao": "Em regimes puramente numericos, sem sinais textuais oportunos, o canal semantico agrega pouco valor.", "pagina": 5, "ancora": "in purely numerical regimes, the semantic channel"},
+      {"categoria": "outro", "descricao": "E preciso validar com tracos de producao e aplicacoes de microsservicos mais diversas antes de conclusoes mais amplas.", "pagina": 5, "ancora": "Further validation on production traces and"}
+    ],
+    "trabalhos_futuros": [
+      "Ajuste fino de LLMs menores em logs operacionais de dominio especifico",
+      "Avaliar precisao e revocacao do canal semantico sob ruido realista"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0236",
+    "modelos": [
+      {"nome": "OpenAI text-embedding-3-large (embeddings semanticos de logs)", "tamanho_ou_versao": "text-embedding-3-large", "acesso": "api_proprietaria"},
+      {"nome": "Modelos da OpenAI para analise semantica e inferencia de causa raiz (nao especificados)", "tamanho_ou_versao": "nao informado", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Kubernetes", "Grafana Loki", "Promtail", "CrewAI", "LangGraph", "Python (microsservicos)", "EventBus pub-sub", "Pushover e SendGrid", "RAG com armazenamento vetorial"],
+    "avaliacao": {
+      "dados": "Logs sinteticos, logs Linux e benchmarks HDFS (cerca de 15,4 GB) e BGL (cerca de 7,2 GB); implantacao em Kubernetes com 2.569 entradas de log em streaming, sem rotulos de verdade",
+      "metricas": "Precisao, revocacao, F1 e AUC nos benchmarks; MTTD, MTTRCA e confianca da RCA na implantacao",
+      "resultados": [
+        {"texto": "Latencia da deteccao ate a RCA de 2,55 s na implantacao", "pagina": 5},
+        {"texto": "Confianca da RCA por LLM de 0,85 contra 0,60 do raciocinio baseado em regras", "pagina": 5},
+        {"texto": "Ablacao: modelo completo F1 0,930 e confianca 0,85; sem RAG F1 0,901 e confianca 0,72", "pagina": 6}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "custo_recursos", "descricao": "O modelo de embeddings e o raciocinio por LLM geram sobrecarga computacional, mitigada com lotes, cache e implantacao hibrida com modelos locais.", "pagina": 4, "ancora": "generate computational overhead, which can be opti"},
+      {"categoria": "privacidade_seguranca", "descricao": "Logs podem conter credenciais, tokens e identificadores de usuarios, sendo sanitizados antes do processamento pelo LLM; ha controle de acesso as APIs.", "pagina": 4, "ancora": "Logs are sanitized prior to LLM processing to remove sen"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Existe risco de alucinacao nas respostas de RCA, reduzido ao fundamentar os prompts em incidentes historicos por meio de RAG.", "pagina": 4, "ancora": "historical incidents to reduce hallucination risk"},
+      {"categoria": "outro", "descricao": "No HDFS a precisao e moderada por desbalanceamento de classes.", "pagina": 5, "ancora": "moderate due to imbalance in classes"},
+      {"categoria": "outro", "descricao": "No ambiente de microsservicos em streaming nao ha rotulos de verdade de anomalias, o que limita a avaliacao a metricas operacionais.", "pagina": 5, "ancora": "labels of ground-truth are not readily accessible"}
+    ],
+    "trabalhos_futuros": [
+      "Validacao em larga escala",
+      "Otimizacao adicional dos mecanismos de limiar"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0239",
+    "modelos": [
+      {"nome": "OpenAI GPT-4 via API (inferencia principal; GPT-3.5 tambem listado no controle de versoes)", "tamanho_ou_versao": "GPT-4", "acesso": "api_proprietaria"},
+      {"nome": "Modelos BERT ajustados ao dominio via HuggingFace", "tamanho_ou_versao": "nao informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Apache Kafka", "Kubernetes (HPA)", "Docker", "Apache Airflow", "LangChain", "Spark Streaming", "Prometheus e Grafana", "MLflow e DVC", "Flask"],
+    "avaliacao": {
+      "dados": "Cenarios de transito inteligente (SUMO, cerca de 500.000 eventos) e fraude financeira (PaySim, cerca de 6 milhoes de registros); cluster Kubernetes de 3 nos; execucao de 24 h; baselines de ML estatico (Random Forest e sistema por regras)",
+      "metricas": "Latencia, F1, eficiencia de prompt (tokens), adaptabilidade e vazao",
+      "resultados": [
+        {"texto": "Latencia media de 850 ms (ML estatico) para 420 ms (LLMOps), 50,6% mais rapido", "pagina": 6},
+        {"texto": "F1 de fraude 0,81 para 0,91 (+12,3%) e F1 de trafego 0,76 para 0,88 (+15,8%)", "pagina": 6},
+        {"texto": "Custo de prompt: 140 tokens por prompt, latencia mediana de 390 ms por chamada e cerca de US$ 0,08 por 1000 eventos (GPT-4)", "pagina": 7}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "desempenho_latencia", "descricao": "Dominios intensivos em eventos exigem processamento e respostas de IA rapidos, manutencao de contexto ao longo dos eventos e boa comunicacao entre componentes de IA.", "pagina": 1, "ancora": "Event-heavy domains present several challenges: fast"},
+      {"categoria": "outro", "descricao": "Garantir rastreabilidade, auditoria e explicacao em uma area de mudanca rapida e um desafio permanente.", "pagina": 1, "ancora": "traceability, audits, and explanation in such a fast-changing"}
+    ],
+    "trabalhos_futuros": [
+      "Colaboracao multiagente entre LLMs",
+      "LLMOps federado com atualizacao de modelos em dispositivos de borda",
+      "IA confiavel (explicabilidade e vies), otimizacao de energia e feedback humano no ciclo"
+    ],
+    "correcao_da_classificacao": "",
+    "observacao": "O estudo nao tem secao de limitacoes nem ameacas a validade; os dois desafios acima aparecem apenas na introducao. O texto contem frase residual de assistente de IA (p.7: 'Let me know if you need this included in the final report'), sinal de qualidade editorial duvidosa."
+  },
+  {
+    "id": "E0243",
+    "modelos": [
+      {"nome": "OpenAI GPT (ChatGPT API; gera descricoes de tabelas e colunas)", "tamanho_ou_versao": "nao informado", "acesso": "api_proprietaria"},
+      {"nome": "BERT (embeddings semanticos das descricoes)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Python", "NetworkX", "Louvain e Leiden", "Fuzzy C-Means", "java-callgraph", "javalang", "fuzzywuzzy", "GitHub"],
+    "avaliacao": {
+      "dados": "Benchmarks Java DayTrader (cerca de 109 classes, 12 tabelas) e JPetStore (cerca de 66 classes, 9 tabelas); comparacao com 7 metodos (Adapted-BMSC, GDC-DVF, Deeply, Mono2Micro, MEM, COGCN, FoSCI)",
+      "metricas": "Structural Modularity (SM), Non-Extreme Distribution (NED), Interface Number (IFN) e Inter-Cluster Percentage (ICP)",
+      "resultados": [
+        {"texto": "DayTrader: melhor SM (0,686) e menor ICP (0,259); IFN 2,625 e NED 0,482 (terceiro melhor)", "pagina": 5},
+        {"texto": "JPetStore: melhor SM (0,879); ICP 0,281 (segundo, atras do GDC-DVF com 0,274)", "pagina": 5},
+        {"texto": "JPetStore: IFN 1,8 e NED 0,273, ambos o segundo melhor", "pagina": 5}
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A abordagem e especializada em monolitos baseados em bancos relacionais e ainda nao suporta bancos nao relacionais, o que pode restringir o uso em sistemas modernos.", "pagina": 6, "ancora": "However, the approach is highly specialized for detecting"},
+      {"categoria": "outro", "descricao": "A tecnica foca em otimizacao estrutural e nao usa logs de execucao, que contem interacoes dinamicas que a analise estatica pode deixar de captar.", "pagina": 6, "ancora": "structural optimization and does not include runtime logs"}
+    ],
+    "trabalhos_futuros": [
+      "Integrar logs de aplicacao",
+      "Suportar bancos de dados nao relacionais"
+    ],
+    "correcao_da_classificacao": "",
+    "observacao": "Os autores nao discutem desafios proprios do uso de LLMs (custo, privacidade ao enviar o esquema do banco a API da OpenAI, alucinacao); o texto nao informa a versao do GPT."
+  }
+]

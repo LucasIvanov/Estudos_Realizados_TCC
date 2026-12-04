@@ -1,0 +1,129 @@
+{
+ "tipo_pesquisa": {
+  "dif_max_pp": 1.55,
+  "top_igual": true,
+  "ordem_igual": true,
+  "ordem_com": [
+   "validacao",
+   "proposta_de_solucao",
+   "avaliacao",
+   "visao_ou_opiniao"
+  ],
+  "ordem_sem": [
+   "validacao",
+   "proposta_de_solucao",
+   "avaliacao",
+   "visao_ou_opiniao"
+  ]
+ },
+ "fase": {
+  "dif_max_pp": 1.77,
+  "top_igual": true,
+  "ordem_igual": true,
+  "ordem_com": [
+   "monitoramento_autoadaptacao",
+   "orquestracao_implantacao",
+   "design_decomposicao",
+   "desenvolvimento_testes"
+  ],
+  "ordem_sem": [
+   "monitoramento_autoadaptacao",
+   "orquestracao_implantacao",
+   "design_decomposicao",
+   "desenvolvimento_testes"
+  ]
+ },
+ "tarefa": {
+  "dif_max_pp": 2.65,
+  "top_igual": true,
+  "ordem_igual": false,
+  "ordem_com": [
+   "analise_causa_raiz",
+   "outra",
+   "arquitetura_para_servir_llm",
+   "autorremediacao_incidentes"
+  ],
+  "ordem_sem": [
+   "analise_causa_raiz",
+   "arquitetura_para_servir_llm",
+   "outra",
+   "autorremediacao_incidentes"
+  ]
+ },
+ "abordagens": {
+  "dif_max_pp": 0.91,
+  "top_igual": true,
+  "ordem_igual": false,
+  "ordem_com": [
+   "multiagente",
+   "prompts",
+   "rag",
+   "nao_informado"
+  ],
+  "ordem_sem": [
+   "multiagente",
+   "prompts",
+   "rag",
+   "ajuste_fino"
+  ]
+ },
+ "modelo_categoria": {
+  "dif_max_pp": 0.8,
+  "top_igual": true,
+  "ordem_igual": true,
+  "ordem_com": [
+   "proprietario_api",
+   "aberto_local",
+   "ambos",
+   "nao_informado"
+  ],
+  "ordem_sem": [
+   "proprietario_api",
+   "aberto_local",
+   "ambos",
+   "nao_informado"
+  ]
+ },
+ "desafios": {
+  "dif_max_pp": 0.7,
+  "top_igual": true,
+  "ordem_igual": false,
+  "ordem_com": [
+   "confiabilidade_alucinacao",
+   "outro",
+   "privacidade_seguranca",
+   "custo_recursos"
+  ],
+  "ordem_sem": [
+   "confiabilidade_alucinacao",
+   "outro",
+   "custo_recursos",
+   "privacidade_seguranca"
+  ]
+ },
+ "_resumo": {
+  "perifericos": [
+   "E0006",
+   "E0092",
+   "E0105",
+   "E0112",
+   "E0139",
+   "E0142",
+   "E0144",
+   "E0145",
+   "E0153",
+   "E0207",
+   "E0368",
+   "E0419",
+   "E0434",
+   "E0469",
+   "E0513",
+   "E0881"
+  ],
+  "n_com": 223,
+  "n_sem": 207,
+  "dif_max_pp": 2.65,
+  "facetas_top_igual": 6,
+  "facetas_ordem_igual": 3
+ }
+}

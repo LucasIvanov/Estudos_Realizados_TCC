@@ -1,0 +1,14 @@
+[
+ {"id":"E0021","d":"I","r":"CI-1","n":"Resumo: 'microservice-based Chatbot' integrando IA generativa; abordagem 'GPT-ranked' avaliada experimentalmente."},
+ {"id":"E0068","d":"I","r":"CI-1","n":"Resumo: 'Python microservice that invokes Google's Gemini LLM' para diagnóstico e geração de testes; arquitetura modular."},
+ {"id":"E0101","d":"I","r":"CI-1","n":"LLMs e agentes autônomos em CI/CD; estudo de caso 'migrating a React 19 microservice' para pipeline aumentado por IA."},
+ {"id":"E0172","d":"I","r":"CI-1","n":"ChatGPT, Llama2, Mistral para renomear métodos; pipeline demonstrado em 'transactional messaging microservices library'."},
+ {"id":"E0253","d":"E","r":"CE-5","n":"Modelo de co-folding Boltz-2, não LLM; 'NVIDIA Inference Microservice' é produto de implantação, não arquitetura."},
+ {"id":"E0292","d":"T","r":"TEXTO-COMPLETO","n":"Agente LLM (Claude Sonnet) em CI/CD; 'retail microservice pipelines' é só um de três domínios; centralidade indeterminada."},
+ {"id":"E0359","d":"E","r":"CE-4","n":"Rede neural com função de perda ponderada para predição de defeitos; LLM e microsserviços citados só tangencialmente."},
+ {"id":"E0422","d":"I","r":"CI-1","n":"Resumo: 'end-to-end local microservice system' gerando problemas com small language models, multiagente e GPT-4."},
+ {"id":"E0496","d":"E","r":"CE-5","n":"Benchmark de conhecimento de LLMs sobre arquitetura 'cloud-native'; microsserviços não explícitos no resumo/palavras-chave."},
+ {"id":"E0536","d":"E","r":"CE-5","n":"LLM interpreta intents para orquestração Kubernetes edge-cloud; apenas 'multi-service IoT application', sem microsserviços explícitos."},
+ {"id":"E0596","d":"E","r":"CE-5","n":"Multiagente com LLM para self-healing 'cloud-native'; 'service chains' genérico, sem arquitetura de microsserviços explícita."},
+ {"id":"E0708","d":"E","r":"CE-5","n":"Aprendizado federado veicular com Llama3.3 como árbitro; microsserviços ausentes do título, palavras-chave e resumo."}
+]

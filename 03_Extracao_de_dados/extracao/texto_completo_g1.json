@@ -1,0 +1,169 @@
+[
+  {
+    "id": "E0003",
+    "modelos": [
+      {"nome": "Qwen3 (4B, 8B, 14B, 32B, Next-80B-A3B-Thinking, 235B-A22B-Think-2507)", "tamanho_ou_versao": "4B a 235B parametros", "acesso": "aberto_local"},
+      {"nome": "DeepSeek-V3", "tamanho_ou_versao": "671B", "acesso": "aberto_local"},
+      {"nome": "GPT-4o mini", "tamanho_ou_versao": "fechado (tamanho nao informado)", "acesso": "api_proprietaria"},
+      {"nome": "Claude Sonnet 4", "tamanho_ou_versao": "fechado (tamanho nao informado)", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Chaos Mesh (injecao de falhas)", "Prometheus (metricas)", "Jaeger (traces)", "HipsterShop (sistema de microsservicos)", "padroes de agente ReAct, CoT, Reflection, Plan-Execute, Workflow e multiagente (RMAgent, DJAgent, PDAgent)", "all-mpnet-base-v2 (pontuacao de similaridade)"],
+    "avaliacao": "Benchmark proprio RCAgentBench: 400 casos de falha injetados no HipsterShop, com metricas, logs e traces anotados por SREs (p.3). Metricas: LA Top-1/Top-5, TA, Explicabilidade e APL (p.5-6). Resultados: 8 padroes de agente x 3 modelos e 11 LLMs sob ReAct; Qwen3-4B obtem LA Top-1 40,25 contra 43,00 do Qwen3-235B (p.8), sem ganho monotonico com o tamanho; Claude Sonnet 4 obtem LA Top-1 16,00 (p.8); modelos pequenos rendem mais com agente unico, grandes com multiagente (p.6).",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Limitacao do benchmark: pouca diversidade de ferramentas diagnosticas integradas; nao foram comparadas alternativas de aprendizado de maquina, o que pode afetar a validade da avaliacao de RCA.", "pagina": 9, "ancora": "not extensively compare alternative machine learning or deep"},
+      {"categoria": "outro", "descricao": "Dados de metricas podem introduzir ruido substancial e sobrecarregar modelos pequenos; remover a ferramenta de metricas melhorou o LA Top-5 do Qwen3-8B, embora reduza a explicabilidade.", "pagina": 7, "ancora": "may introduce substantial noise"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Modelos pequenos sofrem fragmentacao de contexto e diluicao de informacao (lost-in-the-middle) em arquiteturas multiagente, o que degrada o raciocinio de diagnostico.", "pagina": 6, "ancora": "susceptible to context fragmentation and information dilution"},
+      {"categoria": "desempenho_latencia", "descricao": "Cadeias longas de chamadas de ferramentas aumentam a latencia de resposta e a ineficiencia da resolucao; por isso os autores criam a metrica de comprimento medio de caminho (APL).", "pagina": 6, "ancora": "chains may lead to increased response latency and inef-"}
+    ],
+    "trabalhos_futuros": ["Explorar aprendizado por reforco agentico (AgenticRL) usando os rotulos do conjunto como funcao de recompensa para aumentar a adaptabilidade dos agentes de RCA"],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0004",
+    "modelos": [
+      {"nome": "Llama 3.1 (agentes Monitoring, K8s Expert e Insight; ajustado com QLoRA)", "tamanho_ou_versao": "8B, quantizado em 4 bits NF4", "acesso": "aberto_local"},
+      {"nome": "Llama 3.2 (Intent Analyzer e Guide Agent)", "tamanho_ou_versao": "3B", "acesso": "aberto_local"},
+      {"nome": "Llama-Guard-3 (Context Summarization Agent)", "tamanho_ou_versao": "1B", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Kubernetes", "Prometheus/PromQL", "RAG com FAISS (traces historicos de chamadas de funcao)", "function calling", "bitsandbytes (quantizacao NF4)", "QLoRA/PEFT", "Unsloth", "kubectl"],
+    "avaliacao": "Conjunto Stack Overflow Kubernetes Questions: subconjunto de 5.000 amostras (4.500 treino, 500 teste) em GPU RTX 4080 de 16 GB (p.4-5). Metricas: ROUGE-1/2/L, Tool Selection Accuracy (TSA), Parameter Match Rate (PMR) e F1. Resultados: ROUGE-2 melhora 100,7% sobre o modelo base (p.6); TSA/PMR/F1 vao de 0,00 no modelo base para 1,00/0,87/1,00 no modelo ajustado (p.6).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A aplicacao direta de LLMs em ambientes de borda e limitada por risco de alucinacao, pouca consciencia do estado em tempo real e restricoes severas de recursos.", "pagina": 1, "ancora": "is hindered by hallucination risks, limited real-time awareness,"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Risco de alucinacao ao gerar consultas PromQL ou interpretacoes, alem de pouca transparencia e controle quando o LLM atua sozinho como decisor.", "pagina": 2, "ancora": "hallucination risks when generating queries or"},
+      {"categoria": "custo_recursos", "descricao": "A memoria de GPU e o principal gargalo para implantar LLMs na borda; a contencao de VRAM motivou modelos quantizados e a arquitetura Mixture-of-Sizes.", "pagina": 6, "ancora": "source types, such as GPU memory capacity, are primary"}
+    ],
+    "trabalhos_futuros": ["Estender o arcabouco a observabilidade multimodal, analisando dados de monitoramento visual e logs textuais", "Incorporar feedback humano por aprendizado por reforco (RLHF) para melhorar a acuracia diagnostica"],
+    "correcao_da_classificacao": "Abordagens incompleta: alem de RAG e multiagente, o estudo faz ajuste fino (QLoRA/PEFT sobre Llama 3.1 8B) para chamada de funcoes (p.3-4). Modelo confirmado como aberto/local (Llama, 4 bits)."
+  },
+  {
+    "id": "E0005",
+    "modelos": [
+      {"nome": "Qwen2-7B-Instruct (afinado com LoRA nos 30% superiores das camadas)", "tamanho_ou_versao": "7B, 13,6 GB em FP16", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Docker (testbed na AWS)", "MongoDB (grafo de conhecimento)", "Memgraph (subgrafos do RAG)", "Calico (politicas de rede)", "Ray e TensorFlow (simulacao)", "PyTorch e HuggingFace Transformers", "PPO/GAE (agente DRL)", "Graph Attention Network (GAT)"],
+    "avaliacao": "Simulacao de rede veicular 6G urbana com Shanghai Telecom Base Station (3.233 torres), Shanghai Taxi Trajectory (4.328 taxis) e Alibaba Cluster Trace (p.5); 16 controladores de borda e 3.233 ESPs. Metricas: recompensa acumulada, latencia fim a fim, taxa de violacao de SLA e utilizacao de recursos. Resultados: recompensa 0,6 em 400 episodios contra 800 do DRP (p.5); latencia 27 a 65 ms contra 25 a 145 ms do DRP (p.5); violacao de SLA de 2% a 12% contra 7% a 58% do DRP e utilizacao ate 90% (p.6).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O principal risco do uso de LLMs em redes 6G e a alucinacao: sob mobilidade e topologia dinamicas, o modelo pode gerar instrucoes aparentemente validas mas incorretas.", "pagina": 1, "ancora": "The primary risk is hallucination, as"},
+      {"categoria": "desempenho_latencia", "descricao": "LLMs adaptam-se mais lentamente que agentes DRL leves a eventos subitos, como falhas de RSU, o que limita sua utilidade pratica em orquestracao em tempo real.", "pagina": 2, "ancora": "Moreover, LLMs are slower than lightweight DRL agents in"},
+      {"categoria": "outro", "descricao": "A aplicacao de LLMs a orquestracao em redes de borda e agravada pela escassez de dados de treinamento especificos para essas redes.", "pagina": 2, "ancora": "exacerbated by the sparse training data for edge networks."}
+    ],
+    "trabalhos_futuros": ["Colaboracao entre multiplos LLMs na orquestracao entre dominios", "Aprendizado continuo online para adaptar-se a mudancas de carga", "Consciencia energetica para otimizar sustentabilidade e desempenho"],
+    "correcao_da_classificacao": "Modelo nao era 'nao_informado': usa Qwen2-7B-Instruct, aberto e hospedado em servidor GPU proprio (p.5). Abordagens incompleta: alem de RAG ha ajuste fino com LoRA (p.5)."
+  },
+  {
+    "id": "E0006",
+    "modelos": [
+      {"nome": "LLM de sumarizacao abstrativa (nao nomeado no texto)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"},
+      {"nome": "Modelo ASR de codigo aberto com identificacao de idioma (nao nomeado; Whisper e citado apenas como exemplo)", "tamanho_ou_versao": "nao informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Arquitetura de microsservicos (servico de orquestracao em Java e servico de IA em Python, via REST)", "OAuth2", "SGBD relacional", "aplicacao web em biblioteca JavaScript", "toolkit de diarizacao de locutores", "Google Meet (fonte de gravacoes)", "GPU NVIDIA L4"],
+    "avaliacao": "Duas entradas: gravacao francesa de 10 min (desempenho) e ES2008a do corpus AMI em ingles (qualidade) (p.3). Metricas: fator de tempo real, WER e BERTScore. Resultados: processamento 2x a 3x tempo real, RTF 2,31 e 2,85, com sumarizacao de 1.541 palavras em 2,60 s (p.3); WER de 48,81% com normalizacao agressiva (p.3); BERTScore F1 de 0,835 (p.4).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O modulo de transcricao falha principalmente por nao detectar segmentos de fala (delecoes), problema comum com fala sobreposta e ruido, resultando em WER de 48,81%.", "pagina": 3, "ancora": "model’s primary challenge is not misinterpreting words but"},
+      {"categoria": "desempenho_latencia", "descricao": "A diarizacao de locutores e o principal gargalo computacional do pipeline, que roda a 2x a 3x o tempo real; a etapa de LLM nao adiciona latencia significativa.", "pagina": 3, "ancora": "2x to 3x real-time speed, with speaker diarization identified as"},
+      {"categoria": "outro", "descricao": "Os autores se declaram uma prova de conceito, com transcricao apresentando grande margem de melhoria em corpus real desafiador.", "pagina": 4, "ancora": "This work serves as a successful proof of concept for a"}
+    ],
+    "trabalhos_futuros": ["Melhorar o front-end acustico do ASR para conversas com varios locutores", "Evoluir a arquitetura para processamento em tempo real", "Enriquecer a saida com analise semantica mais profunda"],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0010",
+    "modelos": [
+      {"nome": "ChatGPT (OpenAI), usado na reavaliacao de anomalias e no parsing de respostas", "tamanho_ou_versao": "versao nao informada", "acesso": "api_proprietaria"},
+      {"nome": "LLMs de codigo aberto (nao nomeados)", "tamanho_ou_versao": "nao informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["DeepSVDD (classificador de uma classe)", "RAG com banco vetorial e similaridade de cosseno (limiar 0,8, top-5)", "analisador de logs (log parser)", "modelos de linguagem pre-treinados (BERT) e embeddings de LLM", "prompts com Chain of Thought", "NeuralLog (inspiracao para tokenizacao)"],
+    "avaliacao": "Conjuntos BGL e Spirit do LogHub, divisao cronologica sem embaralhar (p.3). Metricas: precisao, revocacao e F1. Experimento preliminar apenas no BGL, em seis blocos sequenciais: precisao e F1 aumentam significativamente nos blocos 1 a 5 com RAG, sem valores numericos no texto (p.3).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Por limitacoes do modelo de uma classe, muitos logs normais sao classificados como anomalos (falsos positivos), motivando a etapa de reavaliacao com RAG e LLM.", "pagina": 2, "ancora": "many normal logs may be misclassified as anomalies due"},
+      {"categoria": "outro", "descricao": "Os autores descrevem os experimentos como preliminares e a pesquisa como em andamento; falta comparar com metodos estabelecidos e avaliar a contribuicao de cada modulo.", "pagina": 3, "ancora": "anomaly detection tasks. Our research is ongoing, and in the"}
+    ],
+    "trabalhos_futuros": ["Refinar o desenho do LogRAG", "Comparar com metodos estabelecidos de deteccao de anomalias em logs", "Avaliar a contribuicao individual de cada modulo"],
+    "correcao_da_classificacao": "ESCOPO: microsservicos aparecem so como motivacao no resumo e na introducao (p.1, 'Microservices offer a more agile and efficient delivery'); o metodo e generico para logs e a avaliacao usa os conjuntos BGL e Spirit do LogHub, sem sistema de microsservicos (p.3, 'used open datasets (BGL, Spirit) from LogHub'). Alem disso, avaliacao nao era 'nao_informado' (experimento quantitativo preliminar) e ha modelos ChatGPT e LLMs abertos."
+  },
+  {
+    "id": "E0012",
+    "modelos": [
+      {"nome": "Mistral 7B", "tamanho_ou_versao": "7B", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Docker (LLM em microsservico)", "Kubernetes (orquestracao)", "Python (parsers gerados e scripts de coleta)", "ThingSpeak (API e canais publicos)", "engenharia de prompts", "gemeos digitais e objetos virtuais", "protocolos MQTT, CoAP e HTTP"],
+    "avaliacao": "Conjunto proprio montado com 2.000 canais publicos do ThingSpeak, com matriz de validacao esparsa comparando entrada e saida do codigo gerado (p.4-5). Metricas: precisao, revocacao e F1 por atributo. Resultados apenas qualitativos no texto: alta precisao e revocacao em pressao, localizacao, umidade do solo e pH, e bom desempenho geral (p.5).",
+    "desafios_declarados": [
+      {"categoria": "custo_recursos", "descricao": "A demanda computacional e um desafio, pois a maioria dos dispositivos IoT nao tem recursos para executar LLMs; a solucao executa o LLM uma vez em servidor central.", "pagina": 7, "ancora": "demand, as most IoT devices lack the resources to run LLMs"},
+      {"categoria": "outro", "descricao": "O conjunto ThingSpeak pode nao cobrir todos os cenarios de IoT, o que limita a generalizacao dos resultados.", "pagina": 7, "ancora": "Additionally, the ThingSpeak dataset may not cover"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A eficacia depende da qualidade do LLM; modelos mais avancados poderiam melhorar a acuracia, sobretudo com dados nao estruturados, alem do bom resultado do Mistral 7B.", "pagina": 7, "ancora": "quality of the LLM. While Mistral 7B performed well, more"}
+    ],
+    "trabalhos_futuros": ["Otimizar LLMs para ambientes com recursos limitados ou usar estrategias de offloading", "Incluir controle de atuadores e tratar a variabilidade semantica", "Metodos energeticamente eficientes de implantacao de LLMs"],
+    "correcao_da_classificacao": "Abordagens 'nao_informado' estava incompleta: o metodo e engenharia de prompts com Mistral 7B para gerar o codigo do parser (p.2-3). Modelo aberto, nao 'nao_informado' (Mistral 7B hospedado em servidor central, p.1 e p.7)."
+  },
+  {
+    "id": "E0015",
+    "modelos": [
+      {"nome": "phi3.5", "tamanho_ou_versao": "tamanho nao informado (descrito como muito menor que o gemini)", "acesso": "nao_informado"},
+      {"nome": "gemini-1.5-flash", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"},
+      {"nome": "all-MiniLM-L6-v2 (embeddings do RAG)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["dLiNGAM (descoberta causal)", "RAG com busca por similaridade de cosseno", "grafo causal (modelo de equacoes estruturais)", "muBench", "SockShop", "TeaStore", "teste de Dunn"],
+    "avaliacao": "Tres sujeitos (muBench, TeaStore, SockShop), dois LLMs, historico sintetico de cargas, 10 repeticoes (p.3). Metricas: precisao, revocacao e F1. Resultados: o recuperador de caminhos causais supera o RAG em 6,5% de F1 em media (p.4); selecao por forca causal da +13,73% de precisao e +8,44% de F1 (p.4); phi3.5 ganha 8,09% de F1 e gemini 5,33% (p.4). Obs.: o texto nao tem secao de limitacoes ou ameacas a validade.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "O desempenho do LLM pode cair com prompts longos, por isso o framework seleciona apenas um subconjunto dos caminhos causais.", "pagina": 2, "ancora": "performance of LLM can decrease with long prompts [15],"},
+      {"categoria": "desempenho_latencia", "descricao": "A poda do grafo causal reduz o tempo de recuperacao dos caminhos, mas ao custo de desempenho, com ganho de F1 cerca da metade do obtido sem poda.", "pagina": 4, "ancora": "trades the reduced paths retrieval time off with performance."},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O RAG sem conhecimento causal tende a gerar sempre alguma configuracao sem procurar as criticas, resultando em baixa precisao.", "pagina": 4, "ancora": "exploit any kind of knowledge, tends to always generate"}
+    ],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": "Abordagens 'nao_informado' estava incompleta: o framework e RAG (baseline e base do CALLMIT) com recuperador de caminhos causais, ou seja, RAG com grafo causal e prompts (p.2-3). Modelos: phi3.5 e gemini-1.5-flash, sem informar o tipo de acesso no texto."
+  },
+  {
+    "id": "E0016",
+    "modelos": [
+      {"nome": "GPT-4o-mini (temperatura 0,2, saida maxima de 512 tokens)", "tamanho_ou_versao": "nao informado", "acesso": "api_proprietaria"},
+      {"nome": "all-MiniLM-L6-v2 (embeddings dos fault twins)", "tamanho_ou_versao": "nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Kubernetes (5 nos)", "OpenTelemetry", "Prometheus", "ChaosBlade (injecao de falhas)", "Drain (templates de log)", "PELT (deteccao de mudanca)", "FAISS", "TrainTicket e DeathStarBench SocialNetwork"],
+    "avaliacao": "TrainTicket (41 servicos) e SocialNetwork (21 servicos), 6 tipos de falha, 120 casos (72 para o repositorio historico, 48 para avaliacao) (p.4). Metricas: acuracia do tipo de falha, RCL@k, qualidade da explicacao, custo em tokens e Hit@3. Resultados: acuracia de tipo 82,3% e RCL@1 71,4% (p.4); reducao de 73% de tokens frente ao RAG simples (p.5); RAG simples 67,2% de acuracia com 3,7x mais tokens (p.4).",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Limitacao declarada: avaliacao em dois benchmarks de codigo aberto com falhas injetadas; sistemas reais podem apresentar falhas em cascata mais complexas.", "pagina": 5, "ancora": "benchmarks with synthetically injected faults; real production"},
+      {"categoria": "outro", "descricao": "A deteccao de mudancas e a pontuacao de spans supoem uma linha de base saudavel estavel, que nem sempre existe em producao.", "pagina": 5, "ancora": "change-point detection and span scoring assume a stable healthy"},
+      {"categoria": "outro", "descricao": "A escala experimental e modesta: 120 incidentes, dos quais 48 usados na avaliacao.", "pagina": 5, "ancora": "(120 incidents, 48 for evaluation) is modest."},
+      {"categoria": "custo_recursos", "descricao": "LLMs sofrem com altos custos de contexto ao ingerir telemetria bruta, o que motiva a compressao em fault twins estruturados.", "pagina": 1, "ancora": "costs when ingesting raw telemetry data. We propose LogTwin, a"}
+    ],
+    "trabalhos_futuros": ["Avaliar em dados de incidentes de producao", "Explorar modelos menores ajustados por fine-tuning", "Estender o esquema do fault twin com sinais adicionais"],
+    "correcao_da_classificacao": "Modelo 'nao_informado' estava incorreto: o LLM usado e o GPT-4o-mini, via API proprietaria (p.3)."
+  },
+  {
+    "id": "E0018",
+    "modelos": [
+      {"nome": "Llama-3.1-8B-Instruct (autoscaling em tempo de execucao)", "tamanho_ou_versao": "8B", "acesso": "aberto_local"},
+      {"nome": "DeepSeek-R1-Distill-Llama-8B (autoscaling em tempo de execucao)", "tamanho_ou_versao": "8B", "acesso": "aberto_local"},
+      {"nome": "GPT-5 via ChatGPT (apoio em tempo de projeto, prompt zero-shot)", "tamanho_ou_versao": "nao informado", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Kubernetes (Google Kubernetes Engine)", "HPA", "KEDA", "TeaStore", "Locust (geracao de carga)", "vLLM", "laco MAPE-K", "API do Kubernetes"],
+    "avaliacao": "TeaStore no GKE, oito implementacoes (baseline, apoio em tempo de projeto, MAPE-K em tempo de execucao) em seis cenarios de carga, 144 escores (p.3, p.6). Metricas: desempenho (P95 abaixo de 200 ms), confiabilidade e eficiencia. Resultados: HPA e KEDA obtem desempenho 0,92 e 0,87 e confiabilidade 1,00 e 0,942 (p.1); apenas 2 de 24 configuracoes de LLM em tempo de execucao atingem desempenho suficiente (p.1); GPT-5 em tempo de projeto fica competitivo com realimentacao (p.1).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Os resultados sao muito influenciados por alucinacoes dos agentes, como imaginar CPU alta quando o uso real era 100 milicores, causando escalonamento excessivo.", "pagina": 7, "ancora": "Results are highly influenced by hallucinations that agents"},
+      {"categoria": "desempenho_latencia", "descricao": "Modelos de linguagem demoram para fornecer a resposta completa em tempo de execucao, o que atrasa a atuacao frente as regras reativas dos baselines.", "pagina": 7, "ancora": "or computation of a fraction) whereas language models take"},
+      {"categoria": "custo_recursos", "descricao": "Estimativa de cerca de 500 dolares por dia para um laco de autoscaling com GPT-5 via API publica, o que questiona a viabilidade de modelos poderosos.", "pagina": 7, "ancora": "which questions the feasibility of relying on powerful publicly"},
+      {"categoria": "custo_recursos", "descricao": "Por restricao de recursos, usaram-se modelos de 8B em tempo de execucao; o desempenho fraco pode ser atribuido a essa escolha, e modelos de fronteira nao foram testados.", "pagina": 7, "ancora": "models due to resource constraints. The fact that these models"},
+      {"categoria": "outro", "descricao": "Ameaca interna: o numero de repeticoes foi limitado por restricoes de orcamento, e execucoes com falhas foram filtradas manualmente.", "pagina": 8, "ancora": "number of repetitions was bounded due to budget constraints."},
+      {"categoria": "outro", "descricao": "Ameaca externa: o TeaStore usa apenas REST, e os resultados podem nao ser transferiveis para arquiteturas com outros padroes de comunicacao.", "pagina": 8, "ancora": "results of this paper might not be transferable to architectures"}
+    ],
+    "trabalhos_futuros": ["Explorar novas arquiteturas agenticas de autoscaling a partir dos resultados", "Validar empiricamente se modelos de fronteira melhoram o autoscaling em tempo de execucao"],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0020",
+    "modelos": [
+      {"nome": "Qwen (base do R-AM, ajustado com LoRA, inferencia em precisao total via vLLM e LlamaFactory)", "tamanho_ou_versao": "14B", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Kubernetes v1.27", "Prometheus", "RAG com FAISS", "LoRA (LlamaFactory)", "vLLM", "HPA", "Ticket Sales (42 microsservicos)", "traces de acesso da Wikipedia"],
+    "avaliacao": "Cluster Kubernetes fisico com servidor de 2 GPUs RTX 5090; aplicacao Ticket Sales com 42 microsservicos e trace real da Wikipedia (set/2009) (p.7). Baselines: HPA, MMN, SQF, AR e LLM-only. Metricas: taxa de sucesso, violacao de SLA do P95 (Vrt), custo acumulado. Resultados: Vrt do RT95 de 11,17% para 6,7% e taxa de sucesso +73,91% (p.13); sucesso de 99,55% contra 35,33% do LLM-only e 25,64% do AR (p.11); custo de US$ 6,76 contra US$ 7,13 do MMN (p.11).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A dependencia dos LLMs de representacoes puramente semanticas das metricas pode levar a decisoes imprecisas sobre o numero de replicas dos containers.", "pagina": 13, "ancora": "tations can lead to imprecise decisions regarding container"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Sem logica de escalonamento nem conhecimento especialista, AR e LLM-only falham em localizar microsservicos gargalo e alocam recursos mal, com falhas em cascata sob rajadas.", "pagina": 11, "ancora": "burst workloads. Both AR and the LLM-only approach fail"},
+      {"categoria": "custo_recursos", "descricao": "A variacao do comprimento de contexto sob carga dinamica pode causar erros de falta de memoria na GPU, exigindo limitar a memoria a 80%.", "pagina": 8, "ancora": "to mitigate the risk of Out-of-Memory errors triggered by"},
+      {"categoria": "outro", "descricao": "A falta de interpretabilidade dos autoscalers, como os de DRL caixa-preta, dificulta a adocao em producao; e um dos desafios que motivam o metodo.", "pagina": 1, "ancora": "Meanwhile, the second challenge is that the lack of in-"}
+    ],
+    "trabalhos_futuros": ["Explorar operacoes de LLM (LLMOps) para aplicacoes nativas de nuvem"],
+    "correcao_da_classificacao": "Modelo 'nao_informado' estava incorreto: usa Qwen-14B, aberto e servido localmente (p.8). Abordagem 'multiagente' nao se confirma: ha um unico LLM central que invoca ferramentas heterogeneas (p.1), alem de RAG e ajuste fino com LoRA."
+  }
+]

@@ -1,0 +1,294 @@
+[
+  {
+    "id": "E0034",
+    "modelos": [
+      {"nome": "GPT-5", "tamanho_ou_versao": "nao informado (familia GPT-5)", "acesso": "api_proprietaria"},
+      {"nome": "Gemini-2.5 Pro", "tamanho_ou_versao": "2.5 Pro", "acesso": "api_proprietaria"},
+      {"nome": "GLM-4.6", "tamanho_ou_versao": "4.6", "acesso": "aberto_local"},
+      {"nome": "DeepSeek-3.2 Terminus", "tamanho_ou_versao": "3.2 Terminus", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["Abstract Syntax Trees (AST)", "sumarizacao em 7 estrategias (CAT/AI 30k, 50k, 80k tokens e hierarquica)", "LM Arena leaderboard (selecao de modelos)", "arcabouco de metricas de Wang et al. (MoJoFM, CiD, TC, CMod, DI, BCP, DTP, LC)", "grafo de dependencias e sequencias de interacao dinamica (artefatos A1-A6)", "saida JSON estruturada"],
+    "avaliacao": {
+      "cenario": "Quatro sistemas Java open source com versoes monolitica e de microsservicos (JPetStore, Spring PetClinic, PartsUnlimitedMRP, 7ep-demo), 24-53 classes, comparados com ferramentas de decomposicao do estado da arte (p.7, p.1).",
+      "metricas": "MoJoFM, CiD (Cyclic Independence), TC, CMod, DI, BCP e consumo de tokens (p.1, p.9).",
+      "resultados": [
+        "LLMs superam ferramentas tradicionais em Cyclic Independence (+22,7), mas ficam abaixo em MoJoFM (+24,1 a favor das ferramentas), TC (+11,0) e DI (+10,7) (p.1).",
+        "Sem diferenca significativa em Code Modularity e Business Context Purity (p.1).",
+        "A estrategia hierarquica consumiu em media 736k tokens, cerca de 3 a 4 vezes as demais (p.9)."
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "As decomposicoes geradas por LLM nao reproduzem de forma confiavel as fronteiras de servico reais nem as fronteiras de dominio de negocio, divergindo da arquitetura de referencia.", "pagina": 9, "ancora": "reliably reproduce the service boundaries realised in the exist-"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Sem dados de dependencia verificaveis o modelo poderia alucinar entidades inexistentes; o grafo de dependencias (A6) foi incluido para evitar isso.", "pagina": 6, "ancora": "hallucinating non-existent entities and ensures partitioning"},
+      {"categoria": "custo_recursos", "descricao": "A estrategia hierarquica de sumarizacao foi de 3 a 4 vezes mais cara em tokens sem ganho de qualidade.", "pagina": 9, "ancora": "hierarchical strategy was substantially more expensive (736k"},
+      {"categoria": "outro", "descricao": "Nenhum arquiteto humano avaliou as decomposicoes geradas; a validade de construto depende de metricas contra referencias que representam uma unica escolha arquitetural.", "pagina": 10, "ancora": "architects assessed the LLM-generated decompositions. All re-"},
+      {"categoria": "outro", "descricao": "Cada configuracao foi executada uma unica vez e apenas em protocolo one-shot, o que pode introduzir variabilidade.", "pagina": 10, "ancora": "Internal Validity: Each summarisation strategy and model"},
+      {"categoria": "outro", "descricao": "Possivel vazamento de benchmark: os sistemas e as implementacoes de referencia sao abertos e os LLMs podem ter sido treinados com eles.", "pagina": 10, "ancora": "LLMs may have been trained on these"},
+      {"categoria": "outro", "descricao": "Sistemas todos em Java, o que limita a generalizacao para outras linguagens, ambientes poliglotas e sistemas industriais grandes.", "pagina": 10, "ancora": "may limit generalisation to other languages,"},
+      {"categoria": "outro", "descricao": "Replicacao exata nao e garantida porque APIs externas de LLM podem mudar comportamento ou tokenizacao ao longo do tempo.", "pagina": 10, "ancora": "Exact replication cannot be guaranteed"}
+    ],
+    "trabalhos_futuros": [
+      "Abordagens hibridas e interativas humano-LLM (workbenches de arquitetura).",
+      "Arquiteturas multiagente e RAG para fundamentar decisoes de decomposicao.",
+      "Incorporar rastros de execucao em tempo de execucao alem das dependencias estaticas."
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0042",
+    "modelos": [
+      {"nome": "GPT-4", "tamanho_ou_versao": "nao informado", "acesso": "api_proprietaria"},
+      {"nome": "OpenAI text-embedding-ada-002 (embeddings)", "tamanho_ou_versao": "1536 dimensoes", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Kubernetes 1.29", "Prometheus", "Fluentd", "Elasticsearch/Logstash", "Jaeger/OpenTelemetry", "Istio", "FAISS (IVF-PQ)", "Chaos Monkey"],
+    "avaliacao": {
+      "cenario": "Testbed Kubernetes com 12 nos e plataforma e-commerce de 15 microsservicos (65 instancias de contêiner); 20 cenarios de falha executados 10 vezes (200 incidentes) em 6 meses, contra baseline de 5 SREs seniores fazendo RCA manual (p.4).",
+      "metricas": "MTTR, precisao, recall, F1, taxa de falsos positivos, acuracia da causa raiz, avaliacao humana de explicacoes (15 engenheiros, 50 incidentes) e prontidao para auditoria (p.4).",
+      "resultados": [
+        "MTTR de 6,4 h para 3,7 h (reducao de 42%) e F1 de 76% contra 64% do baseline (p.4).",
+        "Correcao tecnica das explicacoes de 78% e prontidao de auditoria de 89% (p.4, p.5).",
+        "Latencia media de recuperacao de 85 ms em 2,5 milhoes de vetores (p.4)."
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Modos de falha novos, sem precedente no historico, podem receber explicacoes menos precisas.", "pagina": 5, "ancora": "Novel failure modes without precedent may receive less"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A eficacia depende da qualidade dos dados historicos e da similaridade semantica com incidentes passados.", "pagina": 5, "ancora": "historical data quality and semantic similarity to past"},
+      {"categoria": "custo_recursos", "descricao": "Os requisitos computacionais crescem com o volume de incidentes, podendo exigir infraestrutura distribuida em implantacoes grandes.", "pagina": 5, "ancora": "Computational requirements scale with"},
+      {"categoria": "desempenho_latencia", "descricao": "Os testes de escalabilidade mostraram degradacao a partir de 750 incidentes concorrentes.", "pagina": 5, "ancora": "beginning at 750 incidents."}
+    ],
+    "trabalhos_futuros": [
+      "Federacao multicloud, integracao com edge e autocura baseada em insights do RAG.",
+      "Adaptacoes especificas para saude e servicos financeiros.",
+      "Mecanismos de explicabilidade mais fortes para o EU AI Act."
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0044",
+    "modelos": [
+      {"nome": "GPT-4o-mini", "tamanho_ou_versao": "4o-mini", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Kubernetes", "Istio (AuthorizationPolicy)", "LangChain", "Python", "Jaeger", "OpenTelemetry", "Chain-of-Thought e few-shot prompting", "arquivos YAML de implantacao"],
+    "avaliacao": {
+      "cenario": "Cinco aplicacoes de microsservicos (Bookinfo, Online Boutique, Sock Shop, Bank of Anthos, Pitstop) em testbed com seis servidores; comparacao com AUTOAMOR e Log2Policy; ataques simulados C1 e C2 (p.6, p.7, p.8).",
+      "metricas": "Identificacao de entidades, extracao de dependencias RPC, acuracia semantica do LLM, Key-Value Exact Match, Unit Test, tempo (T1 a T4), bloqueio de ataques (p.6, p.7, p.8).",
+      "resultados": [
+        "100% de acuracia em entidades e dependencias RPC e no minimo 98,81% na extracao semantica de atributos RPC (p.6).",
+        "Politicas YAML com 93,75% a 100% de acerto no teste unitario; AUTOAMOR 75% e Log2Policy 87,5% em dependencias contra 100% da proposta (p.7).",
+        "Extracao de dependencias leva 14 a 23 min e atualizacao de politica cerca de 35 s (p.7)."
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A heterogeneidade de estruturas de diretorios e formatos de implantacao dificulta localizar arquivos e extrair entidades de servico.", "pagina": 3, "ancora": "makes it difficult to automatically locate relevant files"},
+      {"categoria": "outro", "descricao": "Os rastros distribuidos sao complexos, incompletos e volumosos, dificultando identificar relacoes de chamada entre servicos.", "pagina": 3, "ancora": "are often complex, incomplete, and voluminous."},
+      {"categoria": "outro", "descricao": "Garantir validade logica, correcao sintatica e consistencia semantica dos YAML de politica continua sendo desafio importante.", "pagina": 3, "ancora": "semantic consistency remains a major challenge."},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Alucinacao e tratada como limitacao conhecida dos LLMs e mitigada com Chain-of-Thought e exemplos few-shot.", "pagina": 4, "ancora": "hallucination—a known limitation of large language"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A pequena degradacao no Online Boutique foi atribuida a engenharia de prompt subotima que gerou construtos YAML invalidos.", "pagina": 7, "ancora": "prompt engineering, which occasionally introduced invalid"},
+      {"categoria": "desempenho_latencia", "descricao": "A extracao de dependencias e a etapa mais demorada (14 a 23 minutos), aceita por ocorrer na fase de pre-implantacao.", "pagina": 7, "ancora": "The dependency extraction time (T2) takes between 14"}
+    ],
+    "trabalhos_futuros": [
+      "Melhorar a eficiencia de execucao dos agentes LLM para reduzir o tempo do pipeline.",
+      "Integrar fontes de dados adicionais como logs e trafego em tempo real.",
+      "Investigar outras aplicacoes de LLMs na governanca automatizada de sistemas."
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0046",
+    "modelos": [
+      {"nome": "GPT-4o", "tamanho_ou_versao": "gpt-4o-2024-08-06 (temperature 0,3; max tokens 2048)", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["DeathStarBench (Social Network)", "Kubernetes", "Jaeger", "Prometheus", "Fluentd", "Chaos Mesh", "sentence transformer (embeddings)", "Drain (parsing de logs)"],
+    "avaliacao": {
+      "cenario": "Aplicacao Social Network do DeathStarBench com 12 microsservicos; 5 tipos de falha injetados via Chaos Mesh, 200 incidentes; base de conhecimento sintetica (60 runbooks, 150 tickets, 500 commits, 200 registros de configuracao); 5 baselines (p.3).",
+      "metricas": "Top-k accuracy (k = 1, 3, 5), MRR, reducao de MTTD e precisao de remediacao (p.3).",
+      "resultados": [
+        "Top-1 de 86,0% e MRR de 0,899, contra 78,5% e 0,854 do melhor baseline (MicroRCA-Agent) (p.3).",
+        "Reducao de MTTD de 42,5% contra 35,8% e precisao de remediacao de 81,3% contra 72,6% (p.3).",
+        "Remover o RAG causa a maior queda, em media 10,0 pontos percentuais de top-1 (p.4)."
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Avaliacao em um unico benchmark com injecao sintetica de falhas, que pode nao refletir a complexidade de producao.", "pagina": 4, "ancora": "a single benchmark with synthetic fault injection, which may"},
+      {"categoria": "outro", "descricao": "A base de conhecimento operacional foi construida sinteticamente e a qualidade do RAG em producao depende da cobertura da documentacao.", "pagina": 4, "ancora": "knowledge base is synthetically constructed, and RAG quality"},
+      {"categoria": "custo_recursos", "descricao": "O custo de inferencia do LLM pode ser uma preocupacao pratica.", "pagina": 4, "ancora": "LLM inference cost and latency may be practical"},
+      {"categoria": "desempenho_latencia", "descricao": "A latencia do LLM pode ser problema em incidentes criticos no tempo.", "pagina": 4, "ancora": "concerns for time-critical incidents."}
+    ],
+    "trabalhos_futuros": [
+      "Avaliar o CausalRCA em sistemas industriais de maior escala.",
+      "Investigar tecnicas para reduzir o overhead do LLM preservando a acuracia diagnostica."
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0049",
+    "modelos": [
+      {"nome": "DeepSeek-R1-Distill-Llama-8B", "tamanho_ou_versao": "8B", "acesso": "aberto_local"},
+      {"nome": "LLaMA2", "tamanho_ou_versao": "13B-hf", "acesso": "aberto_local"},
+      {"nome": "LLaMA3.1", "tamanho_ou_versao": "8B-Instruct", "acesso": "aberto_local"},
+      {"nome": "Gemma-3", "tamanho_ou_versao": "4b-it", "acesso": "aberto_local"},
+      {"nome": "Mistral", "tamanho_ou_versao": "7B-Instruct-v0.2", "acesso": "aberto_local"},
+      {"nome": "Qwen3", "tamanho_ou_versao": "8B", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["grafos ponderados de execucao (traces, logs, metricas)", "busca em largura (BFS) para subgrafos", "instruction tuning auto-supervisionado", "classificador leve sobre embeddings", "baselines DeepLog, LogBERT, DeepTraLog, GAT, GraphAdapter"],
+    "avaliacao": {
+      "cenario": "Cinco conjuntos de dados reais com falhas distintas (TT-1, TT-2, MSDS, TraceBench, OB), baselines sequenciais e baseados em grafo (p.4, p.5).",
+      "metricas": "F1-score como metrica principal e custo de tempo (p.5).",
+      "resultados": [
+        "MAD-LLM e o melhor em todos os conjuntos; supera o segundo melhor por 0,018, 0,021 e 0,010 em TT-1, TT-2 e MSDS e por 0,103 em TraceBench e 0,177 em OB (p.5).",
+        "Entre seis backbones, DeepSeek-R1-Distill-Llama-8B obtem F1 de 0,987 em TT-1, 0,964 em TT-2 e 0,881 em TraceBench (p.6).",
+        "O ajuste por instrucao supera o zero-shot, por exemplo F1 0,987 contra 0,976 em TT-1 (p.6)."
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "custo_recursos", "descricao": "O MAD-LLM tem custo computacional significativo por usar LLMs de grande escala, sendo o metodo mais caro em tempo.", "pagina": 6, "ancora": "significant computational overhead of large-scale LLMs and"},
+      {"categoria": "outro", "descricao": "Ha dificuldade de generalizar o modelo para novos sistemas de microsservicos.", "pagina": 6, "ancora": "challenges in generalizing to new microservice systems."}
+    ],
+    "trabalhos_futuros": [
+      "Compressao de modelo (destilacao e quantizacao) para melhorar a eficiencia.",
+      "Transfer learning e adaptacao de dominio para um modelo agnostico ao sistema."
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0057",
+    "modelos": [
+      {"nome": "Qwen-2.5", "tamanho_ou_versao": "14B (ajuste LoRA)", "acesso": "aberto_local"},
+      {"nome": "Grok-3", "tamanho_ou_versao": "Beta (avaliador automatico)", "acesso": "api_proprietaria"},
+      {"nome": "Grok-3-mini-beta, GPT o3-Mini, Qwen/QwQ-32B, DeepSeek-R1-Distill-Qwen (1.5B, 7B, 14B), Llama-3.2-8B, llama-4-scout e outros (baselines)", "tamanho_ou_versao": "varios", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Knative (serverless)", "Kubernetes", "microsservicos stateless com endpoints REST", "LoRA", "Kiln AI (ajuste e avaliacao)", "SiliconFlow (ajuste)", "Rule Engine"],
+    "avaliacao": {
+      "cenario": "Conjunto Smart-Home Instruction-Execution com instrucoes em chines, ingles e frances (300 amostras por idioma) e quatro categorias de instrucao; 13 variantes de modelo comparadas (p.6, p.7, p.8).",
+      "metricas": "IU, DI, CH, APC, Output Format Compliance e Language Consistency, avaliadas com Grok-3 como juiz (p.6).",
+      "resultados": [
+        "Qwen-2.5-14B ajustado alcanca macro-media 0,980 e DI 0,98 e CH 0,96, superando modelos maiores como QwQ-32B e Grok-3-mini-beta (p.7).",
+        "Ganho de +19,5% em DI e +39,1% em CH sobre o modelo base (p.7).",
+        "Ajuste apenas em chines gera ganho de +9,0% em ingles e +11,3% em frances (p.7)."
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "custo_recursos", "descricao": "A alta demanda de recursos dos LLMs dificulta a implantacao sustentavel em nos de borda.", "pagina": 1, "ancora": "high resource demands challenge their"},
+      {"categoria": "desempenho_latencia", "descricao": "Implantacoes centradas em nuvem incorrem em alta latencia e custo energetico.", "pagina": 1, "ancora": "incurring high latency, energy costs,"},
+      {"categoria": "privacidade_seguranca", "descricao": "Implantacoes centradas em nuvem trazem preocupacoes de privacidade.", "pagina": 1, "ancora": "and privacy concerns [7]"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Instrucoes vagas sao o maior desafio para sistemas de controle baseados em LLM, com quedas em identificacao de dispositivo e esclarecimento, sobretudo em modelos leves.", "pagina": 6, "ancora": "the most significant challenge to LLM-based control systems,"},
+      {"categoria": "outro", "descricao": "Ampliar o ajuste para 400 amostras menos filtradas reduziu o desempenho em ate 2%, indicando sobreajuste a padroes raros ou ruidosos.", "pagina": 7, "ancora": "overfitting to rare or noisy patterns"}
+    ],
+    "trabalhos_futuros": [
+      "Entradas multimodais mais ricas.",
+      "Conjuntos de dados multilingues mais amplos.",
+      "Implantacao em cenarios reais de automacao predial."
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0058",
+    "modelos": [
+      {"nome": "GPT-4o", "tamanho_ou_versao": "gpt-4o-2024-05-13 (temperature 0)", "acesso": "api_proprietaria"},
+      {"nome": "DistilBERT quantizado (servico de sentimento do alvo de teste, nao e o LLM do metodo)", "tamanho_ou_versao": "nao informado", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["DeathStarBench (Social Network, 27 servicos)", "Google Online Boutique (11 servicos)", "Kubernetes (10 nos)", "Istio VirtualService (injecao de falhas)", "Locust", "tc-netem", "FastAPI", "AIOpsLab"],
+    "avaliacao": {
+      "cenario": "DeathStarBench e Online Boutique, 10 campanhas e 5 sementes, contra tres baselines (RBC, RFI, SSF); 22 limiares de SLO no total (p.5).",
+      "metricas": "Cobertura de violacoes de SLO, profundidade de propagacao de falhas, novos caminhos de falha por campanha, tempo ate a primeira falha (TTF) e reprodutibilidade de traco (p.5).",
+      "resultados": [
+        "Cobertura agregada de SLO de 86% (19 de 22 limiares) contra 62% de RBC e 48% de RFI (p.5).",
+        "Descobre 56% mais caminhos novos por campanha que o RBC (1,31 contra 0,84) e TTF de 12,4 s contra 18,7 s (p.5).",
+        "Reprodutibilidade de traco de 84%, abaixo dos 91% do SSF (p.5)."
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A qualidade do condicionamento por incidentes e um gargalo pratico: com historico escasso, a vantagem sobre o RBC cai para 8 a 10 pontos percentuais.", "pagina": 5, "ancora": "incident-conditioning quality is a practical bottleneck"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A reprodutibilidade dos tracos e menor porque campanhas multiestagio criam dependencias de tempo sensiveis a variacao de carga de fundo.", "pagina": 5, "ancora": "introduce timing dependencies sensitive to background load"},
+      {"categoria": "outro", "descricao": "Os resultados sao evidencia apenas em nivel de benchmark; validacao em grafos industriais maiores com logs reais de incidentes segue pendente.", "pagina": 5, "ancora": "encouraging benchmark-level evidence for the"}
+    ],
+    "trabalhos_futuros": [
+      "Validar em grafos de servico industriais maiores com logs operacionais reais.",
+      "Estender o executor de campanhas para trafego multiusuario com estado.",
+      "Melhorar a reprodutibilidade dos tracos sob variacao de carga."
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0059",
+    "modelos": [],
+    "ferramentas": ["arquitetura de microsservicos com orquestrador centralizado", "API Gateway", "Canary release", "Circuit Breaker", "error budget / SLO / SLI", "RAG (em exemplos de arquitetura)", "Model Context Protocol (MCP)", "Scikit-learn"],
+    "avaliacao": {
+      "cenario": "Estudo conceitual e de proposta arquitetural; nao ha experimento nem conjunto de dados (p.4, p.5, p.6).",
+      "metricas": "Nao se aplica; sem avaliacao empirica.",
+      "resultados": ["Nenhum resultado numerico; a contribuicao e a arquitetura de LLMIS com testes operacionais e gestao de error budget (p.5)."]
+    },
+    "desafios_declarados": [
+      {"categoria": "privacidade_seguranca", "descricao": "Ataques de prompt injection podem levar a violacoes de confidencialidade ou acoes nao autorizadas.", "pagina": 1, "ancora": "attacks [5], which may lead to confidentiality breaches or"},
+      {"categoria": "privacidade_seguranca", "descricao": "Prompt injection e especialmente preocupante pela facilidade de execucao e pela falta de mitigacoes robustas.", "pagina": 1, "ancora": "their ease of execution and the current lack of robust"},
+      {"categoria": "privacidade_seguranca", "descricao": "Configuracoes incorretas de MCP podem permitir execucao nao autorizada de comandos ou vazamento de credenciais.", "pagina": 2, "ancora": "unauthorized command execution or leakage of credentials."},
+      {"categoria": "privacidade_seguranca", "descricao": "Vazamento de variaveis de ambiente por isolamento fraco em tempo de execucao e uma ameaca particularmente perigosa.", "pagina": 2, "ancora": "Environment variable leakage—often caused by weak"},
+      {"categoria": "privacidade_seguranca", "descricao": "Atacantes podem distinguir ambiente de teste de producao, de modo que algumas vulnerabilidades so aparecem em producao.", "pagina": 2, "ancora": "that attackers may distinguish"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O teste de sistemas com LLM enfrenta saida imprevisivel e estocastica.", "pagina": 2, "ancora": "Unpredictable and stochastic output behavior;"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Nao ha oraculos de teste deterministicos capazes de verificar a correcao das respostas.", "pagina": 2, "ancora": "Absence of deterministic test oracles capable of"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Alucinacoes geram saidas logicamente estruturadas, mas factualmente incorretas.", "pagina": 2, "ancora": "The phenomenon of hallucinations, where outputs"}
+    ],
+    "trabalhos_futuros": [
+      "Formalizar praticas de teste para sistemas inteligentes (extensao da classificacao de testes).",
+      "Sistemas multiagente em que agentes LLM colaboram via orquestrador, adaptando-se a taxas de erro."
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0067",
+    "modelos": [
+      {"nome": "Qwen2.5", "tamanho_ou_versao": "3B (gerador de causas raiz)", "acesso": "aberto_local"},
+      {"nome": "Llama3.2", "tamanho_ou_versao": "3B (juiz)", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["benchmark PetShop (falhas injetadas, 68 cenarios)", "Median Absolute Deviation (MAD)", "grafo de conhecimento de dependencias em JSON", "RAG com recuperacao ponderada por proximidade no grafo", "Agentic RAG com LLM-as-judge", "BLEU, ROUGE, METEOR e similaridade de cosseno"],
+    "avaliacao": {
+      "cenario": "68 cenarios de RCA derivados do PetShop com falhas sinteticas e verdade de referencia, em regimes de trafego baixo, alto e temporal; avaliacao focada (estrutural) e extensiva (qualitativa) com e sem RAG (p.8, p.9).",
+      "metricas": "Precisao, recall e F1, rubrica binaria de cinco criterios para explicacoes e similaridade textual (p.8).",
+      "resultados": [
+        "Avaliacao focada: F1 de 0,921 para 1,000 com RAG (precisao 0,854 para 1,000) (p.8).",
+        "Avaliacao extensiva: F1 de 0,843 para 0,829 com RAG, sem ganho de completude (p.8).",
+        "No HighTraffic ha 3 erros em 18 casos do conjunto de teste; Temp1/Temp2 sem erros (p.9)."
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Falta de conjuntos de dados publicos para RCA prejudica a reprodutibilidade e a validacao externa na area.", "pagina": 2, "ancora": "lack of publicly available datasets for"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Sistemas baseados em LLM tendem a gerar dependencias alucinadas, hipoteses estruturalmente invalidas e conselhos genericos sem conhecimento arquitetural.", "pagina": 1, "ancora": "hallucinated dependencies, structurally invalid hypotheses, and"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O RAG melhora a correcao estrutural, mas nao necessariamente a riqueza qualitativa das explicacoes.", "pagina": 8, "ancora": "it does not necessarily enhance the qualitative richness"},
+      {"categoria": "outro", "descricao": "A variabilidade de desempenho e maior sob trafego alto e baixo, onde maior complexidade ou carga gera ambiguidade na identificacao da causa raiz.", "pagina": 9, "ancora": "performance variability is more evident"},
+      {"categoria": "outro", "descricao": "Parte das falhas decorre de analise e normalizacao de identificadores de servico nao canonicos, e nao do raciocinio causal.", "pagina": 10, "ancora": "attributable to identifier parsing and normalization rather than"}
+    ],
+    "trabalhos_futuros": [
+      "Estender o benchmark para tracos de producao de maior escala.",
+      "Incorporar a evolucao dinamica de dependencias.",
+      "Investigar robustez frente a telemetria ruidosa ou incompleta."
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0074",
+    "modelos": [
+      {"nome": "GPT-4", "tamanho_ou_versao": "nao informado", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Spring PetClinic (monolito alvo)", "R-GCN (PyTorch / PyTorch Geometric)", "Louvain modularity optimization", "Spectral clustering", "grafos de chamadas e dependencias em JSON/CSV", "metricas NMI, Semantic Cohesion e Cluster Label Similarity"],
+    "avaliacao": {
+      "cenario": "Estudo de caso unico com a aplicacao monolitica Spring PetClinic (grafo com 85 nos e 175 arestas), com agrupamento por Louvain, validacao por spectral clustering e refinamento semantico por GPT-4 (p.5).",
+      "metricas": "Modularidade, coesao e acoplamento, silhouette, NMI, Semantic Cohesion e CLS (p.5, p.6).",
+      "resultados": [
+        "Louvain gera 10 clusters com modularidade Q = 0,4763 (p.5).",
+        "Silhouette dos embeddings R-GCN de aproximadamente 0,0123, indicando forte sobreposicao de clusters (p.5).",
+        "O refinamento com GPT-4 separa componentes semanticamente nao relacionados (ex.: PetController do dominio Owner); os valores de NMI/SC/CLS estao em tabelas externas nao incluidas no texto (p.6)."
+      ]
+    },
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A validade externa e limitada pelo uso do Spring PetClinic, benchmark pequeno; e preciso validar em monolitos corporativos.", "pagina": 6, "ancora": "External validity is limited by the use of Spring PetClinic"},
+      {"categoria": "outro", "descricao": "Os embeddings R-GCN apresentaram sobreposicao substancial entre clusters, com baixa separacao no espaco vetorial.", "pagina": 5, "ancora": "indicating substantial overlap between clusters in the"},
+      {"categoria": "outro", "descricao": "As metricas de modularidade, coesao e acoplamento capturam apenas parcialmente atributos como manutenibilidade ou desempenho.", "pagina": 6, "ancora": "partially capture critical attributes like maintainability or"},
+      {"categoria": "outro", "descricao": "A dependencia do GPT-4 limita a reprodutibilidade; os autores citam LLMs abertos como alternativa.", "pagina": 6, "ancora": "pipeline components and reliance on GPT-4, limiting"}
+    ],
+    "trabalhos_futuros": [
+      "Validacao ampla em monolitos corporativos.",
+      "Substituir o LLM por modelos abertos ou especificos de dominio (por exemplo CodeBERT ajustado)."
+    ],
+    "correcao_da_classificacao": ""
+  }
+]

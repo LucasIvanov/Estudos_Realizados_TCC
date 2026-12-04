@@ -1,0 +1,260 @@
+[
+ {
+  "id": "E0028",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Cinco micro-serviços fracamente acoplados; extração via Delfos, LLM Mixture of Experts fine-tuned com prompts."
+ },
+ {
+  "id": "E0144",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLM com conhecimento modular; sistema de geração de propostas implementado em arquitetura de microsserviços explícita."
+ },
+ {
+  "id": "E0165",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Gateway de segurança para aplicações GenAI; artigo detalha a arquitetura baseada em microsserviços do gateway."
+ },
+ {
+  "id": "E0178",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs espaço-temporais geram estratégias de pré-implantação de microsserviços em edge computing."
+ },
+ {
+  "id": "E0182",
+  "d": "I",
+  "r": "CI-1",
+  "n": "TestGPT-Server usa LLMs para gerar requisições e detectar bugs em 14.366 APIs de microsserviços."
+ },
+ {
+  "id": "E0186",
+  "d": "I",
+  "r": "CI-1",
+  "n": "IA Generativa traduz intenções em SLOs para decidir posicionamento de microsserviços no compute continuum."
+ },
+ {
+  "id": "E0216",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agentes conversacionais via Model Context Protocol (MCP, protocolo de LLM) operam microsserviços analíticos dedicados."
+ },
+ {
+  "id": "E0217",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Time-LLM (reprogramação de Llama via prompts de logs) para predição de recursos em arquitetura de microsserviços."
+ },
+ {
+  "id": "E0221",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Guardrails de LLM migrados de monólito para arquitetura de microsserviços; lições aprendidas em produção."
+ },
+ {
+  "id": "E0228",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Framework LLM (GPT-4o) para RCA e planos de mitigação em implantações de microsserviços em larga escala."
+ },
+ {
+  "id": "E0241",
+  "d": "I",
+  "r": "CI-1",
+  "n": "MicroRec usa LLMs para recomendar microsserviços (README, Dockerfiles) a partir de consultas."
+ },
+ {
+  "id": "E0243",
+  "d": "I",
+  "r": "CI-1",
+  "n": "ChatGPT API, embeddings e detecção de comunidades para identificar microsserviços na migração de monólitos."
+ },
+ {
+  "id": "E0250",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Arquitetura de microsserviços distribuída integrando GPT-3.5 para gerar recomendações de moderação."
+ },
+ {
+  "id": "E0257",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Assistente baseado em LLM analisa métricas de contêineres e estruturas de microsserviços para operadores."
+ },
+ {
+  "id": "E0261",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs traduzem requisitos de microsserviços em linguagem natural para políticas de posicionamento Kubernetes."
+ },
+ {
+  "id": "E0262",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Agentes de IA migram monólitos Java a microsserviços, mas resumo/palavras-chave não indicam LLM."
+ },
+ {
+  "id": "E0264",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Microsserviços que utilizam modelos generativos para processar documentos e checar conformidade financeira."
+ },
+ {
+  "id": "E0266",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Estudo comparativo propondo arquitetura híbrida de microsserviços e sistemas multiagentes baseados em LLM."
+ },
+ {
+  "id": "E0268",
+  "d": "T",
+  "r": "TEXTO-COMPLETO",
+  "n": "Framework de microsserviços ML; papel da camada de IA generativa pouco descrito, sem ganhos relatados."
+ },
+ {
+  "id": "E0274",
+  "d": "I",
+  "r": "CI-1",
+  "n": "SpecRCA: RCA baseada em LLM para microsserviços, paradigma hipotetizar-e-verificar."
+ },
+ {
+  "id": "E0278",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Geração de políticas de controle de acesso por LLM com Graph RAG para arquiteturas de microsserviços."
+ },
+ {
+  "id": "E0280",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Agente generativo com raciocínio por prompts estruturados reordena causas-raiz em microsserviços cloud-edge."
+ },
+ {
+  "id": "E0303",
+  "d": "I",
+  "r": "CI-1",
+  "n": "RAG com GPT-4 sobre arquitetura event-driven com microsserviços Rust para geração de embeddings."
+ },
+ {
+  "id": "E0312",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Arquitetura de agentes baseada em microsserviços com LangGraph, Kubernetes e semântica GenAI."
+ },
+ {
+  "id": "E0317",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs e gêmeos digitais para alocação adaptativa de recursos a cargas de microsserviços."
+ },
+ {
+  "id": "E0323",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Avalia agentes de IA/LLMs gerando 144 microsserviços com contratos de API e testes."
+ },
+ {
+  "id": "E0331",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Assistente multimodal com LLMs open-source em arquitetura de microsserviços conteinerizada com redirecionamento de serviços."
+ },
+ {
+  "id": "E0333",
+  "d": "I",
+  "r": "CI-1",
+  "n": "LLMs detectam camadas ML para decompor monólitos baseados em ML em microsserviços."
+ },
+ {
+  "id": "E0335",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Experimentação sistemática de GPT-3/4/4o na geração de microsserviços (correção, segurança, escalabilidade)."
+ },
+ {
+  "id": "E0344",
+  "d": "I",
+  "r": "CI-1",
+  "n": "CausaLLM-Graph: LLM unifica dados de monitoramento e gera relatórios de diagnóstico de falhas em microsserviços."
+ },
+ {
+  "id": "E0349",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Llama2 fine-tuned (QLoRA) gera manifests Kubernetes para serviços 5G-core em implantação baseada em microsserviços."
+ },
+ {
+  "id": "E0353",
+  "d": "I",
+  "r": "CI-1",
+  "n": "TraceLLM: avaliação e fine-tuning de LLMs para análise de traces em aplicações baseadas em microsserviços."
+ },
+ {
+  "id": "E0354",
+  "d": "I",
+  "r": "CI-1",
+  "n": "ErrorPrism usa agente LLM para reconstruir caminhos de erro em 67 microsserviços de produção."
+ },
+ {
+  "id": "E0373",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Servidores MCP para agentes de IA projetados como microsserviços orientados a capacidades."
+ },
+ {
+  "id": "E0419",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Arquitetura event-driven de microsserviços com servidores MCP e LLM para insights contextuais."
+ },
+ {
+  "id": "E0465",
+  "d": "I",
+  "r": "CI-1",
+  "n": "DynaWrite: aplicação modular baseada em microsserviços que integra múltiplos LLMs (GPT-4o) para feedback."
+ },
+ {
+  "id": "E0469",
+  "d": "I",
+  "r": "CI-1",
+  "n": "Engenharia de prompts com ChatGPT estima esforço por microsserviço conceitual identificado via BPMN."
+ },
+ {
+  "id": "E0554",
+  "d": "I",
+  "r": "CI-1",
+  "n": "RCAgentOps: framework de agentes LLM fundamentados em evidências para RCA de microsserviços."
+ },
+ {
+  "id": "E0614",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Autoscaling Kubernetes por LLM com serviço echo sintético; microsserviços só como padrão de trace Alibaba."
+ },
+ {
+  "id": "E0624",
+  "d": "I",
+  "r": "CI-1",
+  "n": "ReplenishGPT: agentes com RAG e orquestração em microsserviços event-driven para reposição de varejo."
+ },
+ {
+  "id": "E0719",
+  "d": "E",
+  "r": "CE-5",
+  "n": "QwenRCA para sistemas distribuídos genéricos; resumo não menciona arquitetura de microsserviços explicitamente."
+ },
+ {
+  "id": "E0746",
+  "d": "E",
+  "r": "CE-5",
+  "n": "Llama-3 gera SLIs/SLOs para serviços cloud-native; microsserviços não aparecem explicitamente."
+ },
+ {
+  "id": "E0881",
+  "d": "I",
+  "r": "CI-1",
+  "n": "AutoEDA: agentes LLM baseados em microsserviços via MCP para automação de fluxos EDA."
+ }
+]

@@ -1,0 +1,838 @@
+[
+  {
+    "id": "E0011",
+    "modelos": [
+      {
+        "nome": "Claude Sonnet 4.5",
+        "tamanho_ou_versao": "claude-sonnet-4-5-20250929, acessado via Claude Code CLI 2.1.143 (orçamento de US$ 5 por execução)",
+        "acesso": "api_proprietaria"
+      }
+    ],
+    "ferramentas": [
+      "Claude Code CLI (dez skills em Markdown acionadas por comandos slash)",
+      "ASP.NET Core / .NET (PetRescue em .NET 10; eShopOnWeb em .NET 8)",
+      "PostgreSQL",
+      "Docker e docker-compose",
+      "YARP (gateway)",
+      "Redis (serviço Basket na referência dotnet/eShop)",
+      "Python (verificadores mecânicos e agregação dos escores)",
+      "GitHub e Zenodo (depósito de reprodutibilidade)"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Estudo de caso controlado: monolito PetRescue (N=10 execuções com skills; baselines N=10 e N=5) e caso de transferência eShopOnWeb (N=3), pontuados por rubrica pré-registrada de 20 dimensões contra referência manual; corpus de 20 arquivos para o gate de segurança.",
+      "metricas": "Dimensões alinhadas (de 20), teste t de Welch, duração por execução, custo em US$, recall/precisão/especificidade do /check_security.",
+      "resultados": [
+        {
+          "texto": "Workflow com skills: 12,11/20 (60,6%) contra 14,80/20 (74,0%) do LLM puro com prompt detalhado; lacuna de 13,4 pontos percentuais, 10,3 explicados pela especificidade do prompt.",
+          "pagina": 1
+        },
+        {
+          "texto": "Duração média de 9,40 min e custo médio de US$ 1,51 por execução bem-sucedida; 1 de 10 execuções falhou por não invocação da skill.",
+          "pagina": 6
+        },
+        {
+          "texto": "Verificação de segurança: recall 1,00, precisão 0,526 e especificidade 0,10 em 20 arquivos (10 vulneráveis, 10 limpos).",
+          "pagina": 8
+        }
+      ]
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Em 1 de 10 execuções a skill não foi invocada e nada foi produzido (provável condição de corrida na descoberta de skills); exige detecção e nova tentativa na orquestração.",
+        "pagina": 8,
+        "ancora": "We report this as a 1-of-10 (10%) skill-invocation"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "A verificação de segurança tem recall total, mas precisão de 52,6%: sinaliza quase todo código limpo, exigindo triagem humana; não substitui revisão de segurança.",
+        "pagina": 8,
+        "ancora": "The price of that sensitivity is that it also flags most"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Sem prompt detalhado, o LLM às vezes elide o trabalho (saída prematura em 1 de 5 execuções); a abstração por skills reduz, mas não elimina, esse modo de falha.",
+        "pagina": 9,
+        "ancora": "elide the work entirely. The skill abstraction reduces but does"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Viés de autoria: a rubrica foi escrita pelos mesmos autores das skills e reflete as escolhas da referência manual; avaliação totalmente cega exigiria terceiro autor de rubrica e referência.",
+        "pagina": 9,
+        "ancora": "The rubric was authored by the same team that designed"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Validade externa limitada: dois monolitos .NET, um modelo, uma versão do Claude Code e uma configuração de hardware; sem generalização para outras linguagens, LLMs ou bases maiores.",
+        "pagina": 10,
+        "ancora": "External validity. The study uses two .NET mono-"
+      },
+      {
+        "categoria": "custo_recursos",
+        "descricao": "As skills têm custo mensurável: média de cerca de 9 minutos e US$ 1,51 de uso de modelo por execução; os autores afirmam que isso não é gratuito.",
+        "pagina": 10,
+        "ancora": "and $1.51 per run in model usage. These are not free."
+      },
+      {
+        "categoria": "outro",
+        "descricao": "A replicação exata de execuções individuais é impossível porque o modelo é não determinístico nas configurações padrão de amostragem.",
+        "pagina": 10,
+        "ancora": "is not possible because the model itself is non-deterministic"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Validar o gate de segurança em corpora maiores e reais",
+      "Avaliação cega com terceiro autor da rubrica e da referência; replicar em outras bases de código",
+      "Testar skill mais prescritiva (nomeando YARP, HasDefaultSchema etc.) como experimento distinto"
+    ],
+    "correcao_da_classificacao": "Modelo: 'Claude Code' é a ferramenta; o LLM avaliado é Claude Sonnet 4.5 (claude-sonnet-4-5-20250929), proprietário via API. 'multiagente' é discutível: são dez skills (prompts) em um único LLM, com estado em artefatos Markdown. A avaliação mede só o alinhamento estrutural da decomposição por rubrica; implantação em nuvem não é avaliada (Oracle Cloud Infrastructure só aparece nas palavras-chave)."
+  },
+  {
+    "id": "E0013",
+    "modelos": [
+      {
+        "nome": "GPT-4.1 mini",
+        "tamanho_ou_versao": "versão mini; via API da OpenAI; backend principal do Intent Engine",
+        "acesso": "api_proprietaria"
+      },
+      {
+        "nome": "Claude Sonnet 4.5",
+        "tamanho_ou_versao": "classificado como Closed na Tabela 4; backend de avaliação",
+        "acesso": "api_proprietaria"
+      },
+      {
+        "nome": "DeepSeek V4-Flash",
+        "tamanho_ou_versao": "classificado como Open na Tabela 4; backend de avaliação",
+        "acesso": "aberto_local"
+      },
+      {
+        "nome": "Llama 3.3 70B",
+        "tamanho_ou_versao": "70B; usado só para gerar intenções sintéticas; classificado como Open",
+        "acesso": "aberto_local"
+      }
+    ],
+    "ferramentas": [
+      "Kubernetes",
+      "Prometheus (kube-prometheus)",
+      "Grafana",
+      "Qdrant (banco vetorial)",
+      "Flask (API em Python)",
+      "AWS (EC2 e S3)",
+      "Tailscale (VPN)",
+      "TeaStore (aplicação de microsserviços de referência)"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Dataset próprio de 716 registros intenção-para-SLO (521 válidos, 195 inválidos; 5 níveis de complexidade) derivado de testbed físico edge-cloud de 6 nós com TeaStore, com variantes sintéticas.",
+      "metricas": "Precisão/recall/F1 estrito, Exact Match, Jaccard, taxa de alucinação H (3 categorias), taxa de rejeição de intenções inválidas, latência, tokens de contexto, falha de posicionamento a jusante.",
+      "resultados": [
+        {
+          "texto": "F1 total com GPT-4.1 mini sobe de 0,758 (melhor baseline, few-shot CoT) para 0,941; alucinação agregada cai 85,1% (0,6006 para 0,0894).",
+          "pagina": 10
+        },
+        {
+          "texto": "Falha de posicionamento a jusante cai de 30,8% para 2,1%; rejeita 98,5% das intenções inválidas (3 aceitações indevidas em 195).",
+          "pagina": 13
+        },
+        {
+          "texto": "Latência mediana 2,35 s (P95 4,30 s) com GPT-4.1 mini; DeepSeek V4-Flash tem P95 de 17,43 s.",
+          "pagina": 12
+        }
+      ]
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Para decisões críticas de posicionamento, o SLO gerado deve ser inspecionado antes da execução, pois contexto defasado ou restrições aceitas incorretamente podem causar interrupção de serviço.",
+        "pagina": 13,
+        "ancora": "the generated SLO should be inspected before execution, since"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "O sistema depende de LLMs para extração e geração de SLO, que ainda podem errar apesar de esquema e validação; erros de valor não são eliminados.",
+        "pagina": 13,
+        "ancora": "grounded SLO generation, which can still produce errors despite"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "O grounding usa snapshots da infraestrutura; os valores podem ficar defasados em ambientes muito dinâmicos, então o SLO é uma especificação instantânea, não garantia em tempo de execução.",
+        "pagina": 13,
+        "ancora": "the values reflect conditions at snapshot time and may become"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "O esquema suporta só restrições de infraestrutura; metas de negócio, privacidade, energia, carbono, dependências de aplicação e restrições de fluxos multisserviço ficam fora.",
+        "pagina": 13,
+        "ancora": "network constraints; business-level goals, privacy,"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "A avaliação usa testbed de seis nós e uma aplicação de referência; o setup atual não avalia comportamento em escala de nós nem seleção de contexto em grandes infraestruturas.",
+        "pagina": 13,
+        "ancora": "The evaluation uses a six-node edge"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Sem dataset contextual público, treinar ou ajustar um LLM específico de domínio para construção de SLO ainda não é viável.",
+        "pagina": 13,
+        "ancora": "currently exists, training or fine-tuning a domain-specific LLM for"
+      },
+      {
+        "categoria": "desempenho_latencia",
+        "descricao": "DeepSeek V4-Flash apresenta a maior latência de cauda (P95 de 17,43 s); a latência só é adequada a atualizações de orquestração acionadas por humanos ou de baixa frequência.",
+        "pagina": 12,
+        "ancora": "has the highest tail latency with a P95 of 17.43 s."
+      },
+      {
+        "categoria": "custo_recursos",
+        "descricao": "Incluir o estado completo da infraestrutura no prompt cresce de 3.242 para 501.726 tokens (6 a 1000 nós); o contexto recuperado top-k limita esse crescimento.",
+        "pagina": 12,
+        "ancora": "Table 11 shows that full snapshot prompting increases from 3242"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Investigar deriva de intenção e garantia de intenção em malha fechada após o consumo dos SLOs",
+      "Estender para um framework IDO completo (re-grounding, viabilidade, conflitos, negociação de intenção)",
+      "Avaliar em infraestruturas maiores quando houver dataset público"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0022",
+    "modelos": [
+      {
+        "nome": "GPT-4o",
+        "tamanho_ou_versao": "gerador de hipóteses (k=5) e baseline LLM-only (temperatura 0,3, 3 execuções)",
+        "acesso": "nao_informado"
+      },
+      {
+        "nome": "Claude Sonnet",
+        "tamanho_ou_versao": "versão não informada; substituto do gerador na análise de sensibilidade (AC@1 = 0,70)",
+        "acesso": "nao_informado"
+      }
+    ],
+    "ferramentas": [
+      "RCAEval (suíte RE2-OnlineBoutique)",
+      "Google Online Boutique (12 serviços, gRPC)",
+      "BOCPD multivariado (BARO)",
+      "Drain (mineração de templates de log)",
+      "Algoritmo PC com random walk (baseline estilo CIRCA)"
+    ],
+    "avaliacao": {
+      "dados_cenario": "RCAEval RE2-OnlineBoutique: 90 casos de falha injetada (6 tipos, 5 serviços, 3 repetições), validação cruzada leave-one-fault-type-out; baselines baseado em regras, LLM-only, baseado em grafo e VerifyRCA sem verificador.",
+      "metricas": "AC@1, AC@3, MRR, taxa de conclusões alucinadas (HCR), consultas de evidência por caso; teste de McNemar.",
+      "resultados": [
+        {
+          "texto": "Com orçamento B=10, VerifyRCA obtém AC@1 0,72, AC@3 0,87 e MRR 0,79, contra AC@1 0,41 do LLM-only.",
+          "pagina": 5
+        },
+        {
+          "texto": "HCR cai de 0,31 (LLM-only) para 0,12; sem o verificador o AC@1 é 0,39.",
+          "pagina": 5
+        },
+        {
+          "texto": "Média de 8,4 consultas por caso; com B=10 atinge 91% da acurácia obtida com B=30 (0,72 contra 0,79).",
+          "pagina": 5
+        }
+      ]
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "RCA com LLM pode produzir explicações plausíveis, mas sem suporte em evidências; agentes podem chegar a respostas corretas por raciocínio errado.",
+        "pagina": 1,
+        "ancora": "microservice systems can produce plausible but evidence-"
+      },
+      {
+        "categoria": "custo_recursos",
+        "descricao": "Abordagens agênticas multietapa emitem chamadas de ferramenta sem restrição e o custo de recuperação de evidências raramente é quantificado.",
+        "pagina": 1,
+        "ancora": "reasoning depth, yet they issue unconstrained tool calls, while"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Em 8 dos 25 casos de erro o gerador de hipóteses não incluiu a causa raiz real entre os cinco candidatos, tornando o diagnóstico impossível independentemente da verificação.",
+        "pagina": 5,
+        "ancora": "In 8/25 cases, the LLM hypothesis generator failed to include"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "O modo de falha mais comum (11 de 25) foi falha em cascata: serviços a jusante obtiveram escore de evidência maior que o da causa raiz verdadeira.",
+        "pagina": 5,
+        "ancora": "cascading faults where the injected root cause propagated"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "A margem de confiança é diferença de escores, não probabilidade calibrada; serve como sinal de triagem prático, não como estimativa estatisticamente calibrada.",
+        "pagina": 4,
+        "ancora": "We emphasize that Conf is a score-"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Avaliação em uma única aplicação (Online Boutique) com falhas injetadas; produção tem padrões mais diversos, como quedas parciais e deriva de configuração.",
+        "pagina": 6,
+        "ancora": "Limitations. The evaluation is conducted on a single"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "A qualidade das hipóteses pode depender da familiaridade do LLM com a arquitetura-alvo, sobretudo em sistemas proprietários.",
+        "pagina": 6,
+        "ancora": "familiarity with the target architecture, particularly for"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Os pesos das modalidades foram ajustados por validação cruzada e podem exigir adaptação entre ambientes.",
+        "pagina": 6,
+        "ancora": "are tuned through leave-one-fault-type-out cross-validation and"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "O conjunto de 90 casos limita a capacidade de detectar pequenas diferenças entre variantes próximas.",
+        "pagina": 6,
+        "ancora": "statistical results are significant, the 90-case dataset limits the"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Estender a avaliação à suíte completa RCAEval (735 casos) e a incidentes reais",
+      "Incorporar ordenação causal para tratar falhas em cascata",
+      "Gerar hipóteses com recuperação aumentada para ampliar o conjunto de candidatos"
+    ],
+    "correcao_da_classificacao": "Sim. O resumo não informava modelos nem abordagem; o texto completo mostra GPT-4o como gerador de hipóteses (e Claude Sonnet na sensibilidade), logo modelo_categoria deixa de ser 'nao_informado' quanto ao modelo usado (acesso, porém, não declarado). Abordagem: prompts para geração de hipóteses (sem RAG nem ajuste fino) combinados a verificador não-LLM com controlador de busca orçamentado, não 'nao_informado'."
+  },
+  {
+    "id": "E0023",
+    "modelos": [
+      {
+        "nome": "OpenAI o3-model",
+        "tamanho_ou_versao": "versão 'o3'; modo de acesso não informado; temperatura 0, top-p 1",
+        "acesso": "nao_informado"
+      },
+      {
+        "nome": "DeepSeek-V3",
+        "tamanho_ou_versao": "tamanho e modo de acesso não informados",
+        "acesso": "nao_informado"
+      },
+      {
+        "nome": "Claude 3.5 Sonnet",
+        "tamanho_ou_versao": "modo de acesso não informado",
+        "acesso": "nao_informado"
+      }
+    ],
+    "ferramentas": [
+      "Análise estática do código-fonte (extração das arquiteturas de referência)",
+      "Validador de conformidade do esquema de saída",
+      "Prompts zero-shot e few-shot com esquema fixo",
+      "Dataset de Imranur et al. (Bookstore e PetClinic)",
+      "Repositório aberto de artefatos"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Dois sistemas (Bookstore e PetClinic) do dataset de Imranur et al., com requisitos textuais e arquitetura de referência extraída do código; 3 LLMs, prompts zero-shot e few-shot, uma execução por configuração (ago-set 2025).",
+      "metricas": "Contagens correto/faltante/extra, precisão, recall e F1 para serviços (RQ1) e links direcionados entre serviços (RQ2).",
+      "resultados": [
+        {
+          "texto": "Identificação de serviços, F1 macro: Claude ≈ 0,95, OpenAI ≈ 0,93, DeepSeek ≈ 0,86; em Bookstore os três têm P=R=F1=0,857 e perdem o mesmo serviço.",
+          "pagina": 1
+        },
+        {
+          "texto": "Links, F1 macro: Claude ≈ 0,74, DeepSeek ≈ 0,72, OpenAI ≈ 0,62 (R ≈ 0,83, P ≈ 0,50).",
+          "pagina": 1
+        },
+        {
+          "texto": "PetClinic em zero-shot: Claude atinge P=0,833, R=0,962, F1=0,893 nos links; few-shot reduz o desempenho dos três modelos.",
+          "pagina": 6
+        }
+      ]
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Os modelos recuperam os serviços lexicalmente salientes, mas omitem sistematicamente componentes transversais de baixa saliência (autenticação, notificação, relatórios).",
+        "pagina": 5,
+        "ancora": "but they miss low-salience or cross-cutting"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Excesso de links espúrios ao redor de hubs de infraestrutura (Admin, Config, Discovery, Audit), inflando acoplamento e formando ciclos; grande perda de precisão.",
+        "pagina": 6,
+        "ancora": "many plausible but ungrounded links; Claude’s higher precision"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Few-shot não melhora uniformemente: ajudou em topologia compacta (Bookstore), mas degradou cobertura em domínio com muitos aspectos transversais (PetClinic).",
+        "pagina": 6,
+        "ancora": "Few-shot (FS) prompting did not uniformly"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Cada configuração (modelo, prompt, sistema) foi executada uma só vez; mais repetições seriam necessárias para quantificar a variância.",
+        "pagina": 7,
+        "ancora": "Each (model, prompt, system) configuration was run once. While"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Filtros específicos de fornecedor e limites de contexto podem introduzir diferenças entre os modelos comparados.",
+        "pagina": 7,
+        "ancora": "for zero-shot and few-shot conditions. Still, vendor-specific filters"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Validade externa: dois sistemas pequenos e conhecidos, requisitos em inglês; resultados podem não generalizar a sistemas maiores, multilíngues ou orientados a eventos.",
+        "pagina": 7,
+        "ancora": "External Validity. We studied two small, well-known systems"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Os dois sistemas são benchmarks comuns e a exposição prévia dos modelos a eles é possível.",
+        "pagina": 7,
+        "ancora": "Both systems are common benchmarks, and prior"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "A referência é a topologia implementada; itens marcados como extras ou faltantes podem ser alternativas válidas, e as métricas não capturam qualidade arquitetural.",
+        "pagina": 7,
+        "ancora": "offs and may differ from ideal decompositions. As such, LLM outputs"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Resultados apenas descritivos, sem testes de hipótese; efeitos de pequena amostra e superinterpretação são riscos, e afirmações causais são padrões, não provas.",
+        "pagina": 7,
+        "ancora": "Conclusion Validity. We report descriptive results (counts,"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Benchmarks maiores, mapeamento cego por vários avaliadores, métricas em nível de grafo e testes estatísticos",
+      "Ensemble multimodelo e pipelines híbridos com análise estática e ontologias de domínio",
+      "Fluxos interativos sensíveis à incerteza, com confirmação humana de serviços e links fracos"
+    ],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0028",
+    "modelos": [
+      {
+        "nome": "Delfos",
+        "tamanho_ou_versao": "LLM Mixture of Experts ajustado com prompts bem definidos; tamanho não informado",
+        "acesso": "nao_informado"
+      },
+      {
+        "nome": "Dilbert",
+        "tamanho_ou_versao": "modelo multimodal Token-Layout-Language ajustado em formulários fracamente rotulados; tamanho não informado",
+        "acesso": "nao_informado"
+      },
+      {
+        "nome": "Classificador de documentos Transformer com layout embeddings",
+        "tamanho_ou_versao": "base; tamanho não informado",
+        "acesso": "nao_informado"
+      },
+      {
+        "nome": "Modelo de qualidade de imagem invariante a contraste",
+        "tamanho_ou_versao": "tamanho não informado",
+        "acesso": "nao_informado"
+      }
+    ],
+    "ferramentas": [
+      "Mensageria entre microsserviços (produto não informado)",
+      "REST/gRPC",
+      "BPMN",
+      "RPA",
+      "DataDrift (motor de regras)",
+      "SDK móvel de captura da Di2Win",
+      "Aprendizado ativo com retreino sob demanda"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Demonstração de plataforma de dois páginas com dois casos industriais (terceirização de seguros com Xerox; onboarding de fundos de crédito FIDC); sem benchmark, conjunto de dados nem protocolo de avaliação descritos.",
+      "metricas": "Métricas operacionais autorrelatadas: tempo médio de tratamento, erros de redigitação, esforço humano, processamento direto (straight-through).",
+      "resultados": [
+        {
+          "texto": "Mais de 30 milhões de páginas processadas; tempo médio de tratamento reduzido em 79% e erros de redigitação em 86%.",
+          "pagina": 1
+        },
+        {
+          "texto": "Caso Xerox: redução de 8:1 no esforço humano de verificação e 90% de processamento direto para recibos médicos e faturas.",
+          "pagina": 2
+        },
+        {
+          "texto": "Caso FIDC: ciclo completo de análise de documentos reduzido de 2 a 3 horas para minutos.",
+          "pagina": 2
+        }
+      ]
+    },
+    "desafios_declarados": [],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0031",
+    "modelos": [
+      {
+        "nome": "Qwen2-VL-7B-Instruct",
+        "tamanho_ou_versao": "7B, 13,6 GB em FP16; ajustado por LoRA (30% das camadas, 70% congeladas) como planejador semântico; custo de inferência citado como 'API'",
+        "acesso": "aberto_local"
+      }
+    ],
+    "ferramentas": [
+      "Docker",
+      "Docker Compose",
+      "Calico",
+      "AWS EC2 (c6a.4xlarge)",
+      "Memgraph (memória de grafo do TopoRAG)",
+      "PyTorch 2.3",
+      "HuggingFace Transformers 4.20",
+      "LoRA (ajuste fino eficiente em parâmetros)"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Simulação de infraestrutura 6G-Metaverso com 200 nós de borda, mobilidade de 4.328 táxis, DAGs de 26 a 37 microsserviços, 500 replicações Monte Carlo e 5 sementes; baselines RSPPO, GNN-DRL, µ-DDRL e CROMADQN.",
+      "metricas": "MSE do planejador, latência fim a fim (média, p95, p99), taxa de violação de SLA, episódios até convergir, equilíbrio de carga, viabilidade pré-agente, deriva semântica, custo e energia por ciclo.",
+      "resultados": [
+        {
+          "texto": "O framework reduz a latência em 17 a 35%, as violações de SLA em 37 a 63% e acelera a convergência em 24 a 50% frente aos baselines.",
+          "pagina": 27
+        },
+        {
+          "texto": "Latência média de 44,3 ± 15,8 ms e violação de SLA de 6,5% contra 10,3% do melhor baseline (RSPPO) na Tabela 4.",
+          "pagina": 23
+        },
+        {
+          "texto": "Viabilidade dos planos antes do agente de 91,5% (urbano) a 96,1% (suburbano); sem orientação do LLM cai para 31 a 38%.",
+          "pagina": 26
+        }
+      ]
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "LLMs isolados são propensos a alucinações que geram alocações de recursos inviáveis, exigindo mecanismos de ancoragem robustos para segurança.",
+        "pagina": 2,
+        "ancora": "operating in isolation, LLMs are prone to halluci-"
+      },
+      {
+        "categoria": "desempenho_latencia",
+        "descricao": "A inferência do LLM precisa ficar fora do caminho crítico de cada requisição para atender latências ultrabaixas; por isso o planejador é invocado de forma assíncrona.",
+        "pagina": 3,
+        "ancora": "LLM inference off the per-request critical path"
+      },
+      {
+        "categoria": "privacidade_seguranca",
+        "descricao": "O grafo de memória é vulnerável a envelhecimento de traços e envenenamento adversarial; a poda atual não mitiga totalmente entradas não estacionárias ou maliciosas.",
+        "pagina": 27,
+        "ancora": "First, the memory graph remains vulnerable to long-term"
+      },
+      {
+        "categoria": "privacidade_seguranca",
+        "descricao": "O framework prioriza o SLA agregado sobre justiça entre inquilinos e privacidade, sem mecanismos para proteger metadados sensíveis de implantação em infraestrutura compartilhada.",
+        "pagina": 27,
+        "ancora": "compliance over multi-tenant fairness and privacy, currently"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Orientação desatualizada do planejador pode prejudicar decisões; recomenda-se verificar viabilidade e deriva semântica para que os agentes reduzam o peso de planos antigos.",
+        "pagina": 27,
+        "ancora": "agents can down-weight stale guidance without impacting"
+      },
+      {
+        "categoria": "custo_recursos",
+        "descricao": "Os autores recomendam LLMs compactos, parcialmente congelados e com adaptadores leves para controlar custo e energia do planejamento.",
+        "pagina": 27,
+        "ancora": "frozen LLMs with lightweight adapters are preferred to con-"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Planejamento hierárquico com modelos de linguagem pequenos e aprendizado federado para escalabilidade e privacidade",
+      "Restrições de justiça e segurança no reward e módulos de validação de traços em tempo real",
+      "Privacidade diferencial para proteger traços de implantação contra ataques de inferência"
+    ],
+    "correcao_da_classificacao": "Sim. O resumo não identificava o modelo: o planejador é o Qwen2-VL-7B-Instruct ajustado com LoRA (aberto/local), então modelo_categoria deixa de ser 'nao_informado' e 'ajuste_fino' deve entrar nas abordagens (além de rag). 'multiagente' refere-se a agentes DRL (MAPPO) guiados por um único planejador LLM, não a múltiplos agentes LLM. A avaliação é por simulação; o texto declara limitações (privacidade, envenenamento da memória), que o resumo não indicava."
+  },
+  {
+    "id": "E0045",
+    "modelos": [
+      {
+        "nome": "Mistral-7B-Instruct-v0.3",
+        "tamanho_ou_versao": "7B; GGUF via LM Studio/llama.cpp",
+        "acesso": "aberto_local"
+      },
+      {
+        "nome": "Granite 3.2 8B",
+        "tamanho_ou_versao": "8B",
+        "acesso": "aberto_local"
+      },
+      {
+        "nome": "DeepSeek-R1-0528-Qwen3-8B",
+        "tamanho_ou_versao": "8B; modelo de raciocínio, melhor desempenho",
+        "acesso": "aberto_local"
+      },
+      {
+        "nome": "Mistral-NeMo-12B-Instruct",
+        "tamanho_ou_versao": "12B (chamado Mistral Instruct 12B)",
+        "acesso": "aberto_local"
+      }
+    ],
+    "ferramentas": [
+      "LM Studio e llama.cpp (inferência local, temperatura 0, top-p 1)",
+      "REST API entre front-end, back-end e LLM",
+      "Conversor YAML para JSON",
+      "Montador de prompt com protocolo de avaliação em 7 estágios",
+      "Saída JSON restrita",
+      "Protótipo proprietário do projeto DAMPAI (Data Mesh)",
+      "Modelos em formato GGUF (Hugging Face)"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Benchmark de 4.000 pares política-descritor (100 políticas x 40 descritores YAML de data products; 2.100 'True' e 1.900 'False'), derivado de 40 combinações-semente anotadas manualmente com aumento por paráfrases; 4 LLMs abertos sob condições idênticas.",
+      "metricas": "Acurácia, precisão, recall, F1 (média ponderada) e tempo de execução; estudo de ablação do prompt.",
+      "resultados": [
+        {
+          "texto": "DeepSeek-R1-0528-Qwen3-8B obtém a melhor acurácia (72%) e F1 ponderado de 72%; os demais ficam entre 59% e 62%.",
+          "pagina": 18
+        },
+        {
+          "texto": "Viés pessimista: recall de 79% na classe False contra 66% na True, com 716 falsos negativos.",
+          "pagina": 20
+        },
+        {
+          "texto": "Tempo médio por verificação de 0,86 s (Mistral 7B) a 7,00 s (Mistral 12B); o melhor modelo leva 3,49 s e cerca de 3 h 52 min nas 4.000 instâncias.",
+          "pagina": 23
+        }
+      ]
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Viés conservador: o melhor modelo tende a prever não conformidade, rejeitando descritores válidos quando há ambiguidade ou relações estruturais complexas (716 falsos negativos).",
+        "pagina": 20,
+        "ancora": "This pattern suggests a pessimistic (conservative) bias: the model"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Fraqueza mais crítica: o modelo prioriza associação semântica ('fuzzy matching') sobre operadores lógicos estritos como AND, aprovando descritores que violam a política.",
+        "pagina": 21,
+        "ancora": "The most critical weakness observed is the model"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Falha em dependências bidirecionais ('se e somente se'): os modelos verificam apenas um sentido da implicação e aprovam descritores inconsistentes.",
+        "pagina": 22,
+        "ancora": "A distinct failure mode emerged when dealing with bidirectional dependencies, often"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Falha com verdade vacuosa: sem instrução explícita, a ausência da condição antecedente foi tratada como violação, gerando falso negativo.",
+        "pagina": 22,
+        "ancora": "prompt structure failed to explicitly guide the model in handling"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "O pipeline não oferece garantias semânticas formais, pois a decisão depende da interpretação do LLM sobre a política.",
+        "pagina": 23,
+        "ancora": "our pipeline does not provide formal semantic guarantees, because the"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Assume-se que as políticas em linguagem natural são bem especificadas e não ambíguas; tratar políticas ambíguas ou subespecificadas fica para trabalho futuro.",
+        "pagina": 23,
+        "ancora": "we assume that natural-language policies are well-specified, non-ambiguous, and can"
+      },
+      {
+        "categoria": "custo_recursos",
+        "descricao": "O melhor modelo tem alto custo computacional: avaliar as 4.000 instâncias levou quase quatro horas, bem mais que os modelos menores, que tiveram os piores resultados.",
+        "pagina": 18,
+        "ancora": "comes at a high computational cost: its evaluation required nearly"
+      },
+      {
+        "categoria": "desempenho_latencia",
+        "descricao": "O modelo mais preciso, com mediana de cerca de 1,27 s, apresenta forte instabilidade: cauda pesada chega a 57,72 s e penaliza a vazão média.",
+        "pagina": 19,
+        "ancora": "it exhibited extreme instability."
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Por restrições de propriedade intelectual do projeto industrial, a implementação completa do protótipo não pode ser publicada, só sob pedido para fins de pesquisa.",
+        "pagina": 14,
+        "ancora": "Due to intellectual property restrictions associated with the industrial"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Abordagens híbridas LLM e verificação simbólica/baseada em regras para impor restrições lógicas estritas",
+      "Ampliar o dataset com políticas e descritores anotados de forma independente para avaliar generalização além de paráfrases",
+      "Fluxos de validação interativos e explicáveis com LLM auxiliando partes interessadas"
+    ],
+    "correcao_da_classificacao": "Sim, em parte. O resumo não listava os modelos: são quatro LLMs abertos executados localmente (Mistral 7B, Granite 3.2 8B, DeepSeek-R1-0528-Qwen3-8B, Mistral-NeMo 12B). A fase 'desenvolvimento_testes' é discutível: a tarefa é verificação de conformidade (governança) de descritores YAML de data products e o 'microsserviço' é o próprio verificador com LLM, não uma arquitetura de microsserviços apoiada por LLM; vale reavaliar a relevância para o mapeamento."
+  },
+  {
+    "id": "E0050",
+    "modelos": [
+      {
+        "nome": "Qwen2.5-7B-Instruct",
+        "tamanho_ou_versao": "7B; backbone dos três especialistas LLM (Numérico, Textual, Incidente); executado em 8 GPUs NVIDIA RTX A6000",
+        "acesso": "aberto_local"
+      }
+    ],
+    "ferramentas": [
+      "Python 3.10.16",
+      "PyTorch 2.4.0",
+      "Transformers 4.46.0",
+      "DGL 2.4.0",
+      "GPUs NVIDIA RTX A6000 (8 x 48 GB)",
+      "Prompts estruturados em YAML (princípio RGCIE)",
+      "Open LLM Leaderboard (critério de escolha do modelo)"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Dois datasets multimodais (métricas, logs, traces): D1 de e-commerce simulado em microsserviços em nuvem bancária (46 instâncias, 210 falhas) e D2 de um banco comercial (18 instâncias, 133 falhas); seis baselines; implantação na plataforma da Lenovo.",
+      "metricas": "Precisão, recall e F1 para detecção de anomalias (AD) e triagem de falhas (FT); Top@K e Avg@5 para localização de causa raiz (RCL); tempo por caso; ablação e estudo de caso qualitativo.",
+      "resultados": [
+        {
+          "texto": "Melhora de 4,7% a 57,7% em AD, 2,1% a 40,6% em FT e 1,6% a 163,1% em RCL frente aos baselines.",
+          "pagina": 8
+        },
+        {
+          "texto": "Tempo médio por caso abaixo de 15 s (14,3 s em D1 e 12,6 s em D2); substituir os especialistas por um único LLM derruba o desempenho nas três tarefas (ablação A3).",
+          "pagina": 8
+        },
+        {
+          "texto": "Em produção na Lenovo: diagnóstico em 26 s em média, contra cerca de 2,5 h de três engenheiros de plantão, acertando a causa raiz em até duas tentativas.",
+          "pagina": 9
+        }
+      ]
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Alucinações e limites de janela de contexto persistem independentemente de prompt ou ajuste fino e impedem raciocínio estável e interpretável, o que prejudica a implantação real.",
+        "pagina": 2,
+        "ancora": "Internally, issues such as hallucinations and context"
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Em estudo exploratório com 20 incidentes, um único LLM gerou conclusões factualmente incorretas em 50% dos casos.",
+        "pagina": 3,
+        "ancora": "cases, the diagnostic conclusions were factually incorrect."
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "Mesmo quando plausíveis, os caminhos de raciocínio do LLM eram frequentemente não rastreáveis, com passos intermediários fabricados que impediam a validação lógica.",
+        "pagina": 3,
+        "ancora": "Even when plausible, the reasoning paths were frequently"
+      },
+      {
+        "categoria": "custo_recursos",
+        "descricao": "Volume massivo de logs e traces (mais de 10.000 entradas por incidente) gera alto custo computacional e esconde sinais relevantes, exigindo filtragem antes do raciocínio.",
+        "pagina": 3,
+        "ancora": "not only incurs high computational overhead but also obscures"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Limites de tokens truncam sinais críticos em sequências longas, com perda de sinais diagnósticos em incidentes de cadeias de dependência longas.",
+        "pagina": 4,
+        "ancora": "token limits, which truncate critical signals from extended"
+      },
+      {
+        "categoria": "desempenho_latencia",
+        "descricao": "O raciocínio colaborativo com LLMs inevitavelmente introduz alguma latência (até cerca de 15 s por caso), embora compatível com a maioria dos ambientes de produção.",
+        "pagina": 8,
+        "ancora": "the use of LLMs collaborative reasoning inevitably introduces"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Validade: D1 e D2 vêm de ambientes controlados, com poucos microsserviços e baixa volatilidade de carga, e podem não refletir a dinâmica de falhas em escala industrial.",
+        "pagina": 10,
+        "ancora": "(1) Dataset scope and system complexity. Both D1"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Os padrões de falha em D1 e D2 são relativamente simples e não capturam falhas em cascata nem interações sensíveis ao tempo, limitando a generalização.",
+        "pagina": 10,
+        "ancora": "(2) Simplified failure cases. The failure"
+      },
+      {
+        "categoria": "custo_recursos",
+        "descricao": "O pipeline numérico autossupervisionado generaliza mal entre topologias em evolução ou ambientes não vistos; o retreinamento frequente prejudica a escalabilidade da implantação.",
+        "pagina": 10,
+        "ancora": "is required to adapt, impeding deployment scalability."
+      },
+      {
+        "categoria": "confiabilidade_alucinacao",
+        "descricao": "A arquitetura de especialistas supõe saídas independentemente corretas; na prática pode haver propagação de erros por raciocínio inconsistente ou evidência incompleta.",
+        "pagina": 10,
+        "ancora": "outputs. In practice, error propagation can occur due to"
+      },
+      {
+        "categoria": "custo_recursos",
+        "descricao": "Modelos maiores trariam ganho marginal, mas sobrecarga computacional e latência não se justificam hoje; cenários de falha mais complexos podem exigir escalar o modelo.",
+        "pagina": 10,
+        "ancora": "computational overhead and latency are not justified under"
+      }
+    ],
+    "trabalhos_futuros": [
+      "Detectores de anomalia sem treinamento (como PatternMatcher) para reduzir o retreinamento",
+      "Mecanismo de correção adaptativa (LLM juiz) que verifique a consistência entre especialistas e dispare reanálise",
+      "Avaliar em datasets reais e escalar o tamanho do modelo para falhas mais complexas"
+    ],
+    "correcao_da_classificacao": "Sim. O resumo não informava modelo nem abordagem: o texto completo mostra Qwen2.5-7B-Instruct (aberto, em GPUs locais), logo modelo_categoria não é 'nao_informado'; a abordagem é multiagente (três especialistas LLM: Numérico, Textual e Incidente) com prompts estruturados RGCIE, combinada a um pipeline numérico autossupervisionado não-LLM."
+  },
+  {
+    "id": "E0070",
+    "modelos": [
+      {
+        "nome": "LLaMA-2 7B",
+        "tamanho_ou_versao": "7B; tamanho original de 13,5 GB; comprimido para 2,1 GB e executado no dispositivo móvel; o texto também chama o original de 13,5 bilhões de parâmetros",
+        "acesso": "aberto_local"
+      },
+      {
+        "nome": "BERT base de 12 camadas",
+        "tamanho_ou_versao": "modelo professor na destilação de conhecimento",
+        "acesso": "nao_informado"
+      }
+    ],
+    "ferramentas": [
+      "TensorFlow Lite",
+      "ONNX Runtime",
+      "Destilação de conhecimento (perda CE + KL)",
+      "Poda estruturada por sensibilidade Hessiana",
+      "Quantização mista FP16/INT8",
+      "FGSM e PGD (testes adversariais)",
+      "Snapdragon 8 Gen3 (8 GB)",
+      "Dimensity 8300 (6 GB)"
+    ],
+    "avaliacao": {
+      "dados_cenario": "Compressão de LLaMA-2 7B em três estágios (destilação, poda e quantização mista) em dois celulares (Snapdragon 8 Gen3 e Dimensity 8300); acurácia medida em CoLA, SST2, MNLI e QNLI, e robustez com FGSM/PGD.",
+      "metricas": "Tamanho do modelo, memória, latência por inferência, taxa de compressão, aceleração, perda de acurácia, consumo de energia e temperatura, lacuna de generalização, acurácia sob ataque.",
+      "resultados": [
+        {
+          "texto": "Tamanho cai de 13,5 GB para 2,1 GB (84,4%) e a latência de 4870 ms para 680 ms (86,0%), com perda de 2,8 pontos de acurácia em CoLA (82,1% para 79,3%).",
+          "pagina": 4
+        },
+        {
+          "texto": "Consumo médio de 2,1 W contra 8,7 W do modelo original e aumento de temperatura de 4,8 °C contra 13,2 °C.",
+          "pagina": 4
+        },
+        {
+          "texto": "Em NPU, quantização mista atinge 172,3 token/s, 8,6 vezes o modo FP32.",
+          "pagina": 5
+        }
+      ]
+    },
+    "desafios_declarados": [
+      {
+        "categoria": "custo_recursos",
+        "descricao": "Recursos computacionais limitados e exigência de baixo consumo de energia em terminais móveis dificultam a implantação de LLMs; compressão, otimização e hardware de baixa potência são apontados como solução.",
+        "pagina": 1,
+        "ancora": "for power consumption [1]. This poses many challenges for the"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "Perda de acurácia por compressão: a poda pode reduzir a acurácia, a quantização pode introduzir ruído e a destilação depende do desempenho do modelo professor.",
+        "pagina": 1,
+        "ancora": "decrease in accuracy, quantization may introduce noise, and knowl-"
+      },
+      {
+        "categoria": "outro",
+        "descricao": "O ambiente de hardware dos terminais móveis é fragmentado, exigindo carregamento dinâmico de versões do modelo com diferentes precisões.",
+        "pagina": 5,
+        "ancora": "fragmented hardware environment of mobile terminals."
+      }
+    ],
+    "trabalhos_futuros": [
+      "Mecanismo adaptativo dinâmico com estratégia automática de compressão conforme o estado do dispositivo",
+      "Integração com computação de borda: compressão de modelos combinada a aprendizado federado"
+    ],
+    "correcao_da_classificacao": "Sim. O corpo do artigo não trata de arquitetura de microsserviços: 'microservice' aparece apenas no resumo (uma ocorrência) e nenhuma seção descreve serviços, orquestração ou implantação em microsserviços; o texto é sobre compressão de LLM (destilação, poda, quantização) para celulares. Fase e tarefa ('orquestracao_implantacao', 'arquitetura_para_servir_llm') não se sustentam, e a inclusão no mapeamento merece revisão. O resumo tampouco informava modelo: LLaMA-2 7B, com professor BERT-base e avaliação em tarefas GLUE (CoLA, SST2, MNLI, QNLI), e há inconsistências de tamanho (7B de parâmetros, 13,5 GB e 13,5 bilhões de parâmetros para o mesmo modelo original)."
+  }
+]

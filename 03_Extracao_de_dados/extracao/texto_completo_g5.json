@@ -1,0 +1,188 @@
+[
+  {
+    "id": "E0155",
+    "modelos": [
+      {"nome": "GPT-5.2 Extended Thinking", "tamanho_ou_versao": "GPT-5.2, modo Extended Thinking; uso em sessoes novas por microsservico com aplicacao manual do codigo", "acesso": "api_proprietaria"},
+      {"nome": "Claude Opus 4.5", "tamanho_ou_versao": "Opus 4.5", "acesso": "api_proprietaria"},
+      {"nome": "Gemini 3 Pro", "tamanho_ou_versao": "3 Pro", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Java", "Spring Boot", "Maven (execucao por jar)", "Jaeger (tracos distribuidos)", "script Python de agregacao de codigo e de metricas", "testes unitarios e UI smoke tests", "health endpoints", "GitHub (repositorio dos resultados)"],
+    "avaliacao": "Cenario: 4 microsservicos rotulados como de baixa manutenibilidade por 3 desenvolvedores (Image, Persistence, Recommender do TeaStore e Reactive Calendar do Microservices-observability), 3 LLMs x 2 tentativas = 24 refatoracoes com protocolo de prompt em 3 fases. Metricas: LOC, numero de metodos, duplicacao de codigo, complexidade ciclomatica maxima, complexidade cognitiva maxima e media, build-and-run. Resultados: 22 de 24 tentativas (92%) passaram build e execucao, as duas falhas foram do GPT-5.2 (p.7); reducao media de 34% nas metricas de complexidade, 45% na cognitiva maxima, 9% na duplicacao (p.7); LOC +6% e numero de metodos +29% (p.6).",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "A aplicacao manual das modificacoes geradas pelo LLM pode introduzir erros humanos que afetam build ou execucao independentemente da qualidade do modelo; mitigado com procedimento estruturado de copiar e aplicar.", "pagina": 7, "ancora": "code modifications manually may introduce human errors"},
+      {"categoria": "outro", "descricao": "O estudo depende dos rotulos de refatoracao atribuidos antes por desenvolvedores, o que pode limitar a generalizacao e enviesar as melhorias observadas.", "pagina": 7, "ancora": "relies on microservices previously labeled as"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Atualizacoes frequentes de modelos e ferramentas (instabilidade temporal) e o nao determinismo dificultam a replicacao exata dos resultados.", "pagina": 7, "ancora": "backends and toolchains are frequently updated, meaning"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O GPT-5.2 Extended Thinking foi o unico modelo com refatoracoes que nao passaram em build e execucao (2 de 8 casos).", "pagina": 7, "ancora": "Additionally, it was the only model with failed refactoring"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Sem suite de testes robusta em um dos projetos, o codigo gerado pode compilar e produzir tracos mas ainda conter erros logicos sutis que falham em casos de borda.", "pagina": 8, "ancora": "yet still contain subtle logical errors, appearing correct while"}
+    ],
+    "trabalhos_futuros": ["Ampliar a avaliacao para conjuntos maiores de microsservicos, outras linguagens e arquiteturas mais variadas", "Incluir testes automatizados abrangentes em todos os sistemas avaliados"],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0156",
+    "modelos": [
+      {"nome": "DeepSeek-V3.2", "tamanho_ou_versao": "V3.2", "acesso": "aberto_local"},
+      {"nome": "GPT-4o", "tamanho_ou_versao": "GPT-4o", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Google Agent Development Kit (ADK)", "ParallelAgent e LoopAgent do ADK", "AgentTools para consulta de logs, metricas e tracos", "HipsterShop (OnlineBoutique) com TiDB", "baselines Single-Agent com ferramentas e MicroRCA-Agent"],
+    "avaliacao": "Conjunto: dataset de validacao oficial do 2025 International AIOps Challenge, 400 casos de falha em 9 categorias, sobre HipsterShop com TiDB. Metricas: escore oficial (0,4 LA + 0,4 TA + 0,1 Eff + 0,1 Exp), acerto de componente, acerto de palavra-chave e acerto conjunto. Resultados: escore geral 65,93 com DeepSeek-V3.2 contra 51,72 do MicroRCA-Agent e 45,15 do agente unico; 60,06 com GPT-4o contra 35,76 e 26,49 (p.4); a injecao seletiva de contexto contribui com +5,51% na ablacao (p.5).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Compartilhar o historico completo entre agentes faz o contexto crescer, distrai agentes especializados, causa context rot e obscurece evidencias importantes.", "pagina": 1, "ancora": "systems share the full history across agents. As context grows,"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Fluxos pouco restritos permitem saltar de uma anomalia inicial para a conclusao final, ignorando que ela pode ser so parte da cadeia de propagacao.", "pagina": 1, "ancora": "weakly constrained, allowing systems to jump from an early"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A consistencia entre logs, metricas e tracos e pouco garantida, e evidencia local de uma unica modalidade pode levar a atribuicao incorreta.", "pagina": 1, "ancora": "across logs, metrics, and traces is often weakly enforced, so"},
+      {"categoria": "outro", "descricao": "Resultados podem depender de prompts, comportamento das ferramentas e pre-processamento, mesmo mantidos iguais entre os metodos.", "pagina": 5, "ancora": "be affected by prompt design, tool behavior, and preprocess-"},
+      {"categoria": "outro", "descricao": "Os experimentos usam um unico benchmark; a generalizacao para outras plataformas de microsservicos e ambientes de producao requer validacao adicional.", "pagina": 6, "ancora": "our experiments are conducted on a single benchmark dataset."},
+      {"categoria": "custo_recursos", "descricao": "O trabalho nao analisa latencia, consumo de tokens nem custo-eficiencia sob carga continua; foca na qualidade do diagnostico.", "pagina": 6, "ancora": "provide a complete analysis of latency, token consumption, or"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "A eficacia do raciocinio por consenso pode variar entre modelos de base, pois depende da capacidade de raciocinio do LLM subjacente.", "pagina": 6, "ancora": "of consensus reasoning may vary across foundation models"}
+    ],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": ""
+  },
+  {
+    "id": "E0165",
+    "modelos": [
+      {"nome": "ChatGLM3-6B", "tamanho_ou_versao": "6B (modelo protegido nos experimentos)", "acesso": "aberto_local"},
+      {"nome": "Qwen-7B", "tamanho_ou_versao": "7B (modelo protegido nos experimentos)", "acesso": "aberto_local"},
+      {"nome": "modelos da familia BERT leves ou LLMs destilados (camada semantica L2 do gateway)", "tamanho_ou_versao": "nao especificado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["proxy transparente de rede (modos tap e gateway)", "motor de deteccao hibrido em 3 camadas (regras, semantica, comportamento)", "LangChain Guardrails (baseline)", "WAF baseado em regras (baseline)", "bandits contextuais (aprendizado por reforco leve)", "Server-Sent Events (remontagem de streaming)", "imagens conteinerizadas ou de VM", "nuvem privada com Xeon 48 nucleos e 256 GB"],
+    "avaliacao": "Conjunto: APT-3K (mais de 3.000 casos adversariais alinhados ao OWASP LLM Top 10), MCC-5K (5.000 amostras de conformidade em varios dominios) e LCPT (fluxo de contexto longo e carga). Metricas: taxa de deteccao de ataques, taxa de falso bloqueio, F1, latencia adicional P50/P99 e QPS maximo com P99 abaixo de 150 ms. Resultados: F1 de 0,957 contra 0,739 (WAF) e 0,858 (framework aberto) (p.6); P50 de 38 ms, P99 de 92 ms e 1280 QPS por no (p.7); cerca de 18% mais interceptacao com menos de 50 ms de latencia media adicional (p.7).",
+    "desafios_declarados": [
+      {"categoria": "privacidade_seguranca", "descricao": "Os autores destacam os riscos crescentes da IA generativa: vazamento de dados, geracao de conteudo malicioso e uso indevido de modelos.", "pagina": 1, "ancora": "generation, and model misuse have become increasingly"},
+      {"categoria": "privacidade_seguranca", "descricao": "Estrategias estaticas geram falsos positivos (bloqueio de requisicoes legitimas) ou falsos negativos, prejudicando seguranca e disponibilidade do negocio.", "pagina": 1, "ancora": "false positives (blocking legitimate requests) or false"},
+      {"categoria": "desempenho_latencia", "descricao": "O gateway acrescenta latencia as requisicoes (media inferior a 50 ms; P99 de 92 ms), custo a ser balanceado com a deteccao.", "pagina": 7, "ancora": "the average response latency by less than 50 ms."},
+      {"categoria": "outro", "descricao": "Os experimentos formais usam apenas modelos abertos e endpoints simulados; APIs comerciais tiveram so verificacoes preliminares e benchmark em larga escala fica para o futuro.", "pagina": 7, "ancora": "Limitations: Our formal experiments are conducted on"},
+      {"categoria": "privacidade_seguranca", "descricao": "O conjunto APT-3K, embora abrangente, pode nao cobrir todas as taticas adversariais emergentes.", "pagina": 7, "ancora": "the APT-3K dataset, while comprehensive, may not cover"}
+    ],
+    "trabalhos_futuros": ["Estender a protecao a conteudo multimodal (imagem, audio, video)", "Explorar geracao automatica de politicas assistida por LLM", "Promover interfaces padronizadas de defesa colaborativa com SIEM"],
+    "correcao_da_classificacao": "ESCOPO: o texto trata de um gateway de seguranca para proteger aplicacoes de IA generativa (injecao de prompt, vazamento, auditoria); o LLM e o ativo protegido, nao um componente que apoie projeto, desenvolvimento ou operacao de microsservicos, e a unica mencao a microsservicos esta no resumo (p.1, 'microservices-based architecture of the gateway'), sem discussao no corpo (arquitetura em 4 camadas com planos de controle e dados, p.2-3). Fronteira duvidosa, deixo a decisao ao revisor. Nota: os modelos protegidos eram ChatGLM3-6B e Qwen-7B (p.5, p.7), classificados antes como nao_informado."
+  },
+  {
+    "id": "E0170",
+    "modelos": [
+      {"nome": "Claude Opus 4.6", "tamanho_ou_versao": "Opus 4.6, via agentes baseados em GitHub Copilot", "acesso": "api_proprietaria"},
+      {"nome": "Claude Sonnet 4.6", "tamanho_ou_versao": "Sonnet 4.6, via agentes baseados em GitHub Copilot", "acesso": "api_proprietaria"},
+      {"nome": "GPT-5.4", "tamanho_ou_versao": "5.4, via agentes baseados em GitHub Copilot", "acesso": "api_proprietaria"},
+      {"nome": "GitHub Copilot Chat", "tamanho_ou_versao": "modelo subjacente nao informado", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["Spring Boot 3.2.5", "PostgreSQL 15.6", "Redis 7.2.4", "Kubernetes 1.28.3 e Docker", "GitHub Actions (CI/CD)", "SonarQube 10.4.1", "OWASP e SAST", "GitHub Copilot (agentes e chat)"],
+    "avaliacao": "Cenario: servico de autorizacao em arquitetura multisservico na nuvem, implementado por 5 coortes (humano, Copilot Chat e tres agentes) com os mesmos requisitos. Metricas: tempo de desenvolvimento, manutenibilidade, cobertura de codigo, vulnerabilidades e taxa de autocorrecao. Resultados (texto, p.6): humano 9 dias, Copilot Chat 5 dias, agentes cerca de 2 dias (reducao de 75-78%); manutenibilidade de 97% do Claude Opus 4.6 contra 85% do humano; autocorrecao de 92% (Opus 4.6), 90% (GPT-5.4) e 88% (Sonnet 4.6) contra cerca de 35% do Copilot Chat. Obs.: a Tabela IV extraida diverge em parte dos valores do texto.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Os resultados podem variar conforme a qualidade do prompt, a configuracao do agente e a evolucao das capacidades de IA.", "pagina": 4, "ancora": "However, results may vary based on prompt quality, agent"},
+      {"categoria": "outro", "descricao": "Embora ultrapasse sistemas de servico unico, e preciso avaliar arquiteturas distribuidas maiores para generalizar os resultados.", "pagina": 4, "ancora": "evaluation on larger distributed architectures is required for"}
+    ],
+    "trabalhos_futuros": ["Estender o estudo a sistemas distribuidos mais complexos com varios servicos em interacao", "Incluir padroes arquiteturais avancados como arquiteturas orientadas a eventos e CQRS"],
+    "correcao_da_classificacao": "Modelo: o resumo nao informava modelos (nao_informado), mas o texto nomeia Claude Opus 4.6, Claude Sonnet 4.6 e GPT-5.4 (p.5) via agentes baseados em GitHub Copilot (p.3); modelo_categoria seria proprietario_api."
+  },
+  {
+    "id": "E0176",
+    "modelos": [
+      {"nome": "GPT-4o", "tamanho_ou_versao": "GPT-4o via OpenAI API", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["benchmarks RE2 OnlineBoutique e TrainTicket", "grafo de dependencia dos servicos", "injecao sintetica de ruido em ferramentas e telemetria", "OpenAI API", "GPU NVIDIA A100 80 GB", "baselines RCACopilot, RCAgent, Nezha, MULAN e Granger-PR"],
+    "avaliacao": "Conjunto: RE2 OnlineBoutique (90 incidentes) e TrainTicket (80 incidentes), com ruido de ferramenta e de telemetria de 0 a 50%. Metricas: A@1, A@3, MRR, Evidence Faithfulness (3 anotadores, kappa de Fleiss 0,71) e custo de verificacao. Resultados: A@1 de 82,3% (OB) e 79,1% (TT) em condicao limpa, acima do RCACopilot em 5,7 e 6,8 pontos, e EF de 0,87 contra 0,66-0,75 dos baselines (p.4); com ruido de ferramenta retem 82,4% da acuracia limpa contra 58-68% dos baselines (p.4); diagnostico leva 42 +/- 8 s por incidente (p.5).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O modelo pode alucinar causas raiz inconsistentes temporal ou causalmente com a telemetria, sem mecanismo para verificar se estao sustentadas pela evidencia.", "pagina": 1, "ancora": "may hallucinate root causes that are temporally or causally"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Quando ferramentas de diagnostico retornam resultados errados, o modelo nao detecta o ruido e a taxa de sucesso do agente cai significativamente.", "pagina": 1, "ancora": "return erroneous results, the model cannot detect the noise. Tool"},
+      {"categoria": "outro", "descricao": "O protocolo de ruido sintetico pode favorecer abordagens de verificacao de consistencia; as conclusoes valem apenas nesse escopo.", "pagina": 4, "ancora": "protocol may favor consistency-checking approaches;"},
+      {"categoria": "outro", "descricao": "Os resultados sob ruido podem nao se generalizar a todos os padroes de ruido de producao.", "pagina": 4, "ancora": "protocol and may not directly generalize to all production noise"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O uso de LLM para verificar hipoteses geradas por LLM e limitado a componente intermodal, mas sua influencia pratica no ranking pode variar entre incidentes.", "pagina": 5, "ancora": "We deliberately limit this: temporal (1) and causal (2) checks are"},
+      {"categoria": "desempenho_latencia", "descricao": "A latencia media de 42 s por incidente e aceitavel para incidentes nao urgentes, mas alta demais para quedas criticas de menos de um minuto.", "pagina": 5, "ancora": "urgent incidents but too high for sub-minute critical outages."},
+      {"categoria": "outro", "descricao": "A metrica de fidelidade da evidencia depende de tres anotadores e e inerentemente subjetiva; faltam metricas automaticas.", "pagina": 5, "ancora": "metric is inherently subjective. Automated faithfulness metrics"}
+    ],
+    "trabalhos_futuros": ["Alocacao adaptativa de orcamento de verificacao", "Verificacao totalmente simbolica intermodal", "Avaliacao em escala industrial"],
+    "correcao_da_classificacao": "Modelo: o resumo nao informava modelo (nao_informado), mas o texto informa que o VerifyOps usa GPT-4o via OpenAI API (p.4)."
+  },
+  {
+    "id": "E0178",
+    "modelos": [
+      {"nome": "DeepSeek-V3", "tamanho_ou_versao": "V3 (modelo de base escolhido para o arcabouco)", "acesso": "nao_informado"},
+      {"nome": "GPT-3.5-Turbo", "tamanho_ou_versao": "comparado na selecao de LLM", "acesso": "nao_informado"},
+      {"nome": "Gemini-Pro", "tamanho_ou_versao": "comparado na selecao de LLM", "acesso": "nao_informado"},
+      {"nome": "Llama-3.1-405B", "tamanho_ou_versao": "405B, comparado na selecao de LLM", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["prompts de trajetoria (bloco recente, nao recente, instrucao e alvo)", "geracao de algoritmos evolutivos por LLM com mutacoes M1 a M4", "datasets Geolife, Shanghai Telecom e EUA", "baselines MHSA, STAN e TiSASRec (mobilidade)", "baselines Random, SDGA e DQN (pre-implantacao)"],
+    "avaliacao": "Conjunto: Geolife, Shanghai Telecom e EUA (edge computing, usuarios moveis e servidores de borda). Metricas: Acc@1/5/10 na previsao de mobilidade e valor de fitness (taxa de adaptacao) na estrategia de pre-implantacao. Resultados: no Geolife o SAMPLE atinge Acc@1/5/10 de 42,5%, 84,3% e 87,8%, acima de MHSA, STAN e TiSASRec (p.7); no EUA com 300 usuarios, fitness de 78,7% contra 42,13% (Random) e 45,23% (DQN) (p.7); DeepSeek-V3 mantem taxa de adaptacao de 82,56% a 84,37% com 20 a 45 usuarios, acima de GPT-3.5-Turbo e Llama-3.1-405B (p.7).",
+    "desafios_declarados": [
+      {"categoria": "custo_recursos", "descricao": "O pre-processamento dos dados de trajetoria visa reduzir a carga computacional sobre os LLMs, concentrando-os em dados semanticamente relevantes.", "pagina": 5, "ancora": "reduces the computational burden on LLMs by concentrating"},
+      {"categoria": "desempenho_latencia", "descricao": "A eficiencia algoritmica nao foi explorada porque depende da velocidade de geracao dos LLMs, influenciada por aceleracao de hardware e latencia de acesso a dados.", "pagina": 7, "ancora": "constrained by the generation speed of the LLMs, which in"}
+    ],
+    "trabalhos_futuros": ["Otimizar o modelo para cenarios especificos", "Integrar fontes multimodais como condicoes de trafego em tempo real e fatores ambientais"],
+    "correcao_da_classificacao": "Modelo e abordagem: o resumo nao informava modelos nem abordagem (nao_informado); o texto descreve prompts de trajetoria e de estrategia (p.5) e compara DeepSeek-V3, GPT-3.5-Turbo, Gemini-Pro e Llama-3.1-405B (p.7), adotando DeepSeek-V3 como base."
+  },
+  {
+    "id": "E0193",
+    "modelos": [
+      {"nome": "GPT-4o", "tamanho_ou_versao": "grafado como OpenAI GPT-4.0o, usado para inferencia via API da OpenAI", "acesso": "api_proprietaria"},
+      {"nome": "modelo de embeddings da OpenAI", "tamanho_ou_versao": "nao especificado", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Microsoft Azure", "Node.js e Python", "Neo4j (grafo de codigo)", "MongoDB Atlas Vector Search (RAG)", "GitHub e webhooks de push", "CI/CD", "microsservico de analise de codigo com cinco agentes LLM"],
+    "avaliacao": "Cenario: prova de conceito testada localmente (Apple M1, 16 GB) e na nuvem Azure sobre um microsservico Node.js. Metricas previstas: escalabilidade, disponibilidade, latencia de rede e de processamento e custo. Resultados apenas qualitativos: o sistema analisa o codigo em tempo adequado e fornece retorno logo apos mudancas, com comportamento consistente em varias escalas (p.3); a Tabela I de metricas de qualidade do codigo nao traz valores no texto extraido.",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Ferramentas de analise baseadas em IA sofrem de falsos positivos, sinalizando como problema o que nao e.", "pagina": 1, "ancora": "One of the significant drawbacks is false positives,"},
+      {"categoria": "custo_recursos", "descricao": "Trocar o modelo LLM e possivel, mas afeta qualidade dos resultados, velocidade de inferencia, recursos e custos.", "pagina": 2, "ancora": "the quality of the results, inference speed, resources, and"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Uma pessoa ainda precisa verificar manualmente os resultados e integrar corretamente as sugestoes aos microsservicos.", "pagina": 3, "ancora": "needs to manually verify the results, take some actions, or"}
+    ],
+    "trabalhos_futuros": [],
+    "correcao_da_classificacao": "Modelo e abordagem: o resumo nao informava modelo (nao_informado), mas o texto usa GPT-4o e um modelo de embeddings da OpenAI (p.2-3); alem de multiagente, ha RAG sobre banco vetorial (p.2)."
+  },
+  {
+    "id": "E0202",
+    "modelos": [
+      {"nome": "Claude-3.7-Sonnet", "tamanho_ou_versao": "3.7 Sonnet, usado na geracao de codigo", "acesso": "nao_informado"},
+      {"nome": "DeepSeek-R1", "tamanho_ou_versao": "R1, usado na tomada de decisao", "acesso": "nao_informado"},
+      {"nome": "Ministral-8B", "tamanho_ou_versao": "8B, usado no parsing das saidas", "acesso": "nao_informado"}
+    ],
+    "ferramentas": ["gRPC e Protobuf", "Caffeine (mecanismo de leasing)", "MapStruct (mapeamento de DTO)", "AST e meta-modelagem de codigo", "Maven e Gradle", "Docker e docker-compose", "MicroRefact (baseline)", "templates de prompt para contratos, proxies e endpoints"],
+    "avaliacao": "Cenario: avaliacao qualitativa do MonoMorph contra o MicroRefact em tres aplicacoes Java (PetClinic, JPetStore e 7ep-demo) com decomposicoes manuais de entrada, por cinco participantes que pontuaram sete aspectos de 1 a 10. Resultados (p.8-9): fronteiras e fidelidade da decomposicao, mediana 9 contra 5,5; correcao funcional, 7 contra 5; execucao e empacotamento, 7 contra 4; sobrecarga de desempenho com mediana igual (8).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O uso de modelos de prompt restringe o espaco de saida do LLM para mitigar o risco de codigo sintaticamente incorreto ou logicamente falho (alucinacoes).", "pagina": 6, "ancora": "mitigates the risk of generating syntactically incorrect or"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O MonoMorph tambem apresentou erros de compilacao causados por problemas no codigo gerado, alem de erros menores de geracao e definicoes ausentes em arquivos proto.", "pagina": 9, "ancora": "compilation errors due to generated code issues, it success-"},
+      {"categoria": "outro", "descricao": "Os mecanismos de gRPC, DTO e leasing geram complexidade e codigo repetitivo que preocuparam avaliadores quanto a legibilidade e a sobrecarga adicional.", "pagina": 9, "ancora": "complexity and boilerplate code they create were a concern"},
+      {"categoria": "desempenho_latencia", "descricao": "Avaliadores observaram antipadroes de desempenho, como chamadas remotas dentro de lacos, em ambas as abordagens; trocar o estilo de comunicacao nao basta.", "pagina": 9, "ancora": "portantly, evaluators observed performance anti-patterns like"},
+      {"categoria": "outro", "descricao": "Os participantes notaram que ambas as abordagens careciam de mecanismos adequados de tolerancia a falhas e tratamento de erros.", "pagina": 9, "ancora": "Critically, participants noted both approaches lacked adequate"},
+      {"categoria": "outro", "descricao": "Ameaca externa: apenas cinco participantes e tres aplicacoes Java de pequeno a medio porte limitam a generalizacao dos resultados.", "pagina": 9, "ancora": "The findings are based on only five participants. Their specific"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Os resultados provavelmente dependem dos LLMs usados e o desempenho pode variar com outros modelos.", "pagina": 9, "ancora": "used LLMs. The performance may vary with different models."},
+      {"categoria": "outro", "descricao": "A avaliacao e qualitativa e restrita a linguagem Java e ao protocolo gRPC.", "pagina": 10, "ancora": "Our evaluation, while promising, is qualitative and confined"}
+    ],
+    "trabalhos_futuros": ["Avaliacao quantitativa com diversas tecnologias e benchmarking de LLMs", "Reduzir a complexidade adicional com melhor encapsulamento (ex.: injecao de biblioteca)", "Integrar refatoracao automatizada de banco de dados e validacao automatizada para melhorar a confiabilidade do LLM"],
+    "correcao_da_classificacao": "Modelo e abordagem: o resumo nao informava modelos nem abordagem (nao_informado); o texto descreve um fluxo orquestrado por LLMs com templates de prompt e tool-calling para descoberta de contexto na selecao de estrategia (p.6) e tres LLMs distintos (Claude-3.7-Sonnet, DeepSeek-R1, Ministral-8B) (p.7)."
+  },
+  {
+    "id": "E0207",
+    "modelos": [
+      {"nome": "Amazon Titan Embedding G1 - Text", "tamanho_ou_versao": "G1 Text, via Amazon Bedrock", "acesso": "api_proprietaria"},
+      {"nome": "Anthropic Claude 2.1", "tamanho_ou_versao": "2.1 (citado tambem como Claude v2), via Amazon Bedrock", "acesso": "api_proprietaria"}
+    ],
+    "ferramentas": ["Kubernetes (HPA, Deployments, Services)", "AWS (Bedrock, S3, ELB, ECR, CodePipeline)", "Docker", "GitHub Actions (CI/CD)", "LangChain", "FAISS", "Streamlit", "FastAPI e PyPDFLoader"],
+    "avaliacao": "Sem avaliacao quantitativa: o estudo apresenta apenas demonstracao funcional por capturas de tela (upload e indexacao de PDFs, exclusao, perguntas e respostas sobre artigos, armazenamento de indices FAISS no S3), sem metricas, conjunto de dados ou resultados numericos (p.5). Limite de 200 MB por arquivo citado na interface.",
+    "desafios_declarados": [
+      {"categoria": "outro", "descricao": "Aplicacoes de IA enfrentam desafios de implantacao e gerenciamento quanto a escalabilidade, automacao e confiabilidade, que o projeto pretende resolver.", "pagina": 1, "ancora": "and management challenges concerning scalability,"},
+      {"categoria": "outro", "descricao": "Lacuna declarada: indice FAISS guardado no S3 e carregado localmente limita a escalabilidade e a alta disponibilidade.", "pagina": 3, "ancora": "FAISS index stored in S3 and loaded locally limits"},
+      {"categoria": "outro", "descricao": "Lacuna declarada: apesar de Dockerfiles e manifestos k8s, faltam pipelines de CI/CD com automacao, testes e reversao.", "pagina": 3, "ancora": "defined CI/CD pipelines with automation, testing, or rollback."}
+    ],
+    "trabalhos_futuros": ["Suporte a outros formatos de documento (DOCX, TXT, HTML)", "Suporte a varios idiomas no chatbot", "Perguntas e respostas por voz com entrada de voz e saida TTS"],
+    "correcao_da_classificacao": "Modelo: o resumo nao informava modelos (nao_informado), mas o texto usa Amazon Titan Embedding G1 e Anthropic Claude 2.1 via Bedrock (p.4); modelo_categoria seria proprietario_api. Obs.: microsservicos aparecem sobretudo como proposta de servicos Admin e User em Kubernetes (p.3) e a execucao descrita foi local com Streamlit (p.5); intersecao fraca mas mantida."
+  },
+  {
+    "id": "E0212",
+    "modelos": [
+      {"nome": "OpenAI o3", "tamanho_ou_versao": "o3, via LangChain OpenAI API", "acesso": "api_proprietaria"},
+      {"nome": "Gemini 2.0 Flash", "tamanho_ou_versao": "2.0 Flash, via GoogleGenAI API", "acesso": "api_proprietaria"},
+      {"nome": "Llama 4 Maverick", "tamanho_ou_versao": "Llama 4.0 Maverick, descrito como open-weight, acessado via Groq API", "acesso": "aberto_local"}
+    ],
+    "ferramentas": ["PlantUML (diagramas de componentes)", "LangChain (orquestracao)", "OpenAI API, GoogleGenAI API e Groq API", "XMI e distancia de edicao de arvore (Zhang-Shasha)", "prompts zero-shot, in-context e chain-of-thought", "refinamento em duas passagens com dois LLMs"],
+    "avaliacao": "Cenario: geracao de arquitetura a partir de descricao textual para dois sistemas de repositorios GitHub (Online Boutique, microsservicos, e Meetings System, monolito modular orientado a eventos), com 9 combinacoes modelo-prompt e 81 pares na versao de duas passagens. Metricas: verdadeiros e falsos positivos e falsos negativos de componentes e conexoes, precisao, revocacao, F1 e distancia de edicao. Resultados: no Online Boutique o Gemini com in-context teve a menor distancia de edicao (35) e o o3 gerou mais falsos positivos por introduzir API Gateway (p.6-7); no Meetings System o Llama teve as maiores distancias (79 a 86) (p.7); a combinacao de dois modelos melhorou os resultados, com Llama primeiro e o3 depois com bom equilibrio (p.9).",
+    "desafios_declarados": [
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O Gemini gerou mais saidas sintaticamente invalidas que o3 e o Llama, e como segundo modelo produziu tres saidas invalidas, sendo pouco confiavel.", "pagina": 7, "ancora": "group contained more syntactically invalid outputs, indicated"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "O o3 e o Llama mostraram maior variancia de desempenho, o que os torna menos confiaveis que o Gemini.", "pagina": 7, "ancora": "greater performance variance, rendering them somewhat less"},
+      {"categoria": "confiabilidade_alucinacao", "descricao": "Os LLMs atuais sao assistentes que rascunham o mapa de componentes, mas ainda dependem de arquitetos humanos para validar cobertura e podar itens irrelevantes.", "pagina": 9, "ancora": "patterns, and suggest pragmatic extensions, but they still rely"},
+      {"categoria": "outro", "descricao": "Possivel vazamento de dados: descricoes dos repositorios publicos podem estar no pre-treinamento, o que enfraquece a validade externa.", "pagina": 9, "ancora": "potential data leakage weakens external validity: strong results"},
+      {"categoria": "outro", "descricao": "O conjunto de dados e pequeno, apenas dois sistemas, o que limita a inferencia sobre dominios, escalas e estilos arquiteturais diversos.", "pagina": 9, "ancora": "small (two systems), which further limits what we can infer"},
+      {"categoria": "outro", "descricao": "O estudo usa LLMs prontos, sem fine-tuning nem RAG, com prompt unico e foco apenas em propriedades estruturais da arquitetura.", "pagina": 10, "ancora": "off-the-shelf use of LLMs without any additional find-tuning"},
+      {"categoria": "outro", "descricao": "O impacto real da abordagem em fluxos de trabalho de arquitetura e a viabilidade em projetos maiores ainda nao foram demonstrados.", "pagina": 10, "ancora": "Finally, the real-world impact of our approach remains"}
+    ],
+    "trabalhos_futuros": ["Avaliacoes com divisao temporal, dados privados ou industriais, mais arquiteturas e amostra maior", "Estudar adocao por profissionais, trade-offs de custo e latencia e refinamento com humano no ciclo", "Comparar com metodos existentes de recuperacao de arquitetura"],
+    "correcao_da_classificacao": ""
+  }
+]

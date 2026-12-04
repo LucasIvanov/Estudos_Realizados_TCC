@@ -1,0 +1,533 @@
+{
+ "n": 223,
+ "macros": {
+  "nScopus": 489,
+  "nIEEE": 667,
+  "nACM": 50,
+  "nIdentificados": 1206,
+  "nDuplicatas": 317,
+  "nUnicos": 889,
+  "nDescartesObjetivos": 6,
+  "nTriados": 883,
+  "nIncluidos": 223,
+  "nIncluidosBusca": 272,
+  "nSnowIncl": 2,
+  "nSnowRefs": 3145,
+  "nSnowCit": 506,
+  "nSnowUnicos": 3418,
+  "nSnowFiltros": 2561,
+  "nSnowCand": 9,
+  "nSnowLocalizados": 269,
+  "nSnowJaCorpus": 117,
+  "nExcluidos": 611,
+  "nPendentes": 0,
+  "nCEcinco": 488,
+  "nCEquatro": 76,
+  "nCEtres": 45,
+  "nCEseis": 1,
+  "nCEdois": 1,
+  "nReaproveitados": 335,
+  "nNovos": 548,
+  "nDuvidas": 187,
+  "nDuvidasIncl": 77,
+  "nDuvidasExcl": 110,
+  "nOpusIncl": 1,
+  "nOpusExcl": 5,
+  "nIncluidosPrimeira": 276,
+  "nExcluidosPrimeira": 607,
+  "nExclTexto": 15,
+  "nExclTextoCEcinco": 12,
+  "nExclTextoCEquatro": 2,
+  "nExclTextoCIdois": 1,
+  "nExclTextoCIum": 0,
+  "nIncluidosAntesTexto": 274,
+  "nIncluidosPosTexto": 259,
+  "nExclAcesso": 36,
+  "pConjuntoFinalDePosTexto": "86,1",
+  "nExclAcessoIEEE": 0,
+  "nIncluidosBuscaFinal": 221,
+  "nRejeitadosParsifal": 668,
+  "nLidosIntegra": 223,
+  "nSemDesafioResumo": 137,
+  "pLidosIntegra": "100,0",
+  "nLidosComDesafio": 216,
+  "nDeclaracoes": 1186,
+  "nTCOutro": 196,
+  "nTCConfiabilidade": 171,
+  "nTCCusto": 118,
+  "nTCDesempenho": 109,
+  "nTCPrivacidade": 68,
+  "pTCOutro": "87,9",
+  "pTCConfiabilidade": "76,7",
+  "pTCCusto": "52,9",
+  "pTCDesempenho": "48,9",
+  "pTCPrivacidade": "30,5",
+  "nDeclOutro": 478,
+  "nDeclConfiabilidade": 342,
+  "nDeclCusto": 141,
+  "nDeclDesempenho": 138,
+  "nDeclPrivacidade": 87,
+  "nCorrigidosTexto": 130,
+  "nPeriodicos": 37,
+  "nConferencias": 186,
+  "nCapitulos": 0,
+  "pConferencias": "83,4",
+  "pPeriodicos": "16,6",
+  "pCapitulos": "0,0",
+  "nDoisMilVinteSeis": 126,
+  "pDoisMilVinteSeis": "56,5",
+  "nDoisMilVinteCinco": 75,
+  "pDoisMilVinteCinco": "33,6",
+  "nModeloNaoInformado": 47,
+  "pModeloNaoInformado": "21,1",
+  "nFamGPT": 118,
+  "nFamLlama": 61,
+  "nFamClaude": 30,
+  "nFamQwen": 35,
+  "nFamDeepSeek": 37,
+  "nFamGemini": 21,
+  "nModGPTQuatroO": 15,
+  "nModGPTQuatro": 16,
+  "nModChatGPT": 1,
+  "nModGPTCinco": 3,
+  "nModDeepSeekVTres": 7,
+  "nFerKubernetes": 101,
+  "nFerPrometheus": 51,
+  "nFerDocker": 50,
+  "nFerLangGraph": 14,
+  "nFerOpenAI": 15,
+  "nFerMCP": 19,
+  "nFerLoRA": 11,
+  "nFerTrainTicket": 17,
+  "nFaseMonitoramentoAutoadaptacao": 79,
+  "pFaseMonitoramentoAutoadaptacao": "35,4",
+  "nFaseOrquestracaoImplantacao": 65,
+  "pFaseOrquestracaoImplantacao": "29,1",
+  "nFaseDesignDecomposicao": 50,
+  "pFaseDesignDecomposicao": "22,4",
+  "nFaseDesenvolvimentoTestes": 29,
+  "pFaseDesenvolvimentoTestes": "13,0",
+  "nTarefaAnaliseCausaRaiz": 49,
+  "pTarefaAnaliseCausaRaiz": "22,0",
+  "nTarefaOperacaoConversacional": 7,
+  "pTarefaOperacaoConversacional": "3,1",
+  "nTarefaAutoscalingRecursos": 12,
+  "pTarefaAutoscalingRecursos": "5,4",
+  "nTarefaArquiteturaParaServirLlm": 31,
+  "pTarefaArquiteturaParaServirLlm": "13,9",
+  "nTarefaDecomposicaoMigracao": 13,
+  "pTarefaDecomposicaoMigracao": "5,8",
+  "nTarefaGeracaoDeCodigo": 9,
+  "pTarefaGeracaoDeCodigo": "4,0",
+  "nTarefaIacConfiguracaoImplantacao": 12,
+  "pTarefaIacConfiguracaoImplantacao": "5,4",
+  "nTarefaGeracaoDeTestes": 12,
+  "pTarefaGeracaoDeTestes": "5,4",
+  "nTarefaProjetoDeArquitetura": 12,
+  "pTarefaProjetoDeArquitetura": "5,4",
+  "nTarefaOutra": 35,
+  "pTarefaOutra": "15,7",
+  "nTarefaDeteccaoAnomaliasLogs": 7,
+  "pTarefaDeteccaoAnomaliasLogs": "3,1",
+  "nTarefaSeguranca": 9,
+  "pTarefaSeguranca": "4,0",
+  "nTarefaAutorremediacaoIncidentes": 13,
+  "pTarefaAutorremediacaoIncidentes": "5,8",
+  "nTarefaGeracaoDeApisContratos": 2,
+  "pTarefaGeracaoDeApisContratos": "0,9",
+  "nTipoAvaliacao": 21,
+  "pTipoAvaliacao": "9,4",
+  "nTipoValidacao": 158,
+  "pTipoValidacao": "70,9",
+  "nTipoPropostaDeSolucao": 39,
+  "pTipoPropostaDeSolucao": "17,5",
+  "nTipoVisaoOuOpiniao": 3,
+  "pTipoVisaoOuOpiniao": "1,3",
+  "nTipoRelatoDeExperiencia": 2,
+  "pTipoRelatoDeExperiencia": "0,9",
+  "nModeloAmbos": 49,
+  "pModeloAmbos": "22,0",
+  "nModeloAbertoLocal": 51,
+  "pModeloAbertoLocal": "22,9",
+  "nModeloProprietarioApi": 76,
+  "pModeloProprietarioApi": "34,1",
+  "nAvalExperimentoQuantitativo": 173,
+  "pAvalExperimentoQuantitativo": "77,6",
+  "nAvalProvaDeConceito": 13,
+  "pAvalProvaDeConceito": "5,8",
+  "nAvalEstudoDeCaso": 16,
+  "pAvalEstudoDeCaso": "7,2",
+  "nAvalSemAvaliacao": 16,
+  "pAvalSemAvaliacao": "7,2",
+  "nAvalNaoInformado": 5,
+  "pAvalNaoInformado": "2,2",
+  "nAbordMultiagente": 84,
+  "pAbordMultiagente": "37,7",
+  "nAbordRag": 60,
+  "pAbordRag": "26,9",
+  "nAbordAjusteFino": 36,
+  "pAbordAjusteFino": "16,1",
+  "nAbordPrompts": 68,
+  "pAbordPrompts": "30,5",
+  "nAbordNaoInformado": 39,
+  "pAbordNaoInformado": "17,5",
+  "nDesafioOutro": 31,
+  "pDesafioOutro": "13,9",
+  "nDesafioConfiabilidadeAlucinacao": 34,
+  "pDesafioConfiabilidadeAlucinacao": "15,2",
+  "nDesafioCustoRecursos": 18,
+  "pDesafioCustoRecursos": "8,1",
+  "nDesafioPrivacidadeSeguranca": 19,
+  "pDesafioPrivacidadeSeguranca": "8,5",
+  "nDesafioDesempenhoLatencia": 14,
+  "pDesafioDesempenhoLatencia": "6,3",
+  "nAnoDoisMilVinteTres": 5,
+  "pAnoDoisMilVinteTres": "2,2",
+  "nAnoDoisMilVinteQuatro": 17,
+  "pAnoDoisMilVinteQuatro": "7,6",
+  "nAnoDoisMilVinteCinco": 75,
+  "pAnoDoisMilVinteCinco": "33,6",
+  "nAnoDoisMilVinteSeis": 126,
+  "pAnoDoisMilVinteSeis": "56,5",
+  "nAnoDoisMilVinteSete": 0,
+  "pAnoDoisMilVinteSete": "0,0",
+  "nCruzMonitoramentoAutoadaptacaoMultiagente": 38,
+  "nCruzMonitoramentoAutoadaptacaoRag": 18,
+  "nCruzMonitoramentoAutoadaptacaoAjusteFino": 15,
+  "nCruzOrquestracaoImplantacaoRag": 23,
+  "nCruzOrquestracaoImplantacaoAjusteFino": 15,
+  "nCruzOrquestracaoImplantacaoPrompts": 22,
+  "nCruzDesignDecomposicaoPrompts": 16,
+  "nCruzDesignDecomposicaoMultiagente": 16,
+  "nCruzDesenvolvimentoTestesPrompts": 12,
+  "nCruzDesenvolvimentoTestesRag": 4,
+  "nCruzOrquestracaoImplantacaoMultiagente": 16,
+  "nCruzMonitoramentoAutoadaptacaoPrompts": 18,
+  "nCruzDesenvolvimentoTestesNaoInformado": 4,
+  "nCruzDesignDecomposicaoNaoInformado": 12,
+  "nCruzOrquestracaoImplantacaoNaoInformado": 14,
+  "nCruzDesignDecomposicaoRag": 15,
+  "nCruzMonitoramentoAutoadaptacaoNaoInformado": 9,
+  "nCruzDesenvolvimentoTestesMultiagente": 14,
+  "nCruzDesignDecomposicaoAjusteFino": 5,
+  "nCruzDesenvolvimentoTestesAjusteFino": 1,
+  "nCruzTipoMonitoramentoAutoadaptacaoAvaliacao": 5,
+  "nCruzTipoMonitoramentoAutoadaptacaoValidacao": 65,
+  "nCruzTipoOrquestracaoImplantacaoValidacao": 48,
+  "nCruzTipoDesignDecomposicaoAvaliacao": 5,
+  "nCruzTipoDesenvolvimentoTestesPropostaDeSolucao": 7,
+  "nCruzTipoDesenvolvimentoTestesValidacao": 14,
+  "nCruzTipoOrquestracaoImplantacaoAvaliacao": 4,
+  "nCruzTipoOrquestracaoImplantacaoPropostaDeSolucao": 12,
+  "nCruzTipoDesenvolvimentoTestesAvaliacao": 7,
+  "nCruzTipoDesignDecomposicaoPropostaDeSolucao": 12,
+  "nCruzTipoDesignDecomposicaoValidacao": 31,
+  "nCruzTipoMonitoramentoAutoadaptacaoPropostaDeSolucao": 8,
+  "nCruzTipoMonitoramentoAutoadaptacaoVisaoOuOpiniao": 1,
+  "nCruzTipoOrquestracaoImplantacaoVisaoOuOpiniao": 1,
+  "nCruzTipoDesignDecomposicaoRelatoDeExperiencia": 1,
+  "nCruzTipoDesignDecomposicaoVisaoOuOpiniao": 1,
+  "nCruzTipoDesenvolvimentoTestesRelatoDeExperiencia": 1,
+  "nBaseScopus": 198,
+  "nBaseIEEE": 166,
+  "nBaseACM": 26,
+  "nModeloInformado": 176,
+  "nModeloProprietarioTotal": 125,
+  "nMonitOrq": 144,
+  "pMonitOrq": "64,6",
+  "nSemAvalDesign": 7,
+  "nAvalNaoExperimento": 50
+ },
+ "ano": {
+  "2026": 126,
+  "2025": 75,
+  "2024": 17,
+  "2023": 5
+ },
+ "tipo_veiculo": {
+  "Conferência": 186,
+  "Periódico": 37
+ },
+ "tipo_pesquisa": {
+  "avaliacao": 21,
+  "validacao": 158,
+  "proposta_de_solucao": 39,
+  "visao_ou_opiniao": 3,
+  "relato_de_experiencia": 2
+ },
+ "fase": {
+  "monitoramento_autoadaptacao": 79,
+  "orquestracao_implantacao": 65,
+  "design_decomposicao": 50,
+  "desenvolvimento_testes": 29
+ },
+ "tarefa": {
+  "analise_causa_raiz": 49,
+  "operacao_conversacional": 7,
+  "autoscaling_recursos": 12,
+  "arquitetura_para_servir_llm": 31,
+  "decomposicao_migracao": 13,
+  "geracao_de_codigo": 9,
+  "iac_configuracao_implantacao": 12,
+  "geracao_de_testes": 12,
+  "projeto_de_arquitetura": 12,
+  "outra": 35,
+  "deteccao_anomalias_logs": 7,
+  "seguranca": 9,
+  "autorremediacao_incidentes": 13,
+  "geracao_de_apis_contratos": 2
+ },
+ "abordagem": {
+  "multiagente": 84,
+  "rag": 60,
+  "ajuste_fino": 36,
+  "prompts": 68,
+  "nao_informado": 39
+ },
+ "modelo_categoria": {
+  "ambos": 49,
+  "aberto_local": 51,
+  "proprietario_api": 76,
+  "nao_informado": 47
+ },
+ "avaliacao": {
+  "experimento_quantitativo": 173,
+  "prova_de_conceito": 13,
+  "estudo_de_caso": 16,
+  "sem_avaliacao": 16,
+  "nao_informado": 5
+ },
+ "desafios_resumo": {
+  "outro": 31,
+  "confiabilidade_alucinacao": 34,
+  "custo_recursos": 18,
+  "privacidade_seguranca": 19,
+  "desempenho_latencia": 14
+ },
+ "desafios_texto_completo_estudos": {
+  "confiabilidade_alucinacao": 171,
+  "desempenho_latencia": 109,
+  "outro": 196,
+  "custo_recursos": 118,
+  "privacidade_seguranca": 68
+ },
+ "desafios_texto_completo_declaracoes": {
+  "outro": 478,
+  "confiabilidade_alucinacao": 342,
+  "desempenho_latencia": 138,
+  "custo_recursos": 141,
+  "privacidade_seguranca": 87
+ },
+ "veiculos": [
+  [
+   "Proceedings of the IEEE International Conference on Web Services, ICWS",
+   6
+  ],
+  [
+   "IEEE Access",
+   5
+  ],
+  [
+   "Proceedings - 2026 IEEE 23rd International Conference on Software Architecture, ICSA 2026",
+   5
+  ],
+  [
+   "IEEE Transactions on Services Computing",
+   5
+  ],
+  [
+   "FSE Companion 2026 - Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering",
+   4
+  ],
+  [
+   "Proceedings - 2026 IEEE 23rd International Conference on Software Architecture Companion, ICSA-C 2026",
+   3
+  ],
+  [
+   "Conference Proceedings - IEEE SOUTHEASTCON",
+   3
+  ],
+  [
+   "Proceedings of the IEEE International Conference on Trust, Security and Privacy in Computing and Communications, TrustCom",
+   2
+  ],
+  [
+   "IEEE International Conference on Communications",
+   2
+  ],
+  [
+   "Proceedings - 2025 40th IEEE/ACM International Conference on Automated Software Engineering, ASE 2025",
+   2
+  ],
+  [
+   "CEUR Workshop Proceedings",
+   2
+  ],
+  [
+   "Proceedings of the 2025 21st International Conference on Network and Service Management: AI and Sustainability in the Future of Network and Service Management, CNSM 2025",
+   2
+  ],
+  [
+   "Proceedings of IEEE/IFIP Network Operations and Management Symposium, NOMS 2026",
+   2
+  ],
+  [
+   "International Conference on Communication Systems and Networks, COMSNETS",
+   2
+  ],
+  [
+   "ICPE Companion 2026 - Companion of the 17th ACM/SPEC International Conference on Performance Engineering",
+   2
+  ]
+ ],
+ "modelos_citados": [
+  [
+   "GPT-4",
+   16
+  ],
+  [
+   "GPT-4o",
+   15
+  ],
+  [
+   "DeepSeek-V3",
+   7
+  ],
+  [
+   "GPT-4o-mini",
+   6
+  ],
+  [
+   "Llama-3-70B",
+   5
+  ],
+  [
+   "GPT-3.5-Turbo",
+   4
+  ],
+  [
+   "Claude 3.5 Sonnet",
+   3
+  ],
+  [
+   "GPT-5",
+   3
+  ],
+  [
+   "CodeLlama",
+   3
+  ],
+  [
+   "GPT-4.1",
+   3
+  ],
+  [
+   "GPT-4-Turbo",
+   3
+  ],
+  [
+   "GPT-4 (OpenAI)",
+   3
+  ],
+  [
+   "GPT-4o mini",
+   2
+  ],
+  [
+   "Claude Sonnet 4.5",
+   2
+  ],
+  [
+   "Llama 3.3 70B",
+   2
+  ],
+  [
+   "Llama-2",
+   2
+  ],
+  [
+   "Llama-3.1",
+   2
+  ],
+  [
+   "Gemini-2.5-Pro",
+   2
+  ],
+  [
+   "Mistral-7B-Instruct-v0.3",
+   2
+  ],
+  [
+   "Qwen3",
+   2
+  ]
+ ],
+ "ferramentas_texto_completo": [
+  [
+   "Kubernetes",
+   37
+  ],
+  [
+   "Prometheus",
+   35
+  ],
+  [
+   "Docker",
+   22
+  ],
+  [
+   "Jaeger",
+   18
+  ],
+  [
+   "Model Context Protocol (MCP)",
+   12
+  ],
+  [
+   "Python",
+   11
+  ],
+  [
+   "FastAPI",
+   11
+  ],
+  [
+   "Apache Kafka",
+   11
+  ],
+  [
+   "OpenTelemetry",
+   10
+  ],
+  [
+   "Grafana",
+   8
+  ],
+  [
+   "PostgreSQL",
+   7
+  ],
+  [
+   "LangGraph",
+   7
+  ],
+  [
+   "LangChain",
+   7
+  ],
+  [
+   "Ollama",
+   7
+  ],
+  [
+   "vLLM",
+   6
+  ]
+ ],
+ "bases_incluidos": {
+  "Scopus": 198,
+  "IEEE Xplore": 166,
+  "ACM DL (via OpenAlex)": 26,
+  "Snowballing (OpenAlex)": 2
+ }
+}

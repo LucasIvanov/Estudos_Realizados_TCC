@@ -1,0 +1,692 @@
+[
+{
+"id": "E0555",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0556",
+"d": "D",
+"r": "CI-1",
+"n": "Microsserviço de categorização para assistente de IA; tecnologia \"inteligente\" pouco clara"
+},
+{
+"id": "E0557",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0558",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0559",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0560",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0561",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0562",
+"d": "D",
+"r": "CI-1",
+"n": "LLaMA gera testes BDD a partir de schemas/payloads de API; microsserviços implícitos"
+},
+{
+"id": "E0563",
+"d": "I",
+"r": "CI-1",
+"n": "Fine-tuning de LLM para gerar manifestos Kubernetes a partir de intenção"
+},
+{
+"id": "E0564",
+"d": "D",
+"r": "CI-1",
+"n": "Agente LLM para automação cloud com Kubernetes e service mesh; limítrofe"
+},
+{
+"id": "E0565",
+"d": "E",
+"r": "CE-5",
+"n": "RAG para diagnóstico de falhas; microsserviços não mencionados"
+},
+{
+"id": "E0566",
+"d": "D",
+"r": "CI-1",
+"n": "Middleware com LLM para interoperabilidade de serviços REST/GraphQL; limítrofe"
+},
+{
+"id": "E0567",
+"d": "E",
+"r": "CE-4",
+"n": "Modelos de fundação de séries temporais para autoscaling; sem foco em LLM"
+},
+{
+"id": "E0568",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0569",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0570",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0571",
+"d": "E",
+"r": "CE-4",
+"n": "Plataforma educacional com microsserviços e deep learning; sem LLM"
+},
+{
+"id": "E0572",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0573",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0574",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0575",
+"d": "D",
+"r": "CI-1",
+"n": "Chaos engineering via LLM em sistemas Kubernetes; microsserviços não explícitos"
+},
+{
+"id": "E0576",
+"d": "E",
+"r": "CE-5",
+"n": "Engenharia de dados para apps LLM cloud; microsserviços ausentes"
+},
+{
+"id": "E0577",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0578",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0579",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0580",
+"d": "E",
+"r": "CE-5",
+"n": "Linguagem de execução para manutenção com LLM; sem microsserviços"
+},
+{
+"id": "E0581",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0582",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0583",
+"d": "D",
+"r": "CI-1",
+"n": "Agentes LLM remediam falhas em Kubernetes (Open5GS cloud-native); limítrofe"
+},
+{
+"id": "E0584",
+"d": "E",
+"r": "CE-5",
+"n": "LLM para triagem de bugs; microsserviços ausentes"
+},
+{
+"id": "E0585",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0586",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0587",
+"d": "E",
+"r": "CE-4",
+"n": "Cura de testes flaky com GNN/RL; sem microsserviços"
+},
+{
+"id": "E0588",
+"d": "E",
+"r": "CE-5",
+"n": "Framework agêntico para workflows ITSM; microsserviços não explícitos"
+},
+{
+"id": "E0589",
+"d": "D",
+"r": "CI-1",
+"n": "LLM detecta falhas arquiteturais (acoplamento); microsserviços não explícitos"
+},
+{
+"id": "E0590",
+"d": "E",
+"r": "CE-5",
+"n": "LLM para previsão de carga de contêineres; microsserviços ausentes"
+},
+{
+"id": "E0591",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0592",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0593",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0594",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0595",
+"d": "D",
+"r": "CI-1",
+"n": "Embeddings LLM de logs + GNN + RL em arquitetura orientada a serviços"
+},
+{
+"id": "E0596",
+"d": "D",
+"r": "CI-1",
+"n": "Multiagente com LLM+RL para autocura em cadeias de serviços cloud-native"
+},
+{
+"id": "E0597",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0598",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0599",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0600",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0601",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0602",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0603",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0604",
+"d": "E",
+"r": "CE-4",
+"n": "Detecção de anomalias em microsserviços com modelos de grafos; sem LLM"
+},
+{
+"id": "E0605",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0606",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0607",
+"d": "D",
+"r": "CI-1",
+"n": "Balanceamento de carga para serviços LLM em borda; arquitetura de serviço de LLM"
+},
+{
+"id": "E0608",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0609",
+"d": "D",
+"r": "CI-1",
+"n": "Manifesto de computação orientada a serviços com agentes LLM; posição/visão"
+},
+{
+"id": "E0610",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0611",
+"d": "D",
+"r": "CI-1",
+"n": "Framework agêntico com orquestrador LLM para confiabilidade operacional; limítrofe"
+},
+{
+"id": "E0612",
+"d": "E",
+"r": "CE-5",
+"n": "LLM para previsão de carga cloud; microsserviços ausentes"
+},
+{
+"id": "E0613",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0614",
+"d": "I",
+"r": "CI-1",
+"n": "Autoscaling Kubernetes dirigido por LLM, avaliado com traces de microsserviços Alibaba"
+},
+{
+"id": "E0615",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0616",
+"d": "E",
+"r": "CE-5",
+"n": "IA generativa para gestão de infraestrutura cloud; microsserviços ausentes"
+},
+{
+"id": "E0617",
+"d": "E",
+"r": "CE-4",
+"n": "MARL para orquestração cloud; sem LLM"
+},
+{
+"id": "E0618",
+"d": "E",
+"r": "CE-4",
+"n": "Modelo de embedding temporal para RCA; sem microsserviços explícitos"
+},
+{
+"id": "E0619",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0620",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0621",
+"d": "I",
+"r": "CI-1",
+"n": "Agente LLM com ferramentas para RCA em sistemas cloud-native e dependências de serviços"
+},
+{
+"id": "E0622",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0623",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0624",
+"d": "D",
+"r": "CI-1",
+"n": "Agentes/RAG com microsserviços orientados a eventos para reposição de varejo; limítrofe"
+},
+{
+"id": "E0625",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0626",
+"d": "E",
+"r": "CE-5",
+"n": "Arquitetura de agentes orientada a eventos para cadeia de suprimentos"
+},
+{
+"id": "E0627",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0628",
+"d": "D",
+"r": "CI-1",
+"n": "Rastreabilidade DevSecOps em sistema de microsserviços; LLM como baseline/apoio"
+},
+{
+"id": "E0629",
+"d": "D",
+"r": "PLM",
+"n": "Modelos de fundação pré-treinados para anomalias em métricas/logs cloud-native"
+},
+{
+"id": "E0630",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0631",
+"d": "D",
+"r": "CI-1",
+"n": "Agentes LLM e Kubernetes para configuração de 5GC cloud-native; limítrofe"
+},
+{
+"id": "E0632",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0633",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0634",
+"d": "E",
+"r": "CE-5",
+"n": "LLM para gestão de recursos no continuum; microsserviços não explícitos"
+},
+{
+"id": "E0635",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0636",
+"d": "D",
+"r": "CI-1",
+"n": "Multiagente LLM para resposta a incidentes backend (AIOpsLab); microsserviços implícitos"
+},
+{
+"id": "E0637",
+"d": "E",
+"r": "CE-5",
+"n": "Modelagem de ameaças multiagente em cloud; microsserviços ausentes"
+},
+{
+"id": "E0638",
+"d": "D",
+"r": "CI-1",
+"n": "Recuperação de logs para raciocínio LLM em RCA de sistemas distribuídos; limítrofe"
+},
+{
+"id": "E0639",
+"d": "E",
+"r": "CE-5",
+"n": "Microsserviços só como detalhe de implantação de plataforma educacional com IA"
+},
+{
+"id": "E0640",
+"d": "E",
+"r": "CE-3",
+"n": "Síntese sistemática de IA agêntica em finanças"
+},
+{
+"id": "E0641",
+"d": "E",
+"r": "CE-3",
+"n": "Análise temática de documentos corporativos; sem microsserviços"
+},
+{
+"id": "E0642",
+"d": "E",
+"r": "CE-3",
+"n": "Revisão de telemetria e IA agêntica em redes ópticas"
+},
+{
+"id": "E0643",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0644",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0645",
+"d": "E",
+"r": "CE-3",
+"n": "Mapeamento sistemático; sem componente LLM"
+},
+{
+"id": "E0646",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0647",
+"d": "E",
+"r": "CE-5",
+"n": "Chatbot RAG com Llama sobre CI/CD; microsserviços ausentes"
+},
+{
+"id": "E0648",
+"d": "I",
+"r": "CI-1",
+"n": "LLM+MCP geram configurações de rede Kubernetes (manifestos)"
+},
+{
+"id": "E0649",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0650",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0651",
+"d": "E",
+"r": "CE-5",
+"n": "ChatOps para microsserviços sem componente LLM/IA generativa"
+},
+{
+"id": "E0652",
+"d": "E",
+"r": "CE-4",
+"n": "Identificação de microsserviços com ML tradicional; sem LLM"
+},
+{
+"id": "E0653",
+"d": "E",
+"r": "CE-5",
+"n": "Garantia de infra para treino/inferência de LLM em datacenter; sem microsserviços"
+},
+{
+"id": "E0654",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0655",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0656",
+"d": "E",
+"r": "CE-3",
+"n": "Revisão de literatura não sistemática; sem foco em microsserviços"
+},
+{
+"id": "E0657",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0658",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0659",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0660",
+"d": "E",
+"r": "CE-5",
+"n": "Inferência neural de arquitetura; microsserviços ausentes no resumo"
+},
+{
+"id": "E0661",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0662",
+"d": "D",
+"r": "CI-1",
+"n": "Autenticação SPIFFE para pipeline multiagente de IA em Kubernetes; limítrofe"
+},
+{
+"id": "E0663",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0664",
+"d": "E",
+"r": "CE-5",
+"n": "DDD para microsserviços sem componente LLM"
+},
+{
+"id": "E0665",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0666",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0667",
+"d": "E",
+"r": "CE-5",
+"n": "LLM e microsserviços ausentes ou tangenciais"
+},
+{
+"id": "E0668",
+"d": "E",
+"r": "CE-5",
+"n": "Validação de releases com IA; microsserviços ausentes"
+},
+{
+"id": "E0669",
+"d": "D",
+"r": "CI-1",
+"n": "Agente ReAct com LLM diagnostica falhas em clusters Kubernetes; limítrofe"
+}
+]

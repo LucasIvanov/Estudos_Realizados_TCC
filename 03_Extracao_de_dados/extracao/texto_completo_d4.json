@@ -1,0 +1,815 @@
+[
+ {
+  "id": "E0250",
+  "modelos": [
+   {
+    "nome": "BERT-Large (compreensão semântica; Chinese-BERT-wwm para vetores de palavras)",
+    "tamanho_ou_versao": "dimensão oculta 1024 (p.3) e 768 (p.4)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "GPT-3.5 (geração de pareceres de moderação, ajustado com 1,5 milhão de amostras)",
+    "tamanho_ou_versao": "versão não informada",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Spring Cloud (microsserviços)",
+   "gRPC",
+   "Redis (cache em duas camadas)",
+   "XGBoost",
+   "Apache JMeter 5.4.3",
+   "Prometheus",
+   "Grafana",
+   "Alibaba Cloud ECS/SLB e MySQL"
+  ],
+  "avaliacao": {
+   "dados_cenario": "20 milhões de comentários em chinês de redes sociais (80/10/10 treino/validação/teste, cerca de 15% de violações); teste de carga em cluster Alibaba Cloud com 2 milhões de amostras; caso de aplicação em plataforma social real.",
+   "metricas": [
+    "acurácia",
+    "F1 (texto curto e longo)",
+    "latência média",
+    "vazão (QPS)",
+    "taxa de revisão manual",
+    "custo de mão de obra"
+   ],
+   "resultados": [
+    {
+     "resultado": "Acurácia da revisão automática de 94,8% com mais de 10 milhões de comentários por dia em produção; taxa de revisão manual caiu para 8% e eficiência subiu 400%.",
+     "pagina": 5
+    },
+    {
+     "resultado": "Saturação em cerca de 7.000 usuários concorrentes (aprox. 8.000 QPS), com latência estabilizada em cerca de 140 ms.",
+     "pagina": 5
+    },
+    {
+     "resultado": "Pareceres gerados por GPT-3.5 tiveram 85,7% de consistência com a revisão manual.",
+     "pagina": 3
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Os autores reconhecem que a IA generativa exige muitos recursos computacionais e alto custo de treinamento, e afirmam equilibrar isso otimizando a arquitetura do modelo.",
+    "pagina": 2,
+    "ancora": "stantial computational resource demands and high training costs"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "No teste de carga a vazão satura perto de 8.000 QPS, o que os autores tratam como gargalo de desempenho e recomendam limitar a carga operacional a essa faixa.",
+    "pagina": 5,
+    "ancora": "indicating the system has reached a performance bottleneck"
+   }
+  ],
+  "trabalhos_futuros": [
+   "O texto não traz seção de limitações nem de trabalhos futuros; a conclusão apenas cita 'otimização técnica e expansão funcional' subsequentes."
+  ],
+  "correcao_da_classificacao": "",
+  "nota_leitura": "Estudo sem seção de limitações ou ameaças à validade; os dois desafios acima são os únicos trechos em que os autores apontam restrições (o primeiro é uma ressalva geral sobre IA generativa). Há inconsistência interna de hardware (V100 na p.2, A100 na p.4)."
+ },
+ {
+  "id": "E0275",
+  "modelos": [
+   {
+    "nome": "Llama 2",
+    "tamanho_ou_versao": "70B (melhor modelo aberto); também 13B e 7B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "CodeLlama",
+    "tamanho_ou_versao": "13B e 34B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Vicuna",
+    "tamanho_ou_versao": "30B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Phi-2",
+    "tamanho_ou_versao": "2B",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Gemma / Falcon / Mistral",
+    "tamanho_ou_versao": "7B cada",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "GPT-4 (OpenAI)",
+    "tamanho_ou_versao": "versão não informada",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes (cluster de nó único)",
+   "Docker",
+   "text-generation-webui",
+   "LangChain",
+   "Prometheus",
+   "Grafana",
+   "ApacheBench",
+   "XGBoost e SHAP (módulos de IA e XAI)"
+  ],
+  "avaliacao": {
+   "dados_cenario": "Caso de uso de escalonamento dinâmico de CPU/RAM de um microsserviço sob violação de SLA de latência, em cluster Kubernetes real com LLM em GPU NVIDIA A100 (40 GB); 100 alocações aleatórias para comparar LLMs; 10 especialistas geraram textos de referência para avaliar a explicação.",
+   "metricas": [
+    "escore 0 a 100 (JSON correto, valor maior que o inicial)",
+    "erros de JSON, de valor e de features omitidas",
+    "tempo de geração (explicação e atualização)",
+    "BLEU",
+    "METEOR",
+    "ROUGE-L",
+    "BERTScore"
+   ],
+   "resultados": [
+    {
+     "resultado": "GPT-4 obteve 91/100 e Llama 2 70B 89/100 (1 erro de JSON, 4 de valor, 6 de feature omitida); Gemma 7B obteve 0/100 com 100 erros de JSON.",
+     "pagina": 6
+    },
+    {
+     "resultado": "Llama 2 70B levou 5,9 s para explicar e 2,6 s para gerar a ação, total de 8,5 s; CodeLlama 13B foi o segundo melhor (73/100, 5 s).",
+     "pagina": 6
+    },
+    {
+     "resultado": "A abordagem xai-llm teve latências semelhantes às heurísticas (xai-heur e no-xai), com alocações de recurso diferentes e explicações em linguagem natural.",
+     "pagina": 5
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O principal defeito dos LLMs é o longo tempo de geração, inadequado para decisões de baixa latência como serviços URLLC; é preciso pesquisar inferência mais rápida.",
+    "pagina": 7,
+    "ancora": "From Fig. 5, the main drawback of the LLMs is the long"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Serviços como URLLC exigem tempo de decisão próximo de zero, e depender de LLMs torna esse tempo muito lento.",
+    "pagina": 7,
+    "ancora": "such as in URLLC services. In such use cases, decision time is"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Os LLMs genéricos têm dificuldade em raciocinar sobre anomalias de telecomunicações sem contexto extenso, o que sugere a necessidade de LLMs especializados em telecom.",
+    "pagina": 7,
+    "ancora": "area where generic LLMs struggle without extensive context."
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "O melhor modelo aberto (70B) consome muita energia; os autores defendem modelos pequenos (SLMs) e técnicas de eficiência energética, ainda insuficientes para substituir os grandes.",
+    "pagina": 8,
+    "ancora": "power consumption challenge of LLMs can be tackled through"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Ocorreram erros mínimos na alocação de CPU durante a execução, e unir raciocínio e extração do JSON numa só tarefa gerava mais erros de geração, exigindo decompor em duas tarefas.",
+    "pagina": 5,
+    "ancora": "enabling efficient resource updates. However, minimal errors"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Reduzir o tempo de geração dos LLMs (inferência mais rápida)",
+   "Desenvolver LLMs específicos para telecomunicações",
+   "Desenvolver SLMs e técnicas energeticamente eficientes (LLMs verdes)"
+  ],
+  "correcao_da_classificacao": ""
+ },
+ {
+  "id": "E0288",
+  "modelos": [
+   {
+    "nome": "Claude-4 Sonnet (agente mestre; configuração principal)",
+    "tamanho_ou_versao": "versão exata não informada",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "GPT-4 Turbo",
+    "tamanho_ou_versao": "não informada",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Gemini Pro",
+    "tamanho_ou_versao": "não informada",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Llama-3-70B",
+    "tamanho_ou_versao": "70B",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "Model Context Protocol (MCP)",
+   "Elasticsearch",
+   "Prometheus",
+   "Jaeger",
+   "PostgreSQL",
+   "Kubernetes (2 a 10 réplicas por agente)",
+   "Toxiproxy, Chaos Monkey e Litmus Chaos",
+   "Circuit breakers"
+  ],
+  "avaliacao": {
+   "dados_cenario": "Dois ambientes: rede IoT controlada com 7 microsserviços (150 falhas injetadas em 8 semanas) e réplica de produção com mais de 50 microsserviços (200 cenários em 10 semanas); linha de base de 3 engenheiros SRE seniores.",
+   "metricas": [
+    "acurácia de identificação da causa raiz",
+    "tempo médio até o diagnóstico (MTTD)",
+    "precisão de correspondência com incidentes históricos",
+    "taxa de falsos positivos",
+    "tempo de resposta e taxa de sucesso por agente"
+   ],
+   "resultados": [
+    {
+     "resultado": "Acurácia da causa raiz de 92,1% (testbed de 7 serviços) e 89,4% (50+ serviços), contra 67,3% da análise manual.",
+     "pagina": 10
+    },
+    {
+     "resultado": "Tempo médio de diagnóstico de 8,5 a 11,2 min contra 47,2 min manual (redução de 79,1%); falsos positivos de 28,7% para 4,2% a 6,8%.",
+     "pagina": 10
+    },
+    {
+     "resultado": "Validação entre LLMs: Claude 92,1% (8,5 min), GPT-4 Turbo 89,4% (9,2 min), Gemini Pro 87,8% (10,1 min), Llama-3-70B 84,2% (11,4 min).",
+     "pagina": 13
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Trabalhos anteriores citados indicam que LLMs em operações enfrentam preocupações de confiabilidade, alucinação e limitações de acurácia de domínio, onde diagnósticos errados podem agravar falhas.",
+    "pagina": 3,
+    "ancora": "reliability concerns, hallucination issues, and"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Os autores listam riscos próprios de sistemas baseados em LLM: injeção de prompt, vazamento de dados e modos de falha imprevisíveis, exigindo auditorias antes da implantação.",
+    "pagina": 8,
+    "ancora": "including prompt injection, data leakage, and"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Ao passar de 7 para mais de 50 microsserviços a acurácia caiu 2,7% e o diagnóstico demorou 2,7 min a mais, indicando sobrecarga de coordenação que cresce com a complexidade.",
+    "pagina": 14,
+    "ancora": "degradation when scaling from 7 to 50+"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O agente de serviços de ML apresenta limitações de escalabilidade: a taxa de sucesso das consultas cai e o tempo de resposta quase dobra na escala maior.",
+    "pagina": 11,
+    "ancora": "shows concerning scalability limitations, with query"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Falhas de dependências externas tiveram a menor acurácia (85,3% a 88,0%) por estarem fora do alcance direto da observabilidade do sistema.",
+    "pagina": 14,
+    "ancora": "inherent challenges in analysing issues beyond direct"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "A mitigação de alucinação atual se limita a escore de confiança, validação multiagente e ancoragem em evidências; os autores indicam ser preciso ir além disso.",
+    "pagina": 14,
+    "ancora": "detection, hallucination mitigation beyond"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Faltam modelos matemáticos formais da orquestração dos agentes e da previsão de acurácia, o que os autores chamam de lacuna na fundamentação teórica.",
+    "pagina": 14,
+    "ancora": "The theoretical foundation limitations identified"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Usar o modelo aberto Llama-3-70B reduz a acurácia em cerca de 8% e aumenta o tempo de diagnóstico em 3 min, o que os autores chamam de compromissos operacionais relevantes.",
+    "pagina": 12,
+    "ancora": "represent meaningful operational compromises."
+   }
+  ],
+  "trabalhos_futuros": [
+   "Formalizar modelos teóricos da coordenação multiagente e da previsão de acurácia",
+   "Validar em ambientes com mais de 100 microsserviços",
+   "Segurança avançada: detecção de entradas adversariais, mitigação de alucinação além do escore de confiança e aprendizado federado"
+  ],
+  "correcao_da_classificacao": "",
+  "nota_leitura": "As páginas seguem o índice do PDF (p.4 corresponde à p.453 da revista). O texto traz inconsistência numérica: a conclusão cita redução de 82% no tempo de diagnóstico, enquanto a Tabela 4 e o texto de resultados citam 79,1%."
+ },
+ {
+  "id": "E0314",
+  "modelos": [
+   {
+    "nome": "BERT (base em inglês)",
+    "tamanho_ou_versao": "tamanho não informado; ajustado localmente",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "BETO (BERT em espanhol)",
+    "tamanho_ou_versao": "não informado; ajustado localmente",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "BERTIN (RoBERTa em espanhol)",
+    "tamanho_ou_versao": "não informado; ajustado localmente",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "ALBERT (espanhol)",
+    "tamanho_ou_versao": "não informado; ajustado localmente",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "GPT-4o e GPT-4o-mini (classificação few-shot e resumo)",
+    "tamanho_ou_versao": "versões citadas, sem tamanho",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Llama-3.1-70B (via API Amazon Bedrock; resumo e classificação few-shot)",
+    "tamanho_ou_versao": "70B",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Spanish RoBERTa2RoBERTa e BERT2BERT (resumo; descartados)",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "Redis (broker de mensagens)",
+   "ArangoDB",
+   "Celery (workers)",
+   "Prometheus",
+   "PyTorch e Hugging Face",
+   "OpenAI API e Amazon Bedrock",
+   "Arquitetura orientada a serviços (SOA) com microsserviço de processamento de dados",
+   "Aplicação web"
+  ],
+  "avaliacao": {
+   "dados_cenario": "82.230 reclamações do setor elétrico chileno em espanhol, 5 categorias-pai (85% treino, 15% validação, estratificado); teste de carga em servidor com GPU NVIDIA A40 (5 a 100 req/s, 1 a 15 workers Celery).",
+   "metricas": [
+    "acurácia",
+    "Macro F1",
+    "F1 ponderado",
+    "precisão por classe",
+    "latência P99/P95/P90",
+    "uso de GPU e CPU",
+    "avaliação qualitativa dos resumos"
+   ],
+   "resultados": [
+    {
+     "resultado": "ALBERT foi o melhor modelo individual (90,50% de acurácia, 76,31% de Macro F1); GPT-4o-mini e Llama-3.1-70B tiveram Macro F1 de 58,27% e 54,93%.",
+     "pagina": 5
+    },
+    {
+     "resultado": "O esquema final 2a (4 modelos encoder-only locais) alcançou 90,55% de acurácia e 75,67% de Macro F1, próximo do melhor conjunto 1d (90,81% e 77,11%).",
+     "pagina": 6
+    },
+    {
+     "resultado": "Com 100 req/s, a latência P99 caiu de 617,7 s (1 worker) para 57,3 s (15 workers); com 5 req/s e 4 workers, P99 de 13,8 s.",
+     "pagina": 8
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Os requisitos computacionais são uma limitação: o sistema exige hardware de ponta para sustentar carga extrema; os autores propõem quantização, destilação ou modelos menores.",
+    "pagina": 10,
+    "ancora": "putational requirements, which demand high-end hardware to sustain"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Sob carga extrema, o container do Celery satura a memória (47,6 GB), o que se correlaciona diretamente com os erros HTTP 500 observados em altas taxas de requisição.",
+    "pagina": 9,
+    "ancora": "a level of saturation that directly correlates with the HTTP 500 errors"
+   },
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "Reduzir a latência com mais workers aumenta o uso de GPU e CPU, e é preciso decidir o número de workers pelo compromisso entre latência e recursos.",
+    "pagina": 8,
+    "ancora": "the trade-off between latency and resource usage must be"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "O risco de classificar errado uma reclamação em setor crítico como o elétrico não pode ser subestimado, o que exige supervisão humana e um fluxo humano no ciclo.",
+    "pagina": 11,
+    "ancora": "the risk of misclassification in a critical sector such as electricity cannot"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Todos os modelos erram muito a classe minoritária Atendimento ao Cliente, e os modelos decoder-only mostraram forte sensibilidade ao desbalanceamento de classes (Macro F1 muito inferior à acurácia).",
+    "pagina": 5,
+    "ancora": "all models struggle with the Customer Service"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Os dados de reclamação são sensíveis; um aprendizado contínuo exigirá tecnologias de preservação de privacidade, como desaprendizado de máquina e aprendizado federado.",
+    "pagina": 11,
+    "ancora": "privacy will become paramount. Complaint data are inherently"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Depender de APIs externas introduz dependência de latência de rede, disponibilidade e custo, motivo pelo qual o esquema final usou apenas modelos locais.",
+    "pagina": 6,
+    "ancora": "the reliance on external APIs, which introduces dependencies on net-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O Redis tem replicação assíncrona e durabilidade limitada, ficando vulnerável a perda de dados em partições de rede ou failover, o que limita a resiliência em produção.",
+    "pagina": 11,
+    "ancora": "and limited durability guarantees make it vulnerable to data loss during"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Reduzir demanda de recursos com quantização, destilação ou modelos menores",
+   "Fluxo humano no ciclo, aprendizado contínuo estilo RLHF e preservação de privacidade",
+   "Arquitetura híbrida Redis-Kafka e LLMs decoder-only abertos locais"
+  ],
+  "correcao_da_classificacao": "Pelo texto completo, os 'LLMs' do sistema final são modelos encoder-only (BERT, BETO, BERTIN, ALBERT) ajustados e implantados localmente (esquema 2a, p.6); modelos decoder-only (GPT-4o-mini, Llama-3.1-70B via API) servem a resumos e como linha de base, e foram descartados da classificação final. Portanto não é uso de LLM generativo proprietário na classificação, e a arquitetura é SOA com um único microsserviço de dados mais Redis, não microsserviços plenos."
+ },
+ {
+  "id": "E0317",
+  "modelos": [
+   {
+    "nome": "Llama3 (citado como exemplo de LLM usado pelo DIRA-LDT)",
+    "tamanho_ou_versao": "versão e tamanho não informados",
+    "acesso": "nao_informado"
+   }
+  ],
+  "ferramentas": [
+   "Digital Twins (monitoramento em tempo real)",
+   "Alocador de recursos com função de utilidade",
+   "LLM para ranquear servidores candidatos",
+   "Kubernetes e OpenStack (citados apenas como integração futura)"
+  ],
+  "avaliacao": {
+   "dados_cenario": "Datacenter simulado com 50 servidores (64 núcleos, 256 GB, 1 Gbps) e 100 cargas de microsserviços, com dependências entre serviços em 30% das cargas; comparado a 4 técnicas (heurística HBA, modelo estatístico SM, ML e DRL).",
+   "metricas": [
+    "acurácia de alocação",
+    "latência média (ms)",
+    "utilização de largura de banda",
+    "taxa de conclusão de cargas",
+    "tempo de decisão (ms)",
+    "balanço de utilização de recursos (RUB)"
+   ],
+   "resultados": [
+    {
+     "resultado": "Acurácia de alocação de 98,5%, contra 85,0% (HBA) e 88,3% (SM).",
+     "pagina": 7
+    },
+    {
+     "resultado": "Latência média de 5,3 ms, contra 12,7 ms (HBA) e 10,2 ms (SM).",
+     "pagina": 7
+    },
+    {
+     "resultado": "Utilização de banda de 82,4% e taxa de conclusão de 96,3%, mas tempo de decisão de 7,8 ms, maior que HBA (3,2 ms) e SM (5,4 ms).",
+     "pagina": 8
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "desempenho_latencia",
+    "descricao": "O tempo de decisão do framework é maior que o das heurísticas, refletindo a sobrecarga computacional de integrar LLMs ao processo de decisão; propõem LLMs leves ou processamento distribuído.",
+    "pagina": 9,
+    "ancora": "identified inevitable trade-offs. The decision time for"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A avaliação foi feita em ambiente simulado com 50 servidores e 100 cargas, enquanto datacenters reais têm milhares de servidores e cargas muito dinâmicas, limitando a generalização.",
+    "pagina": 9,
+    "ancora": "ated DIRA-LDT in a simulated environment with 50"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A implantação real revelaria desafios práticos de integração com orquestradores existentes, como Kubernetes e OpenStack, ainda não enfrentados.",
+    "pagina": 9,
+    "ancora": "ployments would uncover practical challenges, such"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Avaliar em escala maior e em datacenters reais (Kubernetes e OpenStack)",
+   "Incluir eficiência energética e ambientes multi-nuvem",
+   "Combinar aprendizado por reforço com LLMs e usar LLMs leves para reduzir o tempo de decisão"
+  ],
+  "correcao_da_classificacao": "Pelo texto completo, a avaliação é exclusivamente simulada (p.7 e p.9), sem implantação real; o LLM aparece apenas como 'such as Llama3' (p.2, p.3 e p.4), sem informar versão, forma de execução (local ou API) nem prompt, de modo que modelo e acesso não podem ser confirmados."
+ },
+ {
+  "id": "E0337",
+  "modelos": [
+   {
+    "nome": "LLM da OpenAI (indicado apenas como 'OpenAI' na Figura 1; modelo não especificado)",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "LangGraph (9 agentes, ReAct adaptado)",
+   "Model Context Protocol (servidores Codebase, GitHub, Atlassian e Swagger Explorer)",
+   "PPTAM (framework de testes de desempenho)",
+   "Locust",
+   "Flask (PPTAM Runner)",
+   "SQLite",
+   "Docker e docker-compose (gerados pelos agentes)",
+   "DeathStarBench"
+  ],
+  "avaliacao": {
+   "dados_cenario": "Avaliação exploratória (trabalho em andamento) em duas aplicações da DeathStarBench, Hotel Reservation (10 microsserviços) e Social Network, só com o Codebase Explorer, sem arquivos Docker e com artefatos enganosos injetados.",
+   "metricas": [
+    "viabilidade de ponta a ponta",
+    "plausibilidade comportamental dos artefatos gerados",
+    "robustez a contexto imperfeito",
+    "intervenção manual necessária",
+    "métricas de desempenho dos testes gerados (percentis de resposta, vazão, falhas)"
+   ],
+   "resultados": [
+    {
+     "resultado": "Hotel Reservation: testes gerados e executados de ponta a ponta; mediana de 7 a 8 ms, P90 abaixo de 12 ms, máximo de 26 ms, 1,5 req/s e zero falhas.",
+     "pagina": 5
+    },
+    {
+     "resultado": "Social Network: relatório de 746 requisições (2,5 req/s), mediana de 1,1 s, P90 de 1,8 s, P99 de 2,3 s e zero falhas, dentro do SLA de 5 s.",
+     "pagina": 5
+    },
+    {
+     "resultado": "Falhas: o agente de ambiente não gerou os Dockerfiles do Hotel Reservation (assumiu go.mod/go.sum) e omitiu o proxy Nginx no Social Network, exigindo correção manual.",
+     "pagina": 5
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Os agentes confiaram demais na documentação sem validá-la contra o código, levando a suposições incorretas sobre funcionalidades e a configurações Docker erradas.",
+    "pagina": 6,
+    "ancora": "From a technical perspective, agents occasionally over-relied"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Testes gerados por agentes podem parecer plausíveis, mas incompletos ou desalinhados do perfil operacional real, o que exige estratégias sistemáticas de validação dos artefatos.",
+    "pagina": 6,
+    "ancora": "authored by human experts, agent-generated tests may be plausible,"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A preparação do ambiente é um gargalo crítico: sem artefatos de build ou infraestrutura esperados, os agentes tiveram dificuldade de inferir o ambiente de execução completo.",
+    "pagina": 6,
+    "ancora": "Furthermore, the evaluation revealed that environment preparation"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A avaliação cobre só dois sistemas de benchmark e uma execução por cenário, sem repetições nem linha de base manual, o que limita a generalização dos achados.",
+    "pagina": 6,
+    "ancora": "limited to two microservice-based benchmark systems and single"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Testes de desempenho totalmente autônomos podem não ser desejáveis na prática, sendo necessários fluxos de iniciativa mista com engenheiros humanos validando decisões críticas.",
+    "pagina": 6,
+    "ancora": "autonomous performance testing may not always be desirable in"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Validar artefatos gerados por agentes com traces de execução, modelos arquiteturais ou dados históricos",
+   "Fortalecer a validação cruzada entre código, configuração e observabilidade, com estimativa de incerteza",
+   "Ampliar a avaliação com mais estilos arquiteturais, execuções repetidas e linhas de base manuais"
+  ],
+  "correcao_da_classificacao": "",
+  "nota_leitura": "O modelo de LLM usado não é nomeado no texto; só a Figura 1 rotula 'OpenAI'. Nenhum desafio de custo, latência do LLM ou privacidade é discutido."
+ },
+ {
+  "id": "E0338",
+  "modelos": [
+   {
+    "nome": "GPT-4",
+    "tamanho_ou_versao": "versão não informada",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "Claude",
+    "tamanho_ou_versao": "versão não informada",
+    "acesso": "api_proprietaria"
+   },
+   {
+    "nome": "DeepSeek-R1 (usado na implantação industrial, local)",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Qwen2.5",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "GLM-4",
+    "tamanho_ou_versao": "não informado",
+    "acesso": "aberto_local"
+   }
+  ],
+  "ferramentas": [
+   "Kubernetes (operadores com CRDs FaultTest, FaultProfile, DiagnosisReport)",
+   "Istio (filtro Envoy customizado)",
+   "ChaosMesh",
+   "Jaeger",
+   "Redis (cache de respostas)",
+   "vLLM (LLMs locais)",
+   "RAG com embeddings de sentenças",
+   "Resilience4j (nos estudos de caso)"
+  ],
+  "avaliacao": {
+   "dados_cenario": "Implantação industrial de 3 meses em sistema de uma grande empresa de energia da China (512 microsserviços, 23 bancos, cluster Kubernetes de 156 nós); piloto de 31 serviços e depois 280 serviços; linha de base de práticas manuais.",
+   "metricas": [
+    "esforço de implantação (pessoa-dias)",
+    "tempo de teste",
+    "taxa de acerto do cache e de poda",
+    "vulnerabilidades confirmadas",
+    "correção do diagnóstico do LLM"
+   ],
+   "resultados": [
+    {
+     "resultado": "De 295.244 cenários teóricos foram executados 2.847 (poda de 99,0%); tempo de teste de 2,7 h contra 3 a 4 semanas manuais; cache com 89,3% de acerto.",
+     "pagina": 8
+    },
+    {
+     "resultado": "286 conjuntos mínimos de falha (MFS) identificados, 237 confirmados como vulnerabilidades reais (82,9%); 89% exigiram múltiplas falhas.",
+     "pagina": 8
+    },
+    {
+     "resultado": "Diagnósticos do LLM em 286 MFS: 66,1% totalmente corretos, 18,5% parcialmente corretos, 10,8% apenas direcionais e 4,5% exigindo correção manual.",
+     "pagina": 9
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Dar ao LLM os dados brutos do teste gera alucinação, isto é, conclusões de diagnóstico inconsistentes com as evidências, motivo para criar perfis diferenciais e validação por regras.",
+    "pagina": 5,
+    "ancora": "(2)hallucination—without appropriate guid-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Dados brutos de métricas excedem a capacidade efetiva de processamento do LLM (sobrecarga de contexto), exigindo reduzi-los a perfis diferenciais.",
+    "pagina": 5,
+    "ancora": "(1) context overload—massive metric data exceeds"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Nem todos os diagnósticos do LLM foram corretos: 66,1% totalmente corretos e 4,5% exigiram correção manual, embora mesmo os parciais tenham reduzido o tempo de investigação.",
+    "pagina": 9,
+    "ancora": "correct, 10.8% providing directional guidance, and 4.5% requiring"
+   },
+   {
+    "categoria": "privacidade_seguranca",
+    "descricao": "Por exigências de segurança de dados e conformidade, o módulo de diagnóstico com LLM foi implantado localmente com modelo aberto (DeepSeek-R1), em vez de API em nuvem.",
+    "pagina": 8,
+    "ancora": "Considering data security and compliance requirements, the LLM"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Dos 286 MFS, 49 foram falsos positivos, causados principalmente por diferenças de configuração entre os ambientes de teste e de produção.",
+    "pagina": 8,
+    "ancora": "The remaining 49 false positives were primarily"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "O cache e replay depende de serviços sem estado; em componentes com estado a fidelidade cai (92% de consistência na amostra, todas as inconsistências em componentes com estado).",
+    "pagina": 10,
+    "ancora": "1) The stateless service assumption. Cache replay relies on ser-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A poda assume que falhas simples implicam falha das combinações maiores; mecanismos de compensação podem fazer exceções, e algumas vulnerabilidades de borda poderiam ser perdidas.",
+    "pagina": 10,
+    "ancora": "2) The heuristic monotonicity assumption. Pruning assumes sim-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A ferramenta cobre falhas concorrentes, mas não orquestra sequências ou falhas temporais específicas, que só expõem certas vulnerabilidades (ex.: transações Saga).",
+    "pagina": 10,
+    "ancora": "3) Sequential and Temporal Faults. FaultWeave targets concurrent"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Durante o teste houve propagação inesperada de falhas para um sistema independente que compartilhava o Consul, risco de testar resiliência em ambiente com infraestrutura compartilhada.",
+    "pagina": 9,
+    "ancora": "plication, we encountered an unexpected cross-system fault propa-"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Orquestração de sequências de falhas e transições de estado específicas (ex.: transações Saga)",
+   "Continuar melhorando a ferramenta com base no feedback dos testadores"
+  ],
+  "correcao_da_classificacao": "",
+  "nota_leitura": "O LLM atua somente no diagnóstico de falhas (fase 3 do DPGD); a exploração do espaço de falhas é algorítmica. Não há discussão de custo de inferência do LLM nem de latência do diagnóstico."
+ },
+ {
+  "id": "E0353",
+  "modelos": [
+   {
+    "nome": "Qwen-3",
+    "tamanho_ou_versao": "8B (base do melhor ajuste; ajustado com LoRA)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "Llama-3 (Meta-Llama-3-8B-Instruct)",
+    "tamanho_ou_versao": "8B (ajustado com LoRA)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "DeepSeek-R1-Distill-Llama",
+    "tamanho_ou_versao": "8B (modelo de raciocínio; ajustado com LoRA)",
+    "acesso": "aberto_local"
+   },
+   {
+    "nome": "GPT-4o (OpenAI; linha de base e reescrita de instruções)",
+    "tamanho_ou_versao": "versão não informada",
+    "acesso": "api_proprietaria"
+   }
+  ],
+  "ferramentas": [
+   "LLaMA-Factory e LoRA (ajuste fino)",
+   "PyTorch e PyTorch Geometric (GNN/GAT no Trace2Token)",
+   "OpenTelemetry e Grafana Tempo (coleta de traces)",
+   "ChaosBlade (injeção de falhas)",
+   "Kubernetes (6 VMs, 90 instâncias)",
+   "TrainTicket e OnlineBoutique (aplicações-alvo)",
+   "GPU NVIDIA 8xA800"
+  ],
+  "avaliacao": {
+   "dados_cenario": "TraceBench: 13.279 traces da TrainTicket (47 serviços) com 38 tarefas de análise; teste em 9.120 pares instrução-resposta; generalização em tarefas inéditas e na aplicação inédita OnlineBoutique.",
+   "metricas": [
+    "acurácia (Acc) por granularidade (nó, par de nós, trace, par de traces) e por objetivo de análise"
+   ],
+   "resultados": [
+    {
+     "resultado": "Linha de base zero-shot: GPT-4o com 0,734 de acurácia e Qwen-3 (melhor modelo aberto) com 0,650.",
+     "pagina": 4
+    },
+    {
+     "resultado": "O TraceLLM com Trace2Text melhorou em média 51,34% os modelos abertos (Qwen-3 0,870; Llama-3 0,861; DeepSeek-R1 0,893) e superou o GPT-4o em 19,16%.",
+     "pagina": 7
+    },
+    {
+     "resultado": "Em aplicação inédita (OnlineBoutique) a acurácia do TraceLLM caiu 31,35% (Trace2Text) e 26,28% (Trace2Token) em relação à aplicação vista.",
+     "pagina": 8
+    }
+   ]
+  },
+  "desafios_declarados": [
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Gerar código para resolver as tarefas (PoT) é pouco confiável: falhas de execução e erros semânticos exigem que engenheiros verifiquem e corrijam cada código.",
+    "pagina": 5,
+    "ancora": "This indicates that it is unreliable to rely solely on the code"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "As tarefas do TraceBench excedem a capacidade de alguns LLMs; o Llama-3 teve acurácia inferior a 0,400, e só o Qwen-3 teve resultado aceitável entre os modelos abertos.",
+    "pagina": 4,
+    "ancora": "The Acc of the worst-performing Llama-3 is even less than 0.400,"
+   },
+   {
+    "categoria": "confiabilidade_alucinacao",
+    "descricao": "Mesmo após ajuste fino, o modelo vai mal em tarefas quantitativas de atributos (cálculo, ranqueamento), atribuído à capacidade limitada dos LLMs em computação e estatística.",
+    "pagina": 7,
+    "ancora": "the limited capabilities of LLMs in handling computing and sta-"
+   },
+   {
+    "categoria": "custo_recursos",
+    "descricao": "Representar traces como texto longo (Trace2Text) tem alto custo computacional ao processar entradas textuais extensas, o que motivou a alternativa Trace2Token com GNN.",
+    "pagina": 6,
+    "ancora": "computational costs of processing long textual inputs and presents"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Em aplicação web inédita a acurácia cai (31,35% no Trace2Text) e algumas tarefas vão mal; os autores atribuem isso a tarefas difíceis e dados de treino possivelmente insuficientes.",
+    "pagina": 8,
+    "ancora": "of TraceLLM on the unseen web application decreases, with the"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaça interna: o ajuste fino usou configurações padrão sem ajustar hiperparâmetros, o que pode ter resultado em desempenho subótimo.",
+    "pagina": 12,
+    "ancora": "performance. We use the default settings during fine-tuning with-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "Ameaça externa: só foram usados dois benchmarks abertos (TrainTicket e OnlineBoutique), sem dados industriais públicos, e pode haver lacuna entre eles e sistemas industriais de grande escala.",
+    "pagina": 12,
+    "ancora": "We have only conducted experiments on two open-source bench-"
+   },
+   {
+    "categoria": "outro",
+    "descricao": "A acurácia de todas as abordagens cai de forma consistente conforme o comprimento do trace aumenta, pois traces mais complexos impõem raciocínio mais difícil.",
+    "pagina": 12,
+    "ancora": "rience a decline in Acc across different analysis granularities. This"
+   }
+  ],
+  "trabalhos_futuros": [
+   "Explorar técnicas avançadas de geração de código (PoT) para análise de traces",
+   "Melhorar a generalização em aplicações inéditas (mais dados de treino)",
+   "Delegar a profissionais o ajuste fino de configurações conforme o ambiente de implantação"
+  ],
+  "correcao_da_classificacao": "",
+  "nota_leitura": "Os experimentos usam benchmarks abertos (TrainTicket, OnlineBoutique), não ambiente industrial. Nenhum desafio de privacidade é discutido. O ajuste fino (TraceLLM) é feito sobre modelos abertos de 8B."
+ }
+]
