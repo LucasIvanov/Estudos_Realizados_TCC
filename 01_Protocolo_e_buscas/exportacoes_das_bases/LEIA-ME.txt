@@ -1,3 +1,7 @@
-Coloque aqui os arquivos exportados da Scopus, do IEEE Xplore e da ACM DL.
-Nomes esperados: scopus*.bib, ieee*.bib, acm*.bib (a Scopus e a IEEE tambem podem vir em .csv).
-Passo a passo: ver ..\INSTRUCOES_EXPORTACAO.md
+Exportações em BibTeX das buscas de 2 de outubro de 2026.
+
+scopus.bib: Scopus.
+IEEE_1.bib a IEEE_7.bib: IEEE Xplore, em lotes.
+acm_openalex.bib: ACM Digital Library, com os resumos obtidos pelo DOI no OpenAlex.
+
+As strings e os filtros estão em ../Strings_de_busca.md.

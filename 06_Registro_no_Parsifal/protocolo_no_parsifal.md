@@ -1,6 +1,6 @@
-# Protocolo para colar no Parsifal
+# Protocolo registrado no Parsifal
 
-Cada bloco abaixo corresponde a uma tela do Parsifal (Planning). Copie o texto e cole no campo indicado.
+Cada bloco abaixo corresponde a uma tela do Parsifal (Planning) e reproduz o que foi registrado no campo.
 
 ## Objetivo
 Realizar um mapeamento sistematico da literatura para identificar, analisar, classificar e estruturar o conhecimento existente sobre a aplicacao de Large Language Models (LLMs) em Arquiteturas de Microsservicos, fornecendo um panorama do estado da arte e identificando lacunas.

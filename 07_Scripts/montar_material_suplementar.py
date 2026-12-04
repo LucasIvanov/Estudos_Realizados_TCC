@@ -133,6 +133,32 @@ Falta definir: licença dos dados e dos *scripts* (por exemplo, CC BY 4.0 e MIT)
 with open(os.path.join(D, "README.md"), "w", encoding="utf-8", newline="\n") as f:
     f.write(readme)
 
+# documentos de texto do repositorio: versoes proprias para publicacao (Busca/docs_repositorio),
+# no lugar das notas de trabalho
+DOCS = os.path.join(B, "docs_repositorio")
+os.remove(os.path.join(D, "01_Protocolo_e_buscas", "INSTRUCOES_EXPORTACAO.md"))
+copia(os.path.join(DOCS, "Strings_de_busca.md"), "01_Protocolo_e_buscas/Strings_de_busca.md")
+shutil.copy2(os.path.join(DOCS, "Avaliacao_String_de_Busca.md"), os.path.join(D, "01_Protocolo_e_buscas", "Avaliacao_String_de_Busca.md"))
+shutil.copy2(os.path.join(DOCS, "exportacoes_LEIA-ME.txt"), os.path.join(D, "01_Protocolo_e_buscas", "exportacoes_das_bases", "LEIA-ME.txt"))
+shutil.copy2(os.path.join(DOCS, "README.md"), os.path.join(D, "README.md"))
+pars = os.path.join(D, "06_Registro_no_Parsifal")
+os.remove(os.path.join(pars, "00_COMO_USAR.md"))
+shutil.copy2(os.path.join(DOCS, "Parsifal_LEIA-ME.md"), os.path.join(pars, "LEIA-ME.md"))
+ant = os.path.join(pars, "protocolo_para_colar.md")
+novo = os.path.join(pars, "protocolo_no_parsifal.md")
+t = open(ant, encoding="utf-8").read()
+a = "# Protocolo para colar no Parsifal"
+assert a in t
+t = t.replace(a, "# Protocolo registrado no Parsifal")
+t = t.replace("Cada bloco abaixo corresponde a uma tela do Parsifal (Planning). Copie o texto e cole no campo indicado.",
+              "Cada bloco abaixo corresponde a uma tela do Parsifal (Planning) e reproduz o que foi registrado no campo.")
+open(novo, "w", encoding="utf-8", newline="\n").write(t)
+os.remove(ant)
+# scripts avulsos de trabalho, sem papel no processo
+for f in os.listdir(os.path.join(D, "07_Scripts")):
+    if f.startswith("_") or f == "gerar_kit_parsifal.py":
+        os.remove(os.path.join(D, "07_Scripts", f))
+
 # resumo
 n = 0
 tam = 0
