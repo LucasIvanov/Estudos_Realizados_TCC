@@ -8,9 +8,15 @@ RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 B = os.path.join(RAIZ, "Busca")
 S = os.path.join(B, "exportacoes", "saida")
 D = os.path.join(RAIZ, "Material_Suplementar")
+PRESERVA = (".git", ".gitattributes", ".gitignore", "LICENSE")  # a pasta e o repositorio git publicado: nunca apagar
 if os.path.isdir(D):
-    shutil.rmtree(D)
-os.makedirs(D)
+    for nome in os.listdir(D):
+        if nome in PRESERVA:
+            continue
+        alvo = os.path.join(D, nome)
+        shutil.rmtree(alvo) if os.path.isdir(alvo) else os.remove(alvo)
+else:
+    os.makedirs(D)
 
 
 def copia(orig, dest, ignora=()):
@@ -120,7 +126,9 @@ Estado: 3 de dezembro de 2026. Conjunto final: 223 estudos incluídos.
 - Repetir as buscas hoje pode dar contagens diferentes das registradas, porque as bases são atualizadas.
 
 ## Como citar
-Falta definir: licença dos dados e dos *scripts* (por exemplo, CC BY 4.0 e MIT) e o DOI ou endereço permanente do repositório.
+Repositório: https://github.com/LucasIvanov/Estudos_Realizados_TCC
+
+Falta definir: licença dos dados e dos *scripts* (por exemplo, CC BY 4.0 e MIT) e, se desejado, um DOI permanente (por exemplo, pelo Zenodo).
 """
 with open(os.path.join(D, "README.md"), "w", encoding="utf-8", newline="\n") as f:
     f.write(readme)

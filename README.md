@@ -36,4 +36,6 @@ Estado: 3 de dezembro de 2026. Conjunto final: 223 estudos incluídos.
 - Repetir as buscas hoje pode dar contagens diferentes das registradas, porque as bases são atualizadas.
 
 ## Como citar
-Falta definir: licença dos dados e dos *scripts* (por exemplo, CC BY 4.0 e MIT) e o DOI ou endereço permanente do repositório.
+Repositório: https://github.com/LucasIvanov/Estudos_Realizados_TCC
+
+Falta definir: licença dos dados e dos *scripts* (por exemplo, CC BY 4.0 e MIT) e, se desejado, um DOI permanente (por exemplo, pelo Zenodo).
