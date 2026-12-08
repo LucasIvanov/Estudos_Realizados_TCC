@@ -1,7 +1,7 @@
 Exportações em BibTeX das buscas de 2 de outubro de 2026.
 
 scopus.bib: Scopus.
-IEEE_1.bib a IEEE_7.bib: IEEE Xplore, em lotes.
+IEEE_1.bib a IEEE_7.bib: IEEE Xplore, exportado em sete lotes.
 acm_openalex.bib: ACM Digital Library, com os resumos obtidos pelo DOI no OpenAlex.
 
 As strings e os filtros estão em ../Strings_de_busca.md.
