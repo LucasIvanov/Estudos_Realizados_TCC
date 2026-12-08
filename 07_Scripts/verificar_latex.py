@@ -61,3 +61,12 @@ for m, fs in sorted(usadas.items()):
     if m not in defs:
         print(f"  [ERRO] macro nao definida em numeros.tex: \\{m} ({', '.join(sorted(fs))})"); problems += 1
 print("problemas encontrados:", problems)
+
+# caracteres que o pdfLaTeX (inputenc utf8) nao compila: ideogramas chineses, japoneses e coreanos
+_cjk = re.compile(r"[⺀-鿿가-힯豈-﫿]")
+_ruins = 0
+for _f in files + [os.path.join(root, "main.tex")]:
+    for _n, _l in enumerate(open(_f, encoding="utf-8").read().splitlines(), 1):
+        if _cjk.search(_l):
+            print(f"  [ERRO] ideograma nao suportado pelo pdfLaTeX em {os.path.relpath(_f, root)}, linha {_n}: {_l[:60]}"); _ruins += 1
+print("caracteres nao suportados:", _ruins)

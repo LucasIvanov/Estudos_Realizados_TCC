@@ -42,6 +42,10 @@ def capitulo_prompts():
     return "\n".join(t)
 
 
+# o pdfLaTeX (inputenc) nao aceita ideogramas: nomes em escrita chinesa saem romanizados (pinyin)
+TRANSLIT = {"蔡宛蓉": "Cai, Wanrong"}
+
+
 def _autor(v):
     try:
         v = ast.literal_eval(v) if isinstance(v, str) else v
@@ -50,6 +54,7 @@ def _autor(v):
     v = [a.strip() for a in v if isinstance(a, str) and a.strip()]
     if not v:
         return "Autoria n" + BS + "~ao informada"
+    v[0] = TRANSLIT.get(v[0], v[0])
     return esc(v[0].split(",")[0] if "," in v[0] else v[0].split()[-1], False) + (" et al." if len(v) > 1 else "")
 
 

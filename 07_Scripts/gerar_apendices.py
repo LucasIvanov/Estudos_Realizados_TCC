@@ -54,7 +54,7 @@ def autores(v):
     if not v:
         return "Autoria n" + BS + "~ao informada"
     primeiro = v[0].split(",")[0] if "," in v[0] else v[0].split()[-1]
-    primeiro = {"Henrique Sachete Garcia": "Garcia"}.get(primeiro, primeiro)  # a base trouxe o nome invertido (Pedro Henrique Sachete Garcia)
+    primeiro = {"Henrique Sachete Garcia": "Garcia", "蔡宛蓉": "Cai"}.get(primeiro, primeiro)  # o pdfLaTeX nao aceita ideogramas: nome romanizado (pinyin)  # a base trouxe o nome invertido (Pedro Henrique Sachete Garcia)
     return esc(primeiro) + (" et al." if len(v) > 1 else "")
 
 
