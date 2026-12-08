@@ -1,14 +1,14 @@
 # Estudos realizados no TCC
 
-Dados, saídas dos modelos de linguagem, *prompts* e *scripts* do mapeamento sistemático "Uso de Large Language Models na Arquitetura de Microsserviços", trabalho de conclusão de curso de Lucas Ivanov Costa (Unioeste, Cascavel, 2026), orientado por Ivonei Freitas da Silva. O material corresponde ao Apêndice C do trabalho e permite refazer o processo a partir dos arquivos de origem.
+Dados, saídas dos modelos de linguagem, *prompts* e *scripts* do trabalho "Uso de LLMs no Ciclo de Vida da Arquitetura de Microsserviços: um Mapeamento Sistemático da Literatura Apoiado por LLMs", trabalho de conclusão de curso de Lucas Ivanov Costa (Unioeste, Cascavel, 2026), orientado por Ivonei Freitas da Silva. O material corresponde ao Apêndice C do trabalho e permite refazer o processo a partir dos arquivos de origem.
 
-O conjunto final tem 237 estudos incluídos. As buscas nas bases foram feitas em 2 de outubro de 2026, e o *snowballing* foi refeito em dezembro de 2026.
+O conjunto final tem 239 estudos incluídos. As buscas nas bases foram feitas em 2 de outubro de 2026, e o *snowballing* foi refeito em dezembro de 2026.
 
 Os PDFs e os textos completos dos estudos não estão aqui, por causa dos direitos autorais das editoras. Cada estudo é identificado pelo DOI em `Estudos_incluidos.csv`.
 
 ## Conteúdo
 
-- `Estudos_incluidos.csv`: os 237 estudos e os dados extraídos de cada um (separador `;`, UTF-8).
+- `Estudos_incluidos.csv`: os 239 estudos e os dados extraídos de cada um (separador `;`, UTF-8).
 - `01_Protocolo_e_buscas/`: strings de busca, avaliação da string e as exportações de cada base (Scopus, IEEE Xplore e ACM Digital Library via OpenAlex).
 - `02_Triagem_por_titulo_e_resumo/`: registros unificados, decisão sobre cada registro e saídas dos modelos por lote (primeira classificação, casos em dúvida, segunda e terceira classificação).
 - `03_Extracao_de_dados/`: dados extraídos por estudo, justificativas das exclusões depois da leitura do texto completo e classificação independente das facetas em 100 estudos.

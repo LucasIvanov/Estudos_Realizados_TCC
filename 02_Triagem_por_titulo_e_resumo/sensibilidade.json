@@ -1,6 +1,6 @@
 {
  "tipo_pesquisa": {
-  "dif_max_pp": 1.55,
+  "dif_max_pp": 1.6,
   "top_igual": true,
   "ordem_igual": true,
   "ordem_com": [
@@ -17,7 +17,7 @@
   ]
  },
  "fase": {
-  "dif_max_pp": 1.77,
+  "dif_max_pp": 1.81,
   "top_igual": true,
   "ordem_igual": true,
   "ordem_com": [
@@ -34,26 +34,26 @@
   ]
  },
  "tarefa": {
-  "dif_max_pp": 2.65,
+  "dif_max_pp": 2.18,
   "top_igual": true,
-  "ordem_igual": false,
+  "ordem_igual": true,
   "ordem_com": [
    "analise_causa_raiz",
    "outra",
    "arquitetura_para_servir_llm",
-   "autorremediacao_incidentes"
+   "decomposicao_migracao"
   ],
   "ordem_sem": [
    "analise_causa_raiz",
-   "arquitetura_para_servir_llm",
    "outra",
-   "autorremediacao_incidentes"
+   "arquitetura_para_servir_llm",
+   "decomposicao_migracao"
   ]
  },
  "abordagens": {
-  "dif_max_pp": 0.91,
+  "dif_max_pp": 1.65,
   "top_igual": true,
-  "ordem_igual": false,
+  "ordem_igual": true,
   "ordem_com": [
    "multiagente",
    "prompts",
@@ -64,11 +64,11 @@
    "multiagente",
    "prompts",
    "rag",
-   "ajuste_fino"
+   "nao_informado"
   ]
  },
  "modelo_categoria": {
-  "dif_max_pp": 0.8,
+  "dif_max_pp": 1.12,
   "top_igual": true,
   "ordem_igual": true,
   "ordem_com": [
@@ -85,7 +85,7 @@
   ]
  },
  "desafios": {
-  "dif_max_pp": 0.7,
+  "dif_max_pp": 0.99,
   "top_igual": true,
   "ordem_igual": false,
   "ordem_com": [
@@ -118,12 +118,17 @@
    "E0434",
    "E0469",
    "E0513",
-   "E0881"
+   "E0881",
+   "E0891",
+   "E0892",
+   "E0897",
+   "E0898",
+   "E0902"
   ],
-  "n_com": 223,
-  "n_sem": 207,
-  "dif_max_pp": 2.65,
+  "n_com": 239,
+  "n_sem": 218,
+  "dif_max_pp": 2.18,
   "facetas_top_igual": 6,
-  "facetas_ordem_igual": 3
+  "facetas_ordem_igual": 5
  }
 }

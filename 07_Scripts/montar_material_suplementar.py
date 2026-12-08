@@ -88,7 +88,7 @@ with open(os.path.join(D, "Estudos_incluidos.csv"), "w", encoding="utf-8-sig", n
                     lista(e.get("modelo_categoria")), lista(e.get("modelos")), lista(e.get("avaliacao")), lista(e.get("desafios"))])
 print("incluidos no CSV:", len(ext))
 
-readme = """# Material suplementar: Uso de Large Language Models na Arquitetura de Microsserviços (mapeamento sistemático)
+readme = """# Material suplementar: Uso de LLMs no Ciclo de Vida da Arquitetura de Microsserviços (mapeamento sistemático)
 
 Este material reúne os dados, as saídas dos modelos de linguagem, os *prompts* e os *scripts* usados no mapeamento sistemático
 descrito no trabalho de conclusão de curso de Lucas Ivanov Costa (Unioeste, Cascavel, 2026; orientador: Ivonei Freitas da Silva).

@@ -9,6 +9,6 @@ Arquivos desta pasta:
 - `aceitar_no_parsifal_apos_leitura_IEEE.csv`: estudos da IEEE aceitos depois da leitura do texto completo.
 - `parsifal_scopus_14_chaves_corrigidas.bib`: os 14 registros da Scopus que a primeira importação descartou por problema na chave BibTeX, com as chaves corrigidas.
 - `parsifal_snowballing_2.bib`: os 2 estudos incluídos pelo snowballing na primeira execução, importados como uma quarta fonte (Snowballing, OpenAlex).
-- `parsifal_snowballing_refeito.bib` e `decisoes_snowballing_refeito.csv`: os 17 estudos incluídos na triagem da segunda execução do snowballing (dezembro de 2026) e o status de cada um no Parsifal (14 `Accepted` e 3 `Rejected`, com o critério).
+- `parsifal_snowballing_refeito.bib` e `decisoes_snowballing_refeito.csv`: os 17 estudos incluídos na triagem da segunda execução do snowballing (dezembro de 2026) e o status de cada um no Parsifal (16 `Accepted` e 1 `Rejected`, com o critério).
 
-Fluxo registrado: os arquivos BibTeX de `01_Protocolo_e_buscas/exportacoes_das_bases/` foram importados um por fonte, e a plataforma identificou 1.206 registros e 889 únicos. No fim, o Parsifal tem 237 estudos aceitos (221 das bases e 16 do snowballing), o mesmo número do conjunto final.
+Fluxo registrado: os arquivos BibTeX de `01_Protocolo_e_buscas/exportacoes_das_bases/` foram importados um por fonte, e a plataforma identificou 1.206 registros e 889 únicos. No fim, o Parsifal tem 239 estudos aceitos (221 das bases e 18 do snowballing), o mesmo número do conjunto final.

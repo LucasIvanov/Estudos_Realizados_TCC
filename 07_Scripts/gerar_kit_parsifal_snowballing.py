@@ -2,7 +2,7 @@
 """Gera, para o Parsifal, o complemento da segunda execucao do snowballing (04/12/2026):
 - Busca/Parsifal/parsifal_snowballing_refeito.bib: os 17 candidatos incluidos na triagem (E0886 a E0902), com chaves BibTeX simples,
   para importar na fonte 'Snowballing (OpenAlex)' (os dois estudos da primeira execucao, E0884 e E0885, ja estao la);
-- Busca/Parsifal/decisoes_snowballing_refeito.csv: o status de cada um (14 Accepted e 3 Rejected, com o criterio)."""
+- Busca/Parsifal/decisoes_snowballing_refeito.csv: o status de cada um (16 Accepted e 1 Rejected, com o criterio)."""
 import ast, csv, io, json, os
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))

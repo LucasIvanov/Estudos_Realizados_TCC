@@ -6,7 +6,7 @@ import collections, json, os
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 S = os.path.join(RAIZ, "Busca", "exportacoes", "saida")
-PERIFERICOS = ["E0112", "E0881", "E0145", "E0368", "E0150", "E0006", "E0092", "E0105", "E0139", "E0142", "E0144", "E0153", "E0207", "E0419", "E0434", "E0469", "E0513"]
+PERIFERICOS = ["E0112", "E0881", "E0145", "E0368", "E0150", "E0006", "E0092", "E0105", "E0139", "E0142", "E0144", "E0153", "E0207", "E0419", "E0434", "E0469", "E0513", "E0898", "E0892", "E0902", "E0891", "E0897"]
 corpus = {r["id"]: r for r in json.load(open(os.path.join(S, "corpus_rotulado.json"), encoding="utf-8"))}
 est = [e for e in json.load(open(os.path.join(S, "extracao", "estudos_extraidos.json"), encoding="utf-8")) if corpus[e["id"]]["d"] == "I"]
 per = [e["id"] for e in est if e["id"] in PERIFERICOS]

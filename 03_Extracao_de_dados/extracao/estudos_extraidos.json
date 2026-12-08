@@ -30927,7 +30927,8 @@
     "Aplicar a mesma pontuação a RCA100 ou AIOps2025, com logs, spans e cadeias de evidência de especialistas (p. 12)",
     "Testar transferência temporal para novas cargas e versões de serviço (p. 12)"
    ],
-   "correcao_da_classificacao": "ESCOPO: o estudo não avalia LLM nem IA generativa; na p. 12 os autores afirmam 'The experiment evaluated the scaffold and record rather than named generative LLMs', e o método é um conjunto determinístico de árvores Extra Trees sobre métricas do RE1-OB, sem modelo de linguagem em execução."
+   "correcao_da_classificacao": "",
+   "observacao_leitor": "ESCOPO: o estudo não avalia LLM nem IA generativa; na p. 12 os autores afirmam 'The experiment evaluated the scaffold and record rather than named generative LLMs', e o método é um conjunto determinístico de árvores Extra Trees sobre métricas do RE1-OB, sem modelo de linguagem em execução."
   },
   "desafios_texto_completo": [
    "confiabilidade_alucinacao",
@@ -31526,7 +31527,8 @@
     "Remediação automatizada (engajamento de fornecedores, propostas de mudança de SOP, criação de casos) (p. 7)",
     "Validação causal por experimentos no estilo RCT em plataforma de testes A/B (p. 7)"
    ],
-   "correcao_da_classificacao": "ESCOPO: o estudo trata de RCA agêntica com LLM sobre defeitos de negócio de e-commerce (custo, qualidade, estoque) e não de microsserviços ou arquitetura de serviços; microsserviços aparecem só como contexto (p. 1, \"spans thousands of microservices\") e os autores dizem mirar defeitos de negócio e não incidentes de infraestrutura (p. 2, \"business defects rather than infrastructure\")."
+   "correcao_da_classificacao": "",
+   "observacao_leitor": "ESCOPO: o estudo trata de RCA agêntica com LLM sobre defeitos de negócio de e-commerce (custo, qualidade, estoque) e não de microsserviços ou arquitetura de serviços; microsserviços aparecem só como contexto (p. 1, \"spans thousands of microservices\") e os autores dizem mirar defeitos de negócio e não incidentes de infraestrutura (p. 2, \"business defects rather than infrastructure\")."
   },
   "desafios_texto_completo": [
    "confiabilidade_alucinacao",

@@ -27263,12 +27263,11 @@
   "origem": "snowballing",
   "direcao_snowballing": "['forward']",
   "chave_original": "E0891",
-  "r_antes_texto": null,
-  "d": "E",
-  "r_": "CE-4",
-  "excl_texto": true,
-  "excl_texto_provisoria": true,
-  "n": " | exclusao na leitura do texto completo (04/12/2026, provisória): CE-4. O estudo propõe e avalia um arcabouço determinístico de decisão para análise de causa-raiz, com um conjunto de árvores Extra Trees sobre métricas do RE1-OB (p. 12), sem modelo de linguagem em execução. Os autores dizem que o experimento avaliou o arcabouço e o registro, e não LLMs generativos nomeados (p. 12). O LLM aparece só como o agente que poderia chamar a camada proposta."
+  "d": "I",
+  "r_": null,
+  "excl_texto": false,
+  "excl_texto_provisoria": false,
+  "n": ""
  },
  {
   "id": "E0892",
@@ -27377,12 +27376,11 @@
   "origem": "snowballing",
   "direcao_snowballing": "['forward']",
   "chave_original": "E0897",
-  "r_antes_texto": null,
-  "d": "E",
-  "r_": "CE-5",
-  "excl_texto": true,
-  "excl_texto_provisoria": true,
-  "n": " | exclusao na leitura do texto completo (04/12/2026, provisória): CE-5. O estudo trata de análise de causa-raiz agêntica com LLM sobre defeitos de negócio de comércio eletrônico (custo, qualidade, estoque), e não de microsserviços ou arquitetura de serviços. Os microsserviços aparecem só como contexto (p. 1) e os autores dizem mirar defeitos de negócio, e não incidentes de infraestrutura (p. 2)."
+  "d": "I",
+  "r_": null,
+  "excl_texto": false,
+  "excl_texto_provisoria": false,
+  "n": ""
  },
  {
   "id": "E0898",
