@@ -10,4 +10,4 @@ Dois arquivos `.bib` cobrem casos à parte. `parsifal_scopus_14_chaves_corrigida
 
 A segunda execução do *snowballing*, de dezembro de 2026, gerou 17 estudos incluídos na triagem. Eles estão em `parsifal_snowballing_refeito.bib`, e `decisoes_snowballing_refeito.csv` traz o status de cada um: 16 `Accepted` e 1 `Rejected`, este com o critério.
 
-Os arquivos BibTeX de `01_Protocolo_e_buscas/exportacoes_das_bases/` foram importados um por fonte, e a plataforma contou 1.206 registros e 889 únicos. No fim, o Parsifal tem 239 estudos aceitos, 221 das bases e 18 do *snowballing*, o mesmo número do conjunto final.
+Os arquivos BibTeX de `01_Protocolo_e_buscas/exportacoes_das_bases/` foram importados um por fonte, e a plataforma contou 1.206 registros. A remoção de duplicatas do script deixou 889 únicos; a do Parsifal marcou 311 como duplicados, 6 a menos que os 317 do script, e deixou 895 (mais os 19 do *snowballing*, o total é de 1.225 registros). Por isso a plataforma mostra 675 rejeitados, 6 a mais que os 669 do fluxo do trabalho. O número de aceitos coincide com o conjunto final: 239 estudos, 221 das bases e 18 do *snowballing*.
