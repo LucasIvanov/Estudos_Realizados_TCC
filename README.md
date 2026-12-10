@@ -36,4 +36,8 @@ Os caminhos de arquivo que aparecem nos *prompts* e nos *scripts* são os do com
 
 ## Licença
 
-Ainda não há licença definida.
+Os dados, as classificações, os *prompts*, as saídas dos modelos de linguagem e os textos deste repositório estão sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), no arquivo `LICENSE`. Os *scripts* em Python de `07_Scripts/` estão sob a licença MIT, no arquivo `07_Scripts/LICENSE`.
+
+Essas licenças valem só para o que é de autoria deste trabalho. Os títulos, os resumos e os demais metadados que vieram da Scopus, do IEEE Xplore e da ACM Digital Library, nas exportações de `01_Protocolo_e_buscas/exportacoes_das_bases/`, continuam sujeitos aos direitos das editoras e das bases e aos termos de uso delas.
+
+Ao reutilizar o material, cite o TCC indicado no começo deste arquivo.

@@ -141,6 +141,8 @@ copia(os.path.join(DOCS, "Strings_de_busca.md"), "01_Protocolo_e_buscas/Strings_
 shutil.copy2(os.path.join(DOCS, "Avaliacao_String_de_Busca.md"), os.path.join(D, "01_Protocolo_e_buscas", "Avaliacao_String_de_Busca.md"))
 shutil.copy2(os.path.join(DOCS, "exportacoes_LEIA-ME.txt"), os.path.join(D, "01_Protocolo_e_buscas", "exportacoes_das_bases", "LEIA-ME.txt"))
 shutil.copy2(os.path.join(DOCS, "README.md"), os.path.join(D, "README.md"))
+shutil.copy2(os.path.join(DOCS, "LICENSE"), os.path.join(D, "LICENSE"))
+shutil.copy2(os.path.join(DOCS, "LICENSE_SCRIPTS_MIT"), os.path.join(D, "07_Scripts", "LICENSE"))
 pars = os.path.join(D, "06_Registro_no_Parsifal")
 os.remove(os.path.join(pars, "00_COMO_USAR.md"))
 shutil.copy2(os.path.join(DOCS, "Parsifal_LEIA-ME.md"), os.path.join(pars, "LEIA-ME.md"))
